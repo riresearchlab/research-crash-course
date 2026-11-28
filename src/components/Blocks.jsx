@@ -8,6 +8,7 @@ import VenueList from './VenueList.jsx'
 import { useLang } from '../hooks/useLang.js'
 import { useProgress } from '../hooks/useProgress.js'
 import { setChecked } from '../utils/progressStore.js'
+import { publicFile } from '../utils/basePath.js'
 
 // The lab and grant lists are large, so they are downloaded only when needed.
 const LabDirectory = lazy(() => import('./LabDirectory.jsx'))
@@ -110,7 +111,7 @@ function Checklist({ block, sectionId }) {
 const Download = ({ block }) => (
   <p className="my-3">
     <a
-      href={block.file}
+      href={publicFile(block.file)}
       download
       className="inline-flex items-center gap-2 rounded-md bg-accent px-4 py-2 font-semibold text-white hover:bg-accent-dark"
     >

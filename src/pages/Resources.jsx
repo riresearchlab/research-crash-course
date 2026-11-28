@@ -7,6 +7,7 @@ import SectionList from '../components/SectionList.jsx'
 import resources from '../data/resources.json'
 import { useLang } from '../hooks/useLang.js'
 import { usePageMeta } from '../hooks/usePageMeta.js'
+import { publicFile } from '../utils/basePath.js'
 import { sectionList } from '../utils/content.js'
 
 // Related lessons listed on this page, by section number: glossary, templates, checklists.
@@ -31,7 +32,7 @@ export default function Resources() {
             <Text value={item.title} as="h3" className="font-bold" />
             <Text value={item.description} as="p" className="text-sm text-slate-700" />
             <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
-              <a href={item.file} download className="font-semibold text-accent underline underline-offset-2">
+              <a href={publicFile(item.file)} download className="font-semibold text-accent underline underline-offset-2">
                 {t('resources.download')}
               </a>
               <Link to={`/${lang}/sections/${item.section}`} className="text-accent underline underline-offset-2">

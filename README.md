@@ -46,6 +46,7 @@ plugins/                 builds the menu data, search data and sitemap automatic
 schemas/                 the allowed structure of each JSON file
 scripts/                 validate-data.mjs
 public/downloads/        templates and checklists readers can download
+.github/workflows/       deploy.yml publishes the site on GitHub Pages
 vercel.json              hosting settings for Vercel
 ```
 
@@ -223,7 +224,36 @@ Still to do by the lab:
 - Add university-specific rules where students need them.
 - Add real team members, projects, publications, news and journals.
 
-## 7. Put the site online (Vercel)
+## 7. Put the site online
+
+### GitHub Pages
+
+`.github/workflows/deploy.yml` checks the content, builds the site and publishes
+it after every push to `main`.
+
+1. On GitHub, open **Settings > Pages** and set **Source** to **GitHub Actions**.
+2. Commit and push to `main`.
+3. Follow the run in the **Actions** tab. The site address is
+   `https://riresearchlab.github.io/research-crash-course/`.
+
+If the first run started before step 1, open it and choose **Re-run all jobs**.
+
+GitHub Pages cannot rewrite addresses, so the workflow copies `index.html` to
+`404.html`. Links such as `/bn/roadmap` open normally, but the server answers them
+with status 404, which can keep search engines and link previews from using them.
+
+To try the GitHub Pages build on your computer:
+
+```bash
+BASE_PATH=/research-crash-course npm run build
+BASE_PATH=/research-crash-course npm run preview
+```
+
+**Your own domain.** Add it in **Settings > Pages**, then run the workflow again.
+The folder part of the address is picked up automatically. If `"siteUrl"` in
+`src/data/site.json` is filled in, update it to the same address.
+
+### Vercel
 
 1. Create an empty repository on GitHub, then run these in this folder
    (replace the address with yours):
@@ -262,9 +292,9 @@ npm run build
 npm run preview
 ```
 
-The site expects to be at the top of its address (`https://name.example/`), not in
-a sub-folder. Hosting somewhere other than Vercel needs the same two things: serve
-the `dist/` folder, and return `index.html` for unknown addresses.
+Hosting anywhere else needs two things: serve the `dist/` folder, and return
+`index.html` for unknown addresses. For a sub-folder, set `BASE_PATH` when
+building.
 
 **Search engines.** Page titles and descriptions are set in the browser after the
 page loads. Some search engines and link previews do not run that code and will

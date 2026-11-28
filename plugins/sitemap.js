@@ -2,8 +2,9 @@
 //
 // A sitemap needs the full web address of the site. It is taken from:
 //   1. "siteUrl" in src/data/site.json, for example "https://example.com"
-//   2. otherwise the address Vercel provides while building
-// If neither exists (a build on your own computer), no sitemap is written.
+//   2. otherwise SITE_URL, which the GitHub Pages workflow provides
+//   3. otherwise the address Vercel provides while building
+// If none exists (a build on your own computer), no sitemap is written.
 import { readFileSync } from 'node:fs'
 import path from 'node:path'
 
@@ -18,7 +19,7 @@ const read = (file) => JSON.parse(readFileSync(path.resolve(file), 'utf8'))
 function siteAddress() {
   const { siteUrl } = read('src/data/site.json')
   const vercel = process.env.VERCEL_PROJECT_PRODUCTION_URL
-  return (siteUrl || (vercel ? `https://${vercel}` : '')).replace(/\/+$/, '')
+  return (siteUrl || process.env.SITE_URL || (vercel ? `https://${vercel}` : '')).replace(/\/+$/, '')
 }
 
 function buildSitemap(base) {
@@ -61,7 +62,7 @@ export default function sitemap() {
         this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: buildSitemap(base) })
         robots.push(`Sitemap: ${base}/sitemap.xml`)
       } else {
-        this.warn('No sitemap.xml: add "siteUrl" to src/data/site.json (Vercel builds find it themselves).')
+        this.warn('No sitemap.xml: add "siteUrl" to src/data/site.json (GitHub Pages and Vercel builds find it themselves).')
       }
       this.emitFile({ type: 'asset', fileName: 'robots.txt', source: `${robots.join('\n')}\n` })
     },

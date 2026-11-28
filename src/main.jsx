@@ -7,10 +7,11 @@ import '@fontsource-variable/noto-sans-bengali'
 import './index.css'
 import './i18n.js'
 import App from './App.jsx'
+import { BASE_PATH } from './utils/basePath.js'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename={BASE_PATH || '/'}>
       <App />
     </BrowserRouter>
   </StrictMode>,

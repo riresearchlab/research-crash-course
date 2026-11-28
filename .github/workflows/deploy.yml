@@ -1,0 +1,71 @@
+# Builds the website and publishes it on GitHub Pages after every push to main.
+# One-time setup: repository Settings > Pages > Source: "GitHub Actions".
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # allows "Run workflow" in the Actions tab
+
+# One deployment at a time. A running one is allowed to finish.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Read GitHub Pages settings
+        id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Check content files
+        run: npm run validate
+
+      - name: Build
+        run: npm run build
+        env:
+          # "/research-crash-course", or empty when a custom domain is used.
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          # Full site address, used for sitemap.xml.
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+
+      # GitHub Pages has no rewrite rules. It serves 404.html for unknown
+      # addresses, so this copy lets links such as /bn/roadmap open directly.
+      - name: Add page fallback
+        run: cp dist/index.html dist/404.html
+
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

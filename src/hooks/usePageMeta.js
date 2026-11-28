@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { useLocation } from 'react-router'
 import site from '../data/site.json'
+import { BASE_PATH } from '../utils/basePath.js'
 import { LANGUAGES, pathInLanguage, pickText } from '../utils/lang.js'
 import { useLang } from './useLang.js'
 
@@ -29,7 +30,7 @@ export function usePageMeta(title, description) {
     const course = pickText(site.courseName, lang).text
     const fullTitle = title ? `${title} | ${lab}` : `${lab}: ${course}`
     const summary = description || pickText(site.description, lang).text
-    const base = site.siteUrl || window.location.origin
+    const base = site.siteUrl || window.location.origin + BASE_PATH
 
     document.title = fullTitle
     headTag('meta', { name: 'description' }).setAttribute('content', summary)
