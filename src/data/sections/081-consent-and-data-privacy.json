@@ -1,0 +1,276 @@
+{
+  "id": "081-consent-and-data-privacy",
+  "number": 81,
+  "module": "research-ethics",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Consent and Data Privacy",
+    "bn": "সম্মতি ও ডেটার গোপনীয়তা"
+  },
+  "summary": {
+    "en": "Informed consent and protecting personal data in studies involving people.",
+    "bn": "মানুষ-সংশ্লিষ্ট গবেষণায় জেনে-বুঝে সম্মতি ও ব্যক্তিগত ডেটা সুরক্ষা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 7,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Informed consent means people understand what taking part involves and freely agree. Privacy protection means collecting only what is needed and controlling who can see it.",
+        "bn": "Informed consent মানে মানুষ অংশগ্রহণের অর্থ বুঝে স্বাধীনভাবে রাজি হন। গোপনীয়তা রক্ষা মানে দরকারি তথ্যই নেওয়া ও কে দেখবে তা নিয়ন্ত্রণ।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "What a consent explanation covers",
+        "bn": "সম্মতিপত্রে যা থাকবে"
+      },
+      "headers": [
+        {
+          "en": "Item",
+          "bn": "বিষয়"
+        },
+        {
+          "en": "Plain question",
+          "bn": "সহজ প্রশ্ন"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Purpose",
+            "bn": "উদ্দেশ্য"
+          },
+          {
+            "en": "Why is this study done?",
+            "bn": "গবেষণাটি কেন?"
+          }
+        ],
+        [
+          {
+            "en": "Participation",
+            "bn": "অংশগ্রহণ"
+          },
+          {
+            "en": "What will I do and for how long?",
+            "bn": "কী করব, কতক্ষণ?"
+          }
+        ],
+        [
+          {
+            "en": "Risks and benefits",
+            "bn": "ঝুঁকি ও উপকার"
+          },
+          {
+            "en": "Could anything harm me?",
+            "bn": "কোনো ক্ষতি হতে পারে?"
+          }
+        ],
+        [
+          {
+            "en": "Data",
+            "bn": "ডেটা"
+          },
+          {
+            "en": "What is stored, shared and for how long?",
+            "bn": "কী জমা, শেয়ার ও কতদিন?"
+          }
+        ],
+        [
+          {
+            "en": "Choice",
+            "bn": "স্বাধীনতা"
+          },
+          {
+            "en": "Can I refuse or withdraw, and until when?",
+            "bn": "না করা বা সরে যাওয়া যাবে? কবে পর্যন্ত?"
+          }
+        ],
+        [
+          {
+            "en": "Contact",
+            "bn": "যোগাযোগ"
+          },
+          {
+            "en": "Whom can I ask?",
+            "bn": "কাকে জিজ্ঞেস করব?"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "People have rights over information about them. A leak or hidden use can cause real harm.",
+        "bn": "নিজের তথ্যের ওপর মানুষের অধিকার আছে। ফাঁস বা গোপন ব্যবহার বাস্তব ক্ষতি করতে পারে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Check institutional approval and applicable law.",
+          "bn": "প্রাতিষ্ঠানিক অনুমোদন ও প্রযোজ্য আইন দেখুন।"
+        },
+        {
+          "en": "Write the explanation in a language participants understand.",
+          "bn": "অংশগ্রহণকারীর বোধগম্য ভাষায় লিখুন।"
+        },
+        {
+          "en": "Avoid pressure, especially when you teach or supervise them.",
+          "bn": "চাপ এড়ান, বিশেষত আপনি তাদের শিক্ষক বা তত্ত্বাবধায়ক হলে।"
+        },
+        {
+          "en": "For minors or others needing added protection, follow the required guardian consent and assent rules.",
+          "bn": "অপ্রাপ্তবয়স্ক বা বাড়তি সুরক্ষার দরকার এমনদের ক্ষেত্রে অভিভাবকের সম্মতি ও তাদের সায়ের নিয়ম মানুন।"
+        },
+        {
+          "en": "Replace names with codes and store the key separately.",
+          "bn": "নামের বদলে code দিয়ে key আলাদা রাখুন।"
+        },
+        {
+          "en": "Delete or archive data as promised.",
+          "bn": "প্রতিশ্রুতি অনুযায়ী ডেটা মুছুন বা সংরক্ষণ করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Pseudonymised is not anonymous (teaching scenario)",
+        "bn": "ছদ্মনাম মানেই বেনামি নয় (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Names are replaced by P01 to P20, but a key links them back, so the data are pseudonymised, not anonymous. A rare combination such as department and age could also identify someone.",
+        "bn": "নামের জায়গায় P01 থেকে P20, কিন্তু key দিয়ে ফেরা যায়, তাই ডেটা pseudonymised, anonymous নয়। বিভাগ ও বয়সের মতো বিরল সমন্বয়েও কাউকে চেনা যেতে পারে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Treating public posts as free of any privacy duty.",
+          "bn": "প্রকাশ্য পোস্টে কোনো দায় নেই ভাবা।"
+        },
+        {
+          "en": "Making participation affect marks.",
+          "bn": "অংশগ্রহণকে নম্বরের সাথে জড়ানো।"
+        },
+        {
+          "en": "Using data for a new purpose never explained.",
+          "bn": "না জানানো নতুন কাজে ডেটা ব্যবহার।"
+        },
+        {
+          "en": "Sending identifiable data to online AI services without permission.",
+          "bn": "অনুমতি ছাড়া পরিচয়যোগ্য ডেটা অনলাইন AI সেবায় পাঠানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Approval needs are met.",
+          "bn": "অনুমোদনের শর্ত পূরণ।"
+        },
+        {
+          "en": "Consent is clear and voluntary.",
+          "bn": "সম্মতি স্পষ্ট ও স্বেচ্ছায়।"
+        },
+        {
+          "en": "Only necessary data are collected.",
+          "bn": "শুধু দরকারি ডেটা।"
+        },
+        {
+          "en": "Storage, access and deletion are planned.",
+          "bn": "সংরক্ষণ, প্রবেশ ও মোছা পরিকল্পিত।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Research data lifecycle (UK Data Service)",
+            "bn": "গবেষণা ডেটার জীবনচক্র (UK Data Service)"
+          },
+          "url": "https://ukdataservice.ac.uk/learning-hub/data-producer-support/foundations-of-research-data-management/data-lifecycle/"
+        },
+        {
+          "label": {
+            "en": "Data Collection",
+            "bn": "ডেটা সংগ্রহ"
+          },
+          "url": "/sections/040-data-collection"
+        },
+        {
+          "label": {
+            "en": "Survey and Questionnaire Design",
+            "bn": "জরিপ ও প্রশ্নপত্র তৈরি"
+          },
+          "url": "/sections/038-survey-and-questionnaire-design"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-081",
+  "related": [
+    "038-survey-and-questionnaire-design",
+    "040-data-collection",
+    "075-ethics-basics"
+  ],
+  "updated": "2026-11-28"
+}

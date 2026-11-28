@@ -1,0 +1,245 @@
+{
+  "id": "034-qualitative-methods",
+  "number": 34,
+  "module": "methodology-and-data",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Qualitative Methods",
+    "bn": "গুণগত (Qualitative) পদ্ধতি"
+  },
+  "summary": {
+    "en": "Interviews, focus groups and observation, and how qualitative data are analysed carefully.",
+    "bn": "সাক্ষাৎকার, focus group ও পর্যবেক্ষণ, এবং গুণগত ডেটার যত্নশীল বিশ্লেষণ।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Qualitative research studies experiences, meanings and practices through words and observation. It asks how and why, usually with a smaller number of carefully chosen participants.",
+        "bn": "গুণগত গবেষণা (Qualitative Research) কথা ও পর্যবেক্ষণের মাধ্যমে অভিজ্ঞতা, অর্থ ও চর্চা বোঝে। সাধারণত যত্নে বাছা অল্পসংখ্যক অংশগ্রহণকারী নিয়ে \"কীভাবে\" ও \"কেন\" খোঁজে।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Common methods",
+        "bn": "প্রচলিত পদ্ধতি"
+      },
+      "headers": [
+        {
+          "en": "Method",
+          "bn": "পদ্ধতি"
+        },
+        {
+          "en": "Good for",
+          "bn": "কাজে লাগে"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Semi-structured interview",
+            "bn": "আধা-কাঠামোবদ্ধ সাক্ষাৎকার"
+          },
+          {
+            "en": "Individual experience with room to follow up",
+            "bn": "ব্যক্তিগত অভিজ্ঞতা, অনুসরণী প্রশ্নের সুযোগসহ"
+          }
+        ],
+        [
+          {
+            "en": "Focus group",
+            "bn": "Focus group"
+          },
+          {
+            "en": "How people discuss a topic together",
+            "bn": "দলে মানুষ কীভাবে আলোচনা করে"
+          }
+        ],
+        [
+          {
+            "en": "Observation",
+            "bn": "পর্যবেক্ষণ"
+          },
+          {
+            "en": "What people actually do",
+            "bn": "মানুষ আসলে কী করে"
+          }
+        ],
+        [
+          {
+            "en": "Document analysis",
+            "bn": "নথি বিশ্লেষণ"
+          },
+          {
+            "en": "Existing records and texts",
+            "bn": "বিদ্যমান নথি ও লেখা"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Numbers can show that people abandon a system, while qualitative evidence can help explain why.",
+        "bn": "সংখ্যা দেখাতে পারে মানুষ সিস্টেম ছেড়ে দিচ্ছে, গুণগত প্রমাণ কেন তা বুঝতে সাহায্য করে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Get ethics approval and informed consent where required.",
+          "bn": "প্রয়োজনে নৈতিক অনুমোদন ও জেনে-বুঝে সম্মতি নিন।"
+        },
+        {
+          "en": "Prepare open questions and a short guide.",
+          "bn": "উন্মুক্ত প্রশ্ন ও ছোট নির্দেশিকা তৈরি করুন।"
+        },
+        {
+          "en": "Record with permission and make notes.",
+          "bn": "অনুমতি নিয়ে রেকর্ড ও নোট করুন।"
+        },
+        {
+          "en": "Transcribe and remove identifying details.",
+          "bn": "প্রতিলিপি করে পরিচয়সূচক তথ্য সরান।"
+        },
+        {
+          "en": "Code passages, group codes into themes and check them against the data.",
+          "bn": "অংশগুলোতে code দিন, code মিলিয়ে theme করুন এবং ডেটার সাথে যাচাই করুন।"
+        },
+        {
+          "en": "Report themes with short permitted quotations.",
+          "bn": "অনুমতিপ্রাপ্ত ছোট উদ্ধৃতিসহ theme জানান।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "From quote to theme (teaching scenario)",
+        "bn": "উদ্ধৃতি থেকে theme (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Invented remarks \"I do not know what this error means\" and \"The message points to the wrong line\" receive the codes \"unclear wording\" and \"misleading location\". Both support a theme: students cannot act on compiler messages.",
+        "bn": "কাল্পনিক মন্তব্য \"এই error-এর মানে বুঝি না\" ও \"message ভুল লাইন দেখায়\"-তে code দেওয়া হলো \"অস্পষ্ট ভাষা\" ও \"বিভ্রান্তিকর অবস্থান\"। দুটি মিলে theme: শিক্ষার্থীরা compiler message দেখে করণীয় ঠিক করতে পারে না।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Asking leading questions.",
+          "bn": "উত্তর ইঙ্গিত করে এমন প্রশ্ন।"
+        },
+        {
+          "en": "Choosing only quotations that support your opinion.",
+          "bn": "শুধু নিজের মতের পক্ষের উদ্ধৃতি বাছা।"
+        },
+        {
+          "en": "Claiming that a few interviews represent everyone.",
+          "bn": "কয়েকটি সাক্ষাৎকার সবার প্রতিনিধি বলা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Consent and privacy are handled.",
+          "bn": "সম্মতি ও গোপনীয়তা নিশ্চিত।"
+        },
+        {
+          "en": "Questions are open and neutral.",
+          "bn": "প্রশ্ন উন্মুক্ত ও নিরপেক্ষ।"
+        },
+        {
+          "en": "The coding process is recorded.",
+          "bn": "coding প্রক্রিয়া নথিবদ্ধ।"
+        },
+        {
+          "en": "Differing views are reported.",
+          "bn": "ভিন্নমতও জানানো হয়েছে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Consent and Data Privacy",
+            "bn": "সম্মতি ও ডেটার গোপনীয়তা"
+          },
+          "url": "/sections/081-consent-and-data-privacy"
+        },
+        {
+          "label": {
+            "en": "Mixed Methods",
+            "bn": "মিশ্র (Mixed) পদ্ধতি"
+          },
+          "url": "/sections/036-mixed-methods"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-034",
+  "related": [
+    "036-mixed-methods",
+    "038-survey-and-questionnaire-design",
+    "039-sampling-techniques"
+  ],
+  "updated": "2026-11-28"
+}

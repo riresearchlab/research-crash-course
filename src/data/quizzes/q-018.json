@@ -1,0 +1,81 @@
+{
+  "id": "q-018",
+  "sectionId": "018-novelty-and-contribution",
+  "questions": [
+    {
+      "question": {
+        "en": "Can a well-made dataset be a contribution?",
+        "bn": "ভালোভাবে তৈরি ডেটাসেট কি অবদান হতে পারে?"
+      },
+      "options": [
+        {
+          "en": "Yes, if its construction and quality are documented",
+          "bn": "হ্যাঁ, তৈরির পদ্ধতি ও মান নথিভুক্ত থাকলে"
+        },
+        {
+          "en": "No, only algorithms count",
+          "bn": "না, শুধু অ্যালগরিদমই গণ্য"
+        },
+        {
+          "en": "Only if it is secret",
+          "bn": "গোপন থাকলে তবেই"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Documented data can help others study a problem.",
+        "bn": "নথিভুক্ত ডেটা অন্যদের গবেষণায় সাহায্য করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "How do you show novelty?",
+        "bn": "নতুনত্ব কীভাবে দেখাবেন?"
+      },
+      "options": [
+        {
+          "en": "By using exciting adjectives",
+          "bn": "আকর্ষণীয় বিশেষণ দিয়ে"
+        },
+        {
+          "en": "By hiding related work",
+          "bn": "সংশ্লিষ্ট কাজ লুকিয়ে"
+        },
+        {
+          "en": "By stating the difference from the closest studies",
+          "bn": "কাছের গবেষণার সাথে পার্থক্য বলে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Newness is meaningful only in comparison with earlier work.",
+        "bn": "আগের কাজের তুলনাতেই নতুনত্ব অর্থ পায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "What must follow a contribution claim?",
+        "bn": "অবদানের দাবির সাথে কী থাকতে হবে?"
+      },
+      "options": [
+        {
+          "en": "A larger logo",
+          "bn": "বড় লোগো"
+        },
+        {
+          "en": "Evidence in the paper",
+          "bn": "পেপারে প্রমাণ"
+        },
+        {
+          "en": "A promise for next year only",
+          "bn": "শুধু আগামী বছরের প্রতিশ্রুতি"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Readers need to be able to check each claim.",
+        "bn": "পাঠক যেন প্রতিটি দাবি যাচাই করতে পারেন।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "id": "119-thesis-writing",
+  "number": 119,
+  "module": "career-and-resources",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Thesis Writing",
+    "bn": "থিসিস লেখা"
+  },
+  "summary": {
+    "en": "Planning and writing a thesis steadily from the first month.",
+    "bn": "প্রথম মাস থেকেই ধারাবাহিকভাবে থিসিস পরিকল্পনা ও লেখা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A thesis is a longer, structured account of your research submitted for a degree. It shows that you can frame a question, study it properly and judge your own results. Your department's format and rules come first.",
+        "bn": "থিসিস হলো ডিগ্রির জন্য জমা দেওয়া গবেষণার দীর্ঘ ও কাঠামোবদ্ধ বিবরণ। এটি দেখায় আপনি প্রশ্ন গঠন, যথাযথ অনুসন্ধান ও নিজের ফল বিচার করতে পারেন। বিভাগের format ও নিয়ম সবার আগে।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "A common chapter plan",
+        "bn": "প্রচলিত অধ্যায় পরিকল্পনা"
+      },
+      "headers": [
+        {
+          "en": "Chapter",
+          "bn": "অধ্যায়"
+        },
+        {
+          "en": "Purpose",
+          "bn": "উদ্দেশ্য"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Introduction",
+            "bn": "ভূমিকা"
+          },
+          {
+            "en": "Problem, questions, contribution, outline",
+            "bn": "সমস্যা, প্রশ্ন, অবদান, রূপরেখা"
+          }
+        ],
+        [
+          {
+            "en": "Literature review",
+            "bn": "Literature review"
+          },
+          {
+            "en": "Organised related work and gap",
+            "bn": "সাজানো related work ও gap"
+          }
+        ],
+        [
+          {
+            "en": "Methodology",
+            "bn": "পদ্ধতি"
+          },
+          {
+            "en": "Design, data, procedure, ethics",
+            "bn": "নকশা, ডেটা, কার্যপ্রণালি, ethics"
+          }
+        ],
+        [
+          {
+            "en": "Results",
+            "bn": "ফলাফল"
+          },
+          {
+            "en": "What was found",
+            "bn": "কী পাওয়া গেল"
+          }
+        ],
+        [
+          {
+            "en": "Discussion",
+            "bn": "আলোচনা"
+          },
+          {
+            "en": "Meaning, limits, threats",
+            "bn": "অর্থ, সীমা, threat"
+          }
+        ],
+        [
+          {
+            "en": "Conclusion",
+            "bn": "উপসংহার"
+          },
+          {
+            "en": "Answers and future work",
+            "bn": "উত্তর ও ভবিষ্যৎ কাজ"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Writing along the way exposes weak reasoning early and avoids a rushed final month.",
+        "bn": "সাথে সাথে লিখলে দুর্বল যুক্তি আগে ধরা পড়ে এবং শেষ মাসের তাড়াহুড়ো এড়ানো যায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Collect the department's template, deadlines and similarity policy.",
+          "bn": "বিভাগের template, সময়সীমা ও similarity নীতি নিন।"
+        },
+        {
+          "en": "Agree an outline and milestones with your supervisor.",
+          "bn": "সুপারভাইজারের সাথে outline ও milestone ঠিক করুন।"
+        },
+        {
+          "en": "Start the method and literature chapters early.",
+          "bn": "method ও literature অধ্যায় আগে শুরু করুন।"
+        },
+        {
+          "en": "Manage references with a tool from day one.",
+          "bn": "প্রথম দিন থেকে tool-এ reference রাখুন।"
+        },
+        {
+          "en": "Back up the document, data and code in two places.",
+          "bn": "document, ডেটা ও কোড দুই জায়গায় backup রাখুন।"
+        },
+        {
+          "en": "Leave time for full-draft feedback, correction and defence practice.",
+          "bn": "পূর্ণ খসড়ার মতামত, সংশোধন ও defence অনুশীলনের সময় রাখুন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": {
+        "en": "Write a little, often",
+        "bn": "অল্প করে নিয়মিত লিখুন"
+      },
+      "text": {
+        "en": "A short session several days a week usually moves a thesis further than rare long nights.",
+        "bn": "সপ্তাহে কয়েক দিন অল্প সময় লেখা মাঝেমধ্যে রাত জাগার চেয়ে সাধারণত বেশি এগোয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A reverse timeline (teaching scenario)",
+        "bn": "উল্টো সময়রেখা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "From the submission date a student counts back: final formatting, supervisor corrections, full draft, analysis complete, data collection complete. Each gets a date and a buffer.",
+        "bn": "জমার তারিখ থেকে শিক্ষার্থী পেছনে গোনেন: চূড়ান্ত format, সুপারভাইজারের সংশোধন, পূর্ণ খসড়া, বিশ্লেষণ শেষ, ডেটা সংগ্রহ শেষ। প্রতিটির তারিখ ও বাড়তি সময় থাকে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Leaving writing until experiments end.",
+          "bn": "পরীক্ষা শেষ না হওয়া পর্যন্ত লেখা ফেলে রাখা।"
+        },
+        {
+          "en": "Ignoring the format until the last week.",
+          "bn": "শেষ সপ্তাহ পর্যন্ত format উপেক্ষা।"
+        },
+        {
+          "en": "Keeping a single copy of the work.",
+          "bn": "কাজের একটি মাত্র কপি রাখা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Rules and template obtained.",
+          "bn": "নিয়ম ও template নেওয়া।"
+        },
+        {
+          "en": "Timeline agreed.",
+          "bn": "সময়রেখা সম্মত।"
+        },
+        {
+          "en": "Backups working.",
+          "bn": "backup সচল।"
+        },
+        {
+          "en": "Claims in each chapter agree.",
+          "bn": "সব অধ্যায়ের দাবি সামঞ্জস্যপূর্ণ।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Paper Structure (IMRaD)",
+            "bn": "পেপারের গঠন (IMRaD)"
+          },
+          "url": "/sections/059-paper-structure-imrad"
+        },
+        {
+          "label": {
+            "en": "Plagiarism",
+            "bn": "চৌর্যবৃত্তি (Plagiarism)"
+          },
+          "url": "/sections/076-plagiarism"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-119",
+  "related": [
+    "059-paper-structure-imrad",
+    "019-scope-and-feasibility",
+    "020-working-with-a-supervisor"
+  ],
+  "updated": "2026-11-28"
+}

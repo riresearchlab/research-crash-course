@@ -1,0 +1,261 @@
+{
+  "id": "047-threats-to-validity",
+  "number": 47,
+  "module": "methodology-and-data",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Threats to Validity",
+    "bn": "বৈধতার ঝুঁকি (Threats to Validity)"
+  },
+  "summary": {
+    "en": "Examining why your conclusions might be wrong: internal, external, construct and conclusion validity.",
+    "bn": "সিদ্ধান্ত কেন ভুল হতে পারে তা যাচাই: internal, external, construct ও conclusion validity।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A threat to validity is a reason a conclusion may not hold. Naming the main threats and what you did about them shows care, especially in empirical computing research.",
+        "bn": "Threat to validity হলো সিদ্ধান্ত না টেকার সম্ভাব্য কারণ। প্রধান threat ও নেওয়া ব্যবস্থা জানানো যত্নের পরিচয়, বিশেষ করে পরীক্ষালব্ধ গবেষণায়।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Four common categories",
+        "bn": "চারটি প্রচলিত ভাগ"
+      },
+      "headers": [
+        {
+          "en": "Type",
+          "bn": "ধরন"
+        },
+        {
+          "en": "Question",
+          "bn": "প্রশ্ন"
+        },
+        {
+          "en": "Example threat",
+          "bn": "উদাহরণ"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Internal",
+            "bn": "Internal"
+          },
+          {
+            "en": "Did something else cause the effect?",
+            "bn": "অন্য কিছু কি প্রভাব ঘটাল?"
+          },
+          {
+            "en": "One group had more practice",
+            "bn": "এক দলের অনুশীলন বেশি"
+          }
+        ],
+        [
+          {
+            "en": "Construct",
+            "bn": "Construct"
+          },
+          {
+            "en": "Do measures capture the concept?",
+            "bn": "মাপ কি ধারণাটি ধরে?"
+          },
+          {
+            "en": "Clicks used to mean learning",
+            "bn": "click-কে শেখা ধরা"
+          }
+        ],
+        [
+          {
+            "en": "Conclusion",
+            "bn": "Conclusion"
+          },
+          {
+            "en": "Is the analysis strong enough?",
+            "bn": "বিশ্লেষণ কি যথেষ্ট শক্ত?"
+          },
+          {
+            "en": "Very few runs",
+            "bn": "খুব কম run"
+          }
+        ],
+        [
+          {
+            "en": "External",
+            "bn": "External"
+          },
+          {
+            "en": "Where else might it apply?",
+            "bn": "আর কোথায় প্রযোজ্য?"
+          },
+          {
+            "en": "One university only",
+            "bn": "শুধু এক বিশ্ববিদ্যালয়"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "It helps readers use your results correctly and helps you strengthen the design before collecting data.",
+        "bn": "এতে পাঠক ফল সঠিকভাবে ব্যবহার করেন এবং ডেটা নেওয়ার আগে আপনি নকশা মজবুত করেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Review threats while designing, not only at the end.",
+          "bn": "শেষে নয়, নকশার সময়ই threat ভাবুন।"
+        },
+        {
+          "en": "Take each category and ask its question.",
+          "bn": "প্রতিটি ভাগের প্রশ্ন করুন।"
+        },
+        {
+          "en": "Reduce the threats you can.",
+          "bn": "যেগুলো পারেন কমান।"
+        },
+        {
+          "en": "Describe the remaining ones specifically.",
+          "bn": "বাকিগুলো নির্দিষ্টভাবে লিখুন।"
+        },
+        {
+          "en": "Say how each may affect the conclusion.",
+          "bn": "প্রতিটি সিদ্ধান্তে কী প্রভাব ফেলতে পারে বলুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A useful statement (teaching scenario)",
+        "bn": "কাজের বিবৃতি (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "\"All participants came from one second-year course, so the results may not apply to professional developers. We reduced order effects by assigning the two tasks in alternating order.\" It names the limit, its consequence and a step taken.",
+        "bn": "\"সব অংশগ্রহণকারী দ্বিতীয় বর্ষের এক কোর্সের, তাই ফল পেশাদার developer-দের ক্ষেত্রে নাও খাটতে পারে। দুটি কাজ পালাক্রমে দিয়ে ক্রমের প্রভাব কমিয়েছি।\" এতে সীমা, পরিণতি ও ব্যবস্থা তিনটিই আছে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Copying a generic list from another paper.",
+          "bn": "অন্য পেপারের সাধারণ তালিকা কপি।"
+        },
+        {
+          "en": "Mentioning only harmless threats.",
+          "bn": "শুধু নিরীহ threat উল্লেখ।"
+        },
+        {
+          "en": "Saying a threat was removed when it was only reduced.",
+          "bn": "কেবল কমানো threat-কে দূর হয়েছে বলা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "All four areas were considered.",
+          "bn": "চারটি দিকই ভেবেছি।"
+        },
+        {
+          "en": "Threats are specific to my study.",
+          "bn": "threat আমার গবেষণার জন্য নির্দিষ্ট।"
+        },
+        {
+          "en": "Mitigations are described.",
+          "bn": "প্রশমন ব্যবস্থা লেখা।"
+        },
+        {
+          "en": "Conclusions respect the limits.",
+          "bn": "সিদ্ধান্ত সীমার মধ্যে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Limitations",
+            "bn": "সীমাবদ্ধতা (Limitations)"
+          },
+          "url": "/sections/067-limitations"
+        },
+        {
+          "label": {
+            "en": "Research Design",
+            "bn": "গবেষণা নকশা (Research Design)"
+          },
+          "url": "/sections/033-research-design"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-047",
+  "related": [
+    "033-research-design",
+    "039-sampling-techniques",
+    "067-limitations"
+  ],
+  "updated": "2026-11-28"
+}

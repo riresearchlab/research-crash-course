@@ -1,0 +1,81 @@
+{
+  "id": "q-024",
+  "sectionId": "024-keywords-and-boolean-search",
+  "questions": [
+    {
+      "question": {
+        "en": "Which operator should join synonyms?",
+        "bn": "সমার্থক শব্দ কোন অপারেটরে জুড়বেন?"
+      },
+      "options": [
+        {
+          "en": "OR",
+          "bn": "OR"
+        },
+        {
+          "en": "AND",
+          "bn": "AND"
+        },
+        {
+          "en": "NOT",
+          "bn": "NOT"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "OR accepts any of the alternative words.",
+        "bn": "OR বিকল্প যেকোনো শব্দ গ্রহণ করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What do quotation marks usually do?",
+        "bn": "উদ্ধৃতিচিহ্ন সাধারণত কী করে?"
+      },
+      "options": [
+        {
+          "en": "Delete the words",
+          "bn": "শব্দ মুছে দেয়"
+        },
+        {
+          "en": "Translate the words",
+          "bn": "শব্দ অনুবাদ করে"
+        },
+        {
+          "en": "Search the words as one phrase",
+          "bn": "শব্দগুলো একটি গুচ্ছ হিসেবে খোঁজে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Phrase search keeps the words together.",
+        "bn": "phrase search শব্দগুলো একসাথে রাখে।"
+      }
+    },
+    {
+      "question": {
+        "en": "How can you test a query?",
+        "bn": "query কীভাবে পরীক্ষা করবেন?"
+      },
+      "options": [
+        {
+          "en": "Count its letters",
+          "bn": "অক্ষর গুনে"
+        },
+        {
+          "en": "Check that known relevant papers are retrieved",
+          "bn": "জানা প্রাসঙ্গিক পেপার আসে কি না দেখে"
+        },
+        {
+          "en": "Use it only once without looking",
+          "bn": "না দেখে একবার চালিয়ে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Missing known papers suggests missing terms.",
+        "bn": "জানা পেপার না এলে বোঝা যায় কিছু শব্দ বাদ পড়েছে।"
+      }
+    }
+  ]
+}

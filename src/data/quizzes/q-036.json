@@ -1,0 +1,81 @@
+{
+  "id": "q-036",
+  "sectionId": "036-mixed-methods",
+  "questions": [
+    {
+      "question": {
+        "en": "Which design uses numbers first and interviews to explain them?",
+        "bn": "কোন নকশায় আগে সংখ্যা, পরে ব্যাখ্যার জন্য সাক্ষাৎকার?"
+      },
+      "options": [
+        {
+          "en": "Explanatory sequential",
+          "bn": "Explanatory sequential"
+        },
+        {
+          "en": "Exploratory sequential",
+          "bn": "Exploratory sequential"
+        },
+        {
+          "en": "Narrative review",
+          "bn": "Narrative review"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The second stage explains the first.",
+        "bn": "দ্বিতীয় ধাপ প্রথমটি ব্যাখ্যা করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What makes a study truly mixed?",
+        "bn": "গবেষণা সত্যিকার অর্থে মিশ্র হয় কখন?"
+      },
+      "options": [
+        {
+          "en": "It uses two fonts",
+          "bn": "দুটি ফন্ট ব্যবহার করলে"
+        },
+        {
+          "en": "It has two authors",
+          "bn": "দুজন লেখক থাকলে"
+        },
+        {
+          "en": "The two kinds of evidence are connected",
+          "bn": "দুই ধরনের প্রমাণ যুক্ত করা হলে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Integration is the defining step.",
+        "bn": "সমন্বয়ই মূল বৈশিষ্ট্য।"
+      }
+    },
+    {
+      "question": {
+        "en": "If the two results disagree, what should you do?",
+        "bn": "দুই ফল না মিললে কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Delete one result",
+          "bn": "একটি ফল মুছবেন"
+        },
+        {
+          "en": "Report and examine the disagreement",
+          "bn": "অমিল জানিয়ে পরীক্ষা করবেন"
+        },
+        {
+          "en": "Change the numbers",
+          "bn": "সংখ্যা বদলাবেন"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Disagreement may reveal something important.",
+        "bn": "অমিল গুরুত্বপূর্ণ কিছু প্রকাশ করতে পারে।"
+      }
+    }
+  ]
+}

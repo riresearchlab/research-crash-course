@@ -1,0 +1,182 @@
+{
+  "id": "118-promoting-your-research",
+  "number": 118,
+  "module": "career-and-resources",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Promoting Your Research",
+    "bn": "নিজের গবেষণা প্রচার"
+  },
+  "summary": {
+    "en": "Sharing research honestly with different audiences.",
+    "bn": "ভিন্ন পাঠক-শ্রোতার কাছে সততার সাথে গবেষণা পৌঁছানো।"
+  },
+  "level": "beginner",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Promoting research means helping the right people find and understand it: through a talk, a short summary, a post, shared code or a conversation. Honest promotion keeps the same limits as the paper.",
+        "bn": "গবেষণা প্রচার মানে সঠিক মানুষকে তা খুঁজে পেতে ও বুঝতে সাহায্য করা: talk, ছোট সারাংশ, পোস্ট, শেয়ার করা কোড বা আলাপের মাধ্যমে। সৎ প্রচারে পেপারের সীমাগুলোই বজায় থাকে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Useful work can go unnoticed. Overstated claims, however, mislead the public and harm your reputation.",
+        "bn": "উপকারী কাজও অলক্ষ্যে থাকতে পারে। তবে অতিরঞ্জিত দাবি মানুষকে বিভ্রান্ত করে ও সুনাম নষ্ট করে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Check embargo, anonymity and sharing rules.",
+          "bn": "embargo, anonymity ও sharing নিয়ম দেখুন।"
+        },
+        {
+          "en": "Write a plain summary: question, method, finding, limit.",
+          "bn": "সরল সারাংশ লিখুন: প্রশ্ন, পদ্ধতি, ফল, সীমা।"
+        },
+        {
+          "en": "Update ORCID and your profiles.",
+          "bn": "ORCID ও প্রোফাইল হালনাগাদ করুন।"
+        },
+        {
+          "en": "Share the DOI or official link.",
+          "bn": "DOI বা অফিসিয়াল লিংক দিন।"
+        },
+        {
+          "en": "Credit co-authors and funders.",
+          "bn": "সহলেখক ও অর্থদাতার স্বীকৃতি দিন।"
+        },
+        {
+          "en": "Reply to questions and correct mistakes openly.",
+          "bn": "প্রশ্নের উত্তর দিন ও ভুল খোলাখুলি সংশোধন করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Honest wording (illustrative)",
+        "bn": "সৎ ভাষা (উদাহরণ)"
+      },
+      "text": {
+        "en": "Overstated: \"Our AI solves Bangla fake news.\" Honest: \"On one test set, our classifier made fewer errors than a simple baseline. It has not been tested on other sources.\"",
+        "bn": "অতিরঞ্জিত: \"আমাদের AI বাংলা ভুয়া খবর সমাধান করেছে।\" সৎ: \"একটি test set-এ আমাদের classifier সরল baseline-এর চেয়ে কম ভুল করেছে। অন্য উৎসে পরীক্ষা হয়নি।\""
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Announcing results before co-authors agree.",
+          "bn": "সহলেখকদের সম্মতির আগে ফল ঘোষণা।"
+        },
+        {
+          "en": "Dropping limitations to sound impressive.",
+          "bn": "চমক দিতে সীমাবদ্ধতা বাদ।"
+        },
+        {
+          "en": "Posting the same message everywhere repeatedly.",
+          "bn": "একই বার্তা বারবার সর্বত্র।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Rules allow sharing.",
+          "bn": "নিয়মে শেয়ার অনুমোদিত।"
+        },
+        {
+          "en": "Summary matches the evidence.",
+          "bn": "সারাংশ প্রমাণের সাথে মেলে।"
+        },
+        {
+          "en": "Link and credits included.",
+          "bn": "লিংক ও স্বীকৃতি আছে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Preprints and arXiv",
+            "bn": "প্রিপ্রিন্ট ও arXiv"
+          },
+          "url": "/sections/113-preprints-and-arxiv"
+        },
+        {
+          "label": {
+            "en": "ORCID",
+            "bn": "ORCID"
+          },
+          "url": "/sections/114-orcid"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-118",
+  "related": [
+    "113-preprints-and-arxiv",
+    "116-researchgate-and-github",
+    "094-presentation-slides"
+  ],
+  "updated": "2026-11-28"
+}

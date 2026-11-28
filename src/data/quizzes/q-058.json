@@ -1,0 +1,81 @@
+{
+  "id": "q-058",
+  "sectionId": "058-writing-the-discussion",
+  "questions": [
+    {
+      "question": {
+        "en": "What is the Discussion mainly for?",
+        "bn": "Discussion মূলত কীসের জন্য?"
+      },
+      "options": [
+        {
+          "en": "Listing software installation steps",
+          "bn": "সফটওয়্যার install-এর ধাপ"
+        },
+        {
+          "en": "Interpreting the results",
+          "bn": "ফলাফলের ব্যাখ্যা"
+        },
+        {
+          "en": "Printing raw data",
+          "bn": "মূল ডেটা ছাপা"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "It explains meaning, context and limits.",
+        "bn": "অর্থ, প্রেক্ষাপট ও সীমা বোঝায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "An explanation was not tested. How should it be presented?",
+        "bn": "ব্যাখ্যা পরীক্ষিত না হলে কীভাবে লিখবেন?"
+      },
+      "options": [
+        {
+          "en": "As a possible explanation",
+          "bn": "সম্ভাব্য ব্যাখ্যা হিসেবে"
+        },
+        {
+          "en": "As proven fact",
+          "bn": "প্রমাণিত সত্য হিসেবে"
+        },
+        {
+          "en": "As a result in a table",
+          "bn": "টেবিলের ফল হিসেবে"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Wording should show its uncertainty.",
+        "bn": "ভাষায় অনিশ্চয়তা থাকা উচিত।"
+      }
+    },
+    {
+      "question": {
+        "en": "Your result differs from earlier work. What is useful?",
+        "bn": "ফল আগের কাজের থেকে ভিন্ন। কী করা কাজে দেয়?"
+      },
+      "options": [
+        {
+          "en": "Hide the earlier work",
+          "bn": "আগের কাজ লুকানো"
+        },
+        {
+          "en": "Declare them wrong without evidence",
+          "bn": "প্রমাণ ছাড়া ভুল ঘোষণা"
+        },
+        {
+          "en": "Compare conditions and discuss possible reasons",
+          "bn": "শর্ত তুলনা ও সম্ভাব্য কারণ আলোচনা"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Differences can be informative.",
+        "bn": "পার্থক্য থেকেও শেখা যায়।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "q-104",
+  "sectionId": "104-open-access-and-publication-fees",
+  "questions": [
+    {
+      "question": {
+        "en": "What is an APC?",
+        "bn": "APC কী?"
+      },
+      "options": [
+        {
+          "en": "A reviewer's salary",
+          "bn": "রিভিউয়ারের বেতন"
+        },
+        {
+          "en": "A citation score",
+          "bn": "সাইটেশন স্কোর"
+        },
+        {
+          "en": "A charge to publish an article, often for open access",
+          "bn": "article প্রকাশের চার্জ, প্রায়ই open access-এর জন্য"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "APC means article processing charge.",
+        "bn": "APC মানে article processing charge।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which route has no fee for authors or readers?",
+        "bn": "কোন পথে লেখক-পাঠক কারও ফি নেই?"
+      },
+      "options": [
+        {
+          "en": "Hybrid with paid option",
+          "bn": "ফি-সহ Hybrid"
+        },
+        {
+          "en": "Diamond",
+          "bn": "Diamond"
+        },
+        {
+          "en": "Subscription only",
+          "bn": "শুধু subscription"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Costs are covered in other ways.",
+        "bn": "খরচ অন্যভাবে মেটে।"
+      }
+    },
+    {
+      "question": {
+        "en": "When should fees be checked?",
+        "bn": "ফি কখন দেখবেন?"
+      },
+      "options": [
+        {
+          "en": "Before submission",
+          "bn": "জমার আগে"
+        },
+        {
+          "en": "After publication",
+          "bn": "প্রকাশের পরে"
+        },
+        {
+          "en": "Never",
+          "bn": "কখনো না"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "It avoids a bill you cannot pay.",
+        "bn": "অপরিশোধ্য বিল এড়ানো যায়।"
+      }
+    }
+  ]
+}

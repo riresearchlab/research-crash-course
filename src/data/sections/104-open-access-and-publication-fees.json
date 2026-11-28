@@ -1,0 +1,260 @@
+{
+  "id": "104-open-access-and-publication-fees",
+  "number": 104,
+  "module": "journals-and-publishing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Open Access and Publication Fees",
+    "bn": "Open Access ও প্রকাশনা ফি"
+  },
+  "summary": {
+    "en": "Open access types, article processing charges, waivers and licences.",
+    "bn": "Open access-এর ধরন, article processing charge, waiver ও licence।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Open access makes a work free to read online, often with a licence that allows reuse. Publishing still costs money, and some journals charge authors an article processing charge (APC).",
+        "bn": "Open access-এ কাজ অনলাইনে বিনামূল্যে পড়া যায়, প্রায়ই পুনর্ব্যবহারের licence-সহ। প্রকাশনার খরচ থাকেই, তাই কিছু জার্নাল লেখকের কাছে article processing charge (APC) নেয়।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Common routes",
+        "bn": "প্রচলিত পথ"
+      },
+      "headers": [
+        {
+          "en": "Route",
+          "bn": "পথ"
+        },
+        {
+          "en": "What it means",
+          "bn": "অর্থ"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Gold",
+            "bn": "Gold"
+          },
+          {
+            "en": "Published version is open; an APC is common",
+            "bn": "প্রকাশিত সংস্করণ উন্মুক্ত; APC প্রচলিত"
+          }
+        ],
+        [
+          {
+            "en": "Diamond",
+            "bn": "Diamond"
+          },
+          {
+            "en": "Open with no fee to authors or readers",
+            "bn": "লেখক-পাঠক কারও ফি ছাড়া উন্মুক্ত"
+          }
+        ],
+        [
+          {
+            "en": "Hybrid",
+            "bn": "Hybrid"
+          },
+          {
+            "en": "Subscription journal with a paid open option",
+            "bn": "subscription জার্নালে ফি-সহ উন্মুক্ত বিকল্প"
+          }
+        ],
+        [
+          {
+            "en": "Green",
+            "bn": "Green"
+          },
+          {
+            "en": "Author shares an allowed version in a repository",
+            "bn": "অনুমোদিত সংস্করণ লেখক repository-তে রাখেন"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Fees can be large for students, and funders may require open access. Learn both before submission, not after acceptance.",
+        "bn": "শিক্ষার্থীর জন্য ফি অনেক বড় হতে পারে, আবার অর্থদাতা open access চাইতে পারেন। গ্রহণের পরে নয়, জমার আগেই দুটি জানুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Read the journal's fee and open access pages.",
+          "bn": "জার্নালের ফি ও open access পাতা পড়ুন।"
+        },
+        {
+          "en": "Ask about waivers or discounts, including country-based ones.",
+          "bn": "দেশভিত্তিকসহ waiver বা ছাড়ের কথা জানুন।"
+        },
+        {
+          "en": "Check whether your university or funder pays.",
+          "bn": "বিশ্ববিদ্যালয় বা অর্থদাতা দেয় কি না দেখুন।"
+        },
+        {
+          "en": "Check the self-archiving policy.",
+          "bn": "self-archiving নীতি দেখুন।"
+        },
+        {
+          "en": "Understand the licence, such as Creative Commons, before agreeing.",
+          "bn": "সম্মতির আগে licence বুঝুন, যেমন Creative Commons।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": {
+        "en": "A fee is not the warning sign by itself",
+        "bn": "শুধু ফি থাকা সতর্কচিহ্ন নয়"
+      },
+      "text": {
+        "en": "Many sound journals charge fees. Worry about hidden fees, promised acceptance and missing review.",
+        "bn": "অনেক ভালো জার্নাল ফি নেয়। দুশ্চিন্তার বিষয় লুকানো ফি, গ্রহণের প্রতিশ্রুতি ও রিভিউহীনতা।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Asking for a waiver (illustrative)",
+        "bn": "waiver চাওয়া (উদাহরণ)"
+      },
+      "text": {
+        "en": "\"We are students at a university in Bangladesh without publication funding. Does the journal offer a waiver or discount, and should we request it before submission?\"",
+        "bn": "\"আমরা প্রকাশনা তহবিলবিহীন বাংলাদেশের বিশ্ববিদ্যালয়ের শিক্ষার্থী। জার্নালে waiver বা ছাড় আছে কি, এবং জমার আগেই আবেদন করতে হবে?\""
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Discovering the fee after acceptance.",
+          "bn": "গ্রহণের পরে ফি জানা।"
+        },
+        {
+          "en": "Posting the publisher's PDF where it is not allowed.",
+          "bn": "অনুমতি ছাড়া প্রকাশকের PDF পোস্ট করা।"
+        },
+        {
+          "en": "Choosing a licence without reading it.",
+          "bn": "না পড়ে licence বাছা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Fee and waiver policy known.",
+          "bn": "ফি ও waiver নীতি জানা।"
+        },
+        {
+          "en": "Who pays is agreed in writing.",
+          "bn": "কে দেবেন লিখিতভাবে ঠিক।"
+        },
+        {
+          "en": "Sharing rules and licence understood.",
+          "bn": "sharing নিয়ম ও licence বোঝা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Directory of Open Access Journals",
+            "bn": "Directory of Open Access Journals"
+          },
+          "url": "https://doaj.org"
+        },
+        {
+          "label": {
+            "en": "Open policy finder (formerly Sherpa Romeo)",
+            "bn": "Open policy finder (আগের Sherpa Romeo)"
+          },
+          "url": "https://openpolicyfinder.jisc.ac.uk",
+          "note": {
+            "en": "Journal sharing policies",
+            "bn": "জার্নালের sharing নীতি"
+          }
+        },
+        {
+          "label": {
+            "en": "Creative Commons licences",
+            "bn": "Creative Commons licence"
+          },
+          "url": "https://creativecommons.org/share-your-work/cclicenses/"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-104",
+  "related": [
+    "105-choosing-the-right-journal",
+    "112-proofs-copyright-and-doi",
+    "113-preprints-and-arxiv"
+  ],
+  "updated": "2026-11-28"
+}

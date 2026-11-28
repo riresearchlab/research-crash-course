@@ -1,0 +1,81 @@
+{
+  "id": "q-098",
+  "sectionId": "098-journal-vs-conference",
+  "questions": [
+    {
+      "question": {
+        "en": "Which usually has a fixed submission deadline?",
+        "bn": "কোনটির সাধারণত নির্দিষ্ট ডেডলাইন থাকে?"
+      },
+      "options": [
+        {
+          "en": "Every journal",
+          "bn": "সব জার্নাল"
+        },
+        {
+          "en": "Neither can have one",
+          "bn": "কোনোটিরই থাকতে পারে না"
+        },
+        {
+          "en": "A conference",
+          "bn": "কনফারেন্স"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Events need papers by a set date.",
+        "bn": "আয়োজনের জন্য নির্দিষ্ট দিনের মধ্যে পেপার দরকার।"
+      }
+    },
+    {
+      "question": {
+        "en": "How should an extended journal version treat the earlier paper?",
+        "bn": "বিস্তৃত জার্নাল সংস্করণে আগের পেপার নিয়ে কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Hide it",
+          "bn": "লুকানো"
+        },
+        {
+          "en": "Cite it and explain the new material",
+          "bn": "cite করে নতুন অংশ ব্যাখ্যা"
+        },
+        {
+          "en": "Rename it only",
+          "bn": "শুধু নাম বদলানো"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Disclosure avoids duplicate publication.",
+        "bn": "জানালে duplicate publication এড়ানো যায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which statement is accurate?",
+        "bn": "কোনটি সঠিক?"
+      },
+      "options": [
+        {
+          "en": "Both types can be strong or weak",
+          "bn": "দুই ধরনই ভালো বা দুর্বল হতে পারে"
+        },
+        {
+          "en": "All journals are excellent",
+          "bn": "সব জার্নাল চমৎকার"
+        },
+        {
+          "en": "No conference reviews papers",
+          "bn": "কোনো কনফারেন্স রিভিউ করে না"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Judge the individual venue.",
+        "bn": "প্রতিটি venue আলাদা করে বিচার করুন।"
+      }
+    }
+  ]
+}

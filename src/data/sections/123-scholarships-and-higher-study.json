@@ -1,0 +1,289 @@
+{
+  "id": "123-scholarships-and-higher-study",
+  "number": 123,
+  "module": "career-and-resources",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Scholarships and Higher Study",
+    "bn": "স্কলারশিপ ও উচ্চশিক্ষা"
+  },
+  "summary": {
+    "en": "Searching for scholarships from official sources and organising applications.",
+    "bn": "অফিসিয়াল উৎস থেকে স্কলারশিপ খোঁজা ও আবেদন গোছানো।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Higher study may be funded by government scholarships, university awards, research or teaching assistantships, or a supervisor's project. Eligibility, coverage and dates differ and change, so only the official page is authoritative.",
+        "bn": "উচ্চশিক্ষার অর্থ আসতে পারে সরকারি scholarship, বিশ্ববিদ্যালয়ের award, research বা teaching assistantship অথবা সুপারভাইজারের প্রকল্প থেকে। যোগ্যতা, আওতা ও তারিখ ভিন্ন এবং বদলায়, তাই অফিসিয়াল পাতাই চূড়ান্ত।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Examples of well-known programmes",
+        "bn": "পরিচিত কর্মসূচির উদাহরণ"
+      },
+      "headers": [
+        {
+          "en": "Programme",
+          "bn": "কর্মসূচি"
+        },
+        {
+          "en": "Linked with",
+          "bn": "সংশ্লিষ্ট"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Fulbright",
+            "bn": "Fulbright"
+          },
+          {
+            "en": "Study in the United States",
+            "bn": "যুক্তরাষ্ট্রে পড়াশোনা"
+          }
+        ],
+        [
+          {
+            "en": "Chevening",
+            "bn": "Chevening"
+          },
+          {
+            "en": "United Kingdom government",
+            "bn": "যুক্তরাজ্য সরকার"
+          }
+        ],
+        [
+          {
+            "en": "Erasmus Mundus Joint Masters",
+            "bn": "Erasmus Mundus Joint Masters"
+          },
+          {
+            "en": "European Union",
+            "bn": "ইউরোপীয় ইউনিয়ন"
+          }
+        ],
+        [
+          {
+            "en": "DAAD scholarships",
+            "bn": "DAAD scholarship"
+          },
+          {
+            "en": "Germany",
+            "bn": "জার্মানি"
+          }
+        ],
+        [
+          {
+            "en": "MEXT scholarship",
+            "bn": "MEXT scholarship"
+          },
+          {
+            "en": "Government of Japan",
+            "bn": "জাপান সরকার"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Deadlines and documents often need many months of preparation.",
+        "bn": "সময়সীমা ও কাগজপত্রের প্রস্তুতিতে প্রায়ই বহু মাস লাগে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Decide your field, level and constraints.",
+          "bn": "ক্ষেত্র, স্তর ও সীমাবদ্ধতা ঠিক করুন।"
+        },
+        {
+          "en": "Read eligibility on the official page before preparing documents.",
+          "bn": "কাগজ তৈরির আগে অফিসিয়াল পাতায় যোগ্যতা পড়ুন।"
+        },
+        {
+          "en": "Make a tracker: deadline, documents, tests, fees, status.",
+          "bn": "tracker রাখুন: সময়সীমা, কাগজ, পরীক্ষা, ফি, অবস্থা।"
+        },
+        {
+          "en": "Ask referees early.",
+          "bn": "referee-দের আগে জানান।"
+        },
+        {
+          "en": "Plan language tests and translations if required.",
+          "bn": "প্রয়োজনে ভাষা পরীক্ষা ও অনুবাদ পরিকল্পনা করুন।"
+        },
+        {
+          "en": "Keep copies and confirmations.",
+          "bn": "কপি ও confirmation রাখুন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": {
+        "en": "Beware of scams",
+        "bn": "প্রতারণা থেকে সাবধান"
+      },
+      "text": {
+        "en": "Do not send money or passport copies to unverified agents who promise a scholarship. Confirm through the official site.",
+        "bn": "scholarship-এর প্রতিশ্রুতি দেওয়া অযাচাইকৃত agent-কে অর্থ বা passport কপি দেবেন না। অফিসিয়াল সাইটে নিশ্চিত হোন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A tracker row (teaching scenario)",
+        "bn": "tracker-এর একটি সারি (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "\"Programme A | official link | eligibility confirmed | deadline with time zone | two references requested | transcript pending.\"",
+        "bn": "\"কর্মসূচি A | অফিসিয়াল লিংক | যোগ্যতা নিশ্চিত | time zone-সহ সময়সীমা | দুটি reference চাওয়া | transcript বাকি।\""
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Relying on old social media posts.",
+          "bn": "পুরোনো সোশ্যাল মিডিয়া পোস্টে ভরসা।"
+        },
+        {
+          "en": "Asking for a recommendation days before the deadline.",
+          "bn": "সময়সীমার কয়েক দিন আগে recommendation চাওয়া।"
+        },
+        {
+          "en": "Applying without meeting eligibility.",
+          "bn": "যোগ্যতা ছাড়া আবেদন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Official page saved.",
+          "bn": "অফিসিয়াল পাতা সংরক্ষিত।"
+        },
+        {
+          "en": "Eligibility met.",
+          "bn": "যোগ্যতা পূরণ।"
+        },
+        {
+          "en": "Referees informed.",
+          "bn": "referee অবহিত।"
+        },
+        {
+          "en": "Tracker current.",
+          "bn": "tracker হালনাগাদ।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Fulbright Foreign Student Program",
+            "bn": "Fulbright Foreign Student Program"
+          },
+          "url": "https://foreign.fulbrightonline.org"
+        },
+        {
+          "label": {
+            "en": "Chevening",
+            "bn": "Chevening"
+          },
+          "url": "https://www.chevening.org"
+        },
+        {
+          "label": {
+            "en": "Erasmus+ (European Union)",
+            "bn": "Erasmus+ (ইউরোপীয় ইউনিয়ন)"
+          },
+          "url": "https://erasmus-plus.ec.europa.eu"
+        },
+        {
+          "label": {
+            "en": "DAAD",
+            "bn": "DAAD"
+          },
+          "url": "https://www.daad.de/en/"
+        },
+        {
+          "label": {
+            "en": "MEXT, Japan",
+            "bn": "MEXT, জাপান"
+          },
+          "url": "https://www.mext.go.jp/en/"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-123",
+  "related": [
+    "121-statement-of-purpose",
+    "122-emailing-professors",
+    "097-travel-grants",
+    "148-research-grants-and-how-to-apply"
+  ],
+  "updated": "2026-11-28"
+}

@@ -1,0 +1,436 @@
+{
+  "id": "003-course-overview",
+  "number": 3,
+  "module": "start-here",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Course Overview",
+    "bn": "কোর্স পরিচিতি"
+  },
+  "summary": {
+    "en": "What this course covers, how it is organised and how to study it, from choosing a topic to publishing a paper.",
+    "bn": "এই কোর্সে কী কী আছে, কীভাবে সাজানো এবং কীভাবে পড়বেন: বিষয় বাছাই থেকে পেপার প্রকাশ পর্যন্ত।"
+  },
+  "level": "beginner",
+  "readingMinutes": 7,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "RI Research Lab: Research Crash Course takes you from choosing a research topic to publishing a paper. It is written for beginner undergraduate and master's students in computer science, mainly in Bangladesh. You can read every lesson in English or Bangla.",
+        "bn": "RI Research Lab: Research Crash Course আপনাকে গবেষণার বিষয় বাছাই থেকে পেপার প্রকাশ পর্যন্ত নিয়ে যায়। এটি মূলত বাংলাদেশের কম্পিউটার সায়েন্সের নতুন স্নাতক ও মাস্টার্স শিক্ষার্থীদের জন্য লেখা। প্রতিটি পাঠ ইংরেজি বা বাংলায় পড়া যায়।"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The course has 148 sections arranged in modules. The modules follow the order in which a first research project usually moves, but real research often goes back a step, and that is normal.",
+        "bn": "কোর্সে ১৪৮টি অংশ (section) কয়েকটি মডিউলে সাজানো। প্রথম গবেষণা প্রজেক্ট সাধারণত যে ক্রমে এগোয়, মডিউলগুলো সেই ক্রমে রাখা। তবে বাস্তব গবেষণায় অনেক সময় আগের ধাপে ফিরে যেতে হয়, এটি স্বাভাবিক।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Modules of the course",
+        "bn": "কোর্সের মডিউলসমূহ"
+      },
+      "headers": [
+        {
+          "en": "Sections",
+          "bn": "অংশ"
+        },
+        {
+          "en": "Module",
+          "bn": "মডিউল"
+        },
+        {
+          "en": "What you learn",
+          "bn": "কী শিখবেন"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "1–20",
+            "bn": "১–২০"
+          },
+          {
+            "en": "Start Here; Topic and Problem",
+            "bn": "শুরু করুন; বিষয় ও সমস্যা নির্বাচন"
+          },
+          {
+            "en": "What research is and how to define a problem",
+            "bn": "গবেষণা কী এবং সমস্যা কীভাবে নির্ধারণ করবেন"
+          }
+        ],
+        [
+          {
+            "en": "21–47",
+            "bn": "২১–৪৭"
+          },
+          {
+            "en": "Literature Review; Methodology and Data",
+            "bn": "লিটারেচার রিভিউ; গবেষণা পদ্ধতি ও ডেটা"
+          },
+          {
+            "en": "Finding and reading papers, designing a study, preparing data",
+            "bn": "পেপার খোঁজা ও পড়া, গবেষণা নকশা করা, ডেটা প্রস্তুত করা"
+          }
+        ],
+        [
+          {
+            "en": "48–74",
+            "bn": "৪৮–৭৪"
+          },
+          {
+            "en": "Analysis and Results; Paper Writing",
+            "bn": "বিশ্লেষণ ও ফলাফল; পেপার লেখা"
+          },
+          {
+            "en": "Analysing results and writing each part of a paper",
+            "bn": "ফলাফল বিশ্লেষণ এবং পেপারের প্রতিটি অংশ লেখা"
+          }
+        ],
+        [
+          {
+            "en": "75–113",
+            "bn": "৭৫–১১৩"
+          },
+          {
+            "en": "Research Ethics; Conferences; Journals and Publishing",
+            "bn": "গবেষণা নৈতিকতা; কনফারেন্স; জার্নাল ও প্রকাশনা"
+          },
+          {
+            "en": "Working honestly and choosing where to publish",
+            "bn": "সততার সাথে কাজ করা এবং কোথায় প্রকাশ করবেন তা বাছাই"
+          }
+        ],
+        [
+          {
+            "en": "114–136",
+            "bn": "১১৪–১৩৬"
+          },
+          {
+            "en": "Career and Resources; Lab",
+            "bn": "ক্যারিয়ার ও রিসোর্স; ল্যাব"
+          },
+          {
+            "en": "Research profiles, applications, tools and lab pages",
+            "bn": "গবেষক প্রোফাইল, আবেদন, টুল ও ল্যাবের পেজ"
+          }
+        ],
+        [
+          {
+            "en": "137–146",
+            "bn": "১৩৭–১৪৬"
+          },
+          {
+            "en": "Focus Areas",
+            "bn": "ফোকাস এরিয়া"
+          },
+          {
+            "en": "Case studies and existing research in five current topics",
+            "bn": "পাঁচটি সাম্প্রতিক বিষয়ে কেস স্টাডি ও বিদ্যমান গবেষণা"
+          }
+        ],
+        [
+          {
+            "en": "147–148",
+            "bn": "১৪৭–১৪৮"
+          },
+          {
+            "en": "Labs and Grants",
+            "bn": "ল্যাব ও গ্রান্ট"
+          },
+          {
+            "en": "Research labs and funding to apply for",
+            "bn": "গবেষণা ল্যাব ও আবেদনযোগ্য অর্থায়ন"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "New researchers often learn each skill separately and late: they collect data before reading enough, or choose a venue after the paper is finished. Seeing the whole path first helps you plan your time and avoid repeating work.",
+        "bn": "নতুন গবেষকরা অনেক সময় প্রতিটি দক্ষতা আলাদাভাবে ও দেরিতে শেখেন: যথেষ্ট না পড়েই ডেটা সংগ্রহ করেন, বা পেপার শেষ হওয়ার পর venue (প্রকাশের জায়গা) খোঁজেন। আগে পুরো পথটি দেখে নিলে সময় পরিকল্পনা সহজ হয় এবং একই কাজ বারবার করতে হয় না।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Read the Learning Roadmap to see every module in order.",
+          "bn": "সব মডিউল ক্রমানুসারে দেখতে শেখার রোডম্যাপটি পড়ুন।"
+        },
+        {
+          "en": "Check what you already know and note your weakest skills.",
+          "bn": "আপনি কী জানেন তা যাচাই করুন এবং দুর্বল দক্ষতাগুলো লিখে রাখুন।"
+        },
+        {
+          "en": "Study one module at a time. Read a section, then try its checklist on your own topic.",
+          "bn": "একবারে একটি মডিউল পড়ুন। একটি অংশ পড়ে নিজের বিষয়ের উপর তার চেকলিস্ট প্রয়োগ করুন।"
+        },
+        {
+          "en": "Keep a research notebook with your questions, searches, decisions and their reasons.",
+          "bn": "একটি গবেষণা নোটবুক রাখুন, যেখানে প্রশ্ন, সার্চ, সিদ্ধান্ত ও তার কারণ লেখা থাকবে।"
+        },
+        {
+          "en": "Share your progress with a supervisor or study partner every week.",
+          "bn": "প্রতি সপ্তাহে সুপারভাইজার বা সহপাঠীর সাথে অগ্রগতি আলোচনা করুন।"
+        },
+        {
+          "en": "When your project reaches a new stage, return to the matching module.",
+          "bn": "প্রজেক্ট নতুন ধাপে পৌঁছালে সংশ্লিষ্ট মডিউলে ফিরে আসুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A 12-week plan (illustrative)",
+        "bn": "১২ সপ্তাহের পরিকল্পনা (উদাহরণমূলক)"
+      },
+      "text": {
+        "en": "Imagine a final-year student with about six hours a week who wants to prepare a first paper draft. This plan is only an example. Real projects often take longer, so agree on a timeline with your supervisor.",
+        "bn": "ধরা যাক, শেষ বর্ষের একজন শিক্ষার্থী সপ্তাহে প্রায় ছয় ঘণ্টা সময় দিতে পারেন এবং প্রথম পেপারের খসড়া তৈরি করতে চান। এটি শুধু একটি উদাহরণ। বাস্তবে প্রায়ই বেশি সময় লাগে, তাই সুপারভাইজারের সাথে সময়সূচি ঠিক করুন।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Example 12-week study plan",
+        "bn": "১২ সপ্তাহের নমুনা পড়ার পরিকল্পনা"
+      },
+      "headers": [
+        {
+          "en": "Weeks",
+          "bn": "সপ্তাহ"
+        },
+        {
+          "en": "Focus",
+          "bn": "মূল কাজ"
+        },
+        {
+          "en": "Output",
+          "bn": "যা তৈরি হবে"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "1–2",
+            "bn": "১–২"
+          },
+          {
+            "en": "Topic and problem",
+            "bn": "বিষয় ও সমস্যা"
+          },
+          {
+            "en": "One-page problem statement",
+            "bn": "এক পৃষ্ঠার সমস্যার বিবৃতি"
+          }
+        ],
+        [
+          {
+            "en": "3–4",
+            "bn": "৩–৪"
+          },
+          {
+            "en": "Literature review",
+            "bn": "লিটারেচার রিভিউ"
+          },
+          {
+            "en": "Literature matrix",
+            "bn": "Literature Matrix"
+          }
+        ],
+        [
+          {
+            "en": "5–6",
+            "bn": "৫–৬"
+          },
+          {
+            "en": "Methodology and data",
+            "bn": "গবেষণা পদ্ধতি ও ডেটা"
+          },
+          {
+            "en": "Study design and data plan",
+            "bn": "গবেষণা নকশা ও ডেটা পরিকল্পনা"
+          }
+        ],
+        [
+          {
+            "en": "7–9",
+            "bn": "৭–৯"
+          },
+          {
+            "en": "Experiments and analysis",
+            "bn": "পরীক্ষণ ও বিশ্লেষণ"
+          },
+          {
+            "en": "Results tables and error notes",
+            "bn": "ফলাফলের টেবিল ও ত্রুটির নোট"
+          }
+        ],
+        [
+          {
+            "en": "10–11",
+            "bn": "১০–১১"
+          },
+          {
+            "en": "Paper writing and ethics",
+            "bn": "পেপার লেখা ও নৈতিকতা"
+          },
+          {
+            "en": "Complete draft",
+            "bn": "সম্পূর্ণ খসড়া"
+          }
+        ],
+        [
+          {
+            "en": "12",
+            "bn": "১২"
+          },
+          {
+            "en": "Choosing a venue",
+            "bn": "venue বাছাই"
+          },
+          {
+            "en": "Shortlist and submission checklist",
+            "bn": "সংক্ষিপ্ত তালিকা ও জমা দেওয়ার চেকলিস্ট"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Reading many lessons without applying any of them to your own topic.",
+          "bn": "নিজের বিষয়ে কিছু প্রয়োগ না করে একের পর এক পাঠ পড়ে যাওয়া।"
+        },
+        {
+          "en": "Leaving ethics until the end. Consent, data privacy and honest reporting matter from the first day.",
+          "bn": "নৈতিকতা শেষে দেখবেন বলে ফেলে রাখা। সম্মতি, ডেটার গোপনীয়তা ও সৎ প্রতিবেদন প্রথম দিন থেকেই গুরুত্বপূর্ণ।"
+        },
+        {
+          "en": "Not recording search terms, settings and decisions.",
+          "bn": "সার্চের শব্দ, সেটিং ও সিদ্ধান্ত লিখে না রাখা।"
+        },
+        {
+          "en": "Expecting the course to replace feedback from a supervisor.",
+          "bn": "কোর্সটিকে সুপারভাইজারের মতামতের বিকল্প ভাবা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "I know the order of the modules.",
+          "bn": "আমি মডিউলগুলোর ক্রম জানি।"
+        },
+        {
+          "en": "I have chosen how many hours I can study each week.",
+          "bn": "সপ্তাহে কত ঘণ্টা পড়ব তা ঠিক করেছি।"
+        },
+        {
+          "en": "I have started a research notebook.",
+          "bn": "গবেষণা নোটবুক শুরু করেছি।"
+        },
+        {
+          "en": "I know whom I will ask for feedback.",
+          "bn": "কার কাছে মতামত চাইব তা জানি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Learning roadmap",
+            "bn": "শেখার রোডম্যাপ"
+          },
+          "url": "/roadmap",
+          "note": {
+            "en": "All modules and sections in order",
+            "bn": "সব মডিউল ও অংশ ক্রমানুসারে"
+          }
+        },
+        {
+          "label": {
+            "en": "What Is Research?",
+            "bn": "গবেষণা কী?"
+          },
+          "url": "/sections/005-what-is-research"
+        },
+        {
+          "label": {
+            "en": "How to Write an Abstract (a complete sample lesson)",
+            "bn": "সারসংক্ষেপ (Abstract) লেখা (একটি সম্পূর্ণ নমুনা পাঠ)"
+          },
+          "url": "/sections/061-abstract"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-003",
+  "related": [
+    "004-learning-roadmap",
+    "005-what-is-research",
+    "008-skills-self-assessment"
+  ],
+  "updated": "2026-11-27"
+}

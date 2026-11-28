@@ -1,0 +1,81 @@
+{
+  "id": "q-023",
+  "sectionId": "023-research-databases",
+  "questions": [
+    {
+      "question": {
+        "en": "Which source is a bibliography index rather than a full-text library?",
+        "bn": "কোনটি পূর্ণ লেখার লাইব্রেরি নয়, bibliography index?"
+      },
+      "options": [
+        {
+          "en": "A printed textbook",
+          "bn": "ছাপা পাঠ্যবই"
+        },
+        {
+          "en": "A code editor",
+          "bn": "কোড এডিটর"
+        },
+        {
+          "en": "DBLP",
+          "bn": "DBLP"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "DBLP lists records and links to publications.",
+        "bn": "DBLP প্রকাশনার তথ্য ও লিংক রাখে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What does posting on arXiv show?",
+        "bn": "arXiv-এ থাকা কী বোঝায়?"
+      },
+      "options": [
+        {
+          "en": "It is certainly correct",
+          "bn": "এটি নিশ্চিতভাবে সঠিক"
+        },
+        {
+          "en": "The work is publicly posted, not necessarily peer reviewed",
+          "bn": "কাজটি প্রকাশ্যে আছে, peer review হয়েছে এমন নয়"
+        },
+        {
+          "en": "It won an award",
+          "bn": "এটি পুরস্কার পেয়েছে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Preprints need your own careful judgement.",
+        "bn": "preprint সতর্কভাবে বিচার করতে হয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should you record after searching?",
+        "bn": "খোঁজার পর কী লিখে রাখবেন?"
+      },
+      "options": [
+        {
+          "en": "Query, database, date and filters",
+          "bn": "query, ডেটাবেজ, তারিখ ও filter"
+        },
+        {
+          "en": "Only your mood",
+          "bn": "শুধু মনের অবস্থা"
+        },
+        {
+          "en": "Nothing",
+          "bn": "কিছুই না"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "A record lets you repeat and report the search.",
+        "bn": "নথি থাকলে অনুসন্ধান আবার করা ও রিপোর্ট করা যায়।"
+      }
+    }
+  ]
+}

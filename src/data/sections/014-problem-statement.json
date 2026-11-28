@@ -1,0 +1,182 @@
+{
+  "id": "014-problem-statement",
+  "number": 14,
+  "module": "topic-and-problem",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Problem Statement",
+    "bn": "সমস্যার বিবৃতি (Problem Statement)"
+  },
+  "summary": {
+    "en": "How to write a short problem statement that explains the situation, what is missing and why it matters.",
+    "bn": "পরিস্থিতি, ঘাটতি এবং গুরুত্ব বোঝানো সংক্ষিপ্ত Problem Statement কীভাবে লিখবেন।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A problem statement explains in one or two paragraphs what the current situation is, what is wrong or unknown, who is affected and what your study will address. It does not describe your solution in detail.",
+        "bn": "Problem Statement এক-দুই অনুচ্ছেদে বলে বর্তমান অবস্থা কী, কোথায় সমস্যা বা অজানা, কে ক্ষতিগ্রস্ত এবং গবেষণাটি কোন অংশ নিয়ে কাজ করবে। এতে সমাধানের বিস্তারিত থাকে না।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "It keeps your questions, method and results connected. Readers who accept the problem are ready to care about your answer.",
+        "bn": "এটি প্রশ্ন, পদ্ধতি ও ফলাফলকে এক সূত্রে রাখে। পাঠক সমস্যাটি মানলে উত্তর জানতে আগ্রহী হন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Describe the context in one or two sentences.",
+          "bn": "এক-দুই বাক্যে প্রেক্ষাপট বলুন।"
+        },
+        {
+          "en": "State the problem or missing knowledge.",
+          "bn": "সমস্যা বা অজানা বিষয়টি বলুন।"
+        },
+        {
+          "en": "Support it with citations or your own observed evidence.",
+          "bn": "সাইটেশন বা নিজের পর্যবেক্ষণ-প্রমাণ দিন।"
+        },
+        {
+          "en": "Say who is affected and what happens if it stays unsolved.",
+          "bn": "কে ক্ষতিগ্রস্ত এবং সমাধান না হলে কী হয় লিখুন।"
+        },
+        {
+          "en": "End with the focus of your study.",
+          "bn": "শেষে আপনার গবেষণার লক্ষ্য-অংশ উল্লেখ করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Weak and improved versions (teaching scenario)",
+        "bn": "দুর্বল ও উন্নত রূপ (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Weak: \"Attendance is a big problem, so we will use AI.\" Improved: \"In large classes, calling names takes teaching time and the paper records are entered again by hand. Camera-based systems may reduce this work, but their behaviour in poorly lit classrooms with low-cost cameras is unclear for our setting. This study examines recognition errors under those conditions.\" A real paper would cite evidence for each claim.",
+        "bn": "দুর্বল: \"উপস্থিতি বড় সমস্যা, তাই আমরা AI ব্যবহার করব।\" উন্নত: \"বড় ক্লাসে নাম ডাকতে পড়ানোর সময় যায় এবং কাগজের হিসাব আবার হাতে তুলতে হয়। ক্যামেরাভিত্তিক ব্যবস্থা এই শ্রম কমাতে পারে, কিন্তু কম আলোর ক্লাসে সস্তা ক্যামেরায় এর আচরণ আমাদের পরিবেশে স্পষ্ট নয়। এই গবেষণা সেই অবস্থায় শনাক্তের ভুল পরীক্ষা করে।\" আসল পেপারে প্রতিটি দাবির প্রমাণ দিতে হবে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Writing a solution in place of a problem.",
+          "bn": "সমস্যার জায়গায় সমাধান লেখা।"
+        },
+        {
+          "en": "Making large claims with no source.",
+          "bn": "উৎস ছাড়া বড় দাবি করা।"
+        },
+        {
+          "en": "Covering several unrelated problems.",
+          "bn": "একসাথে অনেক অসম্পর্কিত সমস্যা ধরা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "A person outside my topic can understand it.",
+          "bn": "বিষয়ের বাইরের কেউ পড়ে বুঝবেন।"
+        },
+        {
+          "en": "Every factual claim has support.",
+          "bn": "প্রতিটি তথ্যমূলক দাবির সমর্থন আছে।"
+        },
+        {
+          "en": "One main problem is clear.",
+          "bn": "একটি মূল সমস্যা স্পষ্ট।"
+        },
+        {
+          "en": "It leads naturally to my research question.",
+          "bn": "এটি স্বাভাবিকভাবে গবেষণা প্রশ্নে নিয়ে যায়।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Research Questions",
+            "bn": "গবেষণা প্রশ্ন (Research Questions)"
+          },
+          "url": "/sections/015-research-questions"
+        },
+        {
+          "label": {
+            "en": "Introduction",
+            "bn": "ভূমিকা (Introduction)"
+          },
+          "url": "/sections/063-introduction"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-014",
+  "related": [
+    "013-identifying-research-gaps",
+    "015-research-questions",
+    "016-research-objectives"
+  ],
+  "updated": "2026-11-28"
+}

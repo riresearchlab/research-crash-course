@@ -1,0 +1,189 @@
+{
+  "id": "017-hypothesis",
+  "number": 17,
+  "module": "topic-and-problem",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Hypothesis",
+    "bn": "অনুকল্প (Hypothesis)"
+  },
+  "summary": {
+    "en": "What a testable hypothesis is, when a study needs one and how it relates to the null hypothesis.",
+    "bn": "যাচাইযোগ্য Hypothesis কী, কখন লাগে এবং Null Hypothesis-এর সাথে সম্পর্ক কী।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A hypothesis is a testable statement about what you expect, made before looking at the final results. Experimental and quantitative studies often use one. Exploratory and qualitative studies may use only research questions.",
+        "bn": "Hypothesis হলো চূড়ান্ত ফল দেখার আগে করা প্রত্যাশার যাচাইযোগ্য বিবৃতি। পরীক্ষণভিত্তিক ও পরিমাণগত গবেষণায় এটি বেশি দেখা যায়। অনুসন্ধানমূলক ও গুণগত গবেষণায় শুধু গবেষণা প্রশ্নই থাকতে পারে।"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The null hypothesis (H0) usually states that there is no difference or no relationship. The alternative hypothesis (H1) states that there is one. A statistical test asks how compatible the data are with H0.",
+        "bn": "Null Hypothesis (H0) সাধারণত বলে কোনো পার্থক্য বা সম্পর্ক নেই। Alternative Hypothesis (H1) বলে আছে। পরিসংখ্যানিক পরীক্ষা দেখে ডেটা H0-এর সাথে কতটা সংগতিপূর্ণ।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A prediction made in advance protects you from explaining any result as if you had expected it.",
+        "bn": "আগে করা ভবিষ্যদ্বাণী থাকলে যেকোনো ফলকে \"এটাই আশা করেছিলাম\" বলে ব্যাখ্যা করার ঝুঁকি কমে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Name the variable you change and the outcome you measure.",
+          "bn": "কোন চলক বদলাবেন ও কোন ফল মাপবেন তা ঠিক করুন।"
+        },
+        {
+          "en": "Base the expected direction on earlier work or theory.",
+          "bn": "আগের কাজ বা তত্ত্বের ভিত্তিতে প্রত্যাশিত দিক ঠিক করুন।"
+        },
+        {
+          "en": "Write H1 and the matching H0.",
+          "bn": "H1 ও তার সাথে মিলিয়ে H0 লিখুন।"
+        },
+        {
+          "en": "Decide the test and the amount of data before the experiment.",
+          "bn": "পরীক্ষার আগেই কোন test ও কত ডেটা তা ঠিক করুন।"
+        },
+        {
+          "en": "Report the outcome even if it does not support your expectation.",
+          "bn": "প্রত্যাশার বিপরীত হলেও ফল রিপোর্ট করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A pair of hypotheses (teaching scenario)",
+        "bn": "Hypothesis-জোড়া (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "H1: Students who receive line-specific error hints fix more compile errors in a 30-minute session than students who see only compiler messages. H0: The average number of errors fixed is the same in both groups. The groups, outcome and time limit are stated in advance.",
+        "bn": "H1: যারা লাইনভিত্তিক error hint পায় তারা ৩০ মিনিটে শুধু compiler message দেখা শিক্ষার্থীদের চেয়ে বেশি compile error ঠিক করে। H0: দুই দলে গড়ে ঠিক করা error-এর সংখ্যা সমান। দল, ফল ও সময়সীমা আগেই বলা আছে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Writing a hypothesis after seeing the results and presenting it as a prediction.",
+          "bn": "ফল দেখার পর hypothesis লিখে আগাম অনুমান হিসেবে দেখানো।"
+        },
+        {
+          "en": "Saying a test \"proves\" a hypothesis.",
+          "bn": "test hypothesis \"প্রমাণ\" করেছে বলা।"
+        },
+        {
+          "en": "Using words that cannot be measured.",
+          "bn": "মাপা যায় না এমন শব্দ ব্যবহার।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "The statement can turn out false.",
+          "bn": "বিবৃতিটি ভুল প্রমাণিত হওয়ার সুযোগ আছে।"
+        },
+        {
+          "en": "Both variables are defined.",
+          "bn": "দুটি চলকই সংজ্ঞায়িত।"
+        },
+        {
+          "en": "It was written before the final analysis.",
+          "bn": "চূড়ান্ত বিশ্লেষণের আগে লেখা।"
+        },
+        {
+          "en": "I know which test fits my data.",
+          "bn": "কোন test ডেটার সাথে মানানসই তা জানি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Hypothesis Testing",
+            "bn": "অনুকল্প পরীক্ষা (Hypothesis Testing)"
+          },
+          "url": "/sections/049-hypothesis-testing"
+        },
+        {
+          "label": {
+            "en": "Experimental Design",
+            "bn": "পরীক্ষণ নকশা (Experimental Design)"
+          },
+          "url": "/sections/037-experimental-design"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-017",
+  "related": [
+    "015-research-questions",
+    "049-hypothesis-testing",
+    "037-experimental-design"
+  ],
+  "updated": "2026-11-28"
+}

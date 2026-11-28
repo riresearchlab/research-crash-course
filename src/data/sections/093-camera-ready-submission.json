@@ -1,0 +1,198 @@
+{
+  "id": "093-camera-ready-submission",
+  "number": 93,
+  "module": "conferences",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Camera-Ready Submission",
+    "bn": "Camera-Ready কপি জমা"
+  },
+  "summary": {
+    "en": "Turning an accepted paper into the final published version.",
+    "bn": "গৃহীত পেপারকে চূড়ান্ত প্রকাশযোগ্য সংস্করণে রূপ দেওয়া।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The camera-ready copy is the final version of an accepted paper that goes into the proceedings. It includes the changes promised in response to reviews, restores author details and follows the publisher's format exactly.",
+        "bn": "camera-ready কপি হলো গৃহীত পেপারের চূড়ান্ত সংস্করণ যা proceedings-এ যায়। এতে রিভিউয়ের জবাবে প্রতিশ্রুত পরিবর্তন থাকে, লেখক তথ্য ফেরে এবং প্রকাশকের format হুবহু মানা হয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A late or non-compliant file can leave an accepted paper out of the proceedings.",
+        "bn": "দেরি বা নিয়মভঙ্গ করা ফাইলের কারণে গৃহীত পেপারও proceedings থেকে বাদ পড়তে পারে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Read the acceptance email and instructions fully.",
+          "bn": "acceptance ইমেইল ও নির্দেশনা পুরো পড়ুন।"
+        },
+        {
+          "en": "Make a table of reviewer points and your changes.",
+          "bn": "রিভিউয়ারের মন্তব্য ও আপনার পরিবর্তনের সারণি করুন।"
+        },
+        {
+          "en": "Add authors, affiliations, acknowledgments and funding.",
+          "bn": "লেখক, affiliation, acknowledgment ও funding যোগ করুন।"
+        },
+        {
+          "en": "Check references, figures, fonts and page limit.",
+          "bn": "reference, figure, font ও পৃষ্ঠাসীমা যাচাই করুন।"
+        },
+        {
+          "en": "Run the publisher's PDF check if required, such as IEEE PDF eXpress.",
+          "bn": "প্রয়োজনে প্রকাশকের PDF যাচাই চালান, যেমন IEEE PDF eXpress।"
+        },
+        {
+          "en": "Complete the copyright or licence form and registration.",
+          "bn": "copyright বা licence ফর্ম ও নিবন্ধন শেষ করুন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": {
+        "en": "Presentation may be required",
+        "bn": "উপস্থাপন বাধ্যতামূলক হতে পারে"
+      },
+      "text": {
+        "en": "Many conferences require a paid registration and a presentation. IEEE conferences may keep an unpresented paper out of IEEE Xplore. Read the policy early.",
+        "bn": "অনেক কনফারেন্সে paid নিবন্ধন ও উপস্থাপন বাধ্যতামূলক। IEEE কনফারেন্স উপস্থাপিত না হওয়া পেপার IEEE Xplore থেকে বাদ রাখতে পারে। নীতি আগে পড়ুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A change log",
+        "bn": "পরিবর্তনের তালিকা"
+      },
+      "text": {
+        "en": "Reviewer 2: \"Explain the data split.\" Change: added three sentences in the Method section. Reviewer 1: \"Compare with a simple baseline.\" Change: added one row to the results table and discussed it.",
+        "bn": "রিভিউয়ার ২: \"data split ব্যাখ্যা করুন।\" পরিবর্তন: Method অংশে তিনটি বাক্য যোগ। রিভিউয়ার ১: \"সরল baseline-এর সাথে তুলনা করুন।\" পরিবর্তন: ফলাফল সারণিতে একটি সারি ও আলোচনা যোগ।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Adding major new claims that were never reviewed.",
+          "bn": "রিভিউ হয়নি এমন বড় নতুন দাবি যোগ করা।"
+        },
+        {
+          "en": "Changing the author list without permission.",
+          "bn": "অনুমতি ছাড়া লেখক তালিকা বদলানো।"
+        },
+        {
+          "en": "Shrinking margins to fit the limit.",
+          "bn": "সীমায় আঁটাতে margin ছোট করা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Promised changes are made.",
+          "bn": "প্রতিশ্রুত পরিবর্তন সম্পন্ন।"
+        },
+        {
+          "en": "Format and PDF checks pass.",
+          "bn": "format ও PDF যাচাই উত্তীর্ণ।"
+        },
+        {
+          "en": "Forms and registration are done.",
+          "bn": "ফর্ম ও নিবন্ধন সম্পন্ন।"
+        },
+        {
+          "en": "All authors approved the final file.",
+          "bn": "সব লেখক চূড়ান্ত ফাইল অনুমোদন করেছেন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "IEEE PDF eXpress",
+            "bn": "IEEE PDF eXpress"
+          },
+          "url": "https://ieee-pdf-express.org"
+        },
+        {
+          "label": {
+            "en": "Proofs, Copyright and DOI",
+            "bn": "Proof, Copyright ও DOI"
+          },
+          "url": "/sections/112-proofs-copyright-and-doi"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-093",
+  "related": [
+    "092-cmt-easychair-and-openreview",
+    "112-proofs-copyright-and-doi",
+    "094-presentation-slides"
+  ],
+  "updated": "2026-11-28"
+}

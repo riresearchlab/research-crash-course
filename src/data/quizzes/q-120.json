@@ -1,0 +1,81 @@
+{
+  "id": "q-120",
+  "sectionId": "120-research-cv",
+  "questions": [
+    {
+      "question": {
+        "en": "How should a paper under review appear?",
+        "bn": "রিভিউতে থাকা পেপার কীভাবে দেখাবেন?"
+      },
+      "options": [
+        {
+          "en": "Clearly marked \"under review\"",
+          "bn": "স্পষ্টভাবে \"under review\""
+        },
+        {
+          "en": "As published",
+          "bn": "প্রকাশিত হিসেবে"
+        },
+        {
+          "en": "With an invented DOI",
+          "bn": "বানানো DOI-সহ"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Status must be accurate.",
+        "bn": "অবস্থা সঠিক হতে হবে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What strengthens an experience entry?",
+        "bn": "অভিজ্ঞতার বিবরণ শক্ত করে কী?"
+      },
+      "options": [
+        {
+          "en": "Large decorative text",
+          "bn": "বড় অলংকৃত লেখা"
+        },
+        {
+          "en": "Vague praise",
+          "bn": "অস্পষ্ট প্রশংসা"
+        },
+        {
+          "en": "Your specific contribution",
+          "bn": "আপনার নির্দিষ্ট অবদান"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Readers want to know what you did.",
+        "bn": "পাঠক জানতে চান আপনি কী করেছেন।"
+      }
+    },
+    {
+      "question": {
+        "en": "Before listing a referee, what do you do?",
+        "bn": "referee-র নাম দেওয়ার আগে?"
+      },
+      "options": [
+        {
+          "en": "Nothing",
+          "bn": "কিছু না"
+        },
+        {
+          "en": "Ask permission",
+          "bn": "অনুমতি নেওয়া"
+        },
+        {
+          "en": "Write their letter yourself secretly",
+          "bn": "গোপনে তাঁর চিঠি লেখা"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Referees must consent.",
+        "bn": "referee-র সম্মতি চাই।"
+      }
+    }
+  ]
+}

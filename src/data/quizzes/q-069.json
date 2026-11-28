@@ -1,0 +1,81 @@
+{
+  "id": "q-069",
+  "sectionId": "069-acknowledgements-and-funding",
+  "questions": [
+    {
+      "question": {
+        "en": "Who usually belongs in Acknowledgements?",
+        "bn": "Acknowledgements-এ সাধারণত কারা?"
+      },
+      "options": [
+        {
+          "en": "Helpers who do not meet authorship criteria",
+          "bn": "authorship-এর শর্ত পূরণ না করা সাহায্যকারী"
+        },
+        {
+          "en": "All authors only",
+          "bn": "শুধু সব লেখক"
+        },
+        {
+          "en": "Cited authors only",
+          "bn": "শুধু সাইট করা লেখক"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "It credits other forms of help.",
+        "bn": "অন্য ধরনের সাহায্যের স্বীকৃতি।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should happen in anonymous review?",
+        "bn": "নাম-গোপন রিভিউতে কী হবে?"
+      },
+      "options": [
+        {
+          "en": "Add your photo",
+          "bn": "ছবি যোগ"
+        },
+        {
+          "en": "Name your supervisor in bold",
+          "bn": "সুপারভাইজারের নাম মোটা অক্ষরে"
+        },
+        {
+          "en": "Remove identifying details as instructed",
+          "bn": "নির্দেশমতো পরিচয়সূচক তথ্য সরানো"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Identity may bias review.",
+        "bn": "পরিচয় রিভিউকে প্রভাবিত করতে পারে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why declare funding?",
+        "bn": "অর্থায়ন জানাবেন কেন?"
+      },
+      "options": [
+        {
+          "en": "To increase page count",
+          "bn": "পৃষ্ঠা বাড়াতে"
+        },
+        {
+          "en": "Readers can judge possible influence and funders require it",
+          "bn": "পাঠক প্রভাব বিচার করতে পারেন, অর্থদাতাও চান"
+        },
+        {
+          "en": "It is a secret rule",
+          "bn": "গোপন নিয়ম"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Transparency supports trust.",
+        "bn": "স্বচ্ছতা আস্থা বাড়ায়।"
+      }
+    }
+  ]
+}

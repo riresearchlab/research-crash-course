@@ -1,0 +1,182 @@
+{
+  "id": "016-research-objectives",
+  "number": 16,
+  "module": "topic-and-problem",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Research Objectives",
+    "bn": "গবেষণার উদ্দেশ্য (Research Objectives)"
+  },
+  "summary": {
+    "en": "Turning a research question into a general aim and a few specific, checkable objectives.",
+    "bn": "গবেষণা প্রশ্নকে একটি সাধারণ লক্ষ্য ও কয়েকটি নির্দিষ্ট, যাচাইযোগ্য উদ্দেশ্যে রূপ দেওয়া।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The aim states the overall purpose in one sentence. Objectives are the concrete steps that achieve it. Each objective should produce something you can point to.",
+        "bn": "Aim এক বাক্যে সামগ্রিক লক্ষ্য বলে। Objective হলো লক্ষ্য অর্জনের নির্দিষ্ট ধাপ। প্রতিটি objective থেকে দেখানোর মতো কিছু তৈরি হওয়া উচিত।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Objectives help you plan time and let readers check whether you did what you promised.",
+        "bn": "Objective থাকলে সময় পরিকল্পনা সহজ হয় এবং প্রতিশ্রুত কাজ হয়েছে কি না পাঠক যাচাই করতে পারেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Write one aim that matches the main research question.",
+          "bn": "মূল প্রশ্নের সাথে মিলিয়ে একটি Aim লিখুন।"
+        },
+        {
+          "en": "Divide it into three or four objectives.",
+          "bn": "একে তিন-চারটি Objective-এ ভাগ করুন।"
+        },
+        {
+          "en": "Begin each with a precise verb such as collect, compare, measure, design or analyse.",
+          "bn": "প্রতিটি শুরু করুন নির্দিষ্ট ক্রিয়া দিয়ে, যেমন সংগ্রহ, তুলনা, পরিমাপ, নকশা বা বিশ্লেষণ।"
+        },
+        {
+          "en": "Write the output and a rough time for each.",
+          "bn": "প্রতিটির ফল ও আনুমানিক সময় লিখুন।"
+        },
+        {
+          "en": "Check that each question has an objective and a place in the results.",
+          "bn": "প্রতিটি প্রশ্নের জন্য objective ও ফলাফলে জায়গা আছে কি না দেখুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Aim and objectives (teaching scenario)",
+        "bn": "Aim ও Objective (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Aim: to examine how well lightweight models detect rice leaf disease on phones. Objectives: (1) collect and label field photos with permission; (2) train three selected models under the same conditions; (3) compare macro F1-score and response time; (4) analyse the most frequent errors.",
+        "bn": "Aim: ফোনে হালকা মডেল ধানপাতার রোগ কতটা ভালো শনাক্ত করে তা পরীক্ষা করা। Objective: (১) অনুমতি নিয়ে মাঠের ছবি সংগ্রহ ও লেবেল করা; (২) একই শর্তে বাছাই করা তিনটি মডেল প্রশিক্ষণ; (৩) macro F1-score ও সাড়ার সময় তুলনা; (৪) সবচেয়ে ঘনঘন হওয়া ভুল বিশ্লেষণ।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Writing objectives such as \"to study about AI\".",
+          "bn": "\"AI সম্পর্কে জানা\"-র মতো objective লেখা।"
+        },
+        {
+          "en": "Listing routine tasks such as writing the thesis as objectives.",
+          "bn": "থিসিস লেখার মতো নিয়মিত কাজকে objective ধরা।"
+        },
+        {
+          "en": "Promising more than the time allows.",
+          "bn": "সময়ের তুলনায় বেশি প্রতিশ্রুতি দেওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "There is one clear aim.",
+          "bn": "একটি স্পষ্ট Aim আছে।"
+        },
+        {
+          "en": "Each objective starts with an action verb.",
+          "bn": "প্রতিটি objective কাজ বোঝানো ক্রিয়া দিয়ে শুরু।"
+        },
+        {
+          "en": "Each has a visible output.",
+          "bn": "প্রতিটির দৃশ্যমান ফল আছে।"
+        },
+        {
+          "en": "Results will report on every objective.",
+          "bn": "ফলাফলে প্রতিটি objective-এর হিসাব থাকবে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Scope and Feasibility",
+            "bn": "গবেষণার পরিসর ও বাস্তবায়নযোগ্যতা"
+          },
+          "url": "/sections/019-scope-and-feasibility"
+        },
+        {
+          "label": {
+            "en": "Research Questions",
+            "bn": "গবেষণা প্রশ্ন (Research Questions)"
+          },
+          "url": "/sections/015-research-questions"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-016",
+  "related": [
+    "015-research-questions",
+    "019-scope-and-feasibility",
+    "057-writing-results"
+  ],
+  "updated": "2026-11-28"
+}

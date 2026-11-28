@@ -1,0 +1,81 @@
+{
+  "id": "q-016",
+  "sectionId": "016-research-objectives",
+  "questions": [
+    {
+      "question": {
+        "en": "What is the difference between an aim and an objective?",
+        "bn": "Aim ও Objective-এর পার্থক্য কী?"
+      },
+      "options": [
+        {
+          "en": "They are always identical",
+          "bn": "দুটো সব সময় একই"
+        },
+        {
+          "en": "The aim is the overall purpose; objectives are specific steps",
+          "bn": "Aim সামগ্রিক লক্ষ্য, objective নির্দিষ্ট ধাপ"
+        },
+        {
+          "en": "An objective is the title page",
+          "bn": "objective হলো প্রচ্ছদ"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Objectives break the aim into checkable work.",
+        "bn": "objective লক্ষ্যকে যাচাইযোগ্য কাজে ভাগ করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which is the best objective?",
+        "bn": "কোনটি সবচেয়ে ভালো objective?"
+      },
+      "options": [
+        {
+          "en": "To compare three models by macro F1-score on the same test set",
+          "bn": "একই test set-এ macro F1-score দিয়ে তিনটি মডেল তুলনা করা"
+        },
+        {
+          "en": "To know about computers",
+          "bn": "কম্পিউটার সম্পর্কে জানা"
+        },
+        {
+          "en": "To be successful",
+          "bn": "সফল হওয়া"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "It names the action, objects, measure and condition.",
+        "bn": "এতে কাজ, বিষয়, মেট্রিক ও শর্ত আছে।"
+      }
+    },
+    {
+      "question": {
+        "en": "How many objectives usually suit a student project?",
+        "bn": "ছাত্র-প্রজেক্টে সাধারণত কয়টি objective মানানসই?"
+      },
+      "options": [
+        {
+          "en": "At least forty",
+          "bn": "অন্তত চল্লিশটি"
+        },
+        {
+          "en": "None are ever allowed",
+          "bn": "কোনোটিই রাখা যায় না"
+        },
+        {
+          "en": "A small number, such as three or four",
+          "bn": "অল্প কয়েকটি, যেমন তিন-চারটি"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "A few focused objectives are easier to complete and report.",
+        "bn": "কম কিন্তু নির্দিষ্ট objective শেষ করা ও রিপোর্ট করা সহজ।"
+      }
+    }
+  ]
+}

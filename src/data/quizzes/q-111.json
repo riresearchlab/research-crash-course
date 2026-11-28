@@ -1,0 +1,81 @@
+{
+  "id": "q-111",
+  "sectionId": "111-handling-rejection",
+  "questions": [
+    {
+      "question": {
+        "en": "What is a desk rejection?",
+        "bn": "desk rejection কী?"
+      },
+      "options": [
+        {
+          "en": "Rejection before external review",
+          "bn": "বাইরের রিভিউয়ের আগেই বাতিল"
+        },
+        {
+          "en": "Acceptance with changes",
+          "bn": "পরিবর্তনসহ গ্রহণ"
+        },
+        {
+          "en": "A printing error",
+          "bn": "ছাপার ভুল"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The editor decides at the first screening.",
+        "bn": "প্রথম বাছাইতেই সম্পাদক সিদ্ধান্ত নেন।"
+      }
+    },
+    {
+      "question": {
+        "en": "A reviewer misunderstood your method. What follows?",
+        "bn": "রিভিউয়ার পদ্ধতি ভুল বুঝেছেন। এরপর?"
+      },
+      "options": [
+        {
+          "en": "Insult the reviewer",
+          "bn": "রিভিউয়ারকে অপমান"
+        },
+        {
+          "en": "Change nothing ever",
+          "bn": "কিছুই না বদলানো"
+        },
+        {
+          "en": "Improve the explanation",
+          "bn": "ব্যাখ্যা উন্নত করুন"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Other readers may misunderstand too.",
+        "bn": "অন্য পাঠকও ভুল বুঝতে পারেন।"
+      }
+    },
+    {
+      "question": {
+        "en": "When is an appeal reasonable?",
+        "bn": "আপিল কখন যুক্তিসঙ্গত?"
+      },
+      "options": [
+        {
+          "en": "Whenever disappointed",
+          "bn": "মন খারাপ হলেই"
+        },
+        {
+          "en": "For a clear factual or procedural error",
+          "bn": "স্পষ্ট তথ্যগত বা পদ্ধতিগত ভুলে"
+        },
+        {
+          "en": "To demand speed",
+          "bn": "দ্রুততা দাবি করতে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Disappointment alone is not grounds.",
+        "bn": "শুধু হতাশা কারণ নয়।"
+      }
+    }
+  ]
+}

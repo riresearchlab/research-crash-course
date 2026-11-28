@@ -1,0 +1,186 @@
+{
+  "id": "044-proposed-method-and-workflow-diagrams",
+  "number": 44,
+  "module": "methodology-and-data",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Proposed Method and Workflow Diagrams",
+    "bn": "প্রস্তাবিত পদ্ধতি ও Workflow ডায়াগ্রাম"
+  },
+  "summary": {
+    "en": "Explaining your method with a clear overview, a readable diagram and consistent names.",
+    "bn": "স্পষ্ট সারসংক্ষেপ, পাঠযোগ্য diagram ও সুসংগত নাম দিয়ে পদ্ধতি বোঝানো।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A workflow diagram shows the main stages of a method, what enters and leaves each stage and how they connect. It supports the written explanation and must match it.",
+        "bn": "Workflow diagram পদ্ধতির প্রধান ধাপ, প্রতিটিতে কী ঢোকে ও বেরোয় এবং সংযোগ দেখায়। এটি লিখিত ব্যাখ্যার সহায়ক এবং তার সাথে মিলতে হবে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Readers often look at the method figure early. A clear one shows where your contribution sits.",
+        "bn": "পাঠক প্রায়ই আগে পদ্ধতির চিত্র দেখেন। স্পষ্ট চিত্রে বোঝা যায় আপনার অবদান কোথায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "List inputs, steps and outputs in order.",
+          "bn": "ক্রমানুসারে ইনপুট, ধাপ ও আউটপুট লিখুন।"
+        },
+        {
+          "en": "Draw five to eight main blocks flowing in one direction.",
+          "bn": "একমুখী প্রবাহে পাঁচ থেকে আটটি প্রধান block আঁকুন।"
+        },
+        {
+          "en": "Label arrows with what is passed when it helps.",
+          "bn": "দরকারে তীরে কী যাচ্ছে লিখুন।"
+        },
+        {
+          "en": "Mark your new part with a shape or pattern as well as colour.",
+          "bn": "নতুন অংশ রঙের পাশাপাশি আকৃতি বা pattern দিয়ে চিহ্নিত করুন।"
+        },
+        {
+          "en": "Separate training from testing or live use.",
+          "bn": "training ও testing বা বাস্তব ব্যবহার আলাদা দেখান।"
+        },
+        {
+          "en": "Check the text size at the final printed width.",
+          "bn": "চূড়ান্ত ছাপার প্রস্থে লেখার আকার দেখুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A text version first (teaching scenario)",
+        "bn": "আগে লিখিত রূপ (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Photo → resize and normalise → feature extractor → classifier → disease label and confidence. If the proposed part is a lighting correction, it appears as its own block after the photo and is explained in the text.",
+        "bn": "ছবি → আকার বদল ও normalise → feature extractor → classifier → রোগের লেবেল ও confidence। প্রস্তাবিত অংশ আলো সংশোধন হলে ছবির পরে আলাদা block হবে এবং লেখায় ব্যাখ্যা থাকবে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Crowding every small operation into one figure.",
+          "bn": "প্রতিটি খুঁটিনাটি এক চিত্রে ঠাসা।"
+        },
+        {
+          "en": "Using names that differ from those in the text.",
+          "bn": "লেখার থেকে ভিন্ন নাম ব্যবহার।"
+        },
+        {
+          "en": "Copying a published diagram without permission and credit.",
+          "bn": "অনুমতি ও স্বীকৃতি ছাড়া প্রকাশিত diagram কপি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Flow direction is obvious.",
+          "bn": "প্রবাহের দিক স্পষ্ট।"
+        },
+        {
+          "en": "Names match the text.",
+          "bn": "নাম লেখার সাথে মেলে।"
+        },
+        {
+          "en": "It is readable in grey-scale.",
+          "bn": "সাদাকালোতেও পাঠযোগ্য।"
+        },
+        {
+          "en": "The figure is cited and explained.",
+          "bn": "চিত্রটি উল্লেখ ও ব্যাখ্যা করা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Figures and Visualization",
+            "bn": "চিত্র ও ভিজ্যুয়ালাইজেশন"
+          },
+          "url": "/sections/056-figures-and-visualization"
+        },
+        {
+          "label": {
+            "en": "Writing the Methodology",
+            "bn": "Methodology অংশ লেখা"
+          },
+          "url": "/sections/065-writing-the-methodology"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-044",
+  "related": [
+    "065-writing-the-methodology",
+    "056-figures-and-visualization",
+    "045-baselines-and-ablation-studies"
+  ],
+  "updated": "2026-11-28"
+}

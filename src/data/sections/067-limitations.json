@@ -1,0 +1,178 @@
+{
+  "id": "067-limitations",
+  "number": 67,
+  "module": "paper-writing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Limitations",
+    "bn": "সীমাবদ্ধতা (Limitations)"
+  },
+  "summary": {
+    "en": "Stating the real limits of your study clearly and without apology or evasion.",
+    "bn": "গবেষণার আসল সীমা স্পষ্টভাবে বলা, অজুহাত বা এড়ানো ছাড়া।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Limitations are conditions that restrict what your results can show: data, design, measures, resources or setting. Every study has some.",
+        "bn": "সীমাবদ্ধতা হলো যেসব শর্ত ফলের পরিধি সীমিত করে: ডেটা, নকশা, মেট্রিক, সামর্থ্য বা পরিবেশ। প্রতিটি গবেষণায় কিছু থাকে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Honest limits help readers apply results safely and show that you understand your evidence.",
+        "bn": "সৎ সীমাবদ্ধতা পাঠককে ফল নিরাপদে প্রয়োগে সাহায্য করে এবং প্রমাণ নিয়ে আপনার বোঝাপড়া দেখায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Keep a note of limits while working.",
+          "bn": "কাজের সময়ই সীমাগুলো টুকে রাখুন।"
+        },
+        {
+          "en": "Choose the few that most affect your conclusions.",
+          "bn": "সিদ্ধান্তে সবচেয়ে প্রভাব ফেলে এমন কয়েকটি বাছুন।"
+        },
+        {
+          "en": "For each, state the limit, its possible effect and any step taken.",
+          "bn": "প্রতিটিতে সীমা, সম্ভাব্য প্রভাব ও নেওয়া ব্যবস্থা লিখুন।"
+        },
+        {
+          "en": "Do not offer a limit as an excuse for unsupported claims; narrow the claim.",
+          "bn": "সীমাকে প্রমাণহীন দাবির অজুহাত না করে দাবিই ছোট করুন।"
+        },
+        {
+          "en": "Link to specific future work where natural.",
+          "bn": "স্বাভাবিক হলে নির্দিষ্ট ভবিষ্যৎ কাজের সাথে যুক্ত করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Weak and useful (teaching scenario)",
+        "bn": "দুর্বল ও কাজের (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Weak: \"Due to lack of time, results could be better.\" Useful: \"All images were taken with two phone models in one district, so performance with other cameras or regions is unknown.\"",
+        "bn": "দুর্বল: \"সময়ের অভাবে ফল আরও ভালো হতে পারত।\" কাজের: \"সব ছবি এক জেলায় দুটি ফোন মডেলে তোলা, তাই অন্য ক্যামেরা বা অঞ্চলে কর্মক্ষমতা অজানা।\""
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Saying the study has no limitations.",
+          "bn": "কোনো সীমাবদ্ধতা নেই বলা।"
+        },
+        {
+          "en": "Giving a generic list.",
+          "bn": "সাধারণ বাঁধা তালিকা।"
+        },
+        {
+          "en": "Hiding a serious flaw in one vague phrase.",
+          "bn": "গুরুতর ত্রুটি অস্পষ্ট বাক্যে ঢাকা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Limits are specific.",
+          "bn": "সীমা নির্দিষ্ট।"
+        },
+        {
+          "en": "Their effect is explained.",
+          "bn": "প্রভাব ব্যাখ্যা করা।"
+        },
+        {
+          "en": "Claims were adjusted.",
+          "bn": "দাবি মানানো হয়েছে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Threats to Validity",
+            "bn": "বৈধতার ঝুঁকি (Threats to Validity)"
+          },
+          "url": "/sections/047-threats-to-validity"
+        },
+        {
+          "label": {
+            "en": "Writing the Discussion",
+            "bn": "Discussion অংশ লেখা"
+          },
+          "url": "/sections/058-writing-the-discussion"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-067",
+  "related": [
+    "047-threats-to-validity",
+    "058-writing-the-discussion",
+    "068-conclusion-and-future-work"
+  ],
+  "updated": "2026-11-28"
+}

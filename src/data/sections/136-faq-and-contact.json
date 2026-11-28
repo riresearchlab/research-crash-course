@@ -1,0 +1,22 @@
+{
+  "id": "136-faq-and-contact",
+  "number": 136,
+  "module": "lab",
+  "kind": "page",
+  "status": "ready",
+  "title": {
+    "en": "FAQ and Contact",
+    "bn": "সাধারণ প্রশ্ন ও যোগাযোগ"
+  },
+  "summary": {
+    "en": "",
+    "bn": ""
+  },
+  "level": "beginner",
+  "readingMinutes": 0,
+  "blocks": [],
+  "quizId": "",
+  "related": [],
+  "updated": "",
+  "page": "faq"
+}

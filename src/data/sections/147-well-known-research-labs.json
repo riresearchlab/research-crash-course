@@ -1,0 +1,215 @@
+{
+  "id": "147-well-known-research-labs",
+  "number": 147,
+  "module": "labs-and-grants",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Well-Known Research Labs",
+    "bn": "পরিচিত গবেষণা ল্যাব"
+  },
+  "summary": {
+    "en": "A selected list of research labs and institutes in computing and AI, by country, and how to approach them.",
+    "bn": "computing ও AI-এর বাছাই করা গবেষণা ল্যাব ও institute-এর দেশভিত্তিক তালিকা এবং যোগাযোগের উপায়।"
+  },
+  "level": "beginner",
+  "readingMinutes": 8,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "This page lists research labs, centres, institutes and one university department in computing and artificial intelligence. Each entry links to the page it was checked against.",
+        "bn": "এই পাতায় computing ও artificial intelligence-এর গবেষণা ল্যাব, কেন্দ্র, institute এবং একটি বিশ্ববিদ্যালয় বিভাগের তালিকা আছে। প্রতিটির সাথে যাচাইয়ে ব্যবহৃত পাতার লিংক দেওয়া হয়েছে।"
+      }
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": {
+        "en": "A selected list, not a ranking",
+        "bn": "বাছাই করা তালিকা, র‍্যাঙ্কিং নয়"
+      },
+      "text": {
+        "en": "Many excellent labs are missing, and the order does not show quality. Research topics and members change, so read the lab's own pages before you decide anything.",
+        "bn": "অনেক চমৎকার ল্যাব এখানে নেই, আর ক্রম দিয়ে মান বোঝায় না। গবেষণার বিষয় ও সদস্য বদলায়, তাই সিদ্ধান্তের আগে ল্যাবের নিজস্ব পাতা পড়ুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন গুরুত্বপূর্ণ"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Knowing who works on your topic helps you find papers, supervisors, internships and graduate programmes. A good match in topic and supervision usually matters more than a famous name.",
+        "bn": "আপনার বিষয়ে কারা কাজ করছেন জানলে পেপার, সুপারভাইজার, internship ও graduate programme খুঁজে পাওয়া সহজ হয়। সাধারণত বিখ্যাত নামের চেয়ে বিষয় ও তত্ত্বাবধানের মিল বেশি গুরুত্বপূর্ণ।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Lab directory",
+        "bn": "ল্যাবের তালিকা"
+      }
+    },
+    {
+      "type": "labs"
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশনা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Write down your topic in one sentence.",
+          "bn": "আপনার বিষয় এক বাক্যে লিখুন।"
+        },
+        {
+          "en": "Filter the list by field, then add labs from the author affiliations of papers you like.",
+          "bn": "ক্ষেত্র অনুযায়ী filter করুন, তারপর পছন্দের পেপারের লেখকদের প্রতিষ্ঠান থেকে ল্যাব যোগ করুন।"
+        },
+        {
+          "en": "Read two or three recent papers from each shortlisted group.",
+          "bn": "সংক্ষিপ্ত তালিকার প্রতিটি দলের দুই-তিনটি সাম্প্রতিক পেপার পড়ুন।"
+        },
+        {
+          "en": "Check the lab's admission, internship or vacancy page for rules and dates.",
+          "bn": "ভর্তি, internship বা vacancy পাতায় নিয়ম ও তারিখ দেখুন।"
+        },
+        {
+          "en": "Write a short, specific email to one researcher, if the page allows it.",
+          "bn": "পাতায় নিষেধ না থাকলে একজন গবেষককে সংক্ষিপ্ত ও নির্দিষ্ট email লিখুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "বাস্তব উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Narrowing the list (illustrative)",
+        "bn": "তালিকা ছোট করা (উদাহরণমূলক)"
+      },
+      "text": {
+        "en": "A student interested in Bangla text processing filters by Natural Language Processing, opens each lab page, notes which groups published on a related problem recently, and keeps three. For each one the student records the supervisor, one relevant paper and how to apply.",
+        "bn": "বাংলা text processing-এ আগ্রহী একজন শিক্ষার্থী Natural Language Processing দিয়ে filter করেন, প্রতিটি ল্যাবের পাতা খোলেন, কোন দল সম্প্রতি সংশ্লিষ্ট সমস্যায় প্রকাশ করেছে তা টুকে রাখেন এবং তিনটি রাখেন। প্রতিটির জন্য সুপারভাইজার, একটি প্রাসঙ্গিক পেপার ও আবেদনের উপায় লিখে রাখেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Choosing only by university name.",
+          "bn": "শুধু বিশ্ববিদ্যালয়ের নাম দেখে বাছাই করা।"
+        },
+        {
+          "en": "Sending the same email to many professors.",
+          "bn": "অনেক অধ্যাপককে একই email পাঠানো।"
+        },
+        {
+          "en": "Trusting an old web page without checking recent publications.",
+          "bn": "সাম্প্রতিক প্রকাশনা না দেখে পুরোনো ওয়েবপেজে ভরসা করা।"
+        },
+        {
+          "en": "Missing that a programme only accepts applications through its official portal.",
+          "bn": "প্রোগ্রামটি যে শুধু অফিসিয়াল portal-এ আবেদন নেয় তা খেয়াল না করা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "I have written my topic in one sentence",
+          "bn": "আমি নিজের বিষয় এক বাক্যে লিখেছি"
+        },
+        {
+          "en": "I have shortlisted at least three groups",
+          "bn": "আমি অন্তত তিনটি দল বাছাই করেছি"
+        },
+        {
+          "en": "I have read recent papers from each group",
+          "bn": "প্রতিটি দলের সাম্প্রতিক পেপার পড়েছি"
+        },
+        {
+          "en": "I have checked the official application rules",
+          "bn": "অফিসিয়াল আবেদনের নিয়ম দেখেছি"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Emailing Professors",
+            "bn": "অধ্যাপকদের email করা"
+          },
+          "url": "/sections/122-emailing-professors"
+        },
+        {
+          "label": {
+            "en": "Research CV",
+            "bn": "Research CV"
+          },
+          "url": "/sections/120-research-cv"
+        },
+        {
+          "label": {
+            "en": "Research Grants and How to Apply",
+            "bn": "গবেষণা গ্রান্ট ও আবেদনের উপায়"
+          },
+          "url": "/sections/148-research-grants-and-how-to-apply"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-147",
+  "related": [
+    "122-emailing-professors",
+    "123-scholarships-and-higher-study",
+    "148-research-grants-and-how-to-apply"
+  ],
+  "updated": "2026-11-28"
+}

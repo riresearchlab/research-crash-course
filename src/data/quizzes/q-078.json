@@ -1,0 +1,81 @@
+{
+  "id": "q-078",
+  "sectionId": "078-similarity-checking",
+  "questions": [
+    {
+      "question": {
+        "en": "What does a similarity percentage show?",
+        "bn": "similarity শতাংশ কী দেখায়?"
+      },
+      "options": [
+        {
+          "en": "How much text matches the compared sources",
+          "bn": "তুলনা করা উৎসের সাথে কতটা লেখা মেলে"
+        },
+        {
+          "en": "The exact amount of plagiarism",
+          "bn": "plagiarism-এর সঠিক পরিমাণ"
+        },
+        {
+          "en": "The quality of research",
+          "bn": "গবেষণার মান"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "A person must judge what the matches mean.",
+        "bn": "মিলের অর্থ মানুষকে বিচার করতে হয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Can copied ideas escape the checker?",
+        "bn": "চুরি করা ভাবনা কি checker এড়াতে পারে?"
+      },
+      "options": [
+        {
+          "en": "No, never",
+          "bn": "কখনোই না"
+        },
+        {
+          "en": "Only in tables",
+          "bn": "শুধু টেবিলে"
+        },
+        {
+          "en": "Yes",
+          "bn": "হ্যাঁ"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "The software mainly matches text.",
+        "bn": "সফটওয়্যার মূলত লেখা মেলায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why avoid unknown free checkers?",
+        "bn": "অচেনা বিনামূল্যের checker এড়াবেন কেন?"
+      },
+      "options": [
+        {
+          "en": "They use too little colour",
+          "bn": "রং কম"
+        },
+        {
+          "en": "They may store or misuse your manuscript",
+          "bn": "পাণ্ডুলিপি জমা বা অপব্যবহার করতে পারে"
+        },
+        {
+          "en": "They count pages",
+          "bn": "পৃষ্ঠা গোনে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Unpublished work needs protection.",
+        "bn": "অপ্রকাশিত কাজ সুরক্ষা চায়।"
+      }
+    }
+  ]
+}

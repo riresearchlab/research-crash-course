@@ -1,0 +1,81 @@
+{
+  "id": "q-080",
+  "sectionId": "080-authorship-and-author-order",
+  "questions": [
+    {
+      "question": {
+        "en": "What is gift authorship?",
+        "bn": "Gift authorship কী?"
+      },
+      "options": [
+        {
+          "en": "Giving a book as a present",
+          "bn": "বই উপহার দেওয়া"
+        },
+        {
+          "en": "Citing a friend",
+          "bn": "বন্ধুকে সাইট করা"
+        },
+        {
+          "en": "Listing someone who did not qualify",
+          "bn": "অযোগ্য কাউকে লেখক করা"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "It gives credit and responsibility without real contribution.",
+        "bn": "প্রকৃত অবদান ছাড়া কৃতিত্ব ও দায় দেয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Can an AI tool be listed as an author, according to COPE?",
+        "bn": "COPE অনুযায়ী AI টুল কি লেখক হতে পারে?"
+      },
+      "options": [
+        {
+          "en": "Yes, as first author",
+          "bn": "হ্যাঁ, প্রথম লেখক"
+        },
+        {
+          "en": "No",
+          "bn": "না"
+        },
+        {
+          "en": "Yes, as last author",
+          "bn": "হ্যাঁ, শেষ লেখক"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "It cannot take responsibility for the work.",
+        "bn": "এটি কাজের দায়িত্ব নিতে পারে না।"
+      }
+    },
+    {
+      "question": {
+        "en": "When should order be discussed?",
+        "bn": "ক্রম কখন আলোচনা করবেন?"
+      },
+      "options": [
+        {
+          "en": "Early and again if contributions change",
+          "bn": "শুরুতে এবং অবদান বদলালে আবার"
+        },
+        {
+          "en": "After publication",
+          "bn": "প্রকাশের পর"
+        },
+        {
+          "en": "Never",
+          "bn": "কখনো না"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Early clarity prevents disputes.",
+        "bn": "আগে স্পষ্টতা বিরোধ ঠেকায়।"
+      }
+    }
+  ]
+}

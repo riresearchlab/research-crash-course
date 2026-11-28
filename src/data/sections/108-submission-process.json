@@ -1,0 +1,264 @@
+{
+  "id": "108-submission-process",
+  "number": 108,
+  "module": "journals-and-publishing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Submission Process",
+    "bn": "পেপার জমা দেওয়ার প্রক্রিয়া"
+  },
+  "summary": {
+    "en": "From preparing files to the first editorial decision.",
+    "bn": "ফাইল প্রস্তুতি থেকে সম্পাদকের প্রথম সিদ্ধান্ত পর্যন্ত।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Journals usually collect submissions through an online system. You upload the manuscript and related files, enter details about the authors and answer declarations. The editorial office then checks the files before an editor decides whether to send them for review.",
+        "bn": "জার্নাল সাধারণত অনলাইন সিস্টেমে জমা নেয়। আপনি পাণ্ডুলিপি ও সংশ্লিষ্ট ফাইল upload করেন, লেখকের তথ্য দেন ও ঘোষণার উত্তর দেন। এরপর সম্পাদকীয় দপ্তর ফাইল যাচাই করে, তারপর সম্পাদক রিভিউতে পাঠাবেন কি না ঠিক করেন।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Typical statuses (names vary)",
+        "bn": "সাধারণ status (নাম ভিন্ন হতে পারে)"
+      },
+      "headers": [
+        {
+          "en": "Stage",
+          "bn": "ধাপ"
+        },
+        {
+          "en": "Meaning",
+          "bn": "অর্থ"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Submitted",
+            "bn": "Submitted"
+          },
+          {
+            "en": "Files received",
+            "bn": "ফাইল পৌঁছেছে"
+          }
+        ],
+        [
+          {
+            "en": "With editor",
+            "bn": "With editor"
+          },
+          {
+            "en": "Fit and quality are being judged",
+            "bn": "উপযুক্ততা ও মান বিচার চলছে"
+          }
+        ],
+        [
+          {
+            "en": "Under review",
+            "bn": "Under review"
+          },
+          {
+            "en": "Reviewers are involved",
+            "bn": "রিভিউয়াররা দেখছেন"
+          }
+        ],
+        [
+          {
+            "en": "Decision",
+            "bn": "Decision"
+          },
+          {
+            "en": "Accept, revise or reject",
+            "bn": "গ্রহণ, সংশোধন বা বাতিল"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Careful preparation avoids files being returned and prevents errors in author records.",
+        "bn": "যত্নে প্রস্তুতি নিলে ফাইল ফেরত আসা ও লেখক তথ্যে ভুল এড়ানো যায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Follow the author guidelines for format and files.",
+          "bn": "format ও ফাইলের জন্য author guideline মানুন।"
+        },
+        {
+          "en": "Prepare manuscript, figures, cover letter and statements.",
+          "bn": "পাণ্ডুলিপি, figure, cover letter ও বিবৃতি প্রস্তুত করুন।"
+        },
+        {
+          "en": "Collect ORCID iDs and affiliations from all authors.",
+          "bn": "সব লেখকের ORCID iD ও affiliation নিন।"
+        },
+        {
+          "en": "Anonymise files if review is double-anonymous.",
+          "bn": "double-anonymous রিভিউ হলে ফাইল anonymous করুন।"
+        },
+        {
+          "en": "Check the system-built PDF before final submit.",
+          "bn": "চূড়ান্ত জমার আগে সিস্টেমের তৈরি PDF দেখুন।"
+        },
+        {
+          "en": "Record the manuscript number and dates.",
+          "bn": "manuscript number ও তারিখ লিখে রাখুন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": {
+        "en": "Following up",
+        "bn": "খোঁজ নেওয়া"
+      },
+      "text": {
+        "en": "If a status is unchanged well beyond the journal's stated time, send one polite message quoting the manuscript number.",
+        "bn": "জার্নালের উল্লেখিত সময় অনেক পেরিয়েও status না বদলালে manuscript number-সহ একটি ভদ্র বার্তা পাঠান।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A follow-up (illustrative)",
+        "bn": "খোঁজ-বার্তা (উদাহরণ)"
+      },
+      "text": {
+        "en": "\"Dear Editor, could you kindly share the status of manuscript [number], submitted on [date]? We understand that review takes time. Thank you.\"",
+        "bn": "\"মাননীয় সম্পাদক, [তারিখ] জমা দেওয়া manuscript [number]-এর অবস্থা জানাবেন কি? রিভিউতে সময় লাগে তা আমরা বুঝি। ধন্যবাদ।\""
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Uploading an old version.",
+          "bn": "পুরোনো সংস্করণ upload।"
+        },
+        {
+          "en": "Adding authors without their consent.",
+          "bn": "সম্মতি ছাড়া লেখক যোগ।"
+        },
+        {
+          "en": "Emailing the editor every few days.",
+          "bn": "কয়েক দিন পরপর সম্পাদককে ইমেইল।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "All required files prepared.",
+          "bn": "সব ফাইল প্রস্তুত।"
+        },
+        {
+          "en": "Authors approved details and files.",
+          "bn": "লেখকেরা তথ্য ও ফাইল অনুমোদন করেছেন।"
+        },
+        {
+          "en": "Final PDF checked.",
+          "bn": "চূড়ান্ত PDF যাচাই।"
+        },
+        {
+          "en": "Manuscript number saved.",
+          "bn": "manuscript number সংরক্ষিত।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Peer Review",
+            "bn": "পিয়ার রিভিউ (Peer Review)"
+          },
+          "url": "/sections/109-peer-review"
+        },
+        {
+          "label": {
+            "en": "Cover Letter",
+            "bn": "কভার লেটার"
+          },
+          "url": "/sections/107-cover-letter"
+        },
+        {
+          "label": {
+            "en": "ORCID",
+            "bn": "ORCID"
+          },
+          "url": "https://orcid.org"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-108",
+  "related": [
+    "107-cover-letter",
+    "109-peer-review",
+    "092-cmt-easychair-and-openreview"
+  ],
+  "updated": "2026-11-28"
+}

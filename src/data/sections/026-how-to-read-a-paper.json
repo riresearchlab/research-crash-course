@@ -1,0 +1,258 @@
+{
+  "id": "026-how-to-read-a-paper",
+  "number": 26,
+  "module": "literature-review",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "How to Read a Paper",
+    "bn": "পেপার পড়ার কৌশল"
+  },
+  "summary": {
+    "en": "A three-pass method for reading papers and the questions to ask at each pass.",
+    "bn": "তিন ধাপে পেপার পড়ার পদ্ধতি এবং প্রতিটি ধাপের প্রশ্ন।"
+  },
+  "level": "beginner",
+  "readingMinutes": 7,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "You do not need to read every paper from the first line to the last. S. Keshav suggests up to three passes, going deeper only when a paper deserves it.",
+        "bn": "সব পেপার প্রথম থেকে শেষ লাইন পর্যন্ত পড়তে হয় না। S. Keshav সর্বোচ্চ তিনবার পড়ার পরামর্শ দেন, পেপারটি যোগ্য হলে তবেই গভীরে যান।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Three passes (after Keshav)",
+        "bn": "তিন ধাপ (Keshav অনুসরণে)"
+      },
+      "headers": [
+        {
+          "en": "Pass",
+          "bn": "ধাপ"
+        },
+        {
+          "en": "What to do",
+          "bn": "কী করবেন"
+        },
+        {
+          "en": "Outcome",
+          "bn": "ফল"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "First",
+            "bn": "প্রথম"
+          },
+          {
+            "en": "Read title, abstract, introduction, headings and conclusion; glance at references",
+            "bn": "শিরোনাম, abstract, ভূমিকা, শিরোনামগুলো ও উপসংহার পড়ুন; reference-এ চোখ বোলান"
+          },
+          {
+            "en": "Decide whether to continue",
+            "bn": "এগোবেন কি না সিদ্ধান্ত"
+          }
+        ],
+        [
+          {
+            "en": "Second",
+            "bn": "দ্বিতীয়"
+          },
+          {
+            "en": "Read the content, study figures and tables; skip fine details",
+            "bn": "মূল লেখা পড়ুন, চিত্র-টেবিল দেখুন; সূক্ষ্ম খুঁটিনাটি ছাড়ুন"
+          },
+          {
+            "en": "Explain the main idea and evidence",
+            "bn": "মূল ভাবনা ও প্রমাণ বলতে পারা"
+          }
+        ],
+        [
+          {
+            "en": "Third",
+            "bn": "তৃতীয়"
+          },
+          {
+            "en": "Rebuild the work in your head and test assumptions",
+            "bn": "মনে মনে কাজটি পুনর্গঠন করে অনুমান যাচাই"
+          },
+          {
+            "en": "Understand strengths, weaknesses and details",
+            "bn": "সবলতা, দুর্বলতা ও বিস্তারিত বোঝা"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Staged reading saves time and keeps attention for the papers that matter to your study.",
+        "bn": "ধাপে পড়লে সময় বাঁচে এবং আপনার গবেষণার গুরুত্বপূর্ণ পেপারে মনোযোগ থাকে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Write your reason for reading before you start.",
+          "bn": "কেন পড়ছেন তা আগে লিখুন।"
+        },
+        {
+          "en": "Do the first pass and decide: stop, later or continue.",
+          "bn": "প্রথম পাঠে ঠিক করুন: বাদ, পরে, নাকি চালিয়ে যাবেন।"
+        },
+        {
+          "en": "In the second pass, write the problem, method, data, result and limits.",
+          "bn": "দ্বিতীয় পাঠে সমস্যা, পদ্ধতি, ডেটা, ফল ও সীমা লিখুন।"
+        },
+        {
+          "en": "Mark terms and references you need to follow.",
+          "bn": "যেসব শব্দ ও রেফারেন্স খুঁজতে হবে চিহ্নিত করুন।"
+        },
+        {
+          "en": "Use the third pass for baselines and papers you will build on.",
+          "bn": "baseline ও যার ওপর কাজ গড়বেন সেগুলোতে তৃতীয় পাঠ দিন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Five-line note (teaching scenario)",
+        "bn": "পাঁচ লাইনের নোট (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Problem: slow search in large logs. Method: a new index. Data: two log collections. Evidence: query time against two baselines. Doubt: memory use is not reported. The last line records your own critical observation.",
+        "bn": "সমস্যা: বড় log-এ ধীর অনুসন্ধান। পদ্ধতি: নতুন index। ডেটা: দুটি log সংগ্রহ। প্রমাণ: দুটি baseline-এর তুলনায় query সময়। প্রশ্ন: মেমরি ব্যবহার জানানো হয়নি। শেষ লাইনটি আপনার নিজস্ব সমালোচনামূলক পর্যবেক্ষণ।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Highlighting everything and writing nothing.",
+          "bn": "সব দাগানো, কিছু না লেখা।"
+        },
+        {
+          "en": "Copying sentences into notes without marking them as quotations.",
+          "bn": "উদ্ধৃতি চিহ্ন না দিয়ে বাক্য নোটে কপি করা।"
+        },
+        {
+          "en": "Accepting claims without looking at the evidence.",
+          "bn": "প্রমাণ না দেখে দাবি মেনে নেওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "I can state the contribution in my own words.",
+          "bn": "নিজের ভাষায় অবদান বলতে পারি।"
+        },
+        {
+          "en": "I checked data, baselines and measures.",
+          "bn": "ডেটা, baseline ও মেট্রিক দেখেছি।"
+        },
+        {
+          "en": "I noted a strength and a limitation.",
+          "bn": "একটি সবলতা ও একটি সীমা লিখেছি।"
+        },
+        {
+          "en": "The citation details are saved.",
+          "bn": "citation তথ্য সংরক্ষণ করেছি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "S. Keshav, \"How to Read a Paper\"",
+            "bn": "S. Keshav, \"How to Read a Paper\""
+          },
+          "url": "https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf",
+          "note": {
+            "en": "A three-pass reading method",
+            "bn": "তিন ধাপে পেপার পড়ার পদ্ধতি"
+          }
+        },
+        {
+          "label": {
+            "en": "Literature Matrix",
+            "bn": "Literature Matrix তৈরি"
+          },
+          "url": "/sections/029-literature-matrix"
+        },
+        {
+          "label": {
+            "en": "Critical Analysis and Synthesis",
+            "bn": "সমালোচনামূলক বিশ্লেষণ ও সংশ্লেষণ"
+          },
+          "url": "/sections/030-critical-analysis-and-synthesis"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-026",
+  "related": [
+    "021-literature-review-basics",
+    "029-literature-matrix",
+    "030-critical-analysis-and-synthesis"
+  ],
+  "updated": "2026-11-28"
+}

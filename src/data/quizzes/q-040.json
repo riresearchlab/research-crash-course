@@ -1,0 +1,81 @@
+{
+  "id": "q-040",
+  "sectionId": "040-data-collection",
+  "questions": [
+    {
+      "question": {
+        "en": "What should happen to raw data?",
+        "bn": "মূল ডেটার কী হবে?"
+      },
+      "options": [
+        {
+          "en": "Edit it directly",
+          "bn": "সরাসরি বদলানো"
+        },
+        {
+          "en": "Keep it unchanged and work on copies",
+          "bn": "অপরিবর্তিত রেখে কপিতে কাজ"
+        },
+        {
+          "en": "Delete it immediately",
+          "bn": "সাথে সাথে মোছা"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Raw files let you trace and repeat processing.",
+        "bn": "মূল ফাইল থাকলে প্রক্রিয়া যাচাই ও পুনরায় করা যায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Is public web data always free to reuse?",
+        "bn": "ওয়েবের প্রকাশ্য ডেটা কি সব সময় ব্যবহারযোগ্য?"
+      },
+      "options": [
+        {
+          "en": "No, check terms, licence and privacy",
+          "bn": "না, শর্ত, licence ও গোপনীয়তা দেখুন"
+        },
+        {
+          "en": "Yes, always",
+          "bn": "হ্যাঁ, সব সময়"
+        },
+        {
+          "en": "Only if it is large",
+          "bn": "বড় হলেই"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Visibility does not grant every kind of use.",
+        "bn": "দেখা যায় মানেই সব ব্যবহারের অনুমতি নয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "What belongs in a data plan?",
+        "bn": "data plan-এ কী থাকে?"
+      },
+      "options": [
+        {
+          "en": "Only the title font",
+          "bn": "শুধু শিরোনামের ফন্ট"
+        },
+        {
+          "en": "Expected acceptance",
+          "bn": "গ্রহণের প্রত্যাশা"
+        },
+        {
+          "en": "Storage, access and retention",
+          "bn": "সংরক্ষণ, প্রবেশাধিকার ও মেয়াদ"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "These decisions protect data and participants.",
+        "bn": "এই সিদ্ধান্ত ডেটা ও অংশগ্রহণকারীকে সুরক্ষিত রাখে।"
+      }
+    }
+  ]
+}

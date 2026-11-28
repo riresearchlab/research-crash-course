@@ -1,0 +1,195 @@
+{
+  "id": "107-cover-letter",
+  "number": 107,
+  "module": "journals-and-publishing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Cover Letter",
+    "bn": "কভার লেটার"
+  },
+  "summary": {
+    "en": "Writing a short, honest cover letter to a journal editor.",
+    "bn": "জার্নাল সম্পাদকের কাছে ছোট ও সৎ cover letter লেখা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A cover letter introduces your manuscript to the editor. It states the title and article type, summarises the contribution, explains the fit with the journal and makes the declarations the journal asks for.",
+        "bn": "cover letter সম্পাদকের কাছে আপনার পাণ্ডুলিপির পরিচয়। এতে শিরোনাম ও article-এর ধরন, অবদানের সারাংশ, জার্নালের সাথে মিল এবং চাওয়া ঘোষণাগুলো থাকে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "It is often the first thing an editor reads and can show quickly that the paper belongs in the journal.",
+        "bn": "প্রায়ই সম্পাদক এটিই প্রথম পড়েন, আর এটি দ্রুত দেখাতে পারে পেপারটি জার্নালের উপযোগী।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Read the author guidelines for required statements.",
+          "bn": "প্রয়োজনীয় বিবৃতির জন্য author guideline পড়ুন।"
+        },
+        {
+          "en": "Address the editor by name if known.",
+          "bn": "জানা থাকলে সম্পাদকের নাম লিখুন।"
+        },
+        {
+          "en": "Give the contribution in two or three plain sentences.",
+          "bn": "দুই-তিনটি সরল বাক্যে অবদান বলুন।"
+        },
+        {
+          "en": "State that the work is original and not under review elsewhere, if true.",
+          "bn": "সত্য হলে জানান কাজটি মৌলিক ও অন্যত্র রিভিউতে নেই।"
+        },
+        {
+          "en": "Disclose earlier versions, conflicts of interest and funding.",
+          "bn": "আগের সংস্করণ, স্বার্থের সংঘাত ও অর্থায়ন জানান।"
+        },
+        {
+          "en": "Keep it to about one page.",
+          "bn": "প্রায় এক পৃষ্ঠার মধ্যে রাখুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Letter skeleton (replace brackets)",
+        "bn": "চিঠির কাঠামো (বন্ধনী পূরণ করুন)"
+      },
+      "text": {
+        "en": "Use this as a shape, not as fixed wording.",
+        "bn": "এটি হুবহু ভাষা নয়, কাঠামো।"
+      }
+    },
+    {
+      "type": "code",
+      "language": "text",
+      "code": "Dear Professor [Name],\n\nWe submit \"[Title]\" for consideration as a [article type] in [Journal].\nThe paper addresses [problem]. We [what was done] and found [main finding].\nIt fits the journal because [specific reason].\n\nThis work is original and is not under review elsewhere.\n[Earlier version, funding and conflict statements.]\nAll authors have approved this submission.\n\nSincerely,\n[Corresponding author, affiliation, email]",
+      "caption": {
+        "en": "A cover letter skeleton",
+        "bn": "cover letter-এর কাঠামো"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Copying the whole abstract.",
+          "bn": "পুরো abstract কপি করা।"
+        },
+        {
+          "en": "Leaving the previous journal's name in the letter.",
+          "bn": "আগের জার্নালের নাম রেখে দেওয়া।"
+        },
+        {
+          "en": "Overstating novelty.",
+          "bn": "নতুনত্ব বাড়িয়ে বলা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Journal and editor names are correct.",
+          "bn": "জার্নাল ও সম্পাদকের নাম সঠিক।"
+        },
+        {
+          "en": "Required declarations included.",
+          "bn": "প্রয়োজনীয় ঘোষণা আছে।"
+        },
+        {
+          "en": "Claims match the paper.",
+          "bn": "দাবি পেপারের সাথে মেলে।"
+        },
+        {
+          "en": "All authors approved.",
+          "bn": "সব লেখক অনুমোদন করেছেন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Submission Process",
+            "bn": "পেপার জমা দেওয়ার প্রক্রিয়া"
+          },
+          "url": "/sections/108-submission-process"
+        },
+        {
+          "label": {
+            "en": "Similarity Checking",
+            "bn": "সাদৃশ্য যাচাই (Similarity Checking)"
+          },
+          "url": "/sections/078-similarity-checking"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-107",
+  "related": [
+    "108-submission-process",
+    "105-choosing-the-right-journal",
+    "070-academic-writing-style"
+  ],
+  "updated": "2026-11-28"
+}

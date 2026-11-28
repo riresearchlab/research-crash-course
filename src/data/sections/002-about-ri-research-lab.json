@@ -1,0 +1,22 @@
+{
+  "id": "002-about-ri-research-lab",
+  "number": 2,
+  "module": "start-here",
+  "kind": "page",
+  "status": "ready",
+  "title": {
+    "en": "About RI Research Lab",
+    "bn": "RI Research Lab সম্পর্কে"
+  },
+  "summary": {
+    "en": "",
+    "bn": ""
+  },
+  "level": "beginner",
+  "readingMinutes": 0,
+  "blocks": [],
+  "quizId": "",
+  "related": [],
+  "updated": "",
+  "page": "about"
+}

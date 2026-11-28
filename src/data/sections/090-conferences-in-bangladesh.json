@@ -1,0 +1,213 @@
+{
+  "id": "090-conferences-in-bangladesh",
+  "number": 90,
+  "module": "conferences",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Conferences in Bangladesh",
+    "bn": "বাংলাদেশের কনফারেন্স"
+  },
+  "summary": {
+    "en": "ICCIT as a long-running example and how to check any conference held in Bangladesh.",
+    "bn": "দীর্ঘদিনের উদাহরণ হিসেবে ICCIT এবং বাংলাদেশে অনুষ্ঠিত যেকোনো কনফারেন্স যাচাইয়ের উপায়।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The International Conference on Computer and Information Technology (ICCIT) grew out of a national conference first held in 1997 at the University of Dhaka and has run under the ICCIT name since 1998. Universities in Bangladesh organise it each year, and it describes itself as the country's longest-running IEEE-sponsored peer-reviewed conference. Many other conferences are hosted in Bangladesh; check each one yourself.",
+        "bn": "International Conference on Computer and Information Technology (ICCIT) ১৯৯৭ সালে ঢাকা বিশ্ববিদ্যালয়ে প্রথম আয়োজিত জাতীয় কনফারেন্স থেকে গড়ে উঠেছে এবং ১৯৯৮ থেকে ICCIT নামে চলছে। বাংলাদেশের বিশ্ববিদ্যালয়গুলো প্রতি বছর এটি আয়োজন করে, এবং আয়োজকদের বর্ণনায় এটি দেশের সবচেয়ে দীর্ঘদিনের IEEE-sponsored peer-reviewed কনফারেন্স। বাংলাদেশে আরও অনেক কনফারেন্স হয়; প্রতিটি নিজে যাচাই করুন।"
+      }
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": {
+        "en": "ICCIT 2026",
+        "bn": "ICCIT 2026"
+      },
+      "text": {
+        "en": "The official site announced the 29th edition for 18–20 December 2026 in Cox's Bazar (checked 28 November 2026). The site is the authority for any change.",
+        "bn": "অফিসিয়াল সাইটে ২৯তম আসর ১৮–২০ ডিসেম্বর ২০২৬, কক্সবাজার ঘোষিত (যাচাই: ২৮ নভেম্বর ২০২৬)। যেকোনো পরিবর্তনের জন্য সাইটটিই চূড়ান্ত।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A well-run local conference lets students present and meet reviewers and peers with lower travel cost.",
+        "bn": "সুপরিচালিত স্থানীয় কনফারেন্সে কম যাতায়াত খরচে উপস্থাপন এবং রিভিউয়ার ও সহপাঠীদের সাথে পরিচয় সম্ভব।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Find the official website through the organising university or society.",
+          "bn": "আয়োজক বিশ্ববিদ্যালয় বা সংগঠনের মাধ্যমে অফিসিয়াল সাইট খুঁজুন।"
+        },
+        {
+          "en": "Verify claimed sponsorship on the sponsor's own site.",
+          "bn": "দাবি করা sponsorship স্পন্সরের নিজের সাইটে যাচাই করুন।"
+        },
+        {
+          "en": "Check that earlier proceedings exist in the stated digital library.",
+          "bn": "আগের proceedings বলা ডিজিটাল লাইব্রেরিতে আছে কি না দেখুন।"
+        },
+        {
+          "en": "Look at the committee, review process and fees.",
+          "bn": "কমিটি, রিভিউ প্রক্রিয়া ও ফি দেখুন।"
+        },
+        {
+          "en": "Ask a supervisor who has attended.",
+          "bn": "অংশ নিয়েছেন এমন শিক্ষককে জিজ্ঞেস করুন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": {
+        "en": "Indexing is not automatic",
+        "bn": "indexing স্বয়ংক্রিয় নয়"
+      },
+      "text": {
+        "en": "\"Indexed in Scopus\" or \"published in IEEE Xplore\" on a website is a claim to verify. Check past editions before relying on it.",
+        "bn": "ওয়েবসাইটে \"Scopus indexed\" বা \"IEEE Xplore-এ প্রকাশ\" একটি যাচাইযোগ্য দাবি মাত্র। ভরসার আগে আগের আসর দেখুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Checking a new conference (teaching scenario)",
+        "bn": "নতুন কনফারেন্স যাচাই (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A student finds an unfamiliar conference. The claimed sponsor does not list it and no earlier proceedings appear, so the student waits and asks the supervisor.",
+        "bn": "শিক্ষার্থী অচেনা একটি কনফারেন্স পান। দাবি করা স্পন্সরের তালিকায় সেটি নেই, আগের proceedings-ও পাওয়া যায় না, তাই তিনি অপেক্ষা করে সুপারভাইজারকে জিজ্ঞেস করেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Paying a fee before verifying the event.",
+          "bn": "যাচাইয়ের আগে ফি পাঠানো।"
+        },
+        {
+          "en": "Assuming a past edition's rules still apply.",
+          "bn": "আগের আসরের নিয়ম বহাল ভাবা।"
+        },
+        {
+          "en": "Judging only by a university logo on a poster.",
+          "bn": "পোস্টারের বিশ্ববিদ্যালয় লোগো দেখে বিচার।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Official site confirmed.",
+          "bn": "অফিসিয়াল সাইট নিশ্চিত।"
+        },
+        {
+          "en": "Sponsor and proceedings verified.",
+          "bn": "স্পন্সর ও proceedings যাচাই।"
+        },
+        {
+          "en": "Supervisor consulted.",
+          "bn": "সুপারভাইজারের পরামর্শ নেওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "ICCIT official website",
+            "bn": "ICCIT অফিসিয়াল ওয়েবসাইট"
+          },
+          "url": "https://iccit.org.bd/"
+        },
+        {
+          "label": {
+            "en": "IEEE Xplore",
+            "bn": "IEEE Xplore"
+          },
+          "url": "https://ieeexplore.ieee.org",
+          "note": {
+            "en": "Check past proceedings",
+            "bn": "আগের proceedings যাচাই করুন"
+          }
+        },
+        {
+          "label": {
+            "en": "Predatory Journals and Conferences",
+            "bn": "প্রতারণামূলক (Predatory) জার্নাল ও কনফারেন্স"
+          },
+          "url": "/sections/106-predatory-journals-and-conferences"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-090",
+  "related": [
+    "084-what-is-a-conference",
+    "091-calls-for-papers-and-deadlines",
+    "106-predatory-journals-and-conferences"
+  ],
+  "updated": "2026-11-28"
+}

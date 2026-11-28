@@ -1,0 +1,81 @@
+{
+  "id": "q-032",
+  "sectionId": "032-reference-managers",
+  "questions": [
+    {
+      "question": {
+        "en": "What should you do after importing a reference?",
+        "bn": "রেফারেন্স import করার পর কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Assume it is perfect",
+          "bn": "নিখুঁত ধরে নেবেন"
+        },
+        {
+          "en": "Delete the authors",
+          "bn": "লেখক মুছবেন"
+        },
+        {
+          "en": "Check its details against the source",
+          "bn": "উৎসের সাথে তথ্য মেলাবেন"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Automatic records can contain errors.",
+        "bn": "স্বয়ংক্রিয় তথ্যে ভুল থাকতে পারে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which file commonly stores references for LaTeX?",
+        "bn": "LaTeX-এ রেফারেন্স সাধারণত কোন ফাইলে থাকে?"
+      },
+      "options": [
+        {
+          "en": "A .mp3 file",
+          "bn": ".mp3 ফাইল"
+        },
+        {
+          "en": "A .bib file",
+          "bn": ".bib ফাইল"
+        },
+        {
+          "en": "A .exe file",
+          "bn": ".exe ফাইল"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "BibTeX and BibLaTeX read .bib files.",
+        "bn": "BibTeX ও BibLaTeX .bib ফাইল পড়ে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why back up the library?",
+        "bn": "library backup রাখবেন কেন?"
+      },
+      "options": [
+        {
+          "en": "To avoid losing collected work",
+          "bn": "সংগৃহীত কাজ হারানো এড়াতে"
+        },
+        {
+          "en": "To change publication years",
+          "bn": "প্রকাশের সাল বদলাতে"
+        },
+        {
+          "en": "To hide sources",
+          "bn": "উৎস লুকাতে"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Devices and files can fail.",
+        "bn": "ডিভাইস ও ফাইল নষ্ট হতে পারে।"
+      }
+    }
+  ]
+}

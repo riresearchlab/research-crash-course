@@ -1,0 +1,251 @@
+{
+  "id": "045-baselines-and-ablation-studies",
+  "number": 45,
+  "module": "methodology-and-data",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Baselines and Ablation Studies",
+    "bn": "Baseline ও Ablation Study"
+  },
+  "summary": {
+    "en": "Choosing fair comparison methods and testing what each part of your method contributes.",
+    "bn": "ন্যায্য তুলনার পদ্ধতি বাছাই এবং পদ্ধতির প্রতিটি অংশের অবদান পরীক্ষা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A baseline is a reference method to compare against. An ablation study removes or replaces one component at a time to see how results change.",
+        "bn": "Baseline হলো তুলনার ভিত্তি-পদ্ধতি। Ablation study এক এক করে অংশ সরিয়ে বা বদলে ফল কেমন বদলায় দেখে।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Illustrative ablation table (invented numbers)",
+        "bn": "উদাহরণ ablation টেবিল (কাল্পনিক সংখ্যা)"
+      },
+      "headers": [
+        {
+          "en": "Version",
+          "bn": "সংস্করণ"
+        },
+        {
+          "en": "Macro F1",
+          "bn": "Macro F1"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Simple baseline",
+            "bn": "সরল baseline"
+          },
+          {
+            "en": "0.62",
+            "bn": "০.৬২"
+          }
+        ],
+        [
+          {
+            "en": "Base model",
+            "bn": "মূল মডেল"
+          },
+          {
+            "en": "0.71",
+            "bn": "০.৭১"
+          }
+        ],
+        [
+          {
+            "en": "Base + augmentation",
+            "bn": "মূল + augmentation"
+          },
+          {
+            "en": "0.74",
+            "bn": "০.৭৪"
+          }
+        ],
+        [
+          {
+            "en": "Base + new module",
+            "bn": "মূল + নতুন module"
+          },
+          {
+            "en": "0.73",
+            "bn": "০.৭৩"
+          }
+        ],
+        [
+          {
+            "en": "Full method",
+            "bn": "পূর্ণ পদ্ধতি"
+          },
+          {
+            "en": "0.77",
+            "bn": "০.৭৭"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Without strong baselines, a high score may mean the task is easy. Without ablation, readers cannot tell which part helped.",
+        "bn": "শক্ত baseline ছাড়া উচ্চ স্কোরের অর্থ হতে পারে কাজটি সহজ। ablation ছাড়া বোঝা যায় না কোন অংশ কাজে দিল।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Include a trivial or simple baseline.",
+          "bn": "একটি অতি সরল baseline রাখুন।"
+        },
+        {
+          "en": "Add widely used and recent relevant methods.",
+          "bn": "বহুল ব্যবহৃত ও সাম্প্রতিক প্রাসঙ্গিক পদ্ধতি যোগ করুন।"
+        },
+        {
+          "en": "Use the same data splits, measures and comparable tuning effort.",
+          "bn": "একই split, মেট্রিক ও তুলনাযোগ্য tuning দিন।"
+        },
+        {
+          "en": "Change one component at a time.",
+          "bn": "একবারে একটি অংশ বদলান।"
+        },
+        {
+          "en": "Repeat and report variation before interpreting small differences.",
+          "bn": "ছোট পার্থক্য ব্যাখ্যার আগে পুনরাবৃত্তি করে ভিন্নতা জানান।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Reading the table (teaching scenario)",
+        "bn": "টেবিল পড়া (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Each addition raises the invented score above the base model, and the full method is highest. If repeated runs vary by 0.04, the gaps between these versions may be too small to trust.",
+        "bn": "কাল্পনিক টেবিলে প্রতিটি সংযোজন মূল মডেলের চেয়ে স্কোর বাড়ায়, পূর্ণ পদ্ধতি সর্বোচ্চ। কিন্তু run-ভেদে ওঠানামা ০.০৪ হলে সংস্করণগুলোর ব্যবধানে ভরসা করা কঠিন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Comparing only with very old or weak methods.",
+          "bn": "শুধু পুরোনো বা দুর্বল পদ্ধতির সাথে তুলনা।"
+        },
+        {
+          "en": "Copying numbers obtained on a different split.",
+          "bn": "ভিন্ন split-এর সংখ্যা তুলে বসানো।"
+        },
+        {
+          "en": "Calling a component essential without removing it.",
+          "bn": "অংশটি না সরিয়েই অপরিহার্য বলা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "A simple baseline is included.",
+          "bn": "সরল baseline আছে।"
+        },
+        {
+          "en": "Comparisons are like for like.",
+          "bn": "তুলনা সমান শর্তে।"
+        },
+        {
+          "en": "Each main component is tested.",
+          "bn": "প্রধান অংশগুলো পরীক্ষিত।"
+        },
+        {
+          "en": "Variation is shown.",
+          "bn": "ভিন্নতা দেখানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Experimental Design",
+            "bn": "পরীক্ষণ নকশা (Experimental Design)"
+          },
+          "url": "/sections/037-experimental-design"
+        },
+        {
+          "label": {
+            "en": "Error Analysis",
+            "bn": "ত্রুটি বিশ্লেষণ (Error Analysis)"
+          },
+          "url": "/sections/053-error-analysis"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-045",
+  "related": [
+    "037-experimental-design",
+    "051-evaluation-metrics",
+    "057-writing-results"
+  ],
+  "updated": "2026-11-28"
+}

@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+/* Change the accent colour here. Keep it dark enough to read on white. */
+@theme {
+  --font-sans: "Inter Variable", "Noto Sans Bengali Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-accent: #115e59;
+  --color-accent-dark: #134e4a;
+  --color-accent-soft: #eefaf8;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-white text-slate-900 antialiased;
+}
+
+/* Keyboard users always see where they are. */
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* The content area receives focus after a page change; it needs no outline.
+   The search popup shows its cursor and a coloured line under the box instead. */
+main:focus-visible,
+.palette-input:focus-visible {
+  outline: none;
+}
+
+/* Anchor links must not hide under the sticky header. */
+[id] {
+  scroll-margin-top: 5rem;
+}
+
+/* The bar that shows how many lessons are completed. */
+.progress-bar {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 0.5rem;
+  overflow: hidden;
+  border: 0;
+  border-radius: 999px;
+  background: #cbd5e1;
+}
+
+.progress-bar::-webkit-progress-bar {
+  background: #cbd5e1;
+}
+
+.progress-bar::-webkit-progress-value {
+  background: var(--color-accent);
+}
+
+.progress-bar::-moz-progress-bar {
+  background: var(--color-accent);
+}
+
+/* Bangla letters are taller, so they get more space between lines. */
+html:lang(bn) body,
+html:lang(bn) :is(p, li, dd, dt, td, th, a, summary, label, button) {
+  line-height: 1.85;
+}
+
+html:lang(bn) :is(h1, h2, h3, h4) {
+  line-height: 1.55;
+}

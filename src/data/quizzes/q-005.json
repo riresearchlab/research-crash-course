@@ -1,0 +1,106 @@
+{
+  "id": "q-005",
+  "sectionId": "005-what-is-research",
+  "questions": [
+    {
+      "question": {
+        "en": "Which activity is most clearly research?",
+        "bn": "কোনটি সবচেয়ে স্পষ্টভাবে গবেষণা?"
+      },
+      "options": [
+        {
+          "en": "Installing a library by following a tutorial",
+          "bn": "টিউটোরিয়াল দেখে একটি লাইব্রেরি ইনস্টল করা"
+        },
+        {
+          "en": "Investigating an unanswered question with a planned comparison",
+          "bn": "পরিকল্পিত তুলনার মাধ্যমে অমীমাংসিত প্রশ্ন অনুসন্ধান করা"
+        },
+        {
+          "en": "Copying a textbook chapter into notes",
+          "bn": "বইয়ের অধ্যায় নোটে টুকে রাখা"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Research looks for something not already known, in a planned way.",
+        "bn": "গবেষণা পরিকল্পিতভাবে অজানা কিছু খোঁজে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What does \"systematic\" mean here?",
+        "bn": "এখানে \"নিয়মতান্ত্রিক (Systematic)\" বলতে কী বোঝায়?"
+      },
+      "options": [
+        {
+          "en": "Planned and recorded",
+          "bn": "পরিকল্পিত ও লিখে রাখা"
+        },
+        {
+          "en": "Done on a computer",
+          "bn": "কম্পিউটারে করা"
+        },
+        {
+          "en": "Finished quickly",
+          "bn": "দ্রুত শেষ করা"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Systematic work has a plan and a record that others can follow.",
+        "bn": "নিয়মতান্ত্রিক কাজের পরিকল্পনা ও নথি থাকে, যা অন্যরা অনুসরণ করতে পারে।"
+      }
+    },
+    {
+      "question": {
+        "en": "A careful experiment shows that your idea does not help. What should you do?",
+        "bn": "যত্নসহ করা পরীক্ষায় দেখা গেল আপনার ধারণাটি কাজে আসছে না। কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Change the numbers",
+          "bn": "সংখ্যা বদলে দেবেন"
+        },
+        {
+          "en": "Report it honestly and study why",
+          "bn": "সততার সাথে জানাবেন এবং কারণ খুঁজবেন"
+        },
+        {
+          "en": "Delete the experiment",
+          "bn": "পরীক্ষাটি মুছে ফেলবেন"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Changing results is falsification. An honest negative result is useful evidence.",
+        "bn": "ফলাফল বদলানো মানে বিকৃতি (falsification)। সৎভাবে জানানো নেতিবাচক ফলাফলও কাজের প্রমাণ।"
+      }
+    },
+    {
+      "question": {
+        "en": "What turns a software project into research?",
+        "bn": "একটি সফটওয়্যার প্রজেক্ট কখন গবেষণা হয়ে ওঠে?"
+      },
+      "options": [
+        {
+          "en": "Using a popular programming language",
+          "bn": "জনপ্রিয় প্রোগ্রামিং ভাষা ব্যবহার করলে"
+        },
+        {
+          "en": "Writing many lines of code",
+          "bn": "অনেক লাইন কোড লিখলে"
+        },
+        {
+          "en": "Investigating an open question and producing checkable evidence",
+          "bn": "খোলা প্রশ্ন অনুসন্ধান করে যাচাইযোগ্য প্রমাণ দিলে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "The open question and the evidence make it research, not the size of the code.",
+        "bn": "কোডের আকার নয়, খোলা প্রশ্ন ও প্রমাণই একে গবেষণা করে।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "common": {
+    "skipToContent": "Skip to content",
+    "translationSoon": "অনুবাদ শীঘ্রই আসছে",
+    "comingSoon": "Coming soon",
+    "loading": "Loading…",
+    "loadError": "This content could not be loaded. Check your connection and refresh the page.",
+    "breadcrumbs": "Breadcrumbs",
+    "sectionCount": "Sections: {{number}}"
+  },
+  "language": {
+    "label": "Language",
+    "en": "EN",
+    "bn": "বাংলা"
+  },
+  "nav": {
+    "main": "Main",
+    "menu": "Menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close",
+    "sidebar": "Course navigation",
+    "footer": "Lab pages",
+    "home": "Home",
+    "roadmap": "Learning Roadmap",
+    "resources": "Resources",
+    "search": "Search",
+    "modules": "Modules",
+    "lab": "Lab",
+    "about": "About",
+    "team": "Team",
+    "projects": "Projects",
+    "publications": "Publications",
+    "projectsAndPublications": "Projects and Publications",
+    "blog": "Blog and News",
+    "join": "Join the Lab",
+    "faq": "FAQ and Contact",
+    "progress": "Progress",
+    "quizzes": "Quizzes"
+  },
+  "home": {
+    "start": "Start the course",
+    "viewRoadmap": "View the roadmap",
+    "modules": "Modules",
+    "focusAreas": "Focus Areas",
+    "stats": "Sections: {{sections}} · Modules: {{modules}}"
+  },
+  "roadmap": {
+    "intro": "Every module and section in the order we suggest you study them."
+  },
+  "section": {
+    "onThisPage": "On this page",
+    "previous": "Previous",
+    "next": "Next",
+    "pagination": "Previous and next sections",
+    "related": "Related sections",
+    "readingTime": "Reading time: {{minutes}} min",
+    "updated": "Updated {{date}}",
+    "contentSoon": "The lesson for this section is coming soon.",
+    "pageSoon": "This tool is coming soon.",
+    "focusSoon": "Detailed notes for these entries are coming soon."
+  },
+  "level": {
+    "beginner": "Beginner",
+    "intermediate": "Intermediate",
+    "advanced": "Advanced"
+  },
+  "callout": {
+    "info": "Note",
+    "tip": "Tip",
+    "warning": "Caution"
+  },
+  "quiz": {
+    "title": "Quiz",
+    "intro": "Check your understanding. Your score stays in this browser.",
+    "check": "Check answers",
+    "retry": "Try again",
+    "answerAll": "Answer every question first.",
+    "correct": "Correct",
+    "incorrect": "Not correct",
+    "correctAnswer": "Correct answer:",
+    "score": "Score: {{score}} of {{total}}",
+    "lastScore": "Last score: {{score}} of {{total}}",
+    "yourAnswer": "your answer"
+  },
+  "caseStudy": {
+    "teachingScenario": "Teaching scenario",
+    "problem": "Problem",
+    "context": "Context",
+    "researchQuestion": "Research question",
+    "method": "Method",
+    "data": "Data",
+    "metrics": "Metrics",
+    "challenges": "Challenges",
+    "extensionIdea": "Idea to extend it",
+    "detailsSoon": "Details are coming soon."
+  },
+  "research": {
+    "unverified": "Unverified",
+    "verified": "Verified on {{date}}",
+    "year": "Year: {{year}}",
+    "source": "Open the source",
+    "problem": "Problem",
+    "method": "Method",
+    "findings": "Findings",
+    "limitations": "Limitations",
+    "researchGap": "Research gap or study idea",
+    "notice": "This is a starting list. Entries marked Unverified have not been checked against the original source. Check each one before you cite it.",
+    "copyCitation": "Copy citation",
+    "copied": "Citation copied. Check it against the style your venue requires.",
+    "copyManual": "Copying was blocked by the browser. Select the text below and copy it.",
+    "filterYear": "Year",
+    "filterTopic": "Topic",
+    "allYears": "All years",
+    "allTopics": "All topics",
+    "verifiedOnly": "Verified only",
+    "showing": "Showing {{shown}} of {{total}} papers",
+    "noMatch": "No paper matches these filters.",
+    "libraryTitle": "Research library",
+    "libraryIntro": "All papers from the five Focus Areas, with filters for topic and year.",
+    "openLibrary": "Browse papers from all topics"
+  },
+  "focus": {
+    "open": "Open section"
+  },
+  "resources": {
+    "intro": "Templates, checklists and reference lessons.",
+    "downloads": "Downloads",
+    "download": "Download",
+    "relatedLesson": "Related lesson",
+    "more": "More resources"
+  },
+  "search": {
+    "label": "Search the course",
+    "hint": "Type at least 2 letters, in English or Bangla. Part of a word or a small spelling mistake also works.",
+    "count": "Results: {{number}}",
+    "countLimited": "Results: {{number}}. Showing the first {{shown}}. Add a word to narrow the list.",
+    "none": "No results. Try a shorter or different word.",
+    "type": {
+      "section": "Section",
+      "caseStudy": "Case study",
+      "research": "Research",
+      "faq": "FAQ",
+      "glossary": "Glossary",
+      "lab": "Research lab",
+      "grant": "Grant"
+    },
+    "button": "Search…",
+    "placeholder": "Search lessons, papers, grants…",
+    "similar": "No exact match for “{{words}}”. Showing similar spellings.",
+    "partial": "No page has every word. Showing the closest pages.",
+    "results": "Search results",
+    "quick": "Quick links",
+    "labs": "Research labs",
+    "grants": "Grants and how to apply",
+    "all": "See all results on one page",
+    "move": "move",
+    "open": "open"
+  },
+  "about": {
+    "audience": "Who this course is for"
+  },
+  "lab": {
+    "noTeam": "Team members have not been added yet.",
+    "noProjects": "Projects have not been added yet.",
+    "noPublications": "Publications have not been added yet.",
+    "noPosts": "There are no posts yet.",
+    "noJoin": "Information about joining the lab has not been added yet.",
+    "profile": "Profile",
+    "openProject": "Open project"
+  },
+  "contact": {
+    "title": "Contact",
+    "text": "Email us at",
+    "missing": "A contact email address has not been added yet."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you asked for does not exist or has moved."
+  },
+  "progress": {
+    "title": "Your progress",
+    "intro": "Saved only in this browser on this device. Nothing is sent anywhere, and no account is needed.",
+    "cannotSave": "This browser is not saving data, so progress will be lost when you close or refresh the page.",
+    "markComplete": "Mark as complete",
+    "undoComplete": "Completed (undo)",
+    "addBookmark": "Bookmark",
+    "removeBookmark": "Bookmarked (remove)",
+    "completedMark": "completed",
+    "bookmarkedMark": "bookmarked",
+    "count": "Completed: {{done}} of {{total}}",
+    "noLessons": "No lessons to complete yet",
+    "byModule": "By module",
+    "bookmarks": "Bookmarks",
+    "noBookmarks": "No bookmarks yet. Use the Bookmark button on any lesson.",
+    "completed": "Completed sections",
+    "noCompleted": "Nothing completed yet. Use \"Mark as complete\" on a lesson.",
+    "seeQuizzes": "See your quiz scores",
+    "ticksSaved": "Your ticks are saved in this browser.",
+    "reset": "Reset progress",
+    "resetQuestion": "Delete all completed marks, bookmarks, checklist ticks and quiz scores from this browser?",
+    "resetConfirm": "Yes, delete",
+    "resetCancel": "Cancel",
+    "resetDone": "Progress was reset."
+  },
+  "quizzes": {
+    "intro": "Short self-check quizzes from the lessons. There is no certificate.",
+    "questions": "Questions: {{number}}",
+    "notTaken": "Not taken yet"
+  },
+  "venues": {
+    "rank": "Rank {{rank}}",
+    "source": "Source: {{source}} · checked {{date}}"
+  },
+  "directory": {
+    "country": "Country or region",
+    "allCountries": "All countries",
+    "field": "Field",
+    "allFields": "All fields",
+    "region": "Where",
+    "allRegions": "All places",
+    "level": "Who it is for",
+    "allLevels": "All levels",
+    "type": "Kind of funding",
+    "allTypes": "All kinds",
+    "showingLabs": "Showing {{shown}} of {{total}} labs",
+    "showingGrants": "Showing {{shown}} of {{total}} grants",
+    "noMatch": "Nothing matches these filters. Choose a wider option.",
+    "checked": "Checked {{date}}",
+    "who": "Who can apply",
+    "howToApply": "How to apply",
+    "officialPage": "Official page",
+    "moreSource": "More information {{number}}"
+  }
+}

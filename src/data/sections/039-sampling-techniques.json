@@ -1,0 +1,275 @@
+{
+  "id": "039-sampling-techniques",
+  "number": 39,
+  "module": "methodology-and-data",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Sampling Techniques",
+    "bn": "নমুনায়ন (Sampling) কৌশল"
+  },
+  "summary": {
+    "en": "Choosing whom or what to study: population, sample, sampling methods and sampling bias.",
+    "bn": "কাকে বা কী নিয়ে গবেষণা করবেন: population, sample, নমুনায়ন পদ্ধতি ও পক্ষপাত।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The population is the whole group you want to say something about. The sample is the part you actually study. How you choose it limits how far results apply.",
+        "bn": "Population হলো যে পুরো গোষ্ঠী নিয়ে কথা বলতে চান। Sample হলো যে অংশ আসলে দেখেন। কীভাবে বাছলেন তা-ই ঠিক করে ফল কতদূর প্রযোজ্য।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Sampling methods",
+        "bn": "নমুনায়ন পদ্ধতি"
+      },
+      "headers": [
+        {
+          "en": "Method",
+          "bn": "পদ্ধতি"
+        },
+        {
+          "en": "How",
+          "bn": "কীভাবে"
+        },
+        {
+          "en": "Note",
+          "bn": "মন্তব্য"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Simple random",
+            "bn": "Simple random"
+          },
+          {
+            "en": "Every member has an equal chance",
+            "bn": "প্রত্যেকের সমান সম্ভাবনা"
+          },
+          {
+            "en": "Needs a list of the population",
+            "bn": "population-এর তালিকা লাগে"
+          }
+        ],
+        [
+          {
+            "en": "Stratified",
+            "bn": "Stratified"
+          },
+          {
+            "en": "Sample within important subgroups",
+            "bn": "গুরুত্বপূর্ণ উপদলের ভেতর থেকে"
+          },
+          {
+            "en": "Keeps small groups visible",
+            "bn": "ছোট দলও থাকে"
+          }
+        ],
+        [
+          {
+            "en": "Cluster",
+            "bn": "Cluster"
+          },
+          {
+            "en": "Sample whole groups, such as classes",
+            "bn": "পুরো দল, যেমন ক্লাস"
+          },
+          {
+            "en": "Members of a cluster may be similar",
+            "bn": "দলের সদস্যরা সদৃশ হতে পারে"
+          }
+        ],
+        [
+          {
+            "en": "Convenience",
+            "bn": "Convenience"
+          },
+          {
+            "en": "Whoever is easy to reach",
+            "bn": "যাকে সহজে পাওয়া যায়"
+          },
+          {
+            "en": "High risk of bias",
+            "bn": "পক্ষপাতের ঝুঁকি বেশি"
+          }
+        ],
+        [
+          {
+            "en": "Purposive",
+            "bn": "Purposive"
+          },
+          {
+            "en": "Chosen for relevant characteristics",
+            "bn": "প্রাসঙ্গিক বৈশিষ্ট্য দেখে"
+          },
+          {
+            "en": "Common in qualitative work",
+            "bn": "গুণগত গবেষণায় প্রচলিত"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A large biased sample can still give a wrong picture. Representativeness matters as well as size.",
+        "bn": "বড় কিন্তু পক্ষপাতদুষ্ট নমুনাও ভুল ছবি দিতে পারে। আকারের সাথে প্রতিনিধিত্বও জরুরি।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Define the population precisely.",
+          "bn": "population সুনির্দিষ্ট করুন।"
+        },
+        {
+          "en": "Identify the list or source you can sample from.",
+          "bn": "কোন তালিকা বা উৎস থেকে নেবেন ঠিক করুন।"
+        },
+        {
+          "en": "Choose a method and justify it.",
+          "bn": "পদ্ধতি বেছে যুক্তি দিন।"
+        },
+        {
+          "en": "Plan size using precision or power needs, or saturation reasoning in qualitative work.",
+          "bn": "precision বা power অনুযায়ী, গুণগত কাজে saturation যুক্তিতে আকার ঠিক করুন।"
+        },
+        {
+          "en": "Report who was excluded or did not respond.",
+          "bn": "কারা বাদ পড়ল বা উত্তর দিল না জানান।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Stratified selection (teaching scenario)",
+        "bn": "Stratified বাছাই (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "An imagined department has 300 first-year and 100 final-year students. For a sample of 40 in proportion, choose 30 first-year and 10 final-year students at random within each group.",
+        "bn": "কাল্পনিক বিভাগে প্রথম বর্ষে ৩০০, শেষ বর্ষে ১০০ শিক্ষার্থী। অনুপাতে ৪০ জনের নমুনায় প্রতিটি দল থেকে দৈবভাবে ৩০ ও ১০ জন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Claiming results for a whole country from one class.",
+          "bn": "এক ক্লাস থেকে পুরো দেশের দাবি।"
+        },
+        {
+          "en": "Calling convenience sampling random.",
+          "bn": "convenience-কে random বলা।"
+        },
+        {
+          "en": "Using a size just because another paper used it.",
+          "bn": "অন্য পেপারে ছিল বলে একই আকার নেওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Population and sample are defined.",
+          "bn": "population ও sample সংজ্ঞায়িত।"
+        },
+        {
+          "en": "The method is named honestly.",
+          "bn": "পদ্ধতির নাম সৎভাবে বলা।"
+        },
+        {
+          "en": "Size is justified.",
+          "bn": "আকারের যুক্তি আছে।"
+        },
+        {
+          "en": "Limits on generalising are stated.",
+          "bn": "সাধারণীকরণের সীমা লেখা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Threats to Validity",
+            "bn": "বৈধতার ঝুঁকি (Threats to Validity)"
+          },
+          "url": "/sections/047-threats-to-validity"
+        },
+        {
+          "label": {
+            "en": "Survey and Questionnaire Design",
+            "bn": "জরিপ ও প্রশ্নপত্র তৈরি"
+          },
+          "url": "/sections/038-survey-and-questionnaire-design"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-039",
+  "related": [
+    "038-survey-and-questionnaire-design",
+    "035-quantitative-methods",
+    "047-threats-to-validity"
+  ],
+  "updated": "2026-11-28"
+}

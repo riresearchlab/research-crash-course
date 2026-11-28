@@ -1,0 +1,291 @@
+{
+  "id": "102-top-computer-science-journals",
+  "number": 102,
+  "module": "journals-and-publishing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Top Computer Science Journals",
+    "bn": "শীর্ষ কম্পিউটার সায়েন্স জার্নাল"
+  },
+  "summary": {
+    "en": "Well-known computer science journals by area, and how to check them yourself.",
+    "bn": "ক্ষেত্রভিত্তিক পরিচিত কম্পিউটার সায়েন্স জার্নাল এবং নিজে যাচাইয়ের উপায়।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "This is a starting list of established journals, not a ranking. No quartile or impact figure is given here because they change; check the current value for your category before relying on any journal.",
+        "bn": "এটি প্রতিষ্ঠিত জার্নালের একটি প্রাথমিক তালিকা, র‍্যাঙ্কিং নয়। quartile বা impact অঙ্ক বদলায় বলে এখানে দেওয়া হয়নি; কোনো জার্নালে ভরসার আগে আপনার category-র চলতি মান যাচাই করুন।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Examples by area",
+        "bn": "ক্ষেত্রভিত্তিক উদাহরণ"
+      },
+      "headers": [
+        {
+          "en": "Journal",
+          "bn": "জার্নাল"
+        },
+        {
+          "en": "Area",
+          "bn": "ক্ষেত্র"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Journal of the ACM",
+            "bn": "Journal of the ACM"
+          },
+          {
+            "en": "Foundations of computer science",
+            "bn": "কম্পিউটার সায়েন্সের ভিত্তি"
+          }
+        ],
+        [
+          {
+            "en": "ACM Computing Surveys",
+            "bn": "ACM Computing Surveys"
+          },
+          {
+            "en": "Survey articles",
+            "bn": "survey article"
+          }
+        ],
+        [
+          {
+            "en": "IEEE Transactions on Computers",
+            "bn": "IEEE Transactions on Computers"
+          },
+          {
+            "en": "Computer design and systems",
+            "bn": "কম্পিউটার ডিজাইন ও সিস্টেম"
+          }
+        ],
+        [
+          {
+            "en": "ACM Transactions on Computer Systems",
+            "bn": "ACM Transactions on Computer Systems"
+          },
+          {
+            "en": "Computer systems",
+            "bn": "কম্পিউটার সিস্টেম"
+          }
+        ],
+        [
+          {
+            "en": "IEEE Transactions on Software Engineering",
+            "bn": "IEEE Transactions on Software Engineering"
+          },
+          {
+            "en": "Software engineering",
+            "bn": "সফটওয়্যার ইঞ্জিনিয়ারিং"
+          }
+        ],
+        [
+          {
+            "en": "IEEE Transactions on Information Forensics and Security",
+            "bn": "IEEE Transactions on Information Forensics and Security"
+          },
+          {
+            "en": "Security and forensics",
+            "bn": "নিরাপত্তা ও forensics"
+          }
+        ],
+        [
+          {
+            "en": "ACM Transactions on Database Systems",
+            "bn": "ACM Transactions on Database Systems"
+          },
+          {
+            "en": "Databases",
+            "bn": "ডেটাবেস"
+          }
+        ],
+        [
+          {
+            "en": "IEEE Access",
+            "bn": "IEEE Access"
+          },
+          {
+            "en": "Broad scope, open access with a fee",
+            "bn": "বিস্তৃত পরিসর, ফি-সহ open access"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Reading established journals shows the depth of evidence expected in mature work.",
+        "bn": "প্রতিষ্ঠিত জার্নাল পড়লে পরিণত কাজে প্রত্যাশিত প্রমাণের গভীরতা বোঝা যায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Choose two or three journals near your topic.",
+          "bn": "বিষয়ের কাছের দুই-তিনটি জার্নাল বাছুন।"
+        },
+        {
+          "en": "Read the aims and scope and recent articles.",
+          "bn": "aims and scope ও সাম্প্রতিক article পড়ুন।"
+        },
+        {
+          "en": "Check indexing and quartile from the database.",
+          "bn": "database থেকে indexing ও quartile দেখুন।"
+        },
+        {
+          "en": "Check fees, article length and review process.",
+          "bn": "ফি, দৈর্ঘ্য ও রিভিউ প্রক্রিয়া দেখুন।"
+        },
+        {
+          "en": "Be realistic about contribution size.",
+          "bn": "অবদানের আকার নিয়ে বাস্তববাদী থাকুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Scope first (teaching scenario)",
+        "bn": "আগে scope (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A student with a small app evaluation reads three journal scopes and finds that one asks for a clear software engineering contribution. The student either strengthens that part or picks a venue that fits applied studies.",
+        "bn": "ছোট app মূল্যায়ন করা শিক্ষার্থী তিনটি জার্নালের scope পড়ে দেখেন একটি স্পষ্ট software engineering অবদান চায়। তিনি সেই অংশ শক্ত করেন বা applied গবেষণার উপযোগী venue বাছেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Choosing by name recognition only.",
+          "bn": "শুধু নামের পরিচিতিতে বাছা।"
+        },
+        {
+          "en": "Sending a short project report to a top theory journal.",
+          "bn": "ছোট প্রকল্প প্রতিবেদন শীর্ষ theory জার্নালে পাঠানো।"
+        },
+        {
+          "en": "Assuming a publisher's name guarantees fit.",
+          "bn": "প্রকাশকের নামেই উপযুক্ততা ধরে নেওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Scope matches.",
+          "bn": "scope মেলে।"
+        },
+        {
+          "en": "Indexing checked today.",
+          "bn": "indexing আজ যাচাই।"
+        },
+        {
+          "en": "Fees and policies understood.",
+          "bn": "ফি ও নীতি বোঝা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "ACM Digital Library",
+            "bn": "ACM Digital Library"
+          },
+          "url": "https://dl.acm.org"
+        },
+        {
+          "label": {
+            "en": "IEEE Xplore",
+            "bn": "IEEE Xplore"
+          },
+          "url": "https://ieeexplore.ieee.org"
+        },
+        {
+          "label": {
+            "en": "DBLP computer science bibliography",
+            "bn": "DBLP বিবলিওগ্রাফি"
+          },
+          "url": "https://dblp.org"
+        },
+        {
+          "label": {
+            "en": "SCImago Journal & Country Rank",
+            "bn": "SCImago Journal & Country Rank"
+          },
+          "url": "https://www.scimagojr.com"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-102",
+  "related": [
+    "103-top-ai-and-data-science-journals",
+    "105-choosing-the-right-journal",
+    "100-journal-quartiles-q1-q4"
+  ],
+  "updated": "2026-11-28"
+}

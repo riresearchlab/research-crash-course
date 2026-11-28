@@ -1,0 +1,81 @@
+{
+  "id": "q-056",
+  "sectionId": "056-figures-and-visualization",
+  "questions": [
+    {
+      "question": {
+        "en": "Which chart shows the relationship between two numeric variables?",
+        "bn": "দুই সংখ্যাবাচক চলকের সম্পর্ক কোন chart দেখায়?"
+      },
+      "options": [
+        {
+          "en": "Pie chart",
+          "bn": "Pie chart"
+        },
+        {
+          "en": "Title page",
+          "bn": "প্রচ্ছদ"
+        },
+        {
+          "en": "Scatter plot",
+          "bn": "Scatter plot"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Each point shows a pair of values.",
+        "bn": "প্রতিটি বিন্দু এক জোড়া মান।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why should a bar axis normally start at zero?",
+        "bn": "bar axis সাধারণত শূন্য থেকে কেন?"
+      },
+      "options": [
+        {
+          "en": "Zero looks decorative",
+          "bn": "শূন্য দেখতে সুন্দর"
+        },
+        {
+          "en": "Bar length represents the value",
+          "bn": "bar-এর দৈর্ঘ্যই মান বোঝায়"
+        },
+        {
+          "en": "Software cannot do otherwise",
+          "bn": "সফটওয়্যার অন্যথা পারে না"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "A cut axis exaggerates differences.",
+        "bn": "কাটা axis পার্থক্য বাড়িয়ে দেখায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "What helps readers who cannot distinguish colours?",
+        "bn": "রং আলাদা করতে না পারা পাঠকের কী সাহায্য করে?"
+      },
+      "options": [
+        {
+          "en": "Different markers, line styles or labels",
+          "bn": "ভিন্ন marker, line style বা লেবেল"
+        },
+        {
+          "en": "Brighter background only",
+          "bn": "শুধু উজ্জ্বল background"
+        },
+        {
+          "en": "Removing the legend",
+          "bn": "legend সরানো"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "A second cue carries the information.",
+        "bn": "দ্বিতীয় চিহ্ন তথ্যটি বহন করে।"
+      }
+    }
+  ]
+}

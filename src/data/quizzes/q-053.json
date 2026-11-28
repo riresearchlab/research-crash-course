@@ -1,0 +1,81 @@
+{
+  "id": "q-053",
+  "sectionId": "053-error-analysis",
+  "questions": [
+    {
+      "question": {
+        "en": "What does error analysis add to an overall score?",
+        "bn": "সামগ্রিক স্কোরের সাথে error analysis কী যোগ করে?"
+      },
+      "options": [
+        {
+          "en": "A longer title",
+          "bn": "লম্বা শিরোনাম"
+        },
+        {
+          "en": "A guarantee of acceptance",
+          "bn": "গ্রহণের নিশ্চয়তা"
+        },
+        {
+          "en": "When and how the method fails",
+          "bn": "কখন ও কীভাবে ব্যর্থ হয়"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "It explains patterns behind the number.",
+        "bn": "সংখ্যার পেছনের ধারা বোঝায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "How should error examples be chosen?",
+        "bn": "ভুলের উদাহরণ কীভাবে বাছবেন?"
+      },
+      "options": [
+        {
+          "en": "Only the funniest",
+          "bn": "শুধু মজারগুলো"
+        },
+        {
+          "en": "By a stated, fair rule",
+          "bn": "ঘোষিত ন্যায্য নিয়মে"
+        },
+        {
+          "en": "Only those you can excuse",
+          "bn": "শুধু অজুহাত দেওয়া যায় এমন"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "A stated rule limits biased selection.",
+        "bn": "ঘোষিত নিয়ম পক্ষপাত কমায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "What might some errors reveal about data?",
+        "bn": "কিছু ভুল ডেটা সম্পর্কে কী জানাতে পারে?"
+      },
+      "options": [
+        {
+          "en": "Labels may be incorrect or ambiguous",
+          "bn": "লেবেল ভুল বা দ্ব্যর্থক হতে পারে"
+        },
+        {
+          "en": "Data never contain mistakes",
+          "bn": "ডেটায় ভুল থাকে না"
+        },
+        {
+          "en": "The screen is too small",
+          "bn": "স্ক্রিন ছোট"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The reference answer can be wrong too.",
+        "bn": "রেফারেন্স উত্তরও ভুল হতে পারে।"
+      }
+    }
+  ]
+}

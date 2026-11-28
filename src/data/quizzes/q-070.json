@@ -1,0 +1,81 @@
+{
+  "id": "q-070",
+  "sectionId": "070-academic-writing-style",
+  "questions": [
+    {
+      "question": {
+        "en": "Which is clearest?",
+        "bn": "কোনটি সবচেয়ে স্পষ্ট?"
+      },
+      "options": [
+        {
+          "en": "It was observed by us that there was an increasing of errors.",
+          "bn": "আমাদের দ্বারা পর্যবেক্ষিত হয়েছে যে error-এর বৃদ্ধি ঘটেছিল।"
+        },
+        {
+          "en": "Errors increased after the update.",
+          "bn": "update-এর পর error বেড়েছে।"
+        },
+        {
+          "en": "Errors, as such, in a manner, did things.",
+          "bn": "error এক প্রকারে কিছু করেছে।"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Direct wording is easiest to follow.",
+        "bn": "সরাসরি ভাষা অনুসরণ সহজ।"
+      }
+    },
+    {
+      "question": {
+        "en": "How should technical terms be used?",
+        "bn": "পারিভাষিক শব্দ কীভাবে?"
+      },
+      "options": [
+        {
+          "en": "Consistently for the same concept",
+          "bn": "একই ধারণায় সুসংগতভাবে"
+        },
+        {
+          "en": "Changed every sentence",
+          "bn": "প্রতি বাক্যে বদলে"
+        },
+        {
+          "en": "Never defined",
+          "bn": "সংজ্ঞা ছাড়া"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Changing words suggests different concepts.",
+        "bn": "শব্দ বদলালে ভিন্ন ধারণা মনে হয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "What suits limited evidence?",
+        "bn": "সীমিত প্রমাণে কী মানায়?"
+      },
+      "options": [
+        {
+          "en": "\"proves beyond doubt\"",
+          "bn": "\"নিঃসন্দেহে প্রমাণ করে\""
+        },
+        {
+          "en": "\"always guarantees\"",
+          "bn": "\"সব সময় নিশ্চিত করে\""
+        },
+        {
+          "en": "\"suggests\"",
+          "bn": "\"ইঙ্গিত করে\""
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Wording should match certainty.",
+        "bn": "ভাষা নিশ্চয়তার মাত্রা অনুযায়ী হবে।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "q-097",
+  "sectionId": "097-travel-grants",
+  "questions": [
+    {
+      "question": {
+        "en": "When should you look for travel support?",
+        "bn": "travel সহায়তা কখন খুঁজবেন?"
+      },
+      "options": [
+        {
+          "en": "After the conference ends",
+          "bn": "কনফারেন্স শেষে"
+        },
+        {
+          "en": "Early, ideally before or at submission time",
+          "bn": "আগে, আদর্শভাবে জমার সময় বা তার আগে"
+        },
+        {
+          "en": "On the travel day",
+          "bn": "যাত্রার দিনে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Deadlines often come early.",
+        "bn": "সময়সীমা প্রায়ই আগে আসে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What makes a budget credible?",
+        "bn": "budget বিশ্বাসযোগ্য হয় কীভাবে?"
+      },
+      "options": [
+        {
+          "en": "Real, dated figures from reliable sources",
+          "bn": "নির্ভরযোগ্য উৎসের তারিখসহ আসল অঙ্ক"
+        },
+        {
+          "en": "Rounded guesses only",
+          "bn": "শুধু মোটা আন্দাজ"
+        },
+        {
+          "en": "Hidden costs",
+          "bn": "গোপন খরচ"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Funders need to check the numbers.",
+        "bn": "অর্থদাতা সংখ্যা যাচাই করেন।"
+      }
+    },
+    {
+      "question": {
+        "en": "Two sources offer to pay the same ticket. What do you do?",
+        "bn": "দুই উৎস একই টিকিটের টাকা দিতে চায়। কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Keep both silently",
+          "bn": "চুপচাপ দুটোই নেওয়া"
+        },
+        {
+          "en": "Make a second receipt",
+          "bn": "দ্বিতীয় রসিদ বানানো"
+        },
+        {
+          "en": "Tell both and avoid double payment",
+          "bn": "দুজনকে জানিয়ে দ্বিগুণ অর্থ এড়ানো"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Claiming twice is misconduct.",
+        "bn": "দুবার দাবি অসদাচরণ।"
+      }
+    }
+  ]
+}

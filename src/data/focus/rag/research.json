@@ -1,0 +1,401 @@
+[
+  {
+    "id": "rag-r-01",
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "authors": [
+      "Patrick Lewis",
+      "Ethan Perez",
+      "Aleksandra Piktus",
+      "Fabio Petroni",
+      "Vladimir Karpukhin",
+      "Naman Goyal",
+      "Heinrich Küttler",
+      "Mike Lewis",
+      "Wen-tau Yih",
+      "Tim Rocktäschel",
+      "Sebastian Riedel",
+      "Douwe Kiela"
+    ],
+    "year": 2020,
+    "venue": "NeurIPS 2020",
+    "url": "https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html",
+    "doi": "",
+    "problem": {
+      "en": "Knowledge stored only inside a model's parameters is hard to look up or update, and it is hard to show where an answer came from.",
+      "bn": "শুধু model-এর parameter-এ জমা জ্ঞান খুঁজে বের করা বা হালনাগাদ করা কঠিন, আর উত্তরের উৎস দেখানোও কঠিন।"
+    },
+    "method": {
+      "en": "Combines the model's own memory with passages retrieved from an external collection. Two variants are described: one uses the same passages for the whole output, the other can use different passages for different tokens.",
+      "bn": "model-এর নিজস্ব memory-র সাথে বাইরের সংগ্রহ থেকে retrieve করা passage যুক্ত করা হয়। দুটি ধরন বর্ণনা করা হয়েছে: একটি পুরো output-এ একই passage ব্যবহার করে, অন্যটি ভিন্ন token-এ ভিন্ন passage ব্যবহার করতে পারে।"
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "Study idea (not a confirmed gap; search for existing work first): measure how retrieval quality changes when the document collection is in Bangla.",
+      "bn": "গবেষণার ধারণা (নিশ্চিত gap নয়; আগে বিদ্যমান কাজ খুঁজে দেখুন): document সংগ্রহ বাংলায় হলে retrieval-এর মান কীভাবে বদলায় তা মাপুন।"
+    },
+    "verified": true,
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "rag-r-02",
+    "title": "REALM: Retrieval-Augmented Language Model Pre-Training",
+    "authors": [],
+    "year": 2020,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "rag-r-03",
+    "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+    "authors": [
+      "Vladimir Karpukhin",
+      "Barlas Oguz",
+      "Sewon Min",
+      "Patrick Lewis",
+      "Ledell Wu",
+      "Sergey Edunov",
+      "Danqi Chen",
+      "Wen-tau Yih"
+    ],
+    "year": 2020,
+    "venue": "EMNLP 2020",
+    "url": "https://aclanthology.org/2020.emnlp-main.550/",
+    "doi": "",
+    "problem": {
+      "en": "Open-domain question answering first has to find the passages that may contain the answer, commonly with word-matching methods such as TF-IDF or BM25.",
+      "bn": "open-domain question answering-এ আগে উত্তর থাকতে পারে এমন passage খুঁজতে হয়, যা সাধারণত TF-IDF বা BM25-এর মতো শব্দ-মেলানো পদ্ধতিতে করা হয়।"
+    },
+    "method": {
+      "en": "Trains two encoders, one for questions and one for passages, to produce dense vectors from a small number of question–passage pairs, and compares this with the word-matching baselines.",
+      "bn": "অল্প সংখ্যক question–passage জোড়া থেকে dense vector বানাতে দুটি encoder (প্রশ্নের জন্য একটি, passage-এর জন্য একটি) train করা হয় এবং শব্দ-মেলানো baseline-এর সাথে তুলনা করা হয়।"
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "Study idea (not a confirmed gap; search for existing work first): compare dense retrieval with BM25 on a small question set from your own domain.",
+      "bn": "গবেষণার ধারণা (নিশ্চিত gap নয়; আগে বিদ্যমান কাজ খুঁজে দেখুন): নিজের বিষয়ের ছোট প্রশ্ন-সেটে dense retrieval ও BM25 তুলনা করুন।"
+    },
+    "verified": true,
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "rag-r-04",
+    "title": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering",
+    "authors": [],
+    "year": 2020,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "rag-r-05",
+    "title": "Improving Language Models by Retrieving from Trillions of Tokens",
+    "authors": [],
+    "year": 2021,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "rag-r-06",
+    "title": "Atlas: Few-shot Learning with Retrieval Augmented Language Models",
+    "authors": [],
+    "year": 2022,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "rag-r-07",
+    "title": "Precise Zero-Shot Dense Retrieval without Relevance Labels",
+    "authors": [
+      "Luyu Gao",
+      "Xueguang Ma",
+      "Jimmy Lin",
+      "Jamie Callan"
+    ],
+    "year": 2023,
+    "venue": "ACL 2023",
+    "url": "https://aclanthology.org/2023.acl-long.99/",
+    "doi": "",
+    "problem": {
+      "en": "Building a dense retriever is difficult when there are no relevance labels to train it with.",
+      "bn": "train করার মতো relevance label না থাকলে dense retriever বানানো কঠিন।"
+    },
+    "method": {
+      "en": "Proposes zero-shot dense retrieval, which works without any relevance labels.",
+      "bn": "কোনো relevance label ছাড়াই কাজ করে এমন zero-shot dense retrieval প্রস্তাব করা হয়।"
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": true,
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "rag-r-08",
+    "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+    "authors": [],
+    "year": 2023,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "rag-r-09",
+    "title": "RAGAS: Automated Evaluation of Retrieval Augmented Generation",
+    "authors": [],
+    "year": 2023,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "rag-r-10",
+    "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+    "authors": [],
+    "year": 2023,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "rag-r-11",
+    "title": "Corrective Retrieval Augmented Generation",
+    "authors": [],
+    "year": 2024,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "rag-r-12",
+    "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+    "authors": [],
+    "year": 2024,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  }
+]

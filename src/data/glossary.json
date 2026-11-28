@@ -1,0 +1,354 @@
+[
+  {
+    "id": "term-ablation-study",
+    "term": "Ablation study",
+    "definition": {
+      "en": "Tests that remove or change one part of a method to see what that part contributes.",
+      "bn": "পদ্ধতির একটি অংশ বাদ দিয়ে বা বদলে সেই অংশের অবদান দেখার পরীক্ষা।"
+    }
+  },
+  {
+    "id": "term-abstract",
+    "term": "Abstract",
+    "definition": {
+      "en": "A short summary at the start of a paper that makes sense on its own.",
+      "bn": "পেপারের শুরুর ছোট সারাংশ, যা একা পড়লেও বোঝা যায়।"
+    }
+  },
+  {
+    "id": "term-annotation",
+    "term": "Annotation",
+    "definition": {
+      "en": "Adding labels or notes to data, often by people following written guidelines.",
+      "bn": "ডেটায় লেবেল বা নোট যোগ করা, সাধারণত লিখিত নির্দেশিকা মেনে মানুষ করেন।"
+    }
+  },
+  {
+    "id": "term-applied-research",
+    "term": "Applied research",
+    "definition": {
+      "en": "Research that seeks new knowledge for a particular practical aim.",
+      "bn": "নির্দিষ্ট বাস্তব লক্ষ্যে নতুন জ্ঞান খোঁজার গবেষণা।"
+    }
+  },
+  {
+    "id": "term-authorship",
+    "term": "Authorship",
+    "definition": {
+      "en": "Recognition as an author of a work, which brings both credit and responsibility.",
+      "bn": "কোনো কাজের লেখক হিসেবে স্বীকৃতি; এতে কৃতিত্ব ও দায় দুটোই থাকে।"
+    }
+  },
+  {
+    "id": "term-baseline",
+    "term": "Baseline",
+    "definition": {
+      "en": "An existing or simple method that a new method is compared with.",
+      "bn": "নতুন পদ্ধতির তুলনার জন্য ব্যবহৃত প্রচলিত বা সরল পদ্ধতি।"
+    }
+  },
+  {
+    "id": "term-basic-research",
+    "term": "Basic research",
+    "definition": {
+      "en": "Research that seeks new knowledge about foundations without a particular use in view.",
+      "bn": "নির্দিষ্ট ব্যবহারের কথা না ভেবে ভিত্তিমূলক নতুন জ্ঞান খোঁজার গবেষণা।"
+    }
+  },
+  {
+    "id": "term-bias",
+    "term": "Bias",
+    "definition": {
+      "en": "A systematic influence that pushes results or judgements away from what is accurate or fair.",
+      "bn": "এমন নিয়মিত প্রভাব, যা ফলাফল বা বিচারকে সঠিক বা ন্যায্য অবস্থা থেকে সরিয়ে দেয়।"
+    }
+  },
+  {
+    "id": "term-camera-ready",
+    "term": "Camera-ready",
+    "definition": {
+      "en": "The final formatted version of an accepted paper that is submitted for publication.",
+      "bn": "গৃহীত পেপারের চূড়ান্ত ফরম্যাট করা সংস্করণ, যা প্রকাশের জন্য জমা দেওয়া হয়।"
+    }
+  },
+  {
+    "id": "term-citation",
+    "term": "Citation",
+    "definition": {
+      "en": "A reference in a text that tells readers the source of an idea, result or quotation.",
+      "bn": "লেখার ভেতরে উৎসের উল্লেখ, যা জানায় ধারণা, ফলাফল বা উদ্ধৃতি কোথা থেকে নেওয়া।"
+    }
+  },
+  {
+    "id": "term-conference",
+    "term": "Conference",
+    "definition": {
+      "en": "A meeting where researchers present work; many computer science conferences publish reviewed papers.",
+      "bn": "গবেষকদের কাজ উপস্থাপনের সম্মেলন; কম্পিউটার সায়েন্সের অনেক কনফারেন্স রিভিউ করা পেপার প্রকাশ করে।"
+    }
+  },
+  {
+    "id": "term-contribution",
+    "term": "Contribution",
+    "definition": {
+      "en": "What a study adds to existing knowledge, such as a result, method, dataset or analysis.",
+      "bn": "বিদ্যমান জ্ঞানে গবেষণাটি যা যোগ করে, যেমন ফলাফল, পদ্ধতি, ডেটাসেট বা বিশ্লেষণ।"
+    }
+  },
+  {
+    "id": "term-dataset",
+    "term": "Dataset",
+    "definition": {
+      "en": "An organised collection of data used for study or evaluation.",
+      "bn": "অনুসন্ধান বা মূল্যায়নে ব্যবহৃত সুবিন্যস্ত ডেটার সংগ্রহ।"
+    }
+  },
+  {
+    "id": "term-doi",
+    "term": "DOI",
+    "definition": {
+      "en": "Digital Object Identifier: a lasting identifier that points to a publication or other object.",
+      "bn": "Digital Object Identifier: প্রকাশনা বা অন্য কোনো বস্তুকে স্থায়ীভাবে চিহ্নিত করার নম্বর।"
+    }
+  },
+  {
+    "id": "term-fabrication",
+    "term": "Fabrication",
+    "definition": {
+      "en": "Making up data or results and presenting them as real.",
+      "bn": "ডেটা বা ফলাফল বানিয়ে সত্য হিসেবে উপস্থাপন করা।"
+    }
+  },
+  {
+    "id": "term-falsification",
+    "term": "Falsification",
+    "definition": {
+      "en": "Changing or leaving out materials, processes or data so that the research record is misleading.",
+      "bn": "উপকরণ, প্রক্রিয়া বা ডেটা বদলে বা বাদ দিয়ে গবেষণার নথিকে বিভ্রান্তিকর করা।"
+    }
+  },
+  {
+    "id": "term-hypothesis",
+    "term": "Hypothesis",
+    "definition": {
+      "en": "A testable statement about what you expect to find.",
+      "bn": "কী পাওয়া যাবে বলে আশা করছেন তা নিয়ে পরীক্ষাযোগ্য বক্তব্য।"
+    }
+  },
+  {
+    "id": "term-inclusion-criteria",
+    "term": "Inclusion criteria",
+    "definition": {
+      "en": "Stated rules that decide which studies or participants are included.",
+      "bn": "কোন গবেষণা বা অংশগ্রহণকারী অন্তর্ভুক্ত হবে তা ঠিক করার ঘোষিত নিয়ম।"
+    }
+  },
+  {
+    "id": "term-informed-consent",
+    "term": "Informed consent",
+    "definition": {
+      "en": "A person's voluntary agreement to take part after understanding what the study involves.",
+      "bn": "গবেষণায় কী কী হবে বুঝে একজন মানুষের স্বেচ্ছায় অংশ নেওয়ার সম্মতি।"
+    }
+  },
+  {
+    "id": "term-journal",
+    "term": "Journal",
+    "definition": {
+      "en": "A periodical publication that publishes research articles, usually after peer review.",
+      "bn": "নিয়মিত প্রকাশিত সাময়িকী, যা সাধারণত পিয়ার রিভিউয়ের পর গবেষণা প্রবন্ধ ছাপে।"
+    }
+  },
+  {
+    "id": "term-literature-review",
+    "term": "Literature review",
+    "definition": {
+      "en": "An organised study of published work that shows what is known and what remains open.",
+      "bn": "প্রকাশিত কাজের সুবিন্যস্ত পর্যালোচনা, যা দেখায় কী জানা আছে ও কী বাকি।"
+    }
+  },
+  {
+    "id": "term-methodology",
+    "term": "Methodology",
+    "definition": {
+      "en": "The overall approach of a study and the reasons for choosing it.",
+      "bn": "গবেষণার সামগ্রিক পদ্ধতি এবং তা বেছে নেওয়ার যুক্তি।"
+    }
+  },
+  {
+    "id": "term-metric",
+    "term": "Metric",
+    "definition": {
+      "en": "A defined measure used to judge performance or another property.",
+      "bn": "কর্মক্ষমতা বা অন্য কোনো বৈশিষ্ট্য বিচারের নির্দিষ্ট পরিমাপক।"
+    }
+  },
+  {
+    "id": "term-novelty",
+    "term": "Novelty",
+    "definition": {
+      "en": "What is new in a study compared with earlier work.",
+      "bn": "আগের কাজের তুলনায় গবেষণায় যা নতুন।"
+    }
+  },
+  {
+    "id": "term-open-access",
+    "term": "Open access",
+    "definition": {
+      "en": "Publication that readers can access online without paying.",
+      "bn": "এমন প্রকাশনা যা পাঠক বিনা পয়সায় অনলাইনে পড়তে পারেন।"
+    }
+  },
+  {
+    "id": "term-orcid",
+    "term": "ORCID",
+    "definition": {
+      "en": "A persistent identifier that distinguishes one researcher from others.",
+      "bn": "একজন গবেষককে অন্যদের থেকে আলাদা করে চেনার স্থায়ী শনাক্তকারী।"
+    }
+  },
+  {
+    "id": "term-peer-review",
+    "term": "Peer review",
+    "definition": {
+      "en": "Assessment of work by other people with relevant expertise, often before publication.",
+      "bn": "সংশ্লিষ্ট বিষয়ে অভিজ্ঞ অন্যদের দ্বারা কাজের মূল্যায়ন, সাধারণত প্রকাশের আগে।"
+    }
+  },
+  {
+    "id": "term-plagiarism",
+    "term": "Plagiarism",
+    "definition": {
+      "en": "Using another person's ideas, processes, results or words without proper credit.",
+      "bn": "যথাযথ কৃতিত্ব না দিয়ে অন্যের ধারণা, প্রক্রিয়া, ফলাফল বা লেখা ব্যবহার করা।"
+    }
+  },
+  {
+    "id": "term-predatory-venue",
+    "term": "Predatory venue",
+    "definition": {
+      "en": "A journal or conference that uses deception, for example about its review process, mainly to collect fees.",
+      "bn": "মূলত ফি আদায়ের জন্য প্রতারণা করা জার্নাল বা কনফারেন্স, যেমন রিভিউ প্রক্রিয়া নিয়ে মিথ্যা দাবি।"
+    }
+  },
+  {
+    "id": "term-preprint",
+    "term": "Preprint",
+    "definition": {
+      "en": "A version of a paper shared publicly before formal peer review is complete.",
+      "bn": "আনুষ্ঠানিক পিয়ার রিভিউ শেষ হওয়ার আগে প্রকাশ্যে দেওয়া পেপারের সংস্করণ।"
+    }
+  },
+  {
+    "id": "term-proceedings",
+    "term": "Proceedings",
+    "definition": {
+      "en": "The published collection of papers from a conference.",
+      "bn": "কনফারেন্সের পেপারগুলোর প্রকাশিত সংকলন।"
+    }
+  },
+  {
+    "id": "term-qualitative-research",
+    "term": "Qualitative research",
+    "definition": {
+      "en": "Research that interprets non-numerical evidence such as interviews and observations.",
+      "bn": "সাক্ষাৎকার ও পর্যবেক্ষণের মতো অসংখ্যাগত প্রমাণ ব্যাখ্যা করার গবেষণা।"
+    }
+  },
+  {
+    "id": "term-quantitative-research",
+    "term": "Quantitative research",
+    "definition": {
+      "en": "Research that analyses numerical measurements.",
+      "bn": "সংখ্যাগত পরিমাপ বিশ্লেষণ করার গবেষণা।"
+    }
+  },
+  {
+    "id": "term-related-work",
+    "term": "Related work",
+    "definition": {
+      "en": "The part of a paper that places the study among earlier research.",
+      "bn": "পেপারের যে অংশে আগের গবেষণার মধ্যে নিজের কাজের অবস্থান দেখানো হয়।"
+    }
+  },
+  {
+    "id": "term-repeatability",
+    "term": "Repeatability",
+    "definition": {
+      "en": "In ACM's usage: the same team obtains the measurement again with the same experimental setup.",
+      "bn": "ACM-এর ব্যবহারে: একই দল একই পরীক্ষণ ব্যবস্থায় আবার পরিমাপটি পায়।"
+    }
+  },
+  {
+    "id": "term-replicability",
+    "term": "Replicability",
+    "definition": {
+      "en": "In ACM's usage: a different team obtains the measurement with a different experimental setup.",
+      "bn": "ACM-এর ব্যবহারে: ভিন্ন দল ভিন্ন পরীক্ষণ ব্যবস্থায় পরিমাপটি পায়।"
+    }
+  },
+  {
+    "id": "term-reproducibility",
+    "term": "Reproducibility",
+    "definition": {
+      "en": "In ACM's usage: a different team obtains the measurement with the same experimental setup.",
+      "bn": "ACM-এর ব্যবহারে: ভিন্ন দল একই পরীক্ষণ ব্যবস্থায় পরিমাপটি পায়।"
+    }
+  },
+  {
+    "id": "term-research-gap",
+    "term": "Research gap",
+    "definition": {
+      "en": "A question or need that existing work has not adequately addressed.",
+      "bn": "এমন প্রশ্ন বা প্রয়োজন যা বিদ্যমান কাজে যথেষ্টভাবে সমাধান হয়নি।"
+    }
+  },
+  {
+    "id": "term-research-question",
+    "term": "Research question",
+    "definition": {
+      "en": "The question a study is designed to answer.",
+      "bn": "যে প্রশ্নের উত্তর দিতে গবেষণাটি সাজানো হয়।"
+    }
+  },
+  {
+    "id": "term-retraction",
+    "term": "Retraction",
+    "definition": {
+      "en": "A formal notice that a published work should no longer be relied on.",
+      "bn": "প্রকাশিত কাজের ওপর আর নির্ভর করা উচিত নয়, এমন আনুষ্ঠানিক ঘোষণা।"
+    }
+  },
+  {
+    "id": "term-systematic-review",
+    "term": "Systematic review",
+    "definition": {
+      "en": "A review that finds, selects and analyses studies by a stated, repeatable method.",
+      "bn": "ঘোষিত ও পুনরায় করা যায় এমন পদ্ধতিতে গবেষণা খোঁজা, বাছাই ও বিশ্লেষণ করা রিভিউ।"
+    }
+  },
+  {
+    "id": "term-test-set",
+    "term": "Test set",
+    "definition": {
+      "en": "Data kept aside to evaluate a final model, not used to build or tune it.",
+      "bn": "চূড়ান্ত মডেল মূল্যায়নের জন্য আলাদা রাখা ডেটা, যা তৈরি বা টিউনিংয়ে ব্যবহার হয় না।"
+    }
+  },
+  {
+    "id": "term-threats-to-validity",
+    "term": "Threats to validity",
+    "definition": {
+      "en": "Reasons why a study's conclusions might be wrong or might not apply elsewhere.",
+      "bn": "যেসব কারণে গবেষণার সিদ্ধান্ত ভুল হতে পারে বা অন্যত্র না-ও খাটতে পারে।"
+    }
+  },
+  {
+    "id": "term-validation-set",
+    "term": "Validation set",
+    "definition": {
+      "en": "Data used to choose settings while a model is being developed.",
+      "bn": "মডেল তৈরির সময় সেটিং ঠিক করতে ব্যবহৃত ডেটা।"
+    }
+  }
+]

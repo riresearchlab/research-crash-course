@@ -1,0 +1,260 @@
+{
+  "id": "127-ai-tools-for-research",
+  "number": 127,
+  "module": "career-and-resources",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "AI Tools for Research",
+    "bn": "গবেষণার জন্য AI টুল"
+  },
+  "summary": {
+    "en": "Using AI tools for research with verification, privacy and disclosure.",
+    "bn": "যাচাই, গোপনীয়তা ও প্রকাশসহ গবেষণায় AI টুল ব্যবহার।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "AI tools can help brainstorm search words, explain unfamiliar ideas, suggest clearer wording or assist with code. They can also produce confident but false statements, including references that do not exist. You remain responsible for everything you submit.",
+        "bn": "AI টুল search শব্দ ভাবতে, অচেনা ধারণা বোঝাতে, ভাষা স্পষ্ট করার পরামর্শ দিতে বা কোডে সাহায্য করতে পারে। তারা আত্মবিশ্বাসের সাথে ভুল কথাও বলতে পারে, অস্তিত্বহীন reference-সহ। জমা দেওয়া সবকিছুর দায় আপনার।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Use with care",
+        "bn": "সতর্ক ব্যবহার"
+      },
+      "headers": [
+        {
+          "en": "Task",
+          "bn": "কাজ"
+        },
+        {
+          "en": "What you must do",
+          "bn": "আপনার করণীয়"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Search ideas",
+            "bn": "খোঁজের ধারণা"
+          },
+          {
+            "en": "Search real databases and read the sources",
+            "bn": "আসল database-এ খুঁজে উৎস পড়ুন"
+          }
+        ],
+        [
+          {
+            "en": "Language help",
+            "bn": "ভাষা সহায়তা"
+          },
+          {
+            "en": "Check meaning has not changed",
+            "bn": "অর্থ বদলায়নি দেখুন"
+          }
+        ],
+        [
+          {
+            "en": "Code help",
+            "bn": "কোড সহায়তা"
+          },
+          {
+            "en": "Test it and understand it",
+            "bn": "পরীক্ষা করুন ও বুঝুন"
+          }
+        ],
+        [
+          {
+            "en": "Summaries",
+            "bn": "সারাংশ"
+          },
+          {
+            "en": "Compare with the original paper",
+            "bn": "মূল পেপারের সাথে মেলান"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Publication ethics guidance from COPE says AI tools cannot be authors and their use must be disclosed. Venue rules differ; IEEE, for example, asks for AI-generated content to be disclosed in the acknowledgments.",
+        "bn": "COPE-এর প্রকাশনা-নৈতিকতা নির্দেশনা অনুযায়ী AI টুল লেখক হতে পারে না এবং ব্যবহার প্রকাশ করতে হয়। venue ভেদে নিয়ম ভিন্ন; যেমন IEEE চায় AI-তৈরি বিষয়বস্তু acknowledgments-এ জানানো হোক।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Read your university's and venue's AI policy first.",
+          "bn": "আগে বিশ্ববিদ্যালয় ও venue-র AI নীতি পড়ুন।"
+        },
+        {
+          "en": "Do not enter private data, unpublished work you may not share or manuscripts under review.",
+          "bn": "ব্যক্তিগত ডেটা, শেয়ার-অযোগ্য অপ্রকাশিত কাজ বা রিভিউয়ের পাণ্ডুলিপি দেবেন না।"
+        },
+        {
+          "en": "Verify every fact, number, citation and line of code.",
+          "bn": "প্রতিটি তথ্য, সংখ্যা, সাইটেশন ও কোড যাচাই করুন।"
+        },
+        {
+          "en": "Record the tool, version, date and purpose.",
+          "bn": "টুল, version, তারিখ ও উদ্দেশ্য লিখে রাখুন।"
+        },
+        {
+          "en": "Disclose as the policy requires.",
+          "bn": "নীতি অনুযায়ী প্রকাশ করুন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": {
+        "en": "Never cite what you have not checked",
+        "bn": "যাচাই ছাড়া cite নয়"
+      },
+      "text": {
+        "en": "Open the source, confirm the authors, title, venue and the claim itself before citing.",
+        "bn": "cite-এর আগে উৎস খুলে লেখক, শিরোনাম, venue ও দাবিটি নিশ্চিত করুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A disclosure note (illustrative; follow your venue's wording)",
+        "bn": "প্রকাশ-বিবৃতি (উদাহরণ; venue-র ভাষা মানুন)"
+      },
+      "text": {
+        "en": "\"The authors used [tool and version] to improve the language of Sections [numbers]. They reviewed all changes and take responsibility for the content.\"",
+        "bn": "\"লেখকেরা [অংশ নম্বর]-এর ভাষা উন্নত করতে [টুল ও version] ব্যবহার করেছেন। সব পরিবর্তন তাঁরা যাচাই করেছেন এবং বিষয়বস্তুর দায় নেন।\""
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Copying references suggested by a chatbot.",
+          "bn": "chatbot-এর দেওয়া reference কপি।"
+        },
+        {
+          "en": "Presenting generated text or results as your own observation.",
+          "bn": "তৈরি লেখা বা ফল নিজের পর্যবেক্ষণ দেখানো।"
+        },
+        {
+          "en": "Uploading participants' data to a public tool.",
+          "bn": "অংশগ্রহণকারীর ডেটা পাবলিক টুলে upload।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Policy read.",
+          "bn": "নীতি পড়েছি।"
+        },
+        {
+          "en": "No confidential input.",
+          "bn": "গোপন তথ্য দিইনি।"
+        },
+        {
+          "en": "Outputs verified.",
+          "bn": "output যাচাই।"
+        },
+        {
+          "en": "Use recorded and disclosed.",
+          "bn": "ব্যবহার লিখিত ও প্রকাশিত।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "COPE: authorship and AI tools",
+            "bn": "COPE: authorship ও AI টুল"
+          },
+          "url": "https://publicationethics.org/node/56046"
+        },
+        {
+          "label": {
+            "en": "IEEE guidance on AI-generated text",
+            "bn": "AI-তৈরি লেখা নিয়ে IEEE নির্দেশনা"
+          },
+          "url": "https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/"
+        },
+        {
+          "label": {
+            "en": "Plagiarism",
+            "bn": "চৌর্যবৃত্তি (Plagiarism)"
+          },
+          "url": "/sections/076-plagiarism"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-127",
+  "related": [
+    "076-plagiarism",
+    "075-ethics-basics",
+    "032-reference-managers"
+  ],
+  "updated": "2026-11-28"
+}

@@ -1,0 +1,344 @@
+{
+  "id": "007-research-life-cycle",
+  "number": 7,
+  "module": "start-here",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Research Life Cycle",
+    "bn": "গবেষণার ধাপচক্র (Research Life Cycle)"
+  },
+  "summary": {
+    "en": "The stages of a research project, what each stage produces and why you often move back to an earlier one.",
+    "bn": "গবেষণা প্রজেক্টের ধাপগুলো, প্রতিটি ধাপে কী তৈরি হয় এবং কেন প্রায়ই আগের ধাপে ফিরতে হয়।"
+  },
+  "level": "beginner",
+  "readingMinutes": 7,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A research project passes through stages: from an idea to a question, a study, results and a shared report. People call this the research life cycle. The word \"cycle\" matters, because what you learn often leads to a changed question or a new project.",
+        "bn": "গবেষণা প্রজেক্ট কয়েকটি ধাপ পার হয়: ভাবনা থেকে প্রশ্ন, তারপর অনুসন্ধান, ফলাফল এবং প্রকাশিত প্রতিবেদন। একে গবেষণার ধাপচক্র (Research Life Cycle) বলা হয়। \"চক্র\" শব্দটি গুরুত্বপূর্ণ, কারণ যা শেখেন তা থেকে প্রায়ই প্রশ্ন বদলায় বা নতুন প্রজেক্ট শুরু হয়।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "A typical cycle for a computer science project",
+        "bn": "কম্পিউটার সায়েন্স প্রজেক্টের একটি সাধারণ চক্র"
+      },
+      "headers": [
+        {
+          "en": "Stage",
+          "bn": "ধাপ"
+        },
+        {
+          "en": "Main question",
+          "bn": "মূল প্রশ্ন"
+        },
+        {
+          "en": "What you produce",
+          "bn": "যা তৈরি হয়"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "1. Topic and problem",
+            "bn": "১. বিষয় ও সমস্যা"
+          },
+          {
+            "en": "What needs to be answered?",
+            "bn": "কোন প্রশ্নের উত্তর দরকার?"
+          },
+          {
+            "en": "Problem statement",
+            "bn": "সমস্যার বিবৃতি"
+          }
+        ],
+        [
+          {
+            "en": "2. Literature review",
+            "bn": "২. লিটারেচার রিভিউ"
+          },
+          {
+            "en": "What is already known?",
+            "bn": "কী কী জানা আছে?"
+          },
+          {
+            "en": "Comparison of related work",
+            "bn": "সংশ্লিষ্ট কাজের তুলনা"
+          }
+        ],
+        [
+          {
+            "en": "3. Study design",
+            "bn": "৩. গবেষণা নকশা"
+          },
+          {
+            "en": "How will I answer it?",
+            "bn": "কীভাবে উত্তর বের করব?"
+          },
+          {
+            "en": "Method and data plan",
+            "bn": "পদ্ধতি ও ডেটা পরিকল্পনা"
+          }
+        ],
+        [
+          {
+            "en": "4. Data and experiments",
+            "bn": "৪. ডেটা ও পরীক্ষণ"
+          },
+          {
+            "en": "What happened?",
+            "bn": "কী ঘটল?"
+          },
+          {
+            "en": "Data, code and records",
+            "bn": "ডেটা, কোড ও নথি"
+          }
+        ],
+        [
+          {
+            "en": "5. Analysis",
+            "bn": "৫. বিশ্লেষণ"
+          },
+          {
+            "en": "What do the results support?",
+            "bn": "ফলাফল কোন দাবি সমর্থন করে?"
+          },
+          {
+            "en": "Tables, figures and error notes",
+            "bn": "টেবিল, চিত্র ও ত্রুটির নোট"
+          }
+        ],
+        [
+          {
+            "en": "6. Writing",
+            "bn": "৬. লেখা"
+          },
+          {
+            "en": "Can others understand and check it?",
+            "bn": "অন্যরা বুঝতে ও যাচাই করতে পারবে কি?"
+          },
+          {
+            "en": "Paper or thesis",
+            "bn": "পেপার বা থিসিস"
+          }
+        ],
+        [
+          {
+            "en": "7. Review and publication",
+            "bn": "৭. রিভিউ ও প্রকাশ"
+          },
+          {
+            "en": "What must be improved?",
+            "bn": "কী কী উন্নত করা দরকার?"
+          },
+          {
+            "en": "Revised, published version",
+            "bn": "সংশোধিত, প্রকাশিত সংস্করণ"
+          }
+        ],
+        [
+          {
+            "en": "8. Sharing and follow-up",
+            "bn": "৮. প্রচার ও পরবর্তী কাজ"
+          },
+          {
+            "en": "What comes next?",
+            "bn": "এরপর কী?"
+          },
+          {
+            "en": "Shared materials and new questions",
+            "bn": "শেয়ার করা উপকরণ ও নতুন প্রশ্ন"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Each stage depends on the earlier ones. A problem found in analysis may come from the design, and fixing it is cheaper when you notice it early. Keeping records throughout also makes your work possible to check and repeat.",
+        "bn": "প্রতিটি ধাপ আগের ধাপের ওপর নির্ভরশীল। বিশ্লেষণে ধরা পড়া সমস্যার উৎস হতে পারে নকশা, আর যত আগে ধরা যায় ঠিক করা তত সহজ। শুরু থেকে নথি রাখলে কাজটি যাচাই ও পুনরায় করা সম্ভব হয়।"
+      }
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": {
+        "en": "Three words that sound alike",
+        "bn": "তিনটি কাছাকাছি শব্দ"
+      },
+      "text": {
+        "en": "ACM uses repeatability for the same team with the same setup, reproducibility for a different team with the same setup, and replicability for a different team with a different setup. Other fields may use the words differently.",
+        "bn": "ACM-এর ব্যবহারে Repeatability মানে একই দল, একই ব্যবস্থা; Reproducibility মানে ভিন্ন দল, একই ব্যবস্থা; আর Replicability মানে ভিন্ন দল, ভিন্ন ব্যবস্থা। অন্য শাখায় শব্দগুলোর অর্থ আলাদা হতে পারে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Draw the eight stages on one page and mark where your project is now.",
+          "bn": "এক পৃষ্ঠায় আটটি ধাপ এঁকে প্রজেক্টের বর্তমান অবস্থান চিহ্নিত করুন।"
+        },
+        {
+          "en": "For the current stage, write what you must produce before moving on.",
+          "bn": "পরের ধাপে যাওয়ার আগে বর্তমান ধাপে কী তৈরি করতে হবে লিখুন।"
+        },
+        {
+          "en": "Estimate the time for each remaining stage and leave extra time for revision.",
+          "bn": "বাকি ধাপগুলোর সময় আন্দাজ করুন এবং সংশোধনের জন্য বাড়তি সময় রাখুন।"
+        },
+        {
+          "en": "Plan ethics and data storage before collecting data.",
+          "bn": "ডেটা সংগ্রহের আগেই নৈতিকতা ও ডেটা সংরক্ষণের পরিকল্পনা করুন।"
+        },
+        {
+          "en": "Review the plan with your supervisor whenever the question or the data change.",
+          "bn": "প্রশ্ন বা ডেটা বদলালে সুপারভাইজারের সাথে পরিকল্পনা আবার দেখুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Going back a stage (teaching scenario)",
+        "bn": "এক ধাপ পেছনে ফেরা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A student classifying product reviews finds during error analysis that many items in the dataset appear in both the training and the test set. The student returns to the data stage, removes the duplicates, records what changed, runs the experiments again and reports only the new results with an explanation.",
+        "bn": "পণ্যের রিভিউ শ্রেণিবিন্যাস করতে গিয়ে একজন শিক্ষার্থী ত্রুটি বিশ্লেষণে দেখলেন, ডেটাসেটের অনেক নমুনা training ও test দুই সেটেই আছে। তিনি ডেটার ধাপে ফিরে গিয়ে পুনরাবৃত্ত নমুনা সরালেন, কী বদলাল লিখে রাখলেন, আবার পরীক্ষণ চালালেন এবং ব্যাখ্যাসহ শুধু নতুন ফলাফল জানালেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Leaving all writing until the end. Notes written during the work become parts of the paper.",
+          "bn": "সব লেখা শেষের জন্য রাখা। কাজের সময় লেখা নোটই পরে পেপারের অংশ হয়।"
+        },
+        {
+          "en": "Collecting data before the question and design are clear.",
+          "bn": "প্রশ্ন ও নকশা পরিষ্কার হওয়ার আগেই ডেটা সংগ্রহ করা।"
+        },
+        {
+          "en": "Overwriting files and results, so that you cannot say how a number was produced.",
+          "bn": "ফাইল ও ফলাফল ওভাররাইট করা, ফলে কোনো সংখ্যা কীভাবে এল তা বলতে না পারা।"
+        },
+        {
+          "en": "Treating a rejection as the end. Reviews can guide the next version.",
+          "bn": "প্রত্যাখ্যানকে শেষ ভাবা। রিভিউয়ের মন্তব্য পরের সংস্করণের পথ দেখাতে পারে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "I know which stage my project is in.",
+          "bn": "প্রজেক্ট কোন ধাপে আছে তা জানি।"
+        },
+        {
+          "en": "I know what that stage must produce.",
+          "bn": "এই ধাপে কী তৈরি করতে হবে তা জানি।"
+        },
+        {
+          "en": "I keep dated notes of decisions and changes.",
+          "bn": "সিদ্ধান্ত ও পরিবর্তন তারিখসহ লিখে রাখি।"
+        },
+        {
+          "en": "I have a safe place for data and code.",
+          "bn": "ডেটা ও কোড রাখার নিরাপদ জায়গা আছে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Research data lifecycle (UK Data Service)",
+            "bn": "গবেষণা ডেটার জীবনচক্র (UK Data Service)"
+          },
+          "url": "https://ukdataservice.ac.uk/learning-hub/data-producer-support/foundations-of-research-data-management/data-lifecycle/"
+        },
+        {
+          "label": {
+            "en": "ACM Artifact Review and Badging",
+            "bn": "ACM Artifact Review and Badging"
+          },
+          "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current",
+          "note": {
+            "en": "Repeatability, reproducibility and replicability",
+            "bn": "Repeatability, Reproducibility ও Replicability-র সংজ্ঞা"
+          }
+        },
+        {
+          "label": {
+            "en": "Reproducibility",
+            "bn": "পুনরুৎপাদনযোগ্যতা"
+          },
+          "url": "/sections/046-reproducibility"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-007",
+  "related": [
+    "004-learning-roadmap",
+    "012-finding-a-topic",
+    "046-reproducibility"
+  ],
+  "updated": "2026-11-28"
+}

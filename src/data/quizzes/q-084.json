@@ -1,0 +1,81 @@
+{
+  "id": "q-084",
+  "sectionId": "084-what-is-a-conference",
+  "questions": [
+    {
+      "question": {
+        "en": "What are proceedings?",
+        "bn": "Proceedings কী?"
+      },
+      "options": [
+        {
+          "en": "The published collection of accepted conference papers",
+          "bn": "কনফারেন্সের গৃহীত পেপারের প্রকাশিত সংকলন"
+        },
+        {
+          "en": "The registration receipt",
+          "bn": "নিবন্ধনের রসিদ"
+        },
+        {
+          "en": "The list of sponsors",
+          "bn": "স্পন্সরের তালিকা"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Proceedings are how conference papers become citable publications.",
+        "bn": "Proceedings-এর মাধ্যমেই কনফারেন্স পেপার সাইটেশনযোগ্য প্রকাশনা হয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which track often suits early-stage work?",
+        "bn": "প্রাথমিক পর্যায়ের কাজের জন্য প্রায়ই কোনটি মানানসই?"
+      },
+      "options": [
+        {
+          "en": "A keynote",
+          "bn": "Keynote"
+        },
+        {
+          "en": "The closing session",
+          "bn": "সমাপনী পর্ব"
+        },
+        {
+          "en": "A workshop",
+          "bn": "Workshop"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Workshops are made for focused and developing work.",
+        "bn": "Workshop কেন্দ্রীভূত ও বিকাশমান কাজের জন্য।"
+      }
+    },
+    {
+      "question": {
+        "en": "May you submit one paper to two conferences at the same time?",
+        "bn": "একটি পেপার একসাথে দুই কনফারেন্সে জমা দেওয়া যায়?"
+      },
+      "options": [
+        {
+          "en": "Yes, always",
+          "bn": "হ্যাঁ, সব সময়"
+        },
+        {
+          "en": "No, unless the rules of both explicitly allow it",
+          "bn": "না, দুটির নিয়মে স্পষ্ট অনুমতি না থাকলে"
+        },
+        {
+          "en": "Yes, if the title differs",
+          "bn": "হ্যাঁ, শিরোনাম আলাদা হলে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Dual submission is usually forbidden.",
+        "bn": "Dual submission সাধারণত নিষিদ্ধ।"
+      }
+    }
+  ]
+}

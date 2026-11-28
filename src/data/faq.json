@@ -1,0 +1,68 @@
+[
+  {
+    "id": "faq-start",
+    "question": {
+      "en": "Where should I start?",
+      "bn": "কোথা থেকে শুরু করব?"
+    },
+    "answer": {
+      "en": "Start with Course Overview (section 3), then read the Learning Roadmap.",
+      "bn": "কোর্স পরিচিতি (অংশ ৩) দিয়ে শুরু করুন, তারপর শেখার রোডম্যাপ দেখুন।"
+    }
+  },
+  {
+    "id": "faq-language",
+    "question": {
+      "en": "Which languages are available?",
+      "bn": "কোন কোন ভাষায় পড়া যায়?"
+    },
+    "answer": {
+      "en": "English and Bangla. Use the language switch at the top of any page.",
+      "bn": "ইংরেজি ও বাংলা। যেকোনো পেজের উপরের ভাষা বদলানোর বোতাম ব্যবহার করুন।"
+    }
+  },
+  {
+    "id": "faq-account",
+    "question": {
+      "en": "Do I need an account?",
+      "bn": "অ্যাকাউন্ট খুলতে হবে?"
+    },
+    "answer": {
+      "en": "No. The website has no login or user accounts.",
+      "bn": "না। ওয়েবসাইটে কোনো লগইন বা ব্যবহারকারী অ্যাকাউন্ট নেই।"
+    }
+  },
+  {
+    "id": "faq-certificate",
+    "question": {
+      "en": "Is there a certificate?",
+      "bn": "সার্টিফিকেট পাওয়া যাবে?"
+    },
+    "answer": {
+      "en": "No. Certificates are not offered at present.",
+      "bn": "না। বর্তমানে কোনো সার্টিফিকেট দেওয়া হয় না।"
+    }
+  },
+  {
+    "id": "faq-unverified",
+    "question": {
+      "en": "What does “Unverified” mean?",
+      "bn": "“যাচাই করা হয়নি” (Unverified) মানে কী?"
+    },
+    "answer": {
+      "en": "The research entry has not yet been checked against its DOI, arXiv or publisher page. Check the source yourself before citing it.",
+      "bn": "গবেষণার তথ্যটি এখনো DOI, arXiv বা প্রকাশকের পেজের সাথে মিলিয়ে দেখা হয়নি। সাইট করার আগে নিজে উৎস যাচাই করুন।"
+    }
+  },
+  {
+    "id": "faq-cases",
+    "question": {
+      "en": "Are the case studies real projects?",
+      "bn": "কেস স্টাডিগুলো কি বাস্তব প্রজেক্ট?"
+    },
+    "answer": {
+      "en": "No. They are teaching scenarios and contain no results.",
+      "bn": "না। এগুলো শিক্ষামূলক দৃশ্যকল্প এবং এতে কোনো ফলাফল নেই।"
+    }
+  }
+]

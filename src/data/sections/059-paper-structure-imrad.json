@@ -1,0 +1,274 @@
+{
+  "id": "059-paper-structure-imrad",
+  "number": 59,
+  "module": "paper-writing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Paper Structure (IMRaD)",
+    "bn": "পেপারের গঠন (IMRaD)"
+  },
+  "summary": {
+    "en": "The common IMRaD structure of a research paper and what each part must answer.",
+    "bn": "গবেষণা পেপারের প্রচলিত IMRaD গঠন এবং প্রতিটি অংশ কোন প্রশ্নের উত্তর দেয়।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "IMRaD stands for Introduction, Methods, Results and Discussion. Computer science papers often add Related Work and rename sections, so follow your venue's instructions and recent papers from it.",
+        "bn": "IMRaD মানে Introduction, Methods, Results and Discussion। কম্পিউটার সায়েন্সের পেপারে প্রায়ই Related Work যোগ হয় ও অংশের নাম বদলায়, তাই venue-র নির্দেশনা ও সাম্প্রতিক পেপার অনুসরণ করুন।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "What each part answers",
+        "bn": "প্রতিটি অংশ যে প্রশ্নের উত্তর দেয়"
+      },
+      "headers": [
+        {
+          "en": "Part",
+          "bn": "অংশ"
+        },
+        {
+          "en": "Reader's question",
+          "bn": "পাঠকের প্রশ্ন"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Title and abstract",
+            "bn": "শিরোনাম ও Abstract"
+          },
+          {
+            "en": "Should I read this?",
+            "bn": "এটি পড়ব কি?"
+          }
+        ],
+        [
+          {
+            "en": "Introduction",
+            "bn": "Introduction"
+          },
+          {
+            "en": "What problem, why, and what is contributed?",
+            "bn": "কী সমস্যা, কেন, কী অবদান?"
+          }
+        ],
+        [
+          {
+            "en": "Related work",
+            "bn": "Related Work"
+          },
+          {
+            "en": "How does it differ from earlier work?",
+            "bn": "আগের কাজ থেকে কীভাবে আলাদা?"
+          }
+        ],
+        [
+          {
+            "en": "Methods",
+            "bn": "Methods"
+          },
+          {
+            "en": "What exactly was done?",
+            "bn": "ঠিক কী করা হয়েছে?"
+          }
+        ],
+        [
+          {
+            "en": "Results",
+            "bn": "Results"
+          },
+          {
+            "en": "What was found?",
+            "bn": "কী পাওয়া গেল?"
+          }
+        ],
+        [
+          {
+            "en": "Discussion",
+            "bn": "Discussion"
+          },
+          {
+            "en": "What does it mean and where are the limits?",
+            "bn": "অর্থ কী, সীমা কোথায়?"
+          }
+        ],
+        [
+          {
+            "en": "Conclusion and references",
+            "bn": "Conclusion ও References"
+          },
+          {
+            "en": "What should I remember, and on what does it rest?",
+            "bn": "কী মনে রাখব, ভিত্তি কী?"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A familiar structure lets readers find information quickly and shows gaps in your own argument.",
+        "bn": "পরিচিত গঠনে পাঠক দ্রুত তথ্য পান, আর আপনার যুক্তির ফাঁকও ধরা পড়ে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Get the venue's template and page limit.",
+          "bn": "venue-র template ও পৃষ্ঠাসীমা নিন।"
+        },
+        {
+          "en": "Make a one-line answer for each part.",
+          "bn": "প্রতিটি অংশের এক লাইনের উত্তর লিখুন।"
+        },
+        {
+          "en": "Draft figures, tables and Methods first.",
+          "bn": "আগে চিত্র, টেবিল ও Methods খসড়া করুন।"
+        },
+        {
+          "en": "Write Results and Discussion, then Introduction and Conclusion.",
+          "bn": "তারপর Results ও Discussion, পরে Introduction ও Conclusion।"
+        },
+        {
+          "en": "Write the abstract and title last, then check that all parts agree.",
+          "bn": "শেষে abstract ও শিরোনাম, তারপর সব অংশের মিল যাচাই।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A paper skeleton (teaching scenario)",
+        "bn": "পেপারের কাঠামো (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Introduction: students struggle with error messages. Related Work: three families of feedback tools. Method: hint generator. Experiment: two groups. Results: errors fixed and time. Discussion: where hints failed. Conclusion: what was learned.",
+        "bn": "Introduction: error message বুঝতে শিক্ষার্থীর কষ্ট। Related Work: ফিডব্যাক টুলের তিন ধারা। Method: hint generator। Experiment: দুই দল। Results: ঠিক করা error ও সময়। Discussion: কোথায় hint ব্যর্থ। Conclusion: কী শেখা গেল।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Writing front to back and rewriting everything later.",
+          "bn": "শুরু থেকে শেষ ক্রমে লিখে পরে সব নতুন করে লেখা।"
+        },
+        {
+          "en": "Mixing new results into the Conclusion.",
+          "bn": "Conclusion-এ নতুন ফল।"
+        },
+        {
+          "en": "Promising something in the Introduction that never appears.",
+          "bn": "Introduction-এ বলা জিনিস পরে না থাকা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "The structure follows the venue.",
+          "bn": "গঠন venue অনুযায়ী।"
+        },
+        {
+          "en": "Each part answers its question.",
+          "bn": "প্রতিটি অংশ নিজের প্রশ্নের উত্তর দেয়।"
+        },
+        {
+          "en": "Claims, methods and results agree.",
+          "bn": "দাবি, পদ্ধতি ও ফল সংগত।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Structure your article (IEEE Author Center)",
+            "bn": "আর্টিকেলের গঠন (IEEE Author Center)"
+          },
+          "url": "https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-journal-article/create-the-text-of-your-article/structure-your-article/"
+        },
+        {
+          "label": {
+            "en": "Abstract",
+            "bn": "সারসংক্ষেপ (Abstract)"
+          },
+          "url": "/sections/061-abstract"
+        },
+        {
+          "label": {
+            "en": "Introduction",
+            "bn": "ভূমিকা (Introduction)"
+          },
+          "url": "/sections/063-introduction"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-059",
+  "related": [
+    "063-introduction",
+    "065-writing-the-methodology",
+    "057-writing-results"
+  ],
+  "updated": "2026-11-28"
+}

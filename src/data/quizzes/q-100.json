@@ -1,0 +1,81 @@
+{
+  "id": "q-100",
+  "sectionId": "100-journal-quartiles-q1-q4",
+  "questions": [
+    {
+      "question": {
+        "en": "What is Q1?",
+        "bn": "Q1 কী?"
+      },
+      "options": [
+        {
+          "en": "The first journal ever published",
+          "bn": "প্রথম প্রকাশিত জার্নাল"
+        },
+        {
+          "en": "The top quarter of a category by the chosen metric",
+          "bn": "নির্বাচিত metric-এ category-র শীর্ষ চতুর্থাংশ"
+        },
+        {
+          "en": "The first issue of a year",
+          "bn": "বছরের প্রথম সংখ্যা"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Quartiles split a ranked category into four.",
+        "bn": "quartile ক্রমানুসারে সাজানো category-কে চার ভাগ করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Can one journal have different quartiles?",
+        "bn": "একটি জার্নালের ভিন্ন quartile হতে পারে?"
+      },
+      "options": [
+        {
+          "en": "Yes, across categories, sources and years",
+          "bn": "হ্যাঁ, category, উৎস ও বছরভেদে"
+        },
+        {
+          "en": "No, never",
+          "bn": "না, কখনো না"
+        },
+        {
+          "en": "Only if renamed",
+          "bn": "শুধু নাম বদলালে"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "That is why details must be reported.",
+        "bn": "তাই বিস্তারিত লিখতে হয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which source uses SJR?",
+        "bn": "কোন উৎস SJR ব্যবহার করে?"
+      },
+      "options": [
+        {
+          "en": "ORCID",
+          "bn": "ORCID"
+        },
+        {
+          "en": "EasyChair",
+          "bn": "EasyChair"
+        },
+        {
+          "en": "SCImago",
+          "bn": "SCImago"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "SCImago ranks journals with the SJR indicator.",
+        "bn": "SCImago SJR নির্দেশক দিয়ে ক্রম করে।"
+      }
+    }
+  ]
+}

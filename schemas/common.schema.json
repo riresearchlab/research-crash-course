@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "common.schema.json",
+  "definitions": {
+    "text": {
+      "type": "object",
+      "description": "Bilingual text. English is required; Bangla may be added later.",
+      "properties": {
+        "en": {
+          "type": "string"
+        },
+        "bn": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "en"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

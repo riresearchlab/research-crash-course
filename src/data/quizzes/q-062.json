@@ -1,0 +1,81 @@
+{
+  "id": "q-062",
+  "sectionId": "062-keywords",
+  "questions": [
+    {
+      "question": {
+        "en": "What should keywords describe?",
+        "bn": "keyword কী বর্ণনা করবে?"
+      },
+      "options": [
+        {
+          "en": "The authors' hobbies",
+          "bn": "লেখকের শখ"
+        },
+        {
+          "en": "Page formatting",
+          "bn": "পৃষ্ঠার সাজ"
+        },
+        {
+          "en": "Main topic, method and application",
+          "bn": "মূল বিষয়, পদ্ধতি ও প্রয়োগ"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "They represent what the paper is about.",
+        "bn": "পেপার কী নিয়ে তা বোঝায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "What if a venue gives a controlled term list?",
+        "bn": "venue নির্দিষ্ট তালিকা দিলে?"
+      },
+      "options": [
+        {
+          "en": "Ignore it",
+          "bn": "উপেক্ষা করবেন"
+        },
+        {
+          "en": "Choose terms from it as instructed",
+          "bn": "নির্দেশমতো সেখান থেকে নেবেন"
+        },
+        {
+          "en": "Copy the whole list",
+          "bn": "পুরো তালিকা কপি"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Submission rules take priority.",
+        "bn": "জমার নিয়ম অগ্রাধিকার পায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Should unrelated trending terms be added?",
+        "bn": "অসম্পর্কিত ট্রেন্ডিং শব্দ যোগ করবেন?"
+      },
+      "options": [
+        {
+          "en": "No",
+          "bn": "না"
+        },
+        {
+          "en": "Yes, always",
+          "bn": "হ্যাঁ, সব সময়"
+        },
+        {
+          "en": "Only in journals",
+          "bn": "শুধু জার্নালে"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "They mislead readers and reviewers.",
+        "bn": "এতে পাঠক ও রিভিউয়ার বিভ্রান্ত হন।"
+      }
+    }
+  ]
+}

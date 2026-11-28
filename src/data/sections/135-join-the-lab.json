@@ -1,0 +1,22 @@
+{
+  "id": "135-join-the-lab",
+  "number": 135,
+  "module": "lab",
+  "kind": "page",
+  "status": "ready",
+  "title": {
+    "en": "Join the Lab",
+    "bn": "ল্যাবে যোগ দিন"
+  },
+  "summary": {
+    "en": "",
+    "bn": ""
+  },
+  "level": "beginner",
+  "readingMinutes": 0,
+  "blocks": [],
+  "quizId": "",
+  "related": [],
+  "updated": "",
+  "page": "join"
+}

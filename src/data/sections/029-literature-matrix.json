@@ -1,0 +1,279 @@
+{
+  "id": "029-literature-matrix",
+  "number": 29,
+  "module": "literature-review",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Literature Matrix",
+    "bn": "Literature Matrix তৈরি"
+  },
+  "summary": {
+    "en": "Building a table that records the same facts about every paper so that comparison becomes easy.",
+    "bn": "প্রতিটি পেপারের একই তথ্য এক টেবিলে রেখে তুলনা সহজ করা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A literature matrix has one row per paper and one column per question you ask of every paper. A spreadsheet is enough.",
+        "bn": "Literature Matrix-এ প্রতি পেপারে একটি সারি এবং প্রতিটি পেপারকে করা প্রশ্নের জন্য একটি কলাম থাকে। একটি spreadsheet-ই যথেষ্ট।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Example matrix with invented papers (teaching scenario)",
+        "bn": "কাল্পনিক পেপারের উদাহরণ matrix (শিক্ষামূলক)"
+      },
+      "headers": [
+        {
+          "en": "Paper",
+          "bn": "পেপার"
+        },
+        {
+          "en": "Data",
+          "bn": "ডেটা"
+        },
+        {
+          "en": "Method",
+          "bn": "পদ্ধতি"
+        },
+        {
+          "en": "Measure",
+          "bn": "মেট্রিক"
+        },
+        {
+          "en": "Limitation",
+          "bn": "সীমাবদ্ধতা"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "P1",
+            "bn": "P1"
+          },
+          {
+            "en": "English messages",
+            "bn": "ইংরেজি বার্তা"
+          },
+          {
+            "en": "Linear classifier",
+            "bn": "Linear classifier"
+          },
+          {
+            "en": "Accuracy",
+            "bn": "Accuracy"
+          },
+          {
+            "en": "Classes unbalanced",
+            "bn": "class অসম"
+          }
+        ],
+        [
+          {
+            "en": "P2",
+            "bn": "P2"
+          },
+          {
+            "en": "English messages",
+            "bn": "ইংরেজি বার্তা"
+          },
+          {
+            "en": "Neural network",
+            "bn": "Neural network"
+          },
+          {
+            "en": "F1-score",
+            "bn": "F1-score"
+          },
+          {
+            "en": "No cost report",
+            "bn": "খরচ জানানো নেই"
+          }
+        ],
+        [
+          {
+            "en": "P3",
+            "bn": "P3"
+          },
+          {
+            "en": "Bangla messages",
+            "bn": "বাংলা বার্তা"
+          },
+          {
+            "en": "Linear classifier",
+            "bn": "Linear classifier"
+          },
+          {
+            "en": "F1-score",
+            "bn": "F1-score"
+          },
+          {
+            "en": "Small dataset",
+            "bn": "ছোট ডেটাসেট"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Patterns and gaps that hide in long notes become visible when facts sit side by side.",
+        "bn": "লম্বা নোটে লুকানো ধারা ও ফাঁক পাশাপাশি রাখলে চোখে পড়ে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Choose columns from your question: setting, data, method, measure, result, limitation, notes.",
+          "bn": "প্রশ্ন থেকে কলাম বাছুন: পরিবেশ, ডেটা, পদ্ধতি, মেট্রিক, ফল, সীমাবদ্ধতা, নোট।"
+        },
+        {
+          "en": "Fill three papers, then adjust the columns.",
+          "bn": "তিনটি পেপার ভরে কলাম ঠিক করুন।"
+        },
+        {
+          "en": "Write \"not reported\" when information is absent.",
+          "bn": "তথ্য না থাকলে \"উল্লেখ নেই\" লিখুন।"
+        },
+        {
+          "en": "Separate the authors' statements from your judgement.",
+          "bn": "লেখকের কথা ও নিজের বিচার আলাদা কলামে রাখুন।"
+        },
+        {
+          "en": "Sort and filter to find groups and empty areas.",
+          "bn": "sort ও filter করে দল ও ফাঁকা জায়গা খুঁজুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Reading the matrix (teaching scenario)",
+        "bn": "matrix পড়া (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "In the table above, only P3 uses Bangla data, and it does not use a neural network. This suggests a comparison worth searching for, but three invented rows are far too few to claim a real gap.",
+        "bn": "ওপরের টেবিলে শুধু P3 বাংলা ডেটা ব্যবহার করে, এবং সেটি neural network নেয়নি। এতে খোঁজার মতো একটি তুলনার ইঙ্গিত মেলে, কিন্তু তিনটি কাল্পনিক সারি থেকে আসল ফাঁক দাবি করা যায় না।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Comparing accuracy values from different datasets as if equal.",
+          "bn": "ভিন্ন ডেটাসেটের accuracy সমান ধরে তুলনা।"
+        },
+        {
+          "en": "Leaving cells blank so that \"unread\" and \"not reported\" look the same.",
+          "bn": "ঘর ফাঁকা রাখা, ফলে \"পড়িনি\" ও \"উল্লেখ নেই\" এক দেখায়।"
+        },
+        {
+          "en": "Adding so many columns that the table is never completed.",
+          "bn": "এত কলাম যে টেবিল কখনো শেষ হয় না।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Columns match my question.",
+          "bn": "কলাম প্রশ্নের সাথে মানানসই।"
+        },
+        {
+          "en": "Absent facts say \"not reported\".",
+          "bn": "অনুপস্থিত তথ্যে \"উল্লেখ নেই\"।"
+        },
+        {
+          "en": "Page numbers support key values.",
+          "bn": "গুরুত্বপূর্ণ মানের পৃষ্ঠা নম্বর আছে।"
+        },
+        {
+          "en": "My opinions are marked as mine.",
+          "bn": "নিজের মত আলাদা চিহ্নিত।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Critical Analysis and Synthesis",
+            "bn": "সমালোচনামূলক বিশ্লেষণ ও সংশ্লেষণ"
+          },
+          "url": "/sections/030-critical-analysis-and-synthesis"
+        },
+        {
+          "label": {
+            "en": "Identifying Research Gaps",
+            "bn": "গবেষণার ফাঁক (Research Gap) চিহ্নিত করা"
+          },
+          "url": "/sections/013-identifying-research-gaps"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-029",
+  "related": [
+    "026-how-to-read-a-paper",
+    "030-critical-analysis-and-synthesis",
+    "013-identifying-research-gaps"
+  ],
+  "updated": "2026-11-28"
+}

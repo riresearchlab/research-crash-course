@@ -1,0 +1,366 @@
+{
+  "id": "061-abstract",
+  "number": 61,
+  "module": "paper-writing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Abstract",
+    "bn": "সারসংক্ষেপ (Abstract)"
+  },
+  "summary": {
+    "en": "An abstract is a short, self-contained summary that tells readers what you studied, how, what you found and why it matters.",
+    "bn": "সারসংক্ষেপ (Abstract) হলো একটি ছোট, স্বয়ংসম্পূর্ণ সারাংশ, যা পাঠককে জানায় আপনি কী নিয়ে, কীভাবে কাজ করেছেন, কী পেয়েছেন এবং তা কেন গুরুত্বপূর্ণ।"
+  },
+  "level": "beginner",
+  "readingMinutes": 8,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The abstract is the short summary at the start of a paper. Many readers see only the title and the abstract before deciding whether to open the paper. It must make sense on its own, without the figures, tables or reference list.",
+        "bn": "পেপারের শুরুতে থাকা ছোট সারাংশটিই সারসংক্ষেপ (Abstract)। অনেক পাঠক শুধু শিরোনাম ও Abstract দেখেই ঠিক করেন পেপারটি খুলবেন কি না। তাই চিত্র, টেবিল বা রেফারেন্স তালিকা ছাড়াই এটি বোধগম্য হতে হবে।"
+      }
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": {
+        "en": "Check your venue first",
+        "bn": "আগে venue-র নিয়ম দেখুন"
+      },
+      "text": {
+        "en": "Word limits and rules differ. For example, IEEE's author guidance for journal articles asks for a single, self-contained paragraph of up to 250 words. Always follow the instructions of the journal or conference you submit to.",
+        "bn": "শব্দসীমা ও নিয়ম একেক জায়গায় একেক রকম। যেমন, IEEE জার্নাল আর্টিকেলের লেখক-নির্দেশিকায় সর্বোচ্চ ২৫০ শব্দের একটি স্বয়ংসম্পূর্ণ অনুচ্ছেদ চাওয়া হয়। যেখানে জমা দেবেন, সেই জার্নাল বা কনফারেন্সের নির্দেশনাই অনুসরণ করুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "It helps readers decide quickly whether your work is relevant to them.",
+          "bn": "পাঠক দ্রুত বুঝতে পারেন আপনার কাজ তাঁর জন্য প্রাসঙ্গিক কি না।"
+        },
+        {
+          "en": "Editors and reviewers read it first, so it shapes their first impression.",
+          "bn": "সম্পাদক ও রিভিউয়ার এটি প্রথমে পড়েন, তাই প্রথম ধারণা এখান থেকেই তৈরি হয়।"
+        },
+        {
+          "en": "Databases and search engines often show it, so clear key terms help others find the paper.",
+          "bn": "ডেটাবেস ও সার্চ ইঞ্জিন প্রায়ই এটি দেখায়, তাই স্পষ্ট মূল শব্দ থাকলে অন্যরা পেপারটি সহজে খুঁজে পান।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Write the abstract after the main results are ready, then revise it whenever the paper changes. Draft one or two sentences for each part below.",
+        "bn": "মূল ফলাফল তৈরি হওয়ার পর Abstract লিখুন, এবং পেপার বদলালে এটিও সংশোধন করুন। নিচের প্রতিটি অংশের জন্য এক-দুটি বাক্য লিখুন।"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Background: name the area and why it matters, in one sentence.",
+          "bn": "পটভূমি (Background): এক বাক্যে ক্ষেত্রটি ও তার গুরুত্ব বলুন।"
+        },
+        {
+          "en": "Problem: say what is missing or difficult in existing work.",
+          "bn": "সমস্যা (Problem): আগের কাজে কী নেই বা কোথায় অসুবিধা তা বলুন।"
+        },
+        {
+          "en": "Method: describe what you did, including the data and the main comparison.",
+          "bn": "পদ্ধতি (Method): কী করেছেন বলুন, ডেটা ও মূল তুলনাসহ।"
+        },
+        {
+          "en": "Results: report the most important finding with the real number and its unit or metric.",
+          "bn": "ফলাফল (Results): সবচেয়ে গুরুত্বপূর্ণ ফলটি আসল সংখ্যা ও একক বা metric-সহ জানান।"
+        },
+        {
+          "en": "Conclusion: explain what the finding means and where its limits are.",
+          "bn": "উপসংহার (Conclusion): ফলটির অর্থ কী এবং এর সীমা কোথায় তা বলুন।"
+        },
+        {
+          "en": "Edit: remove citations, undefined abbreviations and any claim the paper does not support. Count the words.",
+          "bn": "সম্পাদনা: সাইটেশন, অব্যাখ্যাত সংক্ষিপ্ত রূপ এবং পেপারে প্রমাণ নেই এমন দাবি বাদ দিন। শব্দ গুনুন।"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "The five parts of an abstract",
+        "bn": "Abstract-এর পাঁচটি অংশ"
+      },
+      "headers": [
+        {
+          "en": "Part",
+          "bn": "অংশ"
+        },
+        {
+          "en": "Question it answers",
+          "bn": "যে প্রশ্নের উত্তর দেয়"
+        },
+        {
+          "en": "Sentence starter (English)",
+          "bn": "বাক্য শুরুর নমুনা (ইংরেজি)"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Background",
+            "bn": "পটভূমি"
+          },
+          {
+            "en": "Why does this area matter?",
+            "bn": "এই ক্ষেত্রটি কেন গুরুত্বপূর্ণ?"
+          },
+          {
+            "en": "… is widely used for …",
+            "bn": "… is widely used for …"
+          }
+        ],
+        [
+          {
+            "en": "Problem",
+            "bn": "সমস্যা"
+          },
+          {
+            "en": "What is still unsolved?",
+            "bn": "কোন সমস্যা এখনো সমাধান হয়নি?"
+          },
+          {
+            "en": "However, little is known about …",
+            "bn": "However, little is known about …"
+          }
+        ],
+        [
+          {
+            "en": "Method",
+            "bn": "পদ্ধতি"
+          },
+          {
+            "en": "What did you do?",
+            "bn": "আপনি কী করেছেন?"
+          },
+          {
+            "en": "We compare … using …",
+            "bn": "We compare … using …"
+          }
+        ],
+        [
+          {
+            "en": "Results",
+            "bn": "ফলাফল"
+          },
+          {
+            "en": "What did you find?",
+            "bn": "আপনি কী পেয়েছেন?"
+          },
+          {
+            "en": "The results show that …",
+            "bn": "The results show that …"
+          }
+        ],
+        [
+          {
+            "en": "Conclusion",
+            "bn": "উপসংহার"
+          },
+          {
+            "en": "What does it mean?",
+            "bn": "এর অর্থ কী?"
+          },
+          {
+            "en": "These findings suggest …",
+            "bn": "These findings suggest …"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Illustrative abstract (invented study, no real results)",
+        "bn": "নমুনা Abstract (কাল্পনিক গবেষণা, কোনো বাস্তব ফল নয়)"
+      },
+      "text": {
+        "en": "Student feedback is often written in a mix of Bangla and English. However, it is unclear how well common text classifiers handle such code-mixed writing. We compare a classical baseline with a fine-tuned multilingual model on [N] annotated comments, using macro-F1 on a held-out test set. The fine-tuned model scored [X], compared with [Y] for the baseline, and most remaining errors involved [error type]. These results apply to the studied course feedback only; wider claims need data from other settings.",
+        "bn": "শিক্ষার্থীদের মতামত প্রায়ই বাংলা ও ইংরেজি মিশিয়ে লেখা হয়। কিন্তু প্রচলিত text classifier এমন code-mixed লেখা কতটা ভালোভাবে সামলাতে পারে তা স্পষ্ট নয়। আমরা [N]টি annotate করা মন্তব্যে একটি সাধারণ baseline-এর সাথে একটি fine-tune করা বহুভাষিক মডেলের তুলনা করি এবং আলাদা রাখা test set-এ macro-F1 মাপি। fine-tune করা মডেলের স্কোর [X], আর baseline-এর [Y]; বাকি ভুলের বেশিরভাগ ছিল [ভুলের ধরন] সংক্রান্ত। এই ফল শুধু গবেষণায় ব্যবহৃত কোর্স-মতামতের জন্য প্রযোজ্য; বৃহত্তর দাবির জন্য অন্য পরিবেশের ডেটা দরকার।"
+      }
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": {
+        "en": "Never invent numbers",
+        "bn": "কখনো সংখ্যা বানাবেন না"
+      },
+      "text": {
+        "en": "Replace every placeholder such as [X] with a value you really measured. If an experiment is not finished, the abstract cannot report its result.",
+        "bn": "[X]-এর মতো প্রতিটি ফাঁকা জায়গায় আপনার সত্যিকার মাপা মান বসান। পরীক্ষা শেষ না হলে Abstract-এ তার ফল লেখা যাবে না।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Spending most of the words on background and very few on results.",
+          "bn": "বেশিরভাগ শব্দ পটভূমিতে খরচ করে ফলাফলে খুব কম লেখা।"
+        },
+        {
+          "en": "Writing vague claims such as 'good results were obtained' without a measure.",
+          "bn": "কোনো মাপ ছাড়া 'ভালো ফল পাওয়া গেছে' ধরনের অস্পষ্ট দাবি করা।"
+        },
+        {
+          "en": "Adding information that does not appear in the paper.",
+          "bn": "পেপারে নেই এমন তথ্য যোগ করা।"
+        },
+        {
+          "en": "Including citations, figure numbers or unexplained abbreviations.",
+          "bn": "সাইটেশন, চিত্রের নম্বর বা অব্যাখ্যাত সংক্ষিপ্ত রূপ রাখা।"
+        },
+        {
+          "en": "Claiming more than the evidence shows.",
+          "bn": "প্রমাণের চেয়ে বড় দাবি করা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "It states the problem, method, main result and meaning.",
+          "bn": "সমস্যা, পদ্ধতি, মূল ফল ও তাৎপর্য বলা হয়েছে।"
+        },
+        {
+          "en": "It can be understood without reading the paper.",
+          "bn": "পেপার না পড়েও বোঝা যায়।"
+        },
+        {
+          "en": "Every number matches the results section.",
+          "bn": "প্রতিটি সংখ্যা ফলাফল অংশের সাথে মেলে।"
+        },
+        {
+          "en": "Important key terms appear naturally.",
+          "bn": "গুরুত্বপূর্ণ মূল শব্দগুলো স্বাভাবিকভাবে এসেছে।"
+        },
+        {
+          "en": "It follows the word limit and format of the venue.",
+          "bn": "venue-র শব্দসীমা ও বিন্যাস মানা হয়েছে।"
+        }
+      ]
+    },
+    {
+      "type": "download",
+      "file": "/downloads/abstract-template.txt",
+      "label": {
+        "en": "Download the abstract template",
+        "bn": "Abstract টেমপ্লেট ডাউনলোড করুন"
+      }
+    },
+    {
+      "type": "download",
+      "file": "/downloads/abstract-checklist.txt",
+      "label": {
+        "en": "Download the abstract checklist",
+        "bn": "Abstract চেকলিস্ট ডাউনলোড করুন"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Abstracts – The Writing Center, UNC-Chapel Hill",
+            "bn": "Abstracts – The Writing Center, UNC-Chapel Hill"
+          },
+          "url": "https://writingcenter.unc.edu/tips-and-tools/abstracts/",
+          "note": {
+            "en": "Types of abstracts and how to revise them",
+            "bn": "Abstract-এর ধরন ও সংশোধনের উপায়"
+          }
+        },
+        {
+          "label": {
+            "en": "Philip Koopman, How to Write an Abstract",
+            "bn": "Philip Koopman, How to Write an Abstract"
+          },
+          "url": "https://users.ece.cmu.edu/~koopman/essays/abstract.html",
+          "note": {
+            "en": "A short essay on the five parts",
+            "bn": "পাঁচটি অংশ নিয়ে একটি ছোট প্রবন্ধ"
+          }
+        },
+        {
+          "label": {
+            "en": "IEEE Author Center: Structure Your Article",
+            "bn": "IEEE Author Center: Structure Your Article"
+          },
+          "url": "https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-journal-article/create-the-text-of-your-article/structure-your-article/",
+          "note": {
+            "en": "IEEE journal rules for titles and abstracts",
+            "bn": "শিরোনাম ও Abstract নিয়ে IEEE জার্নালের নিয়ম"
+          }
+        }
+      ]
+    }
+  ],
+  "quizId": "q-061",
+  "related": [
+    "060-title",
+    "062-keywords"
+  ],
+  "updated": "2026-11-27"
+}

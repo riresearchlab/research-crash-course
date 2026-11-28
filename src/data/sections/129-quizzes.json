@@ -1,0 +1,22 @@
+{
+  "id": "129-quizzes",
+  "number": 129,
+  "module": "career-and-resources",
+  "kind": "page",
+  "status": "ready",
+  "title": {
+    "en": "Quizzes",
+    "bn": "কুইজ"
+  },
+  "summary": {
+    "en": "",
+    "bn": ""
+  },
+  "level": "beginner",
+  "readingMinutes": 0,
+  "blocks": [],
+  "quizId": "",
+  "related": [],
+  "updated": "",
+  "page": "quizzes"
+}

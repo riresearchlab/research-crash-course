@@ -1,0 +1,19 @@
+COVER LETTER TEMPLATE
+(শুধু সত্য বিবৃতি রাখুন; জার্নালের author guideline মিলিয়ে নিন।)
+
+Date:
+
+Dear Professor [Editor name],
+
+We submit "[Title]" for consideration as a [article type] in [Journal].
+The paper addresses [problem]. We [what was done] and found [main finding].
+It fits the journal because [specific reason].
+
+This work is original and is not under review elsewhere.
+Earlier versions: [none / details]
+Funding: [details / none]
+Conflicts of interest: [details / none]
+All authors have approved this submission.
+
+Sincerely,
+[Name, affiliation, email]

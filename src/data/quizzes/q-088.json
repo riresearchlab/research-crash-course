@@ -1,0 +1,81 @@
+{
+  "id": "q-088",
+  "sectionId": "088-top-networking-security-and-systems-conferences",
+  "questions": [
+    {
+      "question": {
+        "en": "Which systems may you test in security research?",
+        "bn": "security গবেষণায় কোন সিস্টেম পরীক্ষা করা যায়?"
+      },
+      "options": [
+        {
+          "en": "Any public website",
+          "bn": "যেকোনো পাবলিক ওয়েবসাইট"
+        },
+        {
+          "en": "Those you own or have permission to test",
+          "bn": "নিজের বা অনুমতি পাওয়া সিস্টেম"
+        },
+        {
+          "en": "A rival university's server",
+          "bn": "অন্য বিশ্ববিদ্যালয়ের server"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Unauthorised testing is unethical and often illegal.",
+        "bn": "অনুমতিহীন পরীক্ষা অনৈতিক ও প্রায়ই বেআইনি।"
+      }
+    },
+    {
+      "question": {
+        "en": "What is a threat model?",
+        "bn": "threat model কী?"
+      },
+      "options": [
+        {
+          "en": "A statement of what the attacker can and cannot do",
+          "bn": "আক্রমণকারী কী পারে আর পারে না তার বিবরণ"
+        },
+        {
+          "en": "A 3D drawing",
+          "bn": "ত্রিমাত্রিক ছবি"
+        },
+        {
+          "en": "A list of authors",
+          "bn": "লেখক তালিকা"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "It defines what the defence claims to handle.",
+        "bn": "এটি defence-এর দাবির সীমা ঠিক করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What helps reviewers trust a systems result?",
+        "bn": "systems ফলে রিভিউয়ারের আস্থা বাড়ায় কী?"
+      },
+      "options": [
+        {
+          "en": "A bright logo",
+          "bn": "রঙিন লোগো"
+        },
+        {
+          "en": "Fewer details",
+          "bn": "কম বিবরণ"
+        },
+        {
+          "en": "A clearly described testbed and fair measurement",
+          "bn": "স্পষ্ট testbed ও ন্যায্য পরিমাপ"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Measurements need context to be interpreted.",
+        "bn": "প্রেক্ষাপট ছাড়া পরিমাপ বোঝা যায় না।"
+      }
+    }
+  ]
+}

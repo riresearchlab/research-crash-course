@@ -1,0 +1,190 @@
+{
+  "id": "128-video-lessons",
+  "number": 128,
+  "module": "career-and-resources",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Video Lessons",
+    "bn": "ভিডিও লেসন"
+  },
+  "summary": {
+    "en": "How to use outside videos well; this course does not yet host videos.",
+    "bn": "বাইরের ভিডিও ভালোভাবে ব্যবহার; কোর্সে এখনো নিজস্ব ভিডিও নেই।"
+  },
+  "level": "beginner",
+  "readingMinutes": 2,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "This course has no video lessons yet. All lessons are available as text in English and Bangla. When the lab records videos, they can be added to this page.",
+        "bn": "এই কোর্সে এখনো কোনো ভিডিও লেসন নেই। সব পাঠ ইংরেজি ও বাংলায় লিখিত আকারে আছে। ল্যাব ভিডিও রেকর্ড করলে এই পাতায় যোগ করা যাবে।"
+      }
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": {
+        "en": "Videos are coming later",
+        "bn": "ভিডিও পরে আসবে"
+      },
+      "text": {
+        "en": "Until then, use the written lessons, quizzes and practice assignments.",
+        "bn": "ততদিন লিখিত পাঠ, কুইজ ও অনুশীলনী ব্যবহার করুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Videos found elsewhere can help, but their quality varies and advice may be out of date.",
+        "bn": "অন্যত্র পাওয়া ভিডিও সাহায্য করতে পারে, তবে মান ভিন্ন এবং পরামর্শ পুরোনো হতে পারে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Choose videos from universities, scholarly societies or authors you can identify.",
+          "bn": "চেনা যায় এমন বিশ্ববিদ্যালয়, গবেষণা সংগঠন বা লেখকের ভিডিও বাছুন।"
+        },
+        {
+          "en": "Check the date and whether rules mentioned are still current.",
+          "bn": "তারিখ এবং বলা নিয়ম এখনো চালু কি না দেখুন।"
+        },
+        {
+          "en": "Take notes in your own words.",
+          "bn": "নিজের ভাষায় নোট নিন।"
+        },
+        {
+          "en": "Try one idea in your own project.",
+          "bn": "একটি ধারণা নিজের প্রকল্পে প্রয়োগ করুন।"
+        },
+        {
+          "en": "Confirm important claims with a written, official source.",
+          "bn": "গুরুত্বপূর্ণ দাবি লিখিত অফিসিয়াল উৎসে নিশ্চিত করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Active watching (teaching scenario)",
+        "bn": "সক্রিয় দেখা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A student pauses a video on statistics, repeats the calculation with a small dataset and notes one question for the supervisor.",
+        "bn": "শিক্ষার্থী statistics ভিডিও থামিয়ে ছোট dataset-এ হিসাবটি নিজে করেন এবং সুপারভাইজারের জন্য একটি প্রশ্ন টোকেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Watching many videos without doing any task.",
+          "bn": "কাজ না করে অনেক ভিডিও দেখা।"
+        },
+        {
+          "en": "Accepting publication \"shortcuts\".",
+          "bn": "প্রকাশনার \"shortcut\" মেনে নেওয়া।"
+        },
+        {
+          "en": "Citing a video when a primary source exists.",
+          "bn": "মূল উৎস থাকতে ভিডিও cite।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Source identified.",
+          "bn": "উৎস চিনেছি।"
+        },
+        {
+          "en": "Date checked.",
+          "bn": "তারিখ দেখেছি।"
+        },
+        {
+          "en": "Something practised.",
+          "bn": "কিছু অনুশীলন করেছি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Practice Assignments",
+            "bn": "অনুশীলনী অ্যাসাইনমেন্ট"
+          },
+          "url": "/sections/130-practice-assignments"
+        },
+        {
+          "label": {
+            "en": "Learning Roadmap",
+            "bn": "শেখার রোডম্যাপ"
+          },
+          "url": "/sections/004-learning-roadmap"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-128",
+  "related": [
+    "129-quizzes",
+    "130-practice-assignments",
+    "004-learning-roadmap"
+  ],
+  "updated": "2026-11-28"
+}

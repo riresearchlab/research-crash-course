@@ -1,0 +1,214 @@
+{
+  "id": "010-research-glossary",
+  "number": 10,
+  "module": "start-here",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Research Glossary",
+    "bn": "গবেষণা শব্দকোষ"
+  },
+  "summary": {
+    "en": "Plain-language meanings of the research terms used in this course, with a way to learn them.",
+    "bn": "কোর্সে ব্যবহৃত গবেষণার শব্দগুলোর সহজ অর্থ এবং সেগুলো আয়ত্ত করার উপায়।"
+  },
+  "level": "beginner",
+  "readingMinutes": 9,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "This glossary explains common research terms in plain language. The terms stay in English because you will meet them that way in papers, forms and review comments. The explanations are short working meanings; a field, university or venue may define a term more precisely.",
+        "bn": "এই শব্দকোষে গবেষণার প্রচলিত শব্দগুলো সহজ ভাষায় বোঝানো হয়েছে। শব্দগুলো ইংরেজিতেই রাখা হয়েছে, কারণ পেপার, ফর্ম ও রিভিউ মন্তব্যে আপনি এভাবেই পাবেন। ব্যাখ্যাগুলো কাজ চালানোর মতো সংক্ষিপ্ত অর্থ; কোনো শাখা, বিশ্ববিদ্যালয় বা venue (প্রকাশের জায়গা) আরও নির্দিষ্ট সংজ্ঞা দিতে পারে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Using a term correctly helps you search for papers, follow instructions and explain your work without confusion.",
+        "bn": "শব্দের সঠিক ব্যবহার জানলে পেপার খোঁজা, নির্দেশনা বোঝা এবং বিভ্রান্তি ছাড়া নিজের কাজ বোঝানো সহজ হয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "When you meet a new word in a paper, look for it here or use the search page.",
+          "bn": "পেপারে নতুন শব্দ পেলে এখানে বা সার্চ পেজে খুঁজুন।"
+        },
+        {
+          "en": "Check how the paper itself defines the term.",
+          "bn": "পেপারটি নিজে শব্দটির কী সংজ্ঞা দিয়েছে দেখুন।"
+        },
+        {
+          "en": "Write the meaning in your own words, with one example.",
+          "bn": "নিজের ভাষায় অর্থটি লিখুন, সাথে একটি উদাহরণ।"
+        },
+        {
+          "en": "Review your list each week.",
+          "bn": "প্রতি সপ্তাহে তালিকাটি ঝালিয়ে নিন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Terms",
+        "bn": "শব্দ ও অর্থ"
+      }
+    },
+    {
+      "type": "glossary"
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Reading a sentence with terms (teaching scenario)",
+        "bn": "পরিভাষাসহ একটি বাক্য পড়া (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "\"We tune the model on the validation set, report metrics on the test set and run an ablation study.\" In plain words: settings are chosen with one part of the data, the final quality is measured on data kept aside, and parts of the method are removed one at a time to see their effect.",
+        "bn": "\"We tune the model on the validation set, report metrics on the test set and run an ablation study.\" সহজ কথায়: ডেটার এক অংশ দিয়ে সেটিং ঠিক করা হয়, আলাদা রাখা ডেটায় চূড়ান্ত মান মাপা হয়, আর প্রভাব বোঝার জন্য পদ্ধতির অংশগুলো একটি একটি করে বাদ দিয়ে দেখা হয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Using a term because it sounds advanced, without knowing its meaning.",
+          "bn": "অর্থ না জেনে শুধু ভারী শোনায় বলে শব্দ ব্যবহার করা।"
+        },
+        {
+          "en": "Mixing up the validation set and the test set.",
+          "bn": "validation set ও test set গুলিয়ে ফেলা।"
+        },
+        {
+          "en": "Assuming that reproducibility and replicability mean the same in every field.",
+          "bn": "সব শাখায় reproducibility ও replicability-র অর্থ একই ধরে নেওয়া।"
+        },
+        {
+          "en": "Translating a technical term in a paper title or code.",
+          "bn": "পেপারের শিরোনাম বা কোডের পারিভাষিক শব্দ অনুবাদ করে ফেলা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "I can explain research question, research gap and contribution.",
+          "bn": "research question, research gap ও contribution বুঝিয়ে বলতে পারি।"
+        },
+        {
+          "en": "I know the difference between a validation set and a test set.",
+          "bn": "validation set ও test set-এর পার্থক্য জানি।"
+        },
+        {
+          "en": "I can explain plagiarism, fabrication and falsification.",
+          "bn": "plagiarism, fabrication ও falsification বুঝিয়ে বলতে পারি।"
+        },
+        {
+          "en": "I have started my own list of terms.",
+          "bn": "নিজের শব্দতালিকা শুরু করেছি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Definitions of research and development (US National Science Foundation)",
+            "bn": "গবেষণা ও উন্নয়নের সংজ্ঞা (US National Science Foundation)"
+          },
+          "url": "https://ncses.nsf.gov/pubs/ncses22209",
+          "note": {
+            "en": "Quotes the OECD Frascati Manual definitions",
+            "bn": "OECD-এর Frascati Manual-এর সংজ্ঞা উদ্ধৃত করা আছে"
+          }
+        },
+        {
+          "label": {
+            "en": "ACM Artifact Review and Badging",
+            "bn": "ACM Artifact Review and Badging"
+          },
+          "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current",
+          "note": {
+            "en": "Repeatability, reproducibility and replicability",
+            "bn": "Repeatability, Reproducibility ও Replicability-র সংজ্ঞা"
+          }
+        },
+        {
+          "label": {
+            "en": "Definition of research misconduct (US Office of Research Integrity)",
+            "bn": "গবেষণায় অসদাচরণের সংজ্ঞা (US Office of Research Integrity)"
+          },
+          "url": "https://ori.hhs.gov/definition-research-misconduct"
+        },
+        {
+          "label": {
+            "en": "Search the course",
+            "bn": "কোর্সে খুঁজুন"
+          },
+          "url": "/search"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-010",
+  "related": [
+    "005-what-is-research",
+    "007-research-life-cycle",
+    "046-reproducibility"
+  ],
+  "updated": "2026-11-28"
+}

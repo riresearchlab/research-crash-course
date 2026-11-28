@@ -1,0 +1,241 @@
+{
+  "id": "078-similarity-checking",
+  "number": 78,
+  "module": "research-ethics",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Similarity Checking",
+    "bn": "সাদৃশ্য যাচাই (Similarity Checking)"
+  },
+  "summary": {
+    "en": "What similarity software reports, what its percentage does not mean and how to review matches.",
+    "bn": "similarity সফটওয়্যার কী দেখায়, শতাংশ কী বোঝায় না এবং মিলগুলো কীভাবে পর্যালোচনা করবেন।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A similarity checker compares a document with a collection of sources and highlights matching text. Examples used by institutions and publishers include Turnitin and iThenticate. A match is not automatically plagiarism, and plagiarism of ideas may show no match.",
+        "bn": "similarity checker নথিকে উৎস-ভান্ডারের সাথে মিলিয়ে একই লেখা চিহ্নিত করে। প্রতিষ্ঠান ও প্রকাশক Turnitin ও iThenticate-এর মতো টুল ব্যবহার করে। মিল মানেই plagiarism নয়, আর ভাবনা চুরিতে কোনো মিল নাও দেখাতে পারে।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Reading matches",
+        "bn": "মিল পড়া"
+      },
+      "headers": [
+        {
+          "en": "Match",
+          "bn": "মিল"
+        },
+        {
+          "en": "Usual response",
+          "bn": "করণীয়"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Quoted text with citation",
+            "bn": "সাইটেশনসহ উদ্ধৃতি"
+          },
+          {
+            "en": "Check the quotation is justified",
+            "bn": "উদ্ধৃতি দরকারি কি না দেখুন"
+          }
+        ],
+        [
+          {
+            "en": "Reference list",
+            "bn": "রেফারেন্স তালিকা"
+          },
+          {
+            "en": "Normally expected",
+            "bn": "স্বাভাবিক"
+          }
+        ],
+        [
+          {
+            "en": "Standard technical phrases",
+            "bn": "প্রচলিত কারিগরি বাক্যাংশ"
+          },
+          {
+            "en": "Judge in context",
+            "bn": "প্রেক্ষাপটে বিচার"
+          }
+        ],
+        [
+          {
+            "en": "Long uncited passage",
+            "bn": "সাইটেশনহীন লম্বা অংশ"
+          },
+          {
+            "en": "Rewrite from understanding and cite, or quote",
+            "bn": "বুঝে নতুন করে লিখে সাইট, বা উদ্ধৃতি"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Percentages alone mislead. Institutions and venues set their own policies, and a person must read the report.",
+        "bn": "শুধু শতাংশ বিভ্রান্তিকর। প্রতিষ্ঠান ও venue নিজস্ব নীতি দেয় এবং মানুষকে রিপোর্ট পড়ে দেখতে হয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Learn which tool and rule your department or venue uses.",
+          "bn": "বিভাগ বা venue কোন টুল ও নিয়ম মানে জানুন।"
+        },
+        {
+          "en": "Check whether uploading stores your paper in a repository.",
+          "bn": "upload করলে পেপার repository-তে জমা হয় কি না দেখুন।"
+        },
+        {
+          "en": "Read each large match in its context.",
+          "bn": "বড় প্রতিটি মিল প্রেক্ষাপটে পড়ুন।"
+        },
+        {
+          "en": "Fix attribution problems honestly.",
+          "bn": "স্বীকৃতির সমস্যা সৎভাবে ঠিক করুন।"
+        },
+        {
+          "en": "Do not edit only to lower the number.",
+          "bn": "শুধু সংখ্যা কমাতে সম্পাদনা নয়।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Same percentage, different meaning (teaching scenario)",
+        "bn": "একই শতাংশ, ভিন্ন অর্থ (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Two invented reports both show 15%. In one the matches are references and short common phrases. In the other a whole uncited paragraph comes from one source. Only reading the matches shows the difference.",
+        "bn": "দুটি কাল্পনিক রিপোর্টেই ১৫%। একটিতে মিল রেফারেন্স ও ছোট সাধারণ বাক্যাংশে। অন্যটিতে সাইটেশন ছাড়া পুরো অনুচ্ছেদ এক উৎস থেকে। মিল পড়লেই কেবল পার্থক্য বোঝা যায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Assuming a low score guarantees originality.",
+          "bn": "কম স্কোর মানেই মৌলিক ভাবা।"
+        },
+        {
+          "en": "Replacing letters or adding hidden characters to avoid detection.",
+          "bn": "ধরা এড়াতে অক্ষর বদল বা লুকানো চিহ্ন।"
+        },
+        {
+          "en": "Uploading unpublished work to unknown free checkers.",
+          "bn": "অচেনা বিনামূল্যের checker-এ অপ্রকাশিত কাজ upload।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "I used an approved tool.",
+          "bn": "অনুমোদিত টুল ব্যবহার করেছি।"
+        },
+        {
+          "en": "I read the matches, not only the score.",
+          "bn": "শুধু স্কোর নয়, মিলগুলো পড়েছি।"
+        },
+        {
+          "en": "All reused text is properly handled.",
+          "bn": "পুনর্ব্যবহৃত লেখা যথাযথ।"
+        },
+        {
+          "en": "Privacy of my manuscript is protected.",
+          "bn": "পাণ্ডুলিপির গোপনীয়তা রক্ষিত।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Crossref Similarity Check",
+            "bn": "Crossref Similarity Check"
+          },
+          "url": "https://www.crossref.org/services/similarity-check/"
+        },
+        {
+          "label": {
+            "en": "Plagiarism",
+            "bn": "চৌর্যবৃত্তি (Plagiarism)"
+          },
+          "url": "/sections/076-plagiarism"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-078",
+  "related": [
+    "076-plagiarism",
+    "077-paraphrasing",
+    "108-submission-process"
+  ],
+  "updated": "2026-11-28"
+}

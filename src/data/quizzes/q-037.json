@@ -1,0 +1,81 @@
+{
+  "id": "q-037",
+  "sectionId": "037-experimental-design",
+  "questions": [
+    {
+      "question": {
+        "en": "Why randomise assignment?",
+        "bn": "বণ্টন দৈব করবেন কেন?"
+      },
+      "options": [
+        {
+          "en": "To guarantee your hypothesis",
+          "bn": "hypothesis নিশ্চিত করতে"
+        },
+        {
+          "en": "To reduce systematic differences between groups",
+          "bn": "দলগুলোর পদ্ধতিগত পার্থক্য কমাতে"
+        },
+        {
+          "en": "To avoid measuring",
+          "bn": "মাপা এড়াতে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Chance assignment helps balance known and unknown factors.",
+        "bn": "দৈব বণ্টন জানা-অজানা কারণের ভারসাম্য আনে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What is unfair?",
+        "bn": "কোনটি অন্যায্য?"
+      },
+      "options": [
+        {
+          "en": "Tuning only your own method",
+          "bn": "শুধু নিজের পদ্ধতি tune করা"
+        },
+        {
+          "en": "Using the same test data",
+          "bn": "একই test data ব্যবহার"
+        },
+        {
+          "en": "Recording versions",
+          "bn": "version লেখা"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Unequal effort can create an artificial advantage.",
+        "bn": "অসম পরিশ্রম কৃত্রিম সুবিধা তৈরি করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why repeat runs?",
+        "bn": "run পুনরাবৃত্তি করবেন কেন?"
+      },
+      "options": [
+        {
+          "en": "To choose a favourite number",
+          "bn": "পছন্দের সংখ্যা বাছতে"
+        },
+        {
+          "en": "To lengthen the paper",
+          "bn": "পেপার লম্বা করতে"
+        },
+        {
+          "en": "To see how results vary",
+          "bn": "ফলের ওঠানামা দেখতে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "One run may be unusually good or bad.",
+        "bn": "একটি run অস্বাভাবিক ভালো বা খারাপ হতে পারে।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+[
+  {
+    "id": "conf-neurips",
+    "name": "NeurIPS: Advances in Neural Information Processing Systems",
+    "field": "AI and Machine Learning",
+    "publisher": "NeurIPS Foundation",
+    "url": "https://dblp.org/db/conf/nips/",
+    "rank": "A*",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-icml",
+    "name": "ICML: International Conference on Machine Learning",
+    "field": "AI and Machine Learning",
+    "publisher": "International Machine Learning Society (proceedings in PMLR)",
+    "url": "https://dblp.org/db/conf/icml/",
+    "rank": "A*",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-iclr",
+    "name": "ICLR: International Conference on Learning Representations",
+    "field": "AI and Machine Learning",
+    "publisher": "ICLR",
+    "url": "https://dblp.org/db/conf/iclr/",
+    "rank": "A*",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-aaai",
+    "name": "AAAI: AAAI Conference on Artificial Intelligence",
+    "field": "AI and Machine Learning",
+    "publisher": "Association for the Advancement of Artificial Intelligence",
+    "url": "https://dblp.org/db/conf/aaai/",
+    "rank": "A*",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-colt",
+    "name": "COLT: Conference on Learning Theory",
+    "field": "AI and Machine Learning",
+    "publisher": "Association for Computational Learning (proceedings in PMLR)",
+    "url": "https://dblp.org/db/conf/colt/",
+    "rank": "A*",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-acl",
+    "name": "ACL: Annual Meeting of the Association for Computational Linguistics",
+    "field": "NLP and Computer Vision",
+    "publisher": "Association for Computational Linguistics",
+    "url": "https://dblp.org/db/conf/acl/",
+    "rank": "A*",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-emnlp",
+    "name": "EMNLP: Empirical Methods in Natural Language Processing",
+    "field": "NLP and Computer Vision",
+    "publisher": "Association for Computational Linguistics",
+    "url": "https://dblp.org/db/conf/emnlp/",
+    "rank": "A*",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-cvpr",
+    "name": "CVPR: IEEE Conference on Computer Vision and Pattern Recognition",
+    "field": "NLP and Computer Vision",
+    "publisher": "IEEE / CVF",
+    "url": "https://dblp.org/db/conf/cvpr/",
+    "rank": "A*",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-iccv",
+    "name": "ICCV: IEEE International Conference on Computer Vision",
+    "field": "NLP and Computer Vision",
+    "publisher": "IEEE / CVF",
+    "url": "https://dblp.org/db/conf/iccv/",
+    "rank": "A*",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-eccv",
+    "name": "ECCV: European Conference on Computer Vision",
+    "field": "NLP and Computer Vision",
+    "publisher": "Springer (proceedings)",
+    "url": "https://dblp.org/db/conf/eccv/",
+    "rank": "A*",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-sigcomm",
+    "name": "SIGCOMM: ACM SIGCOMM Conference",
+    "field": "Networking, Security and Systems",
+    "publisher": "ACM",
+    "url": "https://dblp.org/db/conf/sigcomm/",
+    "rank": "A*",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-mobicom",
+    "name": "MobiCom: ACM International Conference on Mobile Computing and Networking",
+    "field": "Networking, Security and Systems",
+    "publisher": "ACM",
+    "url": "https://dblp.org/db/conf/mobicom/",
+    "rank": "A*",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-ccs",
+    "name": "CCS: ACM Conference on Computer and Communications Security",
+    "field": "Networking, Security and Systems",
+    "publisher": "ACM",
+    "url": "https://dblp.org/db/conf/ccs/",
+    "rank": "A*",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-usenix-security",
+    "name": "USENIX Security: USENIX Security Symposium",
+    "field": "Networking, Security and Systems",
+    "publisher": "USENIX",
+    "url": "https://dblp.org/db/conf/uss/",
+    "rank": "A*",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-osdi",
+    "name": "OSDI: USENIX Symposium on Operating Systems Design and Implementation",
+    "field": "Networking, Security and Systems",
+    "publisher": "USENIX",
+    "url": "https://dblp.org/db/conf/osdi/",
+    "rank": "A*",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-conext",
+    "name": "CoNEXT: ACM Conference on Emerging Networking Experiments and Technologies",
+    "field": "Networking, Security and Systems",
+    "publisher": "ACM",
+    "url": "https://dblp.org/db/conf/conext/",
+    "rank": "A",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-esorics",
+    "name": "ESORICS: European Symposium on Research in Computer Security",
+    "field": "Networking, Security and Systems",
+    "publisher": "Springer (proceedings)",
+    "url": "https://dblp.org/db/conf/esorics/",
+    "rank": "A",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-dsn",
+    "name": "DSN: IEEE/IFIP International Conference on Dependable Systems and Networks",
+    "field": "Networking, Security and Systems",
+    "publisher": "IEEE / IFIP",
+    "url": "https://dblp.org/db/conf/dsn/",
+    "rank": "A",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-icse",
+    "name": "ICSE: International Conference on Software Engineering",
+    "field": "Software, HCI and Databases",
+    "publisher": "IEEE / ACM",
+    "url": "https://dblp.org/db/conf/icse/",
+    "rank": "A*",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-ase",
+    "name": "ASE: Automated Software Engineering Conference",
+    "field": "Software, HCI and Databases",
+    "publisher": "IEEE / ACM",
+    "url": "https://dblp.org/db/conf/kbse/",
+    "rank": "A*",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-chi",
+    "name": "CHI: ACM CHI Conference on Human Factors in Computing Systems",
+    "field": "Software, HCI and Databases",
+    "publisher": "ACM",
+    "url": "https://dblp.org/db/conf/chi/",
+    "rank": "A*",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-sigmod",
+    "name": "SIGMOD: ACM SIGMOD Conference on Management of Data",
+    "field": "Software, HCI and Databases",
+    "publisher": "ACM",
+    "url": "https://dblp.org/db/conf/sigmod/",
+    "rank": "A*",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-vldb",
+    "name": "VLDB: International Conference on Very Large Databases",
+    "field": "Software, HCI and Databases",
+    "publisher": "VLDB Endowment",
+    "url": "https://dblp.org/db/conf/vldb/",
+    "rank": "A*",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-icde",
+    "name": "ICDE: International Conference on Data Engineering",
+    "field": "Software, HCI and Databases",
+    "publisher": "IEEE",
+    "url": "https://dblp.org/db/conf/icde/",
+    "rank": "A*",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-cscw",
+    "name": "CSCW: ACM Conference on Computer Supported Cooperative Work",
+    "field": "Software, HCI and Databases",
+    "publisher": "ACM",
+    "url": "https://dblp.org/db/conf/cscw/",
+    "rank": "A",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "conf-oopsla",
+    "name": "OOPSLA: ACM Conference on Object Oriented Programming Systems Languages and Applications",
+    "field": "Software, HCI and Databases",
+    "publisher": "ACM",
+    "url": "https://dblp.org/db/conf/oopsla/",
+    "rank": "A",
+    "rankSource": "ICORE2026 (portal.core.edu.au)",
+    "lastChecked": "2026-11-28"
+  }
+]

@@ -1,0 +1,81 @@
+{
+  "id": "q-025",
+  "sectionId": "025-accessing-papers-legally",
+  "questions": [
+    {
+      "question": {
+        "en": "Which is a lawful way to obtain a paper?",
+        "bn": "পেপার পাওয়ার বৈধ উপায় কোনটি?"
+      },
+      "options": [
+        {
+          "en": "Use someone's stolen password",
+          "bn": "অন্যের চুরি করা password ব্যবহার"
+        },
+        {
+          "en": "Ask the author for a copy",
+          "bn": "লেখকের কাছে কপি চাওয়া"
+        },
+        {
+          "en": "Remove access protection",
+          "bn": "সুরক্ষা ভেঙে ফেলা"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Authors can often share a version permitted by their agreement.",
+        "bn": "চুক্তি অনুমতি দিলে লেখক সংস্করণ শেয়ার করতে পারেন।"
+      }
+    },
+    {
+      "question": {
+        "en": "Whom should you ask about institutional access?",
+        "bn": "প্রাতিষ্ঠানিক প্রবেশাধিকার নিয়ে কাকে জিজ্ঞেস করবেন?"
+      },
+      "options": [
+        {
+          "en": "Your library",
+          "bn": "লাইব্রেরি"
+        },
+        {
+          "en": "A random advertiser",
+          "bn": "অচেনা বিজ্ঞাপনদাতা"
+        },
+        {
+          "en": "Nobody",
+          "bn": "কাউকে না"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Libraries manage subscriptions and access programmes.",
+        "bn": "subscription ও access কর্মসূচি লাইব্রেরি দেখে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why note which version you read?",
+        "bn": "কোন সংস্করণ পড়েছেন তা লিখবেন কেন?"
+      },
+      "options": [
+        {
+          "en": "Versions change the font only",
+          "bn": "শুধু ফন্ট বদলায়"
+        },
+        {
+          "en": "It is never needed",
+          "bn": "কখনো দরকার নেই"
+        },
+        {
+          "en": "Preprint and published versions may differ",
+          "bn": "preprint ও প্রকাশিত সংস্করণ আলাদা হতে পারে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Results or text may change during review.",
+        "bn": "রিভিউয়ে ফল বা লেখা বদলাতে পারে।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "glossary.schema.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "term": {
+        "type": "string",
+        "minLength": 1
+      },
+      "definition": {
+        "$ref": "common.schema.json#/definitions/text"
+      }
+    },
+    "required": [
+      "id",
+      "term",
+      "definition"
+    ],
+    "additionalProperties": false
+  }
+}

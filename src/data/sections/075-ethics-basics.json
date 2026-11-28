@@ -1,0 +1,258 @@
+{
+  "id": "075-ethics-basics",
+  "number": 75,
+  "module": "research-ethics",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Ethics Basics",
+    "bn": "গবেষণা নৈতিকতার মূল কথা"
+  },
+  "summary": {
+    "en": "The core principles of honest, responsible research and where students meet them.",
+    "bn": "সৎ ও দায়িত্বশীল গবেষণার মূল নীতি এবং শিক্ষার্থীরা কোথায় এগুলোর মুখোমুখি হন।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Research ethics concerns honesty in work and reporting, respect for people and data, fair credit and responsibility for consequences. It applies from the first idea to after publication.",
+        "bn": "গবেষণা নৈতিকতা (Research Ethics) হলো কাজ ও রিপোর্টে সততা, মানুষ ও ডেটার প্রতি শ্রদ্ধা, ন্যায্য কৃতিত্ব এবং পরিণতির দায়। প্রথম ভাবনা থেকে প্রকাশের পরেও এটি প্রযোজ্য।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Principles in practice",
+        "bn": "বাস্তবে নীতি"
+      },
+      "headers": [
+        {
+          "en": "Principle",
+          "bn": "নীতি"
+        },
+        {
+          "en": "Student example",
+          "bn": "ছাত্রজীবনের উদাহরণ"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Honesty",
+            "bn": "সততা"
+          },
+          {
+            "en": "Report failed runs as they happened",
+            "bn": "ব্যর্থ run যেমন ঘটেছে তেমন জানানো"
+          }
+        ],
+        [
+          {
+            "en": "Respect",
+            "bn": "শ্রদ্ধা"
+          },
+          {
+            "en": "Ask consent before recording interviews",
+            "bn": "সাক্ষাৎকার রেকর্ডের আগে সম্মতি"
+          }
+        ],
+        [
+          {
+            "en": "Fairness",
+            "bn": "ন্যায্যতা"
+          },
+          {
+            "en": "Credit everyone's real contribution",
+            "bn": "সবার প্রকৃত অবদানের স্বীকৃতি"
+          }
+        ],
+        [
+          {
+            "en": "Care",
+            "bn": "যত্ন"
+          },
+          {
+            "en": "Protect personal data and consider misuse",
+            "bn": "ব্যক্তিগত ডেটা রক্ষা ও অপব্যবহার ভাবা"
+          }
+        ],
+        [
+          {
+            "en": "Accountability",
+            "bn": "জবাবদিহি"
+          },
+          {
+            "en": "Correct mistakes after publication",
+            "bn": "প্রকাশের পরও ভুল সংশোধন"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Misconduct harms people, wastes others' effort and can lead to retraction and disciplinary action.",
+        "bn": "অসদাচরণ মানুষের ক্ষতি করে, অন্যদের পরিশ্রম নষ্ট করে এবং retraction ও শাস্তি ডেকে আনতে পারে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Find your university's research ethics and integrity rules.",
+          "bn": "বিশ্ববিদ্যালয়ের গবেষণা নৈতিকতা ও integrity-র নিয়ম জানুন।"
+        },
+        {
+          "en": "Ask before the study whether approval is required.",
+          "bn": "গবেষণার আগেই জিজ্ঞেস করুন অনুমোদন লাগবে কি না।"
+        },
+        {
+          "en": "Plan consent, privacy, data storage and authorship.",
+          "bn": "সম্মতি, গোপনীয়তা, ডেটা সংরক্ষণ ও authorship পরিকল্পনা করুন।"
+        },
+        {
+          "en": "Keep honest records.",
+          "bn": "সৎ নথি রাখুন।"
+        },
+        {
+          "en": "When unsure, ask your supervisor or ethics committee.",
+          "bn": "দ্বিধায় সুপারভাইজার বা ethics committee-কে জিজ্ঞেস করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A tempting shortcut (teaching scenario)",
+        "bn": "প্রলোভনের সহজ পথ (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A deadline is near and one experiment looks poor. Removing it quietly would mislead readers. The student reports it, checks for an error and, if needed, narrows the claim.",
+        "bn": "সময়সীমা কাছে, একটি পরীক্ষার ফল খারাপ। চুপচাপ বাদ দিলে পাঠক বিভ্রান্ত হবেন। শিক্ষার্থী ফলটি জানায়, ভুল খোঁজে এবং দরকারে দাবি ছোট করে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Thinking ethics matters only for medical research.",
+          "bn": "নৈতিকতা শুধু চিকিৎসা-গবেষণার বিষয় ভাবা।"
+        },
+        {
+          "en": "Asking for approval after data collection.",
+          "bn": "ডেটা সংগ্রহের পরে অনুমোদন চাওয়া।"
+        },
+        {
+          "en": "Assuming \"everyone does it\" makes a practice acceptable.",
+          "bn": "\"সবাই করে\" বলে কোনো চর্চা ঠিক ভাবা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "I know the rules that apply to me.",
+          "bn": "আমার জন্য প্রযোজ্য নিয়ম জানি।"
+        },
+        {
+          "en": "Approval needs were checked early.",
+          "bn": "অনুমোদনের প্রয়োজন আগেই যাচাই।"
+        },
+        {
+          "en": "Records are honest and complete.",
+          "bn": "নথি সৎ ও পূর্ণ।"
+        },
+        {
+          "en": "I know whom to ask.",
+          "bn": "কাকে জিজ্ঞেস করব জানি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Definition of research misconduct (US Office of Research Integrity)",
+            "bn": "গবেষণায় অসদাচরণের সংজ্ঞা (US Office of Research Integrity)"
+          },
+          "url": "https://ori.hhs.gov/definition-research-misconduct"
+        },
+        {
+          "label": {
+            "en": "Committee on Publication Ethics (COPE)",
+            "bn": "Committee on Publication Ethics (COPE)"
+          },
+          "url": "https://publicationethics.org"
+        },
+        {
+          "label": {
+            "en": "Consent and Data Privacy",
+            "bn": "সম্মতি ও ডেটার গোপনীয়তা"
+          },
+          "url": "/sections/081-consent-and-data-privacy"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-075",
+  "related": [
+    "076-plagiarism",
+    "079-fabrication-and-falsification",
+    "081-consent-and-data-privacy"
+  ],
+  "updated": "2026-11-28"
+}

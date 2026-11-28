@@ -1,0 +1,81 @@
+{
+  "id": "q-039",
+  "sectionId": "039-sampling-techniques",
+  "questions": [
+    {
+      "question": {
+        "en": "Recruiting only your friends is which sampling?",
+        "bn": "শুধু বন্ধুদের নেওয়া কোন নমুনায়ন?"
+      },
+      "options": [
+        {
+          "en": "Convenience sampling",
+          "bn": "Convenience sampling"
+        },
+        {
+          "en": "Simple random sampling",
+          "bn": "Simple random sampling"
+        },
+        {
+          "en": "Stratified sampling",
+          "bn": "Stratified sampling"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "They are chosen because they are easy to reach.",
+        "bn": "সহজে পাওয়া যায় বলেই তারা বাছাই।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which method samples within subgroups?",
+        "bn": "কোন পদ্ধতি উপদলের ভেতর থেকে নেয়?"
+      },
+      "options": [
+        {
+          "en": "Convenience",
+          "bn": "Convenience"
+        },
+        {
+          "en": "Snow removal",
+          "bn": "Snow removal"
+        },
+        {
+          "en": "Stratified",
+          "bn": "Stratified"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Strata are the chosen subgroups.",
+        "bn": "strata হলো নির্ধারিত উপদল।"
+      }
+    },
+    {
+      "question": {
+        "en": "Does a bigger sample always remove bias?",
+        "bn": "বড় নমুনা কি সব সময় পক্ষপাত দূর করে?"
+      },
+      "options": [
+        {
+          "en": "Yes",
+          "bn": "হ্যাঁ"
+        },
+        {
+          "en": "No",
+          "bn": "না"
+        },
+        {
+          "en": "Only on weekends",
+          "bn": "শুধু ছুটির দিনে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "A biased selection stays biased however large it is.",
+        "bn": "পক্ষপাতী বাছাই যত বড়ই হোক পক্ষপাতী থাকে।"
+      }
+    }
+  ]
+}

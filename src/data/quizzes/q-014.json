@@ -1,0 +1,81 @@
+{
+  "id": "q-014",
+  "sectionId": "014-problem-statement",
+  "questions": [
+    {
+      "question": {
+        "en": "What should a problem statement mainly describe?",
+        "bn": "Problem Statement প্রধানত কী বর্ণনা করে?"
+      },
+      "options": [
+        {
+          "en": "Every line of your code",
+          "bn": "কোডের প্রতিটি লাইন"
+        },
+        {
+          "en": "Your personal biography",
+          "bn": "আপনার জীবনী"
+        },
+        {
+          "en": "What is wrong or unknown and why it matters",
+          "bn": "কোথায় সমস্যা বা অজানা এবং কেন গুরুত্বপূর্ণ"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "The statement motivates the study before any solution.",
+        "bn": "সমাধানের আগে গবেষণার প্রয়োজন বোঝানোই এর কাজ।"
+      }
+    },
+    {
+      "question": {
+        "en": "\"Smartphone use is harming all students.\" What is missing?",
+        "bn": "\"স্মার্টফোন সব শিক্ষার্থীর ক্ষতি করছে।\" কী নেই?"
+      },
+      "options": [
+        {
+          "en": "A longer font",
+          "bn": "বড় ফন্ট"
+        },
+        {
+          "en": "Evidence and a clear limit",
+          "bn": "প্রমাণ ও স্পষ্ট সীমা"
+        },
+        {
+          "en": "More exclamation marks",
+          "bn": "আরও বিস্ময়চিহ্ন"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "A broad claim needs sources and a defined group and effect.",
+        "bn": "বড় দাবিতে উৎস এবং নির্দিষ্ট গোষ্ঠী ও প্রভাব দরকার।"
+      }
+    },
+    {
+      "question": {
+        "en": "How should it end?",
+        "bn": "শেষে কী থাকা ভালো?"
+      },
+      "options": [
+        {
+          "en": "With the part of the problem your study addresses",
+          "bn": "গবেষণা সমস্যার কোন অংশ ধরবে"
+        },
+        {
+          "en": "With a list of all software you know",
+          "bn": "জানা সব সফটওয়্যারের তালিকা"
+        },
+        {
+          "en": "With the final results",
+          "bn": "চূড়ান্ত ফলাফল"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "This leads the reader to the research question.",
+        "bn": "এতে পাঠক গবেষণা প্রশ্নে পৌঁছান।"
+      }
+    }
+  ]
+}

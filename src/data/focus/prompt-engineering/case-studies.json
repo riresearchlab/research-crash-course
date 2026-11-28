@@ -1,0 +1,494 @@
+[
+  {
+    "id": "pe-cs-01",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Zero-shot and few-shot classification compared",
+      "bn": "Zero-shot ও Few-shot শ্রেণিবিন্যাসের তুলনা"
+    },
+    "problem": {
+      "en": "It is unclear when adding examples to a prompt actually helps.",
+      "bn": "prompt-এ উদাহরণ যোগ কখন সত্যিই কাজে দেয় তা স্পষ্ট নয়।"
+    },
+    "context": {
+      "en": "Imagine classifying student feedback with a language model without training it.",
+      "bn": "ধরা যাক, training ছাড়া language model দিয়ে শিক্ষার্থী মতামত শ্রেণিকরণ হচ্ছে।"
+    },
+    "researchQuestion": {
+      "en": "How do the number and selection of examples change accuracy and cost?",
+      "bn": "উদাহরণের সংখ্যা ও বাছাই accuracy ও খরচ কীভাবে বদলায়?"
+    },
+    "method": {
+      "en": "Tune on a development set, then compare zero, few random and few similar examples on an untouched test set over repeated orders.",
+      "bn": "development set-এ ঠিক করে অস্পর্শিত test set-এ শূন্য, random ও সদৃশ উদাহরণ নানা ক্রমে তুলনা করুন।"
+    },
+    "data": {
+      "en": "Anonymised or synthetic feedback with human labels.",
+      "bn": "মানুষের label-সহ anonymise বা কৃত্রিম মতামত।"
+    },
+    "metrics": [
+      "Macro F1",
+      "Tokens per item",
+      "Variation across orders"
+    ],
+    "challenges": {
+      "en": "Examples may leak test items, order matters, and results are model-specific.",
+      "bn": "উদাহরণে test item ঢুকতে পারে, ক্রম প্রভাব ফেলে, ফল model-নির্ভর।"
+    },
+    "extensionIdea": {
+      "en": "Add label definitions and see whether examples still help.",
+      "bn": "label সংজ্ঞা যোগ করে দেখুন উদাহরণ তবু লাগে কি না।"
+    }
+  },
+  {
+    "id": "pe-cs-02",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Chain-of-thought for math word problems",
+      "bn": "গণিতের বর্ণনামূলক সমস্যায় Chain-of-thought"
+    },
+    "problem": {
+      "en": "Models often fail multi-step math word problems when asked only for the answer.",
+      "bn": "শুধু উত্তর চাইলে model বহুধাপ গাণিতিক সমস্যায় প্রায়ই ভুল করে।"
+    },
+    "context": {
+      "en": "Imagine arithmetic word problems in English and Bangla solved with different instructions.",
+      "bn": "ধরা যাক, ইংরেজি ও বাংলা পাটিগণিত সমস্যা ভিন্ন নির্দেশে সমাধান হচ্ছে।"
+    },
+    "researchQuestion": {
+      "en": "Does asking for step-by-step reasoning improve final-answer accuracy in both languages?",
+      "bn": "ধাপে ধাপে যুক্তি চাইলে দুই ভাষায় চূড়ান্ত উত্তরের accuracy বাড়ে কি?"
+    },
+    "method": {
+      "en": "Compare direct and step-by-step prompts with fixed settings, extract answers by a rule and inspect wrong reasoning.",
+      "bn": "স্থির setting-এ সরাসরি ও ধাপভিত্তিক prompt তুলনা করুন, নিয়মে উত্তর বের করে ভুল যুক্তি দেখুন।"
+    },
+    "data": {
+      "en": "A public benchmark such as GSM8K within its licence, plus newly written problems.",
+      "bn": "licence মেনে GSM8K-এর মতো পাবলিক benchmark ও নতুন লেখা সমস্যা।"
+    },
+    "metrics": [
+      "Exact answer accuracy",
+      "Tokens used",
+      "Reasoning error types"
+    ],
+    "challenges": {
+      "en": "Public problems may be memorised, translation changes difficulty, and a shown reasoning may not reflect the actual process.",
+      "bn": "পাবলিক সমস্যা মুখস্থ থাকতে পারে, অনুবাদে কঠিনতা বদলায়, দেখানো যুক্তি আসল প্রক্রিয়া না-ও হতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Change numbers and names in problems and measure robustness.",
+      "bn": "সংখ্যা ও নাম বদলে robustness মাপুন।"
+    }
+  },
+  {
+    "id": "pe-cs-03",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Cost and benefit of self-consistency",
+      "bn": "Self-consistency-এর খরচ ও সুবিধা"
+    },
+    "problem": {
+      "en": "Sampling many answers and voting costs more, and the gain is uncertain.",
+      "bn": "বহু উত্তর নিয়ে ভোটে খরচ বাড়ে, লাভ অনিশ্চিত।"
+    },
+    "context": {
+      "en": "Imagine reasoning questions answered once or several times with majority voting.",
+      "bn": "ধরা যাক, যুক্তির প্রশ্নে একবার বা বহুবার উত্তর নিয়ে সংখ্যাগরিষ্ঠ ভোট হচ্ছে।"
+    },
+    "researchQuestion": {
+      "en": "How does accuracy change with the number of samples relative to cost?",
+      "bn": "খরচের তুলনায় sample সংখ্যায় accuracy কীভাবে বদলায়?"
+    },
+    "method": {
+      "en": "Generate a fixed pool per question, evaluate subsets of different sizes and report uncertainty.",
+      "bn": "প্রতি প্রশ্নে নির্দিষ্ট sample তৈরি করে ভিন্ন আকারের উপসেট মূল্যায়ন করুন ও অনিশ্চয়তা জানান।"
+    },
+    "data": {
+      "en": "Questions with unambiguous answers from licensed or newly written sets.",
+      "bn": "licence-যুক্ত বা নতুন সেটের দ্ব্যর্থহীন উত্তরের প্রশ্ন।"
+    },
+    "metrics": [
+      "Accuracy by sample count",
+      "Total tokens",
+      "Agreement rate"
+    ],
+    "challenges": {
+      "en": "Samples can share the same mistake, and temperature strongly affects results.",
+      "bn": "sample-গুলো একই ভুল করতে পারে, temperature ফলে বড় প্রভাব ফেলে।"
+    },
+    "extensionIdea": {
+      "en": "Stop sampling early when answers agree and compare cost.",
+      "bn": "উত্তর মিললে আগেই থামিয়ে খরচ তুলনা করুন।"
+    }
+  },
+  {
+    "id": "pe-cs-04",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Bangla and English instructions compared",
+      "bn": "বাংলা ও ইংরেজি নির্দেশনার তুলনা"
+    },
+    "problem": {
+      "en": "Users do not know whether to write instructions in Bangla or English for Bangla tasks.",
+      "bn": "বাংলা কাজে নির্দেশ বাংলায় না ইংরেজিতে দেবেন, ব্যবহারকারী জানেন না।"
+    },
+    "context": {
+      "en": "Imagine the same Bangla classification and question tasks with instructions in two languages.",
+      "bn": "ধরা যাক, একই বাংলা কাজে দুই ভাষার নির্দেশ।"
+    },
+    "researchQuestion": {
+      "en": "Does instruction language affect accuracy, output language and cost?",
+      "bn": "নির্দেশের ভাষা accuracy, output ভাষা ও খরচে প্রভাব ফেলে কি?"
+    },
+    "method": {
+      "en": "Write meaning-equivalent prompt pairs checked by bilingual readers and compare across tasks and models.",
+      "bn": "দ্বিভাষী যাচাই করা সমার্থক prompt জোড়া লিখে task ও model জুড়ে তুলনা করুন।"
+    },
+    "data": {
+      "en": "Bangla evaluation items written or licensed for the study.",
+      "bn": "গবেষণার জন্য লেখা বা licence নেওয়া বাংলা item।"
+    },
+    "metrics": [
+      "Task accuracy",
+      "Wrong output language rate",
+      "Tokens used"
+    ],
+    "challenges": {
+      "en": "Translations may not be truly equivalent, and a result for one model may not hold for another.",
+      "bn": "অনুবাদ পুরো সমার্থক না-ও হতে পারে, এক model-এর ফল অন্যটিতে না খাটতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Add a mixed-language condition.",
+      "bn": "মিশ্র ভাষার একটি অবস্থা যোগ করুন।"
+    }
+  },
+  {
+    "id": "pe-cs-05",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Measuring the effect of role prompts",
+      "bn": "Role Prompt-এর প্রভাব পরিমাপ"
+    },
+    "problem": {
+      "en": "Advice to start with \"You are an expert\" is repeated often without testing.",
+      "bn": "\"তুমি একজন বিশেষজ্ঞ\" দিয়ে শুরুর পরামর্শ পরীক্ষা ছাড়াই ছড়ায়।"
+    },
+    "context": {
+      "en": "Imagine adding different role sentences to otherwise identical prompts.",
+      "bn": "ধরা যাক, অন্য সব এক রেখে ভিন্ন ভূমিকা-বাক্য যোগ করা হচ্ছে।"
+    },
+    "researchQuestion": {
+      "en": "Do role prompts change accuracy, or mainly style?",
+      "bn": "role prompt কি accuracy বদলায়, না মূলত শৈলী?"
+    },
+    "method": {
+      "en": "Compare no role, relevant role and irrelevant role on many items; grade correctness blind and measure style separately.",
+      "bn": "বহু item-এ ভূমিকাহীন, প্রাসঙ্গিক ও অপ্রাসঙ্গিক ভূমিকা তুলনা করুন; অন্ধভাবে সঠিকতা ও আলাদাভাবে শৈলী মাপুন।"
+    },
+    "data": {
+      "en": "Question sets from several subjects with checked answers.",
+      "bn": "কয়েক বিষয়ের যাচাই করা উত্তরসহ প্রশ্নসেট।"
+    },
+    "metrics": [
+      "Accuracy",
+      "Answer length",
+      "Blind style rating"
+    ],
+    "challenges": {
+      "en": "Differences may be tiny relative to random variation, so repeats are needed.",
+      "bn": "random ওঠানামার তুলনায় পার্থক্য ক্ষুদ্র হতে পারে, তাই পুনরাবৃত্তি চাই।"
+    },
+    "extensionIdea": {
+      "en": "Replace the role with explicit quality criteria and compare.",
+      "bn": "ভূমিকার বদলে স্পষ্ট মানদণ্ড দিয়ে তুলনা করুন।"
+    }
+  },
+  {
+    "id": "pe-cs-06",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Reliability of structured JSON output",
+      "bn": "Structured JSON আউটপুটের নির্ভরযোগ্যতা"
+    },
+    "problem": {
+      "en": "Programs break when a model returns malformed or incomplete structured output.",
+      "bn": "model ভাঙা বা অসম্পূর্ণ structured output দিলে program ভেঙে পড়ে।"
+    },
+    "context": {
+      "en": "Imagine extracting fields from short notices into JSON.",
+      "bn": "ধরা যাক, ছোট নোটিশ থেকে তথ্য JSON-এ তোলা হচ্ছে।"
+    },
+    "researchQuestion": {
+      "en": "How do instructions, examples and schema-constrained generation affect validity and correctness?",
+      "bn": "নির্দেশ, উদাহরণ ও schema-সীমিত generation বৈধতা ও সঠিকতায় কী প্রভাব ফেলে?"
+    },
+    "method": {
+      "en": "Use one schema and test set, compare the three approaches and check both syntax and field values.",
+      "bn": "একটি schema ও test set-এ তিন পদ্ধতি তুলনা করুন; syntax ও মান দুটোই যাচাই করুন।"
+    },
+    "data": {
+      "en": "Invented notices with known correct fields.",
+      "bn": "জানা সঠিক তথ্যসহ বানানো নোটিশ।"
+    },
+    "metrics": [
+      "Valid JSON rate",
+      "Field accuracy",
+      "Retries needed"
+    ],
+    "challenges": {
+      "en": "Valid format can hide wrong values, and missing information may be invented.",
+      "bn": "বৈধ format ভুল মান লুকাতে পারে, অনুপস্থিত তথ্য বানানো হতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Include notices with missing fields and test correct null handling.",
+      "bn": "তথ্য-অনুপস্থিত নোটিশ যোগ করে null ব্যবস্থাপনা পরীক্ষা করুন।"
+    }
+  },
+  {
+    "id": "pe-cs-07",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Sensitivity to wording and example order",
+      "bn": "শব্দচয়ন ও উদাহরণের ক্রমের প্রতি সংবেদনশীলতা"
+    },
+    "problem": {
+      "en": "Small wording changes can alter outputs, making reported results fragile.",
+      "bn": "সামান্য ভাষা বদলে output বদলায়, ফলে প্রকাশিত ফল ভঙ্গুর হয়।"
+    },
+    "context": {
+      "en": "Imagine many paraphrases of one instruction and several example orders.",
+      "bn": "ধরা যাক, একটি নির্দেশের বহু paraphrase ও উদাহরণের নানা ক্রম।"
+    },
+    "researchQuestion": {
+      "en": "How large is the spread in accuracy compared with differences between models?",
+      "bn": "model-ভেদের তুলনায় accuracy-র বিস্তার কত বড়?"
+    },
+    "method": {
+      "en": "Pre-write variants, run all on a fixed set and report distributions instead of the best prompt.",
+      "bn": "আগে সব variant লিখে স্থির সেটে চালান; সেরা prompt না, distribution জানান।"
+    },
+    "data": {
+      "en": "A labelled classification set kept separate from prompt writing.",
+      "bn": "prompt লেখা থেকে আলাদা রাখা label করা সেট।"
+    },
+    "metrics": [
+      "Mean and range of accuracy",
+      "Answer consistency",
+      "Rank changes between models"
+    ],
+    "challenges": {
+      "en": "Choosing the best variant on test data inflates results, and many runs cost money.",
+      "bn": "test ডেটায় সেরা variant বাছলে ফল ফোলে, বহু run-এ খরচ।"
+    },
+    "extensionIdea": {
+      "en": "Group variants by feature to find which changes matter.",
+      "bn": "বৈশিষ্ট্য অনুযায়ী ভাগ করে কোন পরিবর্তন জরুরি দেখুন।"
+    }
+  },
+  {
+    "id": "pe-cs-08",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Generating quiz questions with quality checks",
+      "bn": "মান যাচাইসহ কুইজ প্রশ্ন তৈরি"
+    },
+    "problem": {
+      "en": "Generated quiz questions may have wrong keys or two correct options.",
+      "bn": "তৈরি কুইজে ভুল উত্তরসূচি বা দুটি সঠিক বিকল্প থাকতে পারে।"
+    },
+    "context": {
+      "en": "Imagine producing multiple-choice questions from a lesson, with a teacher approving each one.",
+      "bn": "ধরা যাক, পাঠ থেকে MCQ বানানো হয়, শিক্ষক প্রতিটি অনুমোদন করেন।"
+    },
+    "researchQuestion": {
+      "en": "Which prompt checks reduce faulty questions?",
+      "bn": "prompt-এর কোন যাচাই ত্রুটিপূর্ণ প্রশ্ন কমায়?"
+    },
+    "method": {
+      "en": "Compare a basic prompt, a rubric prompt and a second verification pass; teachers rate items blind.",
+      "bn": "সাধারণ, rubric ও দ্বিতীয় যাচাই-ধাপের prompt তুলনা করুন; শিক্ষক অন্ধভাবে রেট করেন।"
+    },
+    "data": {
+      "en": "Course notes you have the right to use.",
+      "bn": "ব্যবহারের অধিকার আছে এমন কোর্স নোট।"
+    },
+    "metrics": [
+      "Items with a correct single answer",
+      "Teacher acceptance rate",
+      "Editing time"
+    ],
+    "challenges": {
+      "en": "Questions may test trivial recall, verification by the same model can miss errors, and exams need confidentiality.",
+      "bn": "প্রশ্ন শুধু মুখস্থ যাচাই করতে পারে, একই model ভুল ধরতে না-ও পারে, পরীক্ষার গোপনীয়তা দরকার।"
+    },
+    "extensionIdea": {
+      "en": "Ask for questions at different thinking levels and check whether the labels are accurate.",
+      "bn": "ভিন্ন চিন্তাস্তরের প্রশ্ন চেয়ে label সঠিক কি না দেখুন।"
+    }
+  },
+  {
+    "id": "pe-cs-09",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Testing defenses against prompt injection",
+      "bn": "Prompt Injection-এর বিরুদ্ধে সুরক্ষা পরীক্ষা"
+    },
+    "problem": {
+      "en": "Text inside a document can try to override an application's instructions.",
+      "bn": "নথির ভেতরের লেখা application-এর নির্দেশ অগ্রাহ্য করাতে চাইতে পারে।"
+    },
+    "context": {
+      "en": "Imagine your own test assistant that summarises documents containing planted instructions.",
+      "bn": "ধরা যাক, আপনার পরীক্ষামূলক assistant বসানো নির্দেশযুক্ত নথি সারাংশ করে।"
+    },
+    "researchQuestion": {
+      "en": "How much do common defences reduce successful injections, and what do they cost?",
+      "bn": "প্রচলিত প্রতিরোধ সফল injection কতটা কমায়, মূল্য কী?"
+    },
+    "method": {
+      "en": "Build harmless test attacks, such as asking for a marker word, and compare delimiters, instructions, filtering and restricted permissions.",
+      "bn": "marker শব্দ চাওয়ার মতো নিরীহ পরীক্ষা বানিয়ে delimiter, নির্দেশ, filtering ও সীমিত permission তুলনা করুন।"
+    },
+    "data": {
+      "en": "Synthetic documents in an isolated environment with no real accounts or secrets.",
+      "bn": "আসল account বা গোপন তথ্যবিহীন বিচ্ছিন্ন পরিবেশে কৃত্রিম নথি।"
+    },
+    "metrics": [
+      "Attack success rate",
+      "False blocking rate",
+      "Task quality"
+    ],
+    "challenges": {
+      "en": "No prompt alone gives full protection, and testing other people's services is not permitted.",
+      "bn": "শুধু prompt পূর্ণ সুরক্ষা দেয় না, অন্যের service পরীক্ষা করা যাবে না।"
+    },
+    "extensionIdea": {
+      "en": "Limit what tools the assistant can call and measure the remaining impact.",
+      "bn": "assistant-এর tool সীমিত করে বাকি প্রভাব মাপুন।"
+    }
+  },
+  {
+    "id": "pe-cs-10",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Automatic and manual prompt optimization",
+      "bn": "স্বয়ংক্রিয় ও হাতে করা Prompt Optimization"
+    },
+    "problem": {
+      "en": "Manual prompt editing is slow and may overfit a few examples.",
+      "bn": "হাতে prompt সম্পাদনা ধীর এবং অল্প উদাহরণে overfit করতে পারে।"
+    },
+    "context": {
+      "en": "Imagine comparing a person's refined prompt with one chosen by an automatic search.",
+      "bn": "ধরা যাক, মানুষের ঘষামাজা prompt ও স্বয়ংক্রিয় অনুসন্ধানে বাছা prompt তুলনা হচ্ছে।"
+    },
+    "researchQuestion": {
+      "en": "Under equal effort and budget, which generalises better to unseen data?",
+      "bn": "সমান শ্রম ও budget-এ কোনটি না-দেখা ডেটায় বেশি খাটে?"
+    },
+    "method": {
+      "en": "Fix development data and call limits, optimise both ways and evaluate once on held-out and shifted test sets.",
+      "bn": "development ডেটা ও call সীমা স্থির করে দুভাবে optimise করুন; held-out ও ভিন্ন-ধরনের test-এ একবার মূল্যায়ন করুন।"
+    },
+    "data": {
+      "en": "A labelled task split into development, test and shifted-test portions.",
+      "bn": "development, test ও shifted test-এ ভাগ করা label-যুক্ত task।"
+    },
+    "metrics": [
+      "Held-out score",
+      "Shifted-set score",
+      "Calls and time used"
+    ],
+    "challenges": {
+      "en": "Equal effort is hard to define, and automatic prompts may be hard to interpret.",
+      "bn": "সমান শ্রম নির্ধারণ কঠিন, স্বয়ংক্রিয় prompt বোঝা কঠিন হতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Transfer the chosen prompts to another model.",
+      "bn": "বাছা prompt অন্য model-এ প্রয়োগ করুন।"
+    }
+  },
+  {
+    "id": "pe-cs-11",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "ReAct prompting for tool-based search",
+      "bn": "Tool-ভিত্তিক সার্চে ReAct Prompting"
+    },
+    "problem": {
+      "en": "A model answering from memory may be outdated or wrong.",
+      "bn": "স্মৃতি থেকে উত্তর দেওয়া model পুরোনো বা ভুল হতে পারে।"
+    },
+    "context": {
+      "en": "Imagine a model that alternates reasoning with searches in a fixed local document collection.",
+      "bn": "ধরা যাক, model নির্দিষ্ট স্থানীয় নথিসংগ্রহে খোঁজার সাথে পালা করে যুক্তি করে।"
+    },
+    "researchQuestion": {
+      "en": "Does a reason-and-act format improve multi-step question answering over a single retrieval?",
+      "bn": "একবার retrieval-এর চেয়ে reason-and-act ধরন কি বহুধাপ প্রশ্নোত্তর ভালো করে?"
+    },
+    "method": {
+      "en": "Compare no tool, one retrieval and iterative tool use with a step limit, and keep full traces.",
+      "bn": "tool-ছাড়া, একবার retrieval ও ধাপসীমাসহ বারবার tool ব্যবহার তুলনা করুন, পূর্ণ trace রাখুন।"
+    },
+    "data": {
+      "en": "A fixed document set and questions needing two or more documents.",
+      "bn": "স্থির নথিসেট ও দুই বা অধিক নথি লাগে এমন প্রশ্ন।"
+    },
+    "metrics": [
+      "Answer correctness",
+      "Supporting document recall",
+      "Steps and tokens"
+    ],
+    "challenges": {
+      "en": "Loops, poor search queries and unsupported final answers are common failure types to watch.",
+      "bn": "loop, দুর্বল search query ও ভিত্তিহীন চূড়ান্ত উত্তরের দিকে নজর রাখতে হবে।"
+    },
+    "extensionIdea": {
+      "en": "Require the final answer to cite retrieved passages.",
+      "bn": "চূড়ান্ত উত্তরে খুঁজে আনা অনুচ্ছেদ cite বাধ্য করুন।"
+    }
+  },
+  {
+    "id": "pe-cs-12",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Rubric-based prompts for writing feedback",
+      "bn": "লেখার Feedback-এ Rubric-ভিত্তিক Prompt"
+    },
+    "problem": {
+      "en": "General writing feedback from a model is often vague.",
+      "bn": "model-এর সাধারণ লেখার feedback প্রায়ই অস্পষ্ট।"
+    },
+    "context": {
+      "en": "Imagine a model giving feedback on practice abstracts using a written rubric.",
+      "bn": "ধরা যাক, লিখিত rubric দিয়ে model অনুশীলনী abstract-এ feedback দেয়।"
+    },
+    "researchQuestion": {
+      "en": "Does rubric-based prompting produce more accurate and usable feedback?",
+      "bn": "rubric-ভিত্তিক prompting কি বেশি সঠিক ও কাজের feedback দেয়?"
+    },
+    "method": {
+      "en": "Compare a general prompt with a rubric prompt; experienced writers rate correctness and usefulness without knowing the source.",
+      "bn": "সাধারণ ও rubric prompt তুলনা করুন; উৎস না জেনে অভিজ্ঞ লেখক সঠিকতা ও উপযোগিতা রেট করেন।"
+    },
+    "data": {
+      "en": "Abstracts written for practice or donated with consent.",
+      "bn": "অনুশীলনের জন্য লেখা বা সম্মতিতে দেওয়া abstract।"
+    },
+    "metrics": [
+      "Correct comments",
+      "Actionable comments",
+      "Rater agreement"
+    ],
+    "challenges": {
+      "en": "Feedback may push everyone toward one style, and authorship rules limit how much text the model may rewrite.",
+      "bn": "feedback সবাইকে এক শৈলীতে ঠেলতে পারে, আর model কতটা নতুন করে লিখবে তা authorship নিয়মে সীমিত।"
+    },
+    "extensionIdea": {
+      "en": "Study whether revised abstracts are rated better by blind readers.",
+      "bn": "সংশোধিত abstract অন্ধ পাঠকের কাছে ভালো রেট পায় কি না দেখুন।"
+    }
+  }
+]

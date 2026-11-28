@@ -1,0 +1,246 @@
+{
+  "id": "073-word-templates",
+  "number": 73,
+  "module": "paper-writing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Word Templates",
+    "bn": "Word টেমপ্লেট"
+  },
+  "summary": {
+    "en": "Using a venue's Word template with styles, captions, cross-references and citation tools.",
+    "bn": "style, caption, cross-reference ও citation টুলসহ venue-র Word template ব্যবহার।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Many venues accept documents prepared with their Word templates. The templates contain named styles for titles, headings, text and captions.",
+        "bn": "অনেক venue তাদের Word template-এ তৈরি নথি নেয়। template-এ শিরোনাম, heading, মূল লেখা ও caption-এর নামযুক্ত style থাকে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Using styles keeps formatting consistent and lets numbering and lists update automatically.",
+        "bn": "style ব্যবহারে বিন্যাস সুসংগত থাকে, নম্বর ও তালিকা নিজে হালনাগাদ হয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Download the current template from the official source.",
+          "bn": "অফিশিয়াল উৎস থেকে বর্তমান template নিন।"
+        },
+        {
+          "en": "Apply the template's styles instead of manual formatting.",
+          "bn": "হাতে সাজানোর বদলে template-এর style দিন।"
+        },
+        {
+          "en": "Paste text without old formatting.",
+          "bn": "পুরোনো format ছাড়া লেখা paste করুন।"
+        },
+        {
+          "en": "Insert captions and cross-references with Word's tools.",
+          "bn": "Word-এর টুলে caption ও cross-reference দিন।"
+        },
+        {
+          "en": "Add citations with a reference manager plugin.",
+          "bn": "reference manager plugin দিয়ে সাইটেশন দিন।"
+        },
+        {
+          "en": "Update all fields, export PDF and inspect every page.",
+          "bn": "সব field update করে PDF বানিয়ে প্রতিটি পৃষ্ঠা দেখুন।"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Manual and reliable habits",
+        "bn": "হাতে বনাম নির্ভরযোগ্য অভ্যাস"
+      },
+      "headers": [
+        {
+          "en": "Manual habit",
+          "bn": "হাতের অভ্যাস"
+        },
+        {
+          "en": "Reliable habit",
+          "bn": "নির্ভরযোগ্য অভ্যাস"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Bold large text for headings",
+            "bn": "heading-এ হাতে বড় মোটা লেখা"
+          },
+          {
+            "en": "Heading styles",
+            "bn": "Heading style"
+          }
+        ],
+        [
+          {
+            "en": "Typing \"Figure 3\"",
+            "bn": "\"Figure 3\" টাইপ"
+          },
+          {
+            "en": "Insert Caption and Cross-reference",
+            "bn": "Insert Caption ও Cross-reference"
+          }
+        ],
+        [
+          {
+            "en": "Blank lines for a new page",
+            "bn": "নতুন পৃষ্ঠায় ফাঁকা লাইন"
+          },
+          {
+            "en": "Page or column break",
+            "bn": "Page বা column break"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Finding a formatting problem (teaching scenario)",
+        "bn": "বিন্যাস-সমস্যা খোঁজা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A paragraph looks different after pasting from a web page. Reapplying the template's body text style removes the imported formatting.",
+        "bn": "ওয়েব থেকে paste করা অনুচ্ছেদ ভিন্ন দেখায়। template-এর body text style আবার দিলে বাইরের format চলে যায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Editing an old paper by another author as your template.",
+          "bn": "অন্য কারও পুরোনো পেপার template বানানো।"
+        },
+        {
+          "en": "Leaving sample instructions in the file.",
+          "bn": "নমুনা নির্দেশনা ফাইলে রেখে দেওয়া।"
+        },
+        {
+          "en": "Submitting without checking the exported PDF.",
+          "bn": "PDF না দেখে জমা।"
+        },
+        {
+          "en": "Keeping tracked changes and comments in the final file.",
+          "bn": "চূড়ান্ত ফাইলে tracked change ও comment রাখা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "The current official template is used.",
+          "bn": "বর্তমান অফিশিয়াল template।"
+        },
+        {
+          "en": "Styles are applied consistently.",
+          "bn": "style সুসংগত।"
+        },
+        {
+          "en": "Cross-references are updated.",
+          "bn": "cross-reference হালনাগাদ।"
+        },
+        {
+          "en": "Final file has no comments or hidden personal data.",
+          "bn": "চূড়ান্ত ফাইলে comment বা লুকানো ব্যক্তিগত তথ্য নেই।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "IEEE Template Selector",
+            "bn": "IEEE Template Selector"
+          },
+          "url": "https://template-selector.ieee.org"
+        },
+        {
+          "label": {
+            "en": "Reference Managers",
+            "bn": "রেফারেন্স ম্যানেজার"
+          },
+          "url": "/sections/032-reference-managers"
+        },
+        {
+          "label": {
+            "en": "Proofreading Checklist",
+            "bn": "প্রুফরিডিং চেকলিস্ট"
+          },
+          "url": "/sections/074-proofreading-checklist"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-073",
+  "related": [
+    "072-latex-and-overleaf",
+    "071-ieee-and-apa-citation",
+    "074-proofreading-checklist"
+  ],
+  "updated": "2026-11-28"
+}

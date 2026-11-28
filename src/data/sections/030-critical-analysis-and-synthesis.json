@@ -1,0 +1,251 @@
+{
+  "id": "030-critical-analysis-and-synthesis",
+  "number": 30,
+  "module": "literature-review",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Critical Analysis and Synthesis",
+    "bn": "সমালোচনামূলক বিশ্লেষণ ও সংশ্লেষণ"
+  },
+  "summary": {
+    "en": "Questioning the quality of studies and combining their findings into an argument.",
+    "bn": "গবেষণার মান যাচাই এবং ফলাফল মিলিয়ে যুক্তি দাঁড় করানো।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Critical analysis asks how far you can trust a study's claim. Synthesis connects several studies to say something none of them says alone. Being critical means being fair and specific, not harsh.",
+        "bn": "Critical Analysis দেখে কোনো গবেষণার দাবি কতটা বিশ্বাসযোগ্য। Synthesis কয়েকটি গবেষণা যুক্ত করে এমন কথা বলে যা একটি একা বলে না। সমালোচনামূলক মানে কঠোর নয়, ন্যায্য ও নির্দিষ্ট হওয়া।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Questions for judging a study",
+        "bn": "গবেষণা বিচারের প্রশ্ন"
+      },
+      "headers": [
+        {
+          "en": "Area",
+          "bn": "দিক"
+        },
+        {
+          "en": "Question",
+          "bn": "প্রশ্ন"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Data",
+            "bn": "ডেটা"
+          },
+          {
+            "en": "Does it represent the setting claimed?",
+            "bn": "দাবি করা পরিবেশের প্রতিনিধিত্ব করে কি?"
+          }
+        ],
+        [
+          {
+            "en": "Comparison",
+            "bn": "তুলনা"
+          },
+          {
+            "en": "Are baselines suitable and treated equally?",
+            "bn": "baseline উপযুক্ত ও সমান সুযোগ পেয়েছে কি?"
+          }
+        ],
+        [
+          {
+            "en": "Measures",
+            "bn": "মেট্রিক"
+          },
+          {
+            "en": "Do they fit the real goal?",
+            "bn": "আসল লক্ষ্যের সাথে মেলে কি?"
+          }
+        ],
+        [
+          {
+            "en": "Uncertainty",
+            "bn": "অনিশ্চয়তা"
+          },
+          {
+            "en": "Is variation or repeated running reported?",
+            "bn": "ভিন্নতা বা একাধিক run জানানো আছে কি?"
+          }
+        ],
+        [
+          {
+            "en": "Claims",
+            "bn": "দাবি"
+          },
+          {
+            "en": "Do conclusions go beyond the evidence?",
+            "bn": "সিদ্ধান্ত প্রমাণের বাইরে গেছে কি?"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Your design should rest on the stronger evidence and respond to weaknesses in earlier work.",
+        "bn": "আপনার গবেষণা নকশা শক্ত প্রমাণের ওপর দাঁড়াবে এবং আগের কাজের দুর্বলতার জবাব দেবে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Apply the same questions to every key study.",
+          "bn": "প্রতিটি মূল গবেষণায় একই প্রশ্ন করুন।"
+        },
+        {
+          "en": "Group studies by theme, method or finding.",
+          "bn": "বিষয়, পদ্ধতি বা ফল অনুযায়ী দল করুন।"
+        },
+        {
+          "en": "For each group, state agreement, disagreement and likely reasons.",
+          "bn": "প্রতি দলে মিল, অমিল ও সম্ভাব্য কারণ লিখুন।"
+        },
+        {
+          "en": "Mark which statements are your interpretation.",
+          "bn": "কোন কথা আপনার ব্যাখ্যা তা স্পষ্ট করুন।"
+        },
+        {
+          "en": "End each theme with what it means for your study.",
+          "bn": "প্রতি থিমের শেষে আপনার গবেষণার জন্য এর অর্থ লিখুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A synthesis paragraph (teaching scenario)",
+        "bn": "সংশ্লেষণ অনুচ্ছেদ (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "\"The reviewed studies report high scores on carefully collected images. The two studies that test field images report lower scores. Differences in lighting and background may explain this, although no study isolates those factors. We therefore examine lighting conditions separately.\" The word \"may\" matches the strength of the evidence.",
+        "bn": "\"পর্যালোচিত গবেষণাগুলো যত্নে তোলা ছবিতে উচ্চ স্কোর জানায়। মাঠের ছবি পরীক্ষা করা দুটি গবেষণার স্কোর কম। আলো ও background-এর পার্থক্য কারণ হতে পারে, যদিও কেউ এগুলো আলাদা করে দেখেনি। তাই আমরা আলোর অবস্থা আলাদাভাবে পরীক্ষা করি।\" \"হতে পারে\" কথাটি প্রমাণের জোরের সাথে মেলে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Criticising authors instead of the evidence.",
+          "bn": "প্রমাণের বদলে লেখককে সমালোচনা।"
+        },
+        {
+          "en": "Saying a study is weak without giving the reason.",
+          "bn": "কারণ ছাড়া দুর্বল বলা।"
+        },
+        {
+          "en": "Presenting your guess about causes as a finding.",
+          "bn": "কারণ নিয়ে নিজের অনুমানকে ফল হিসেবে দেখানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Each criticism points to something specific.",
+          "bn": "প্রতিটি সমালোচনা নির্দিষ্ট বিষয় দেখায়।"
+        },
+        {
+          "en": "Strengths are acknowledged.",
+          "bn": "সবলতাও স্বীকার করেছি।"
+        },
+        {
+          "en": "Themes organise the text.",
+          "bn": "থিম অনুযায়ী লেখা সাজানো।"
+        },
+        {
+          "en": "Claim strength matches evidence.",
+          "bn": "দাবির জোর প্রমাণের সমান।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Writing Related Work",
+            "bn": "Related Work অংশ লেখা"
+          },
+          "url": "/sections/031-writing-related-work"
+        },
+        {
+          "label": {
+            "en": "Threats to Validity",
+            "bn": "বৈধতার ঝুঁকি (Threats to Validity)"
+          },
+          "url": "/sections/047-threats-to-validity"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-030",
+  "related": [
+    "029-literature-matrix",
+    "031-writing-related-work",
+    "047-threats-to-validity"
+  ],
+  "updated": "2026-11-28"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "q-116",
+  "sectionId": "116-researchgate-and-github",
+  "questions": [
+    {
+      "question": {
+        "en": "What should never be in a public repository?",
+        "bn": "public repository-তে কী থাকা চলবে না?"
+      },
+      "options": [
+        {
+          "en": "A README",
+          "bn": "README"
+        },
+        {
+          "en": "A licence",
+          "bn": "licence"
+        },
+        {
+          "en": "Passwords and private data",
+          "bn": "password ও ব্যক্তিগত ডেটা"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Secrets can be copied immediately and remain in history.",
+        "bn": "গোপন তথ্য সাথে সাথে কপি হতে পারে ও history-তে থাকে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Before uploading a paper PDF, what do you check?",
+        "bn": "পেপার PDF upload-এর আগে কী দেখবেন?"
+      },
+      "options": [
+        {
+          "en": "The file colour",
+          "bn": "ফাইলের রং"
+        },
+        {
+          "en": "The publisher's sharing policy",
+          "bn": "প্রকাশকের sharing নীতি"
+        },
+        {
+          "en": "Nothing",
+          "bn": "কিছু না"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Rights agreements limit sharing.",
+        "bn": "অধিকার-চুক্তি sharing সীমিত করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What helps others reproduce results?",
+        "bn": "অন্যদের পুনরুৎপাদনে কী সাহায্য করে?"
+      },
+      "options": [
+        {
+          "en": "A README with versions and commands",
+          "bn": "version ও command-সহ README"
+        },
+        {
+          "en": "A long profile bio",
+          "bn": "দীর্ঘ জীবনবৃত্তান্ত"
+        },
+        {
+          "en": "Hidden steps",
+          "bn": "লুকানো ধাপ"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Others need exact instructions.",
+        "bn": "অন্যদের নির্দিষ্ট নির্দেশনা চাই।"
+      }
+    }
+  ]
+}

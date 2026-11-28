@@ -1,0 +1,255 @@
+{
+  "id": "091-calls-for-papers-and-deadlines",
+  "number": 91,
+  "module": "conferences",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Calls for Papers and Deadlines",
+    "bn": "Call for Papers ও ডেডলাইন"
+  },
+  "summary": {
+    "en": "How to read a call for papers and plan backwards from the deadline.",
+    "bn": "Call for Papers পড়া এবং ডেডলাইন থেকে উল্টো দিকে পরিকল্পনা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A call for papers (CFP) is the official invitation to submit. It states topics, paper types, page limit, template, anonymity rules, policies and important dates. The CFP on the official site overrides any copy elsewhere.",
+        "bn": "Call for Papers (CFP) হলো জমা দেওয়ার অফিসিয়াল আহ্বান। এতে বিষয়, পেপারের ধরন, পৃষ্ঠাসীমা, template, anonymity নিয়ম, নীতিমালা ও গুরুত্বপূর্ণ তারিখ থাকে। অফিসিয়াল সাইটের CFP অন্য যেকোনো কপির ওপরে।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Dates you may see",
+        "bn": "যেসব তারিখ থাকতে পারে"
+      },
+      "headers": [
+        {
+          "en": "Date",
+          "bn": "তারিখ"
+        },
+        {
+          "en": "Meaning",
+          "bn": "অর্থ"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Abstract registration",
+            "bn": "Abstract registration"
+          },
+          {
+            "en": "Title and abstract due, often before the paper",
+            "bn": "শিরোনাম ও abstract, প্রায়ই পেপারের আগে"
+          }
+        ],
+        [
+          {
+            "en": "Full paper",
+            "bn": "Full paper"
+          },
+          {
+            "en": "Complete manuscript due",
+            "bn": "সম্পূর্ণ পেপার জমা"
+          }
+        ],
+        [
+          {
+            "en": "Rebuttal",
+            "bn": "Rebuttal"
+          },
+          {
+            "en": "Short window to answer reviews",
+            "bn": "রিভিউয়ের জবাবের ছোট সময়"
+          }
+        ],
+        [
+          {
+            "en": "Notification",
+            "bn": "Notification"
+          },
+          {
+            "en": "Accept or reject decision",
+            "bn": "গ্রহণ বা বাতিলের সিদ্ধান্ত"
+          }
+        ],
+        [
+          {
+            "en": "Camera-ready",
+            "bn": "Camera-ready"
+          },
+          {
+            "en": "Final version due",
+            "bn": "চূড়ান্ত কপি জমা"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Missing one rule, such as a page limit or anonymity, can lead to rejection without review.",
+        "bn": "পৃষ্ঠাসীমা বা anonymity-র মতো একটি নিয়ম ভাঙলেই রিভিউ ছাড়া বাতিল হতে পারে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Copy every date with its time zone into your calendar.",
+          "bn": "প্রতিটি তারিখ time zone-সহ calendar-এ তুলুন।"
+        },
+        {
+          "en": "Convert the deadline to Bangladesh time.",
+          "bn": "ডেডলাইন বাংলাদেশ সময়ে রূপান্তর করুন।"
+        },
+        {
+          "en": "Plan backwards: experiments, draft, supervisor review, format check.",
+          "bn": "উল্টো দিকে পরিকল্পনা: পরীক্ষা, খসড়া, সুপারভাইজার রিভিউ, format যাচাই।"
+        },
+        {
+          "en": "Register the abstract early if required.",
+          "bn": "প্রয়োজন হলে আগে abstract নিবন্ধন করুন।"
+        },
+        {
+          "en": "Aim to submit at least a day early.",
+          "bn": "অন্তত এক দিন আগে জমার লক্ষ্য রাখুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Converting \"Anywhere on Earth\"",
+        "bn": "\"Anywhere on Earth\" রূপান্তর"
+      },
+      "text": {
+        "en": "Many calls use Anywhere on Earth (AoE), which is UTC−12. Bangladesh is UTC+6, 18 hours ahead. So 23:59 AoE on 10 March is 17:59 on 11 March in Dhaka. The dates here are only for illustration.",
+        "bn": "অনেক call-এ Anywhere on Earth (AoE) অর্থাৎ UTC−12 ব্যবহৃত হয়। বাংলাদেশ UTC+6, ১৮ ঘণ্টা এগিয়ে। তাই ১০ মার্চ 23:59 AoE মানে ঢাকায় ১১ মার্চ 17:59। এখানে তারিখ কেবল উদাহরণ।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Reading only the deadline and not the policies.",
+          "bn": "নীতিমালা না পড়ে শুধু ডেডলাইন দেখা।"
+        },
+        {
+          "en": "Counting on a deadline extension.",
+          "bn": "সময় বাড়বে ধরে রাখা।"
+        },
+        {
+          "en": "Using an old year's template.",
+          "bn": "পুরোনো বছরের template ব্যবহার।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Dates and time zone are converted.",
+          "bn": "তারিখ ও time zone রূপান্তরিত।"
+        },
+        {
+          "en": "Template and page limit are current.",
+          "bn": "template ও পৃষ্ঠাসীমা হালনাগাদ।"
+        },
+        {
+          "en": "Anonymity and dual-submission rules were read.",
+          "bn": "anonymity ও dual-submission নিয়ম পড়েছি।"
+        },
+        {
+          "en": "A backwards plan exists.",
+          "bn": "উল্টো পরিকল্পনা আছে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "WikiCFP (a community list of calls)",
+            "bn": "WikiCFP (সম্প্রদায়ভিত্তিক call তালিকা)"
+          },
+          "url": "http://www.wikicfp.com",
+          "note": {
+            "en": "Always confirm on the official site and check quality",
+            "bn": "অফিসিয়াল সাইটে নিশ্চিত করুন ও মান যাচাই করুন"
+          }
+        },
+        {
+          "label": {
+            "en": "CMT, EasyChair and OpenReview",
+            "bn": "CMT, EasyChair ও OpenReview"
+          },
+          "url": "/sections/092-cmt-easychair-and-openreview"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-091",
+  "related": [
+    "084-what-is-a-conference",
+    "092-cmt-easychair-and-openreview",
+    "019-scope-and-feasibility"
+  ],
+  "updated": "2026-11-28"
+}

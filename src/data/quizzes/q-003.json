@@ -1,0 +1,106 @@
+{
+  "id": "q-003",
+  "sectionId": "003-course-overview",
+  "questions": [
+    {
+      "question": {
+        "en": "What is the goal of this course?",
+        "bn": "এই কোর্সের লক্ষ্য কী?"
+      },
+      "options": [
+        {
+          "en": "To teach one programming language",
+          "bn": "একটি প্রোগ্রামিং ভাষা শেখানো"
+        },
+        {
+          "en": "To take a student from choosing a topic to publishing a paper",
+          "bn": "বিষয় বাছাই থেকে পেপার প্রকাশ পর্যন্ত শিক্ষার্থীকে এগিয়ে নেওয়া"
+        },
+        {
+          "en": "To give a certificate in one week",
+          "bn": "এক সপ্তাহে সার্টিফিকেট দেওয়া"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The course follows the whole research path. It does not offer a certificate.",
+        "bn": "কোর্সটি গবেষণার পুরো পথ অনুসরণ করে। এতে কোনো সার্টিফিকেট নেই।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should you do after reading a section?",
+        "bn": "একটি অংশ পড়ার পর কী করা উচিত?"
+      },
+      "options": [
+        {
+          "en": "Try its checklist on your own topic",
+          "bn": "নিজের বিষয়ে তার চেকলিস্ট প্রয়োগ করা"
+        },
+        {
+          "en": "Skip to the last module",
+          "bn": "শেষ মডিউলে চলে যাওয়া"
+        },
+        {
+          "en": "Memorise the headings",
+          "bn": "শিরোনামগুলো মুখস্থ করা"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Applying a lesson to your own topic shows what you really understand.",
+        "bn": "নিজের বিষয়ে প্রয়োগ করলে বোঝা যায় আপনি আসলে কতটা বুঝেছেন।"
+      }
+    },
+    {
+      "question": {
+        "en": "When should you think about research ethics?",
+        "bn": "গবেষণা নৈতিকতা নিয়ে কখন ভাবা উচিত?"
+      },
+      "options": [
+        {
+          "en": "Only after the paper is accepted",
+          "bn": "শুধু পেপার গৃহীত হওয়ার পর"
+        },
+        {
+          "en": "Only if a reviewer asks",
+          "bn": "শুধু রিভিউয়ার জিজ্ঞেস করলে"
+        },
+        {
+          "en": "From the start of the project",
+          "bn": "প্রজেক্টের শুরু থেকেই"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Consent, privacy and honest reporting affect how you collect and use data from the beginning.",
+        "bn": "সম্মতি, গোপনীয়তা ও সৎ প্রতিবেদন শুরু থেকেই ডেটা সংগ্রহ ও ব্যবহারে প্রভাব ফেলে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which statement about the order of research is correct?",
+        "bn": "গবেষণার ধাপের ক্রম নিয়ে কোন বক্তব্যটি সঠিক?"
+      },
+      "options": [
+        {
+          "en": "You can never return to an earlier step",
+          "bn": "আগের ধাপে কখনো ফেরা যায় না"
+        },
+        {
+          "en": "Going back a step is normal",
+          "bn": "আগের ধাপে ফিরে যাওয়া স্বাভাবিক"
+        },
+        {
+          "en": "Writing must come before choosing a topic",
+          "bn": "বিষয় বাছাইয়ের আগে লেখা শেষ করতে হয়"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Reading or results often change the question or the method.",
+        "bn": "পড়া বা ফলাফলের কারণে প্রায়ই প্রশ্ন বা পদ্ধতি বদলাতে হয়।"
+      }
+    }
+  ]
+}

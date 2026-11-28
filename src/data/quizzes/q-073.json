@@ -1,0 +1,81 @@
+{
+  "id": "q-073",
+  "sectionId": "073-word-templates",
+  "questions": [
+    {
+      "question": {
+        "en": "Why use heading styles?",
+        "bn": "heading style কেন?"
+      },
+      "options": [
+        {
+          "en": "To hide text",
+          "bn": "লেখা লুকাতে"
+        },
+        {
+          "en": "Consistent format and automatic structure",
+          "bn": "সুসংগত বিন্যাস ও স্বয়ংক্রিয় গঠন"
+        },
+        {
+          "en": "To enlarge the file",
+          "bn": "ফাইল বড় করতে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Word recognises styled headings.",
+        "bn": "Word style-যুক্ত heading চেনে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should be checked after export?",
+        "bn": "export-এর পর কী দেখবেন?"
+      },
+      "options": [
+        {
+          "en": "Every page of the PDF",
+          "bn": "PDF-এর প্রতিটি পৃষ্ঠা"
+        },
+        {
+          "en": "Only the file name",
+          "bn": "শুধু ফাইলের নাম"
+        },
+        {
+          "en": "Nothing",
+          "bn": "কিছুই না"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Layout and fonts can change.",
+        "bn": "বিন্যাস ও ফন্ট বদলাতে পারে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which should be removed before submission?",
+        "bn": "জমার আগে কী সরাবেন?"
+      },
+      "options": [
+        {
+          "en": "The references",
+          "bn": "রেফারেন্স"
+        },
+        {
+          "en": "All headings",
+          "bn": "সব heading"
+        },
+        {
+          "en": "Comments and tracked changes",
+          "bn": "comment ও tracked change"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "They may reveal private notes or identity.",
+        "bn": "এতে ব্যক্তিগত নোট বা পরিচয় ফাঁস হতে পারে।"
+      }
+    }
+  ]
+}

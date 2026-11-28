@@ -1,0 +1,238 @@
+{
+  "id": "079-fabrication-and-falsification",
+  "number": 79,
+  "module": "research-ethics",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Fabrication and Falsification",
+    "bn": "তথ্য বানানো (Fabrication) ও বিকৃতি (Falsification)"
+  },
+  "summary": {
+    "en": "Why inventing or altering results is serious misconduct, and how good records protect you.",
+    "bn": "ফল বানানো বা বদলানো কেন গুরুতর অসদাচরণ এবং ভালো নথি কীভাবে সুরক্ষা দেয়।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The US Office of Research Integrity defines research misconduct as fabrication, falsification or plagiarism, and excludes honest error and differences of opinion. Fabrication is making up data or results. Falsification is manipulating materials, processes, data or results so that the record is inaccurate.",
+        "bn": "US Office of Research Integrity গবেষণা অসদাচরণ বলতে fabrication, falsification বা plagiarism বোঝায়, সৎ ভুল ও মতভেদ বাদ দিয়ে। Fabrication হলো ডেটা বা ফল বানানো। Falsification হলো উপকরণ, প্রক্রিয়া, ডেটা বা ফল এমনভাবে বদলানো যাতে নথি অসত্য হয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "False results can mislead later research and decisions, and they destroy trust in the researcher.",
+        "bn": "মিথ্যা ফল পরবর্তী গবেষণা ও সিদ্ধান্তকে বিভ্রান্ত করে এবং গবেষকের ওপর আস্থা ধ্বংস করে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Keep raw data and logs unchanged.",
+          "bn": "মূল ডেটা ও log অপরিবর্তিত রাখুন।"
+        },
+        {
+          "en": "Make every correction by recorded code or a note.",
+          "bn": "প্রতিটি সংশোধন নথিবদ্ধ কোড বা নোটে করুন।"
+        },
+        {
+          "en": "Define exclusion rules before seeing final results.",
+          "bn": "চূড়ান্ত ফল দেখার আগে বাদ দেওয়ার নিয়ম ঠিক করুন।"
+        },
+        {
+          "en": "Report all relevant analyses and exclusions.",
+          "bn": "প্রাসঙ্গিক সব বিশ্লেষণ ও বাদ দেওয়া তথ্য জানান।"
+        },
+        {
+          "en": "Raise concerns through your supervisor or the integrity office.",
+          "bn": "সন্দেহ হলে সুপারভাইজার বা integrity দপ্তরে জানান।"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Is it acceptable?",
+        "bn": "গ্রহণযোগ্য কি?"
+      },
+      "headers": [
+        {
+          "en": "Action",
+          "bn": "কাজ"
+        },
+        {
+          "en": "Judgement",
+          "bn": "বিচার"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Filling missing survey answers by guessing and presenting them as real",
+            "bn": "অনুপস্থিত উত্তর অনুমানে ভরে আসল দেখানো"
+          },
+          {
+            "en": "Fabrication",
+            "bn": "Fabrication"
+          }
+        ],
+        [
+          {
+            "en": "Deleting inconvenient points without a rule or disclosure",
+            "bn": "নিয়ম বা ঘোষণা ছাড়া অসুবিধাজনক মান মোছা"
+          },
+          {
+            "en": "Falsification",
+            "bn": "Falsification"
+          }
+        ],
+        [
+          {
+            "en": "Removing sensor faults by a stated rule and reporting the count",
+            "bn": "ঘোষিত নিয়মে sensor-ত্রুটি বাদ দিয়ে সংখ্যা জানানো"
+          },
+          {
+            "en": "Acceptable practice",
+            "bn": "গ্রহণযোগ্য"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "An honest mistake (teaching scenario)",
+        "bn": "সৎ ভুল (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "After submission a student finds a bug that changes a table. The student tells co-authors, reruns the work and informs the venue. Correcting an honest error is responsible behaviour.",
+        "bn": "জমার পর শিক্ষার্থী এমন bug পান যা একটি টেবিল বদলায়। তিনি সহলেখকদের জানান, আবার run করেন এবং venue-কে অবহিত করেন। সৎ ভুল সংশোধন দায়িত্বশীল আচরণ।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Making an image \"clearer\" in a way that changes what it shows.",
+          "bn": "ছবি \"স্পষ্ট\" করতে গিয়ে যা দেখায় তা বদলানো।"
+        },
+        {
+          "en": "Typing numbers into a table from expectation.",
+          "bn": "প্রত্যাশা থেকে টেবিলে সংখ্যা বসানো।"
+        },
+        {
+          "en": "Generating data with a model and presenting it as collected.",
+          "bn": "মডেলে বানানো ডেটা সংগৃহীত বলে দেখানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Raw records exist.",
+          "bn": "মূল নথি আছে।"
+        },
+        {
+          "en": "Changes are traceable.",
+          "bn": "পরিবর্তন অনুসরণযোগ্য।"
+        },
+        {
+          "en": "Synthetic data are labelled.",
+          "bn": "কৃত্রিম ডেটা চিহ্নিত।"
+        },
+        {
+          "en": "Exclusions are disclosed.",
+          "bn": "বাদ দেওয়া তথ্য ঘোষিত।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Definition of research misconduct (US Office of Research Integrity)",
+            "bn": "গবেষণায় অসদাচরণের সংজ্ঞা (US Office of Research Integrity)"
+          },
+          "url": "https://ori.hhs.gov/definition-research-misconduct"
+        },
+        {
+          "label": {
+            "en": "Reproducibility",
+            "bn": "পুনরুৎপাদনযোগ্যতা (Reproducibility)"
+          },
+          "url": "/sections/046-reproducibility"
+        },
+        {
+          "label": {
+            "en": "Conflicts of Interest and Retractions",
+            "bn": "স্বার্থের সংঘাত ও পেপার প্রত্যাহার (Retraction)"
+          },
+          "url": "/sections/083-conflicts-of-interest-and-retractions"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-079",
+  "related": [
+    "075-ethics-basics",
+    "046-reproducibility",
+    "083-conflicts-of-interest-and-retractions"
+  ],
+  "updated": "2026-11-28"
+}

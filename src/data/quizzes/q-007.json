@@ -1,0 +1,106 @@
+{
+  "id": "q-007",
+  "sectionId": "007-research-life-cycle",
+  "questions": [
+    {
+      "question": {
+        "en": "Why is it called a cycle?",
+        "bn": "একে চক্র বলা হয় কেন?"
+      },
+      "options": [
+        {
+          "en": "Every project lasts one year",
+          "bn": "প্রতিটি প্রজেক্ট এক বছর চলে"
+        },
+        {
+          "en": "Findings often lead back to earlier stages or to new questions",
+          "bn": "ফলাফল থেকে প্রায়ই আগের ধাপে বা নতুন প্রশ্নে ফিরতে হয়"
+        },
+        {
+          "en": "The stages have no order",
+          "bn": "ধাপগুলোর কোনো ক্রম নেই"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Learning something new can change the question, design or data.",
+        "bn": "নতুন কিছু জানলে প্রশ্ন, নকশা বা ডেটা বদলাতে পারে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should come before data collection?",
+        "bn": "ডেটা সংগ্রহের আগে কী থাকা দরকার?"
+      },
+      "options": [
+        {
+          "en": "A clear question, design and ethics plan",
+          "bn": "স্পষ্ট প্রশ্ন, নকশা ও নৈতিকতার পরিকল্পনা"
+        },
+        {
+          "en": "The camera-ready paper",
+          "bn": "পেপারের চূড়ান্ত কপি"
+        },
+        {
+          "en": "A conference poster",
+          "bn": "কনফারেন্স পোস্টার"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The design decides which data are needed and how to treat them responsibly.",
+        "bn": "কোন ডেটা লাগবে ও কীভাবে দায়িত্বশীলভাবে ব্যবহার করবেন তা নকশাই ঠিক করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "In ACM's terms, a different team using the same setup tests …",
+        "bn": "ACM-এর পরিভাষায়, ভিন্ন দল একই ব্যবস্থা ব্যবহার করলে কী যাচাই হয়?"
+      },
+      "options": [
+        {
+          "en": "Repeatability",
+          "bn": "Repeatability"
+        },
+        {
+          "en": "Replicability",
+          "bn": "Replicability"
+        },
+        {
+          "en": "Reproducibility",
+          "bn": "Reproducibility"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Repeatability uses the same team; replicability uses a different team and setup.",
+        "bn": "Repeatability-তে একই দল; Replicability-তে ভিন্ন দল ও ভিন্ন ব্যবস্থা।"
+      }
+    },
+    {
+      "question": {
+        "en": "You find a data error during analysis. What is the right action?",
+        "bn": "বিশ্লেষণের সময় ডেটায় ভুল পেলেন। সঠিক কাজ কোনটি?"
+      },
+      "options": [
+        {
+          "en": "Ignore it if the results look good",
+          "bn": "ফলাফল ভালো হলে উপেক্ষা করা"
+        },
+        {
+          "en": "Fix it, record the change and run the analysis again",
+          "bn": "ঠিক করে, পরিবর্তন লিখে, আবার বিশ্লেষণ করা"
+        },
+        {
+          "en": "Remove only the unfavourable results",
+          "bn": "শুধু প্রতিকূল ফলাফল বাদ দেওয়া"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Honest correction and a record keep the results trustworthy.",
+        "bn": "সৎ সংশোধন ও নথি ফলাফলকে বিশ্বাসযোগ্য রাখে।"
+      }
+    }
+  ]
+}

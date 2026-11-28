@@ -1,0 +1,81 @@
+{
+  "id": "q-110",
+  "sectionId": "110-responding-to-reviewers",
+  "questions": [
+    {
+      "question": {
+        "en": "What should each response include?",
+        "bn": "প্রতিটি জবাবে কী থাকবে?"
+      },
+      "options": [
+        {
+          "en": "Only \"OK\"",
+          "bn": "শুধু \"OK\""
+        },
+        {
+          "en": "A complaint",
+          "bn": "অভিযোগ"
+        },
+        {
+          "en": "A reply and the exact change or a reasoned explanation",
+          "bn": "উত্তর এবং নির্দিষ্ট পরিবর্তন বা যুক্তিসহ ব্যাখ্যা"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Reviewers must be able to verify it.",
+        "bn": "রিভিউয়ার যেন যাচাই করতে পারেন।"
+      }
+    },
+    {
+      "question": {
+        "en": "How should disagreement be expressed?",
+        "bn": "দ্বিমত কীভাবে জানাবেন?"
+      },
+      "options": [
+        {
+          "en": "By insulting the reviewer",
+          "bn": "রিভিউয়ারকে অপমান করে"
+        },
+        {
+          "en": "Politely, with evidence",
+          "bn": "ভদ্রভাবে, প্রমাণসহ"
+        },
+        {
+          "en": "By ignoring the comment",
+          "bn": "মন্তব্য উপেক্ষা করে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Reasoned disagreement is legitimate.",
+        "bn": "যুক্তিসঙ্গত দ্বিমত বৈধ।"
+      }
+    },
+    {
+      "question": {
+        "en": "What if you cannot meet the deadline?",
+        "bn": "সময়সীমা রাখতে না পারলে?"
+      },
+      "options": [
+        {
+          "en": "Ask the editor early for an extension",
+          "bn": "আগে সম্পাদকের কাছে সময় চান"
+        },
+        {
+          "en": "Say nothing",
+          "bn": "চুপ থাকা"
+        },
+        {
+          "en": "Submit an empty file",
+          "bn": "ফাঁকা ফাইল জমা"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Early requests are easier to accommodate.",
+        "bn": "আগাম অনুরোধ রাখা সহজ।"
+      }
+    }
+  ]
+}

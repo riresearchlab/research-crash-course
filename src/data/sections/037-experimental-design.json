@@ -1,0 +1,266 @@
+{
+  "id": "037-experimental-design",
+  "number": 37,
+  "module": "methodology-and-data",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Experimental Design",
+    "bn": "পরীক্ষণ নকশা (Experimental Design)"
+  },
+  "summary": {
+    "en": "Planning fair experiments with controls, random assignment, repetition and recorded settings.",
+    "bn": "control, random assignment, পুনরাবৃত্তি ও লিখিত setting দিয়ে ন্যায্য পরীক্ষণ পরিকল্পনা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 7,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "An experiment changes something on purpose and observes the effect while keeping other conditions as equal as possible. In computing this may involve people, algorithms or systems.",
+        "bn": "পরীক্ষণে (Experiment) ইচ্ছাকৃতভাবে কিছু বদলে অন্য শর্ত যথাসম্ভব সমান রেখে প্রভাব দেখা হয়। কম্পিউটিংয়ে এতে মানুষ, অ্যালগরিদম বা সিস্টেম থাকতে পারে।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Key ideas",
+        "bn": "মূল ধারণা"
+      },
+      "headers": [
+        {
+          "en": "Idea",
+          "bn": "ধারণা"
+        },
+        {
+          "en": "Purpose",
+          "bn": "উদ্দেশ্য"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Control or baseline",
+            "bn": "Control বা baseline"
+          },
+          {
+            "en": "Gives something to compare against",
+            "bn": "তুলনার ভিত্তি দেয়"
+          }
+        ],
+        [
+          {
+            "en": "Randomisation",
+            "bn": "Randomisation"
+          },
+          {
+            "en": "Spreads unknown differences between groups by chance",
+            "bn": "অজানা পার্থক্য দৈবভাবে দলে ছড়ায়"
+          }
+        ],
+        [
+          {
+            "en": "Repetition",
+            "bn": "পুনরাবৃত্তি"
+          },
+          {
+            "en": "Shows how much results vary",
+            "bn": "ফল কতটা ওঠানামা করে দেখায়"
+          }
+        ],
+        [
+          {
+            "en": "Blocking or matching",
+            "bn": "Blocking বা matching"
+          },
+          {
+            "en": "Balances a known factor",
+            "bn": "জানা কোনো কারণের ভারসাম্য রাখে"
+          }
+        ],
+        [
+          {
+            "en": "Counterbalancing",
+            "bn": "Counterbalancing"
+          },
+          {
+            "en": "Reduces effects of task order",
+            "bn": "কাজের ক্রমের প্রভাব কমায়"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Without a fair comparison you cannot tell whether your change or something else caused the difference.",
+        "bn": "ন্যায্য তুলনা ছাড়া বোঝা যায় না পার্থক্য আপনার পরিবর্তনের নাকি অন্য কিছুর।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "State the hypothesis or question.",
+          "bn": "hypothesis বা প্রশ্ন লিখুন।"
+        },
+        {
+          "en": "List the factor you change, outcomes and conditions held fixed.",
+          "bn": "কী বদলাবেন, কী মাপবেন, কী স্থির থাকবে লিখুন।"
+        },
+        {
+          "en": "Select baselines and give them a fair tuning budget.",
+          "bn": "baseline বেছে সমান tuning সুযোগ দিন।"
+        },
+        {
+          "en": "Randomise assignment, order or data splits where relevant.",
+          "bn": "প্রযোজ্য হলে বণ্টন, ক্রম বা data split দৈব করুন।"
+        },
+        {
+          "en": "Repeat runs with different seeds or participants.",
+          "bn": "ভিন্ন seed বা অংশগ্রহণকারী দিয়ে পুনরাবৃত্তি করুন।"
+        },
+        {
+          "en": "Log versions, hardware, settings and failures.",
+          "bn": "version, hardware, setting ও ব্যর্থতা লিখুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A fair speed test (teaching scenario)",
+        "bn": "ন্যায্য গতি-পরীক্ষা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Two sorting implementations are run on the same machine and inputs. The order of runs is randomised, each is repeated 30 times, and background programs are closed. The report gives the median and spread, not only the fastest run.",
+        "bn": "দুটি sorting implementation একই মেশিন ও ইনপুটে চালানো হয়। ক্রম দৈব, প্রতিটি ৩০ বার, background প্রোগ্রাম বন্ধ। রিপোর্টে শুধু দ্রুততম run নয়, median ও বিস্তার দেওয়া হয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Tuning your method carefully and leaving baselines at poor settings.",
+          "bn": "নিজের পদ্ধতি যত্নে tune করে baseline দুর্বল রাখা।"
+        },
+        {
+          "en": "Reporting the best of many runs as typical.",
+          "bn": "অনেক run-এর সেরাটিকে স্বাভাবিক বলা।"
+        },
+        {
+          "en": "Changing several things at once.",
+          "bn": "একসাথে অনেক কিছু বদলানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Conditions are comparable.",
+          "bn": "শর্ত তুলনাযোগ্য।"
+        },
+        {
+          "en": "Randomisation is used where it applies.",
+          "bn": "প্রযোজ্য স্থানে randomisation।"
+        },
+        {
+          "en": "Variation is reported.",
+          "bn": "ভিন্নতা জানানো।"
+        },
+        {
+          "en": "Settings are recorded.",
+          "bn": "setting নথিবদ্ধ।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "ACM Artifact Review and Badging",
+            "bn": "ACM Artifact Review and Badging"
+          },
+          "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current",
+          "note": {
+            "en": "Repeatability, reproducibility and replicability",
+            "bn": "Repeatability, Reproducibility ও Replicability-র সংজ্ঞা"
+          }
+        },
+        {
+          "label": {
+            "en": "Baselines and Ablation Studies",
+            "bn": "Baseline ও Ablation Study"
+          },
+          "url": "/sections/045-baselines-and-ablation-studies"
+        },
+        {
+          "label": {
+            "en": "Reproducibility",
+            "bn": "পুনরুৎপাদনযোগ্যতা (Reproducibility)"
+          },
+          "url": "/sections/046-reproducibility"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-037",
+  "related": [
+    "017-hypothesis",
+    "045-baselines-and-ablation-studies",
+    "049-hypothesis-testing"
+  ],
+  "updated": "2026-11-28"
+}

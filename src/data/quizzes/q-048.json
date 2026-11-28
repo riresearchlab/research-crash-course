@@ -1,0 +1,81 @@
+{
+  "id": "q-048",
+  "sectionId": "048-descriptive-statistics",
+  "questions": [
+    {
+      "question": {
+        "en": "Which is less affected by one very large value?",
+        "bn": "একটি খুব বড় মানে কোনটি কম প্রভাবিত?"
+      },
+      "options": [
+        {
+          "en": "Median",
+          "bn": "Median"
+        },
+        {
+          "en": "Mean",
+          "bn": "Mean"
+        },
+        {
+          "en": "Sum",
+          "bn": "যোগফল"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The median depends on the middle position.",
+        "bn": "median মাঝের অবস্থানের ওপর নির্ভর করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What is the mean of 2, 4 and 9?",
+        "bn": "২, ৪ ও ৯-এর mean কত?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "bn": "৪"
+        },
+        {
+          "en": "15",
+          "bn": "১৫"
+        },
+        {
+          "en": "5",
+          "bn": "৫"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "(2 + 4 + 9) / 3 = 5.",
+        "bn": "(২ + ৪ + ৯) / ৩ = ৫।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should accompany a centre value?",
+        "bn": "কেন্দ্রীয় মানের সাথে কী থাকা উচিত?"
+      },
+      "options": [
+        {
+          "en": "The author's age",
+          "bn": "লেখকের বয়স"
+        },
+        {
+          "en": "Spread and number of observations",
+          "bn": "বিস্তার ও পর্যবেক্ষণ-সংখ্যা"
+        },
+        {
+          "en": "Nothing",
+          "bn": "কিছুই না"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The same mean can come from very different data.",
+        "bn": "ভিন্ন ডেটা থেকেও একই গড় আসতে পারে।"
+      }
+    }
+  ]
+}

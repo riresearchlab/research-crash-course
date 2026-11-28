@@ -1,0 +1,297 @@
+{
+  "id": "148-research-grants-and-how-to-apply",
+  "number": 148,
+  "module": "labs-and-grants",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Research Grants and How to Apply",
+    "bn": "গবেষণা গ্রান্ট ও আবেদনের উপায়"
+  },
+  "summary": {
+    "en": "Well-known grants, scholarships, travel support and computing credits, with the steps to apply for each.",
+    "bn": "পরিচিত গ্রান্ট, বৃত্তি, ভ্রমণ সহায়তা ও computing credit এবং প্রতিটিতে আবেদনের ধাপ।"
+  },
+  "level": "beginner",
+  "readingMinutes": 12,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "This page lists selected funding for students and researchers, starting with Bangladesh. Each entry says who can apply, gives the main steps and links to the page it was checked against.",
+        "bn": "এই পাতায় শিক্ষার্থী ও গবেষকদের জন্য বাছাই করা অর্থায়নের তালিকা আছে, শুরুতে বাংলাদেশ। প্রতিটিতে কারা আবেদন করতে পারেন, প্রধান ধাপ এবং যাচাইয়ে ব্যবহৃত পাতার লিংক দেওয়া হয়েছে।"
+      }
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": {
+        "en": "Check the official call first",
+        "bn": "আগে অফিসিয়াল বিজ্ঞপ্তি দেখুন"
+      },
+      "text": {
+        "en": "Deadlines, amounts and eligibility change, and some calls listed here are already closed. The official call is always the rule. Never pay an unofficial agent who promises that a grant is guaranteed.",
+        "bn": "deadline, অর্থের পরিমাণ ও যোগ্যতা বদলায়, আর এখানকার কিছু আহ্বান ইতিমধ্যে বন্ধ। অফিসিয়াল বিজ্ঞপ্তিই চূড়ান্ত। গ্রান্ট নিশ্চিত করার প্রতিশ্রুতি দেওয়া অননুমোদিত দালালকে কখনো টাকা দেবেন না।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন গুরুত্বপূর্ণ"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Funding can pay for study, equipment, data collection, computing or a conference visit. Applying also forces you to state your question, plan and budget clearly.",
+        "bn": "অর্থায়ন দিয়ে পড়াশোনা, সরঞ্জাম, data সংগ্রহ, computing বা কনফারেন্সের খরচ চলতে পারে। আবেদন করতে গিয়ে প্রশ্ন, পরিকল্পনা ও বাজেটও স্পষ্ট করে লিখতে হয়।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Choose the kind of funding",
+        "bn": "অর্থায়নের ধরন বাছুন"
+      },
+      "headers": [
+        {
+          "en": "You need",
+          "bn": "আপনার দরকার"
+        },
+        {
+          "en": "Look for",
+          "bn": "খুঁজুন"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "A degree or a research stay",
+            "bn": "ডিগ্রি বা গবেষণা অবস্থান"
+          },
+          {
+            "en": "Scholarship or fellowship",
+            "bn": "Scholarship বা fellowship"
+          }
+        ],
+        [
+          {
+            "en": "Money for a project of your own",
+            "bn": "নিজের প্রজেক্টের অর্থ"
+          },
+          {
+            "en": "Research or project grant",
+            "bn": "গবেষণা বা প্রজেক্ট গ্রান্ট"
+          }
+        ],
+        [
+          {
+            "en": "To attend a conference",
+            "bn": "কনফারেন্সে যোগ দেওয়া"
+          },
+          {
+            "en": "Conference travel support",
+            "bn": "কনফারেন্স ভ্রমণ সহায়তা"
+          }
+        ],
+        [
+          {
+            "en": "Computing power",
+            "bn": "computing ক্ষমতা"
+          },
+          {
+            "en": "Cloud computing credits",
+            "bn": "Cloud computing credit"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশনা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Find the current official call and note the deadline with its time zone.",
+          "bn": "বর্তমান অফিসিয়াল বিজ্ঞপ্তি খুঁজে time zone-সহ deadline লিখে রাখুন।"
+        },
+        {
+          "en": "Check every eligibility rule: nationality, degree, experience, age and host.",
+          "bn": "যোগ্যতার প্রতিটি শর্ত দেখুন: জাতীয়তা, ডিগ্রি, অভিজ্ঞতা, বয়স ও host।"
+        },
+        {
+          "en": "Contact the host, supervisor or nominating office early if one is required.",
+          "bn": "প্রয়োজন হলে host, সুপারভাইজার বা nominating office-এ আগেভাগে যোগাযোগ করুন।"
+        },
+        {
+          "en": "Write the proposal or statement to match the review criteria.",
+          "bn": "মূল্যায়নের মানদণ্ড অনুযায়ী proposal বা statement লিখুন।"
+        },
+        {
+          "en": "Prepare a budget that explains each cost, where a budget is asked for.",
+          "bn": "বাজেট চাওয়া হলে প্রতিটি খরচের ব্যাখ্যাসহ তৈরি করুন।"
+        },
+        {
+          "en": "Ask for reference letters and institutional approval several weeks ahead.",
+          "bn": "কয়েক সপ্তাহ আগে reference letter ও প্রাতিষ্ঠানিক অনুমোদন চান।"
+        },
+        {
+          "en": "Have someone review the draft, submit early and save the confirmation.",
+          "bn": "কাউকে খসড়া দেখান, আগে জমা দিন এবং confirmation সংরক্ষণ করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Grant directory",
+        "bn": "গ্রান্টের তালিকা"
+      }
+    },
+    {
+      "type": "grants"
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "বাস্তব উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Planning backwards from a deadline (illustrative)",
+        "bn": "deadline থেকে পেছনের দিকে পরিকল্পনা (উদাহরণমূলক)"
+      },
+      "text": {
+        "en": "A call closes in eight weeks. Week 1: check eligibility and contact the host. Weeks 2 and 3: draft the proposal. Week 4: budget and requests for letters. Weeks 5 and 6: feedback and revision. Week 7: submit. Week 8 is kept free for problems with the portal or a late letter.",
+        "bn": "একটি আহ্বান আট সপ্তাহ পরে বন্ধ হবে। সপ্তাহ ১: যোগ্যতা যাচাই ও host-এর সাথে যোগাযোগ। সপ্তাহ ২ ও ৩: proposal-এর খসড়া। সপ্তাহ ৪: বাজেট ও চিঠির অনুরোধ। সপ্তাহ ৫ ও ৬: মতামত ও সংশোধন। সপ্তাহ ৭: জমা। সপ্তাহ ৮ রাখা হলো portal-এর সমস্যা বা দেরিতে আসা চিঠির জন্য।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Writing a long proposal before checking eligibility.",
+          "bn": "যোগ্যতা যাচাইয়ের আগেই দীর্ঘ proposal লেখা।"
+        },
+        {
+          "en": "Using last year's circular for this year's application.",
+          "bn": "গত বছরের বিজ্ঞপ্তি দেখে এ বছরের আবেদন করা।"
+        },
+        {
+          "en": "Reusing one proposal without matching the new criteria.",
+          "bn": "নতুন মানদণ্ডের সাথে না মিলিয়ে একই proposal ব্যবহার করা।"
+        },
+        {
+          "en": "Copying text from others or promising results you cannot know.",
+          "bn": "অন্যের লেখা নকল করা বা অজানা ফলের প্রতিশ্রুতি দেওয়া।"
+        },
+        {
+          "en": "Submitting in the last hour.",
+          "bn": "শেষ ঘণ্টায় জমা দেওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "I have read the current official call",
+          "bn": "আমি বর্তমান অফিসিয়াল বিজ্ঞপ্তি পড়েছি"
+        },
+        {
+          "en": "I meet every eligibility rule",
+          "bn": "আমি যোগ্যতার সব শর্ত পূরণ করি"
+        },
+        {
+          "en": "My proposal and budget match the criteria",
+          "bn": "আমার proposal ও বাজেট মানদণ্ডের সাথে মেলে"
+        },
+        {
+          "en": "Letters and approvals are arranged",
+          "bn": "চিঠি ও অনুমোদনের ব্যবস্থা হয়েছে"
+        },
+        {
+          "en": "I have saved the submission confirmation",
+          "bn": "জমার confirmation সংরক্ষণ করেছি"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Grant Proposals",
+            "bn": "গ্রান্ট প্রস্তাবনা"
+          },
+          "url": "/sections/124-grant-proposals"
+        },
+        {
+          "label": {
+            "en": "Travel Grants",
+            "bn": "ভ্রমণ গ্রান্ট"
+          },
+          "url": "/sections/097-travel-grants"
+        },
+        {
+          "label": {
+            "en": "Scholarships and Higher Study",
+            "bn": "বৃত্তি ও উচ্চশিক্ষা"
+          },
+          "url": "/sections/123-scholarships-and-higher-study"
+        },
+        {
+          "label": {
+            "en": "Well-Known Research Labs",
+            "bn": "পরিচিত গবেষণা ল্যাব"
+          },
+          "url": "/sections/147-well-known-research-labs"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-148",
+  "related": [
+    "124-grant-proposals",
+    "097-travel-grants",
+    "147-well-known-research-labs"
+  ],
+  "updated": "2026-11-28"
+}

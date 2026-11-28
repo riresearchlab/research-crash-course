@@ -1,0 +1,81 @@
+{
+  "id": "q-130",
+  "sectionId": "130-practice-assignments",
+  "questions": [
+    {
+      "question": {
+        "en": "When is an assignment finished?",
+        "bn": "অ্যাসাইনমেন্ট কখন শেষ?"
+      },
+      "options": [
+        {
+          "en": "When the file is created",
+          "bn": "ফাইল তৈরি হলেই"
+        },
+        {
+          "en": "When it meets its stated condition and has been checked",
+          "bn": "নির্ধারিত শর্ত পূরণ ও যাচাই হলে"
+        },
+        {
+          "en": "After reading the title",
+          "bn": "শিরোনাম পড়লেই"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "A clear condition makes self-checking possible.",
+        "bn": "স্পষ্ট শর্তে আত্ম-যাচাই সম্ভব।"
+      }
+    },
+    {
+      "question": {
+        "en": "Where is your work uploaded on this site?",
+        "bn": "সাইটে কাজ কোথায় upload হয়?"
+      },
+      "options": [
+        {
+          "en": "Nowhere; you keep it yourself",
+          "bn": "কোথাও না; নিজে রাখেন"
+        },
+        {
+          "en": "To a public page",
+          "bn": "পাবলিক পাতায়"
+        },
+        {
+          "en": "To a journal",
+          "bn": "জার্নালে"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The website has no accounts or uploads.",
+        "bn": "সাইটে account বা upload নেই।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which is useful peer feedback?",
+        "bn": "কোনটি কাজের মতামত?"
+      },
+      "options": [
+        {
+          "en": "Saying only \"nice\"",
+          "bn": "শুধু \"ভালো\" বলা"
+        },
+        {
+          "en": "Rewriting everything silently",
+          "bn": "চুপচাপ সব নতুন লেখা"
+        },
+        {
+          "en": "Pointing to an unsupported claim",
+          "bn": "প্রমাণহীন দাবি দেখানো"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Specific comments can be acted on.",
+        "bn": "নির্দিষ্ট মন্তব্যে কাজ করা যায়।"
+      }
+    }
+  ]
+}

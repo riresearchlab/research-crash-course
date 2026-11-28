@@ -1,0 +1,81 @@
+{
+  "id": "q-082",
+  "sectionId": "082-responsible-ai-use",
+  "questions": [
+    {
+      "question": {
+        "en": "Who is responsible for AI-assisted content in a paper?",
+        "bn": "পেপারের AI-সহায়তায় তৈরি অংশের দায় কার?"
+      },
+      "options": [
+        {
+          "en": "The AI tool",
+          "bn": "AI টুলের"
+        },
+        {
+          "en": "The human authors",
+          "bn": "মানুষ-লেখকের"
+        },
+        {
+          "en": "Nobody",
+          "bn": "কারও নয়"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Authors must check and answer for it.",
+        "bn": "লেখকেরা যাচাই ও জবাবদিহি করবেন।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should you do with a reference suggested by a chatbot?",
+        "bn": "chatbot-এর দেওয়া রেফারেন্স নিয়ে কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Find and read the real source before citing",
+          "bn": "সাইটের আগে আসল উৎস খুঁজে পড়বেন"
+        },
+        {
+          "en": "Cite it immediately",
+          "bn": "সাথে সাথে সাইট"
+        },
+        {
+          "en": "Change its year",
+          "bn": "সাল বদলাবেন"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Such references may be wrong or invented.",
+        "bn": "এমন রেফারেন্স ভুল বা বানানো হতে পারে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Where does IEEE ask for disclosure of AI-generated content?",
+        "bn": "IEEE AI-তৈরি বিষয়ের ঘোষণা কোথায় চায়?"
+      },
+      "options": [
+        {
+          "en": "Nowhere",
+          "bn": "কোথাও না"
+        },
+        {
+          "en": "Only on social media",
+          "bn": "শুধু সোশ্যাল মিডিয়ায়"
+        },
+        {
+          "en": "In the acknowledgments section",
+          "bn": "acknowledgments অংশে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "The system and sections used must be identified.",
+        "bn": "সিস্টেম ও অংশ চিহ্নিত করতে হয়।"
+      }
+    }
+  ]
+}

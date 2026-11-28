@@ -1,0 +1,261 @@
+{
+  "id": "051-evaluation-metrics",
+  "number": 51,
+  "module": "analysis-and-results",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Evaluation Metrics",
+    "bn": "মূল্যায়ন মেট্রিক (Evaluation Metrics)"
+  },
+  "summary": {
+    "en": "Choosing and calculating measures such as accuracy, precision, recall and F1-score.",
+    "bn": "accuracy, precision, recall ও F1-score-এর মতো মেট্রিক বাছাই ও হিসাব।"
+  },
+  "level": "beginner",
+  "readingMinutes": 8,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "An evaluation metric turns system output into a number that reflects a goal. For classification, a confusion matrix counts true positives (TP), false positives (FP), false negatives (FN) and true negatives (TN).",
+        "bn": "Evaluation metric সিস্টেমের ফলকে লক্ষ্য-নির্দেশক সংখ্যায় রূপ দেয়। classification-এ confusion matrix গোনে true positive (TP), false positive (FP), false negative (FN) ও true negative (TN)।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Common metrics",
+        "bn": "প্রচলিত মেট্রিক"
+      },
+      "headers": [
+        {
+          "en": "Metric",
+          "bn": "মেট্রিক"
+        },
+        {
+          "en": "Formula or meaning",
+          "bn": "সূত্র বা অর্থ"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Accuracy",
+            "bn": "Accuracy"
+          },
+          {
+            "en": "(TP + TN) / all",
+            "bn": "(TP + TN) / মোট"
+          }
+        ],
+        [
+          {
+            "en": "Precision",
+            "bn": "Precision"
+          },
+          {
+            "en": "TP / (TP + FP)",
+            "bn": "TP / (TP + FP)"
+          }
+        ],
+        [
+          {
+            "en": "Recall",
+            "bn": "Recall"
+          },
+          {
+            "en": "TP / (TP + FN)",
+            "bn": "TP / (TP + FN)"
+          }
+        ],
+        [
+          {
+            "en": "F1-score",
+            "bn": "F1-score"
+          },
+          {
+            "en": "Harmonic mean of precision and recall",
+            "bn": "precision ও recall-এর harmonic mean"
+          }
+        ],
+        [
+          {
+            "en": "MAE and RMSE",
+            "bn": "MAE ও RMSE"
+          },
+          {
+            "en": "Average size of numeric prediction error; RMSE weights large errors more",
+            "bn": "সংখ্যা-পূর্বাভাসের ভুলের গড় মাত্রা; RMSE বড় ভুলকে বেশি গুরুত্ব দেয়"
+          }
+        ],
+        [
+          {
+            "en": "Recall@k and MRR",
+            "bn": "Recall@k ও MRR"
+          },
+          {
+            "en": "Quality of ranked retrieval results",
+            "bn": "ক্রমানুসারে খোঁজা ফলের মান"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A metric defines what \"good\" means. A poor choice can hide the errors that matter most.",
+        "bn": "মেট্রিকই \"ভালো\"-র সংজ্ঞা। ভুল বাছাই সবচেয়ে গুরুত্বপূর্ণ ভুলগুলো লুকাতে পারে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Ask which mistake is more harmful.",
+          "bn": "কোন ভুল বেশি ক্ষতিকর ভাবুন।"
+        },
+        {
+          "en": "Check class balance.",
+          "bn": "class-এর ভারসাম্য দেখুন।"
+        },
+        {
+          "en": "Choose a main metric before testing and add a few supporting ones.",
+          "bn": "পরীক্ষার আগে প্রধান মেট্রিক ও কয়েকটি সহায়ক ঠিক করুন।"
+        },
+        {
+          "en": "State averaging: macro, micro or weighted.",
+          "bn": "গড়ের ধরন বলুন: macro, micro বা weighted।"
+        },
+        {
+          "en": "Report variation or confidence intervals.",
+          "bn": "ভিন্নতা বা confidence interval দিন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Why accuracy can mislead (teaching scenario)",
+        "bn": "accuracy কেন বিভ্রান্ত করে (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Of 1000 messages, 50 are fraud. A system finds 30 of them and wrongly flags 20 normal messages. TP = 30, FN = 20, FP = 20, TN = 930. Accuracy is 0.96, while precision, recall and F1 are all 0.60. Calling everything normal would still give 0.95 accuracy.",
+        "bn": "১০০০ বার্তার ৫০টি প্রতারণা। সিস্টেম ৩০টি ধরে এবং ২০টি স্বাভাবিক বার্তাকে ভুল করে চিহ্নিত করে। TP = ৩০, FN = ২০, FP = ২০, TN = ৯৩০। Accuracy ০.৯৬, কিন্তু precision, recall ও F1 সবই ০.৬০। সবকিছুকে স্বাভাবিক বললেও accuracy ০.৯৫।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Reporting accuracy alone on unbalanced data.",
+          "bn": "অসম ডেটায় শুধু accuracy।"
+        },
+        {
+          "en": "Choosing the metric after seeing which one favours you.",
+          "bn": "কোনটি আপনার পক্ষে দেখে পরে মেট্রিক বাছা।"
+        },
+        {
+          "en": "Not saying how F1 was averaged.",
+          "bn": "F1 কীভাবে গড় হলো না বলা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "The metric matches the goal.",
+          "bn": "মেট্রিক লক্ষ্যের সাথে মানানসই।"
+        },
+        {
+          "en": "Definitions and averaging are stated.",
+          "bn": "সংজ্ঞা ও গড়ের ধরন বলা।"
+        },
+        {
+          "en": "Per-class results are available where useful.",
+          "bn": "দরকারে class-ভিত্তিক ফল আছে।"
+        },
+        {
+          "en": "A simple baseline score is shown.",
+          "bn": "সরল baseline-এর স্কোর দেখানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Metrics and scoring (scikit-learn)",
+            "bn": "মেট্রিক ও স্কোরিং (scikit-learn)"
+          },
+          "url": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+        },
+        {
+          "label": {
+            "en": "Error Analysis",
+            "bn": "ত্রুটি বিশ্লেষণ (Error Analysis)"
+          },
+          "url": "/sections/053-error-analysis"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-051",
+  "related": [
+    "052-data-splits-and-cross-validation",
+    "053-error-analysis",
+    "042-inter-annotator-agreement"
+  ],
+  "updated": "2026-11-28"
+}

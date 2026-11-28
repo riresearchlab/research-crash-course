@@ -1,0 +1,190 @@
+{
+  "id": "114-orcid",
+  "number": 114,
+  "module": "career-and-resources",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "ORCID",
+    "bn": "ORCID"
+  },
+  "summary": {
+    "en": "Creating and maintaining an ORCID iD so your work is linked to you.",
+    "bn": "ORCID iD তৈরি ও হালনাগাদ রেখে নিজের কাজ নিজের সাথে যুক্ত রাখা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "ORCID provides a free, persistent identifier for researchers. The ORCID iD separates you from others with similar names and can link your publications, affiliations and funding to one record that you control.",
+        "bn": "ORCID গবেষকদের বিনামূল্যে স্থায়ী পরিচায়ক দেয়। ORCID iD একই নামের অন্যদের থেকে আপনাকে আলাদা করে এবং আপনার নিয়ন্ত্রিত একটি রেকর্ডে প্রকাশনা, affiliation ও অর্থায়ন যুক্ত করতে পারে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Many Bangladeshi names are shared or spelled in several ways. Many journals and conferences ask for an ORCID iD at submission.",
+        "bn": "বহু বাংলাদেশি নাম অনেকের এক বা বানান কয়েক রকম। অনেক জার্নাল ও কনফারেন্স জমার সময় ORCID iD চায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Register at orcid.org with a personal email you will keep.",
+          "bn": "স্থায়ী ব্যক্তিগত ইমেইলে orcid.org-এ নিবন্ধন করুন।"
+        },
+        {
+          "en": "Add your institutional email as a second address.",
+          "bn": "প্রাতিষ্ঠানিক ইমেইল দ্বিতীয় ঠিকানা হিসেবে যোগ করুন।"
+        },
+        {
+          "en": "Record name variants, affiliation and education.",
+          "bn": "নামের ভিন্ন রূপ, affiliation ও শিক্ষা লিখুন।"
+        },
+        {
+          "en": "Add works, ideally by importing from trusted sources such as Crossref.",
+          "bn": "কাজ যোগ করুন, সম্ভব হলে Crossref-এর মতো বিশ্বস্ত উৎস থেকে import করুন।"
+        },
+        {
+          "en": "Set visibility for each item and use your iD when submitting.",
+          "bn": "প্রতিটি তথ্যের visibility ঠিক করুন এবং জমার সময় iD দিন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": {
+        "en": "One person, one iD",
+        "bn": "একজন, একটি iD"
+      },
+      "text": {
+        "en": "Check whether you already registered before creating another record.",
+        "bn": "নতুন রেকর্ড খোলার আগে দেখুন আগে নিবন্ধন করেছেন কি না।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Name variants (teaching scenario)",
+        "bn": "নামের ভিন্ন রূপ (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A student has published as \"Md. A. Karim\" and \"Abdul Karim\". Both variants are added to one ORCID record, and each paper is checked before it is listed.",
+        "bn": "এক শিক্ষার্থী \"Md. A. Karim\" ও \"Abdul Karim\" দুই নামে ছাপিয়েছেন। দুটি রূপই এক ORCID রেকর্ডে যোগ হয় এবং প্রতিটি পেপার যাচাই করে তালিকাভুক্ত হয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Creating several accounts.",
+          "bn": "একাধিক account খোলা।"
+        },
+        {
+          "en": "Using only a university email that expires.",
+          "bn": "মেয়াদ ফুরাবে এমন শুধু বিশ্ববিদ্যালয় ইমেইল।"
+        },
+        {
+          "en": "Adding papers that belong to a namesake.",
+          "bn": "একই নামের অন্যের পেপার যোগ।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "One iD with a lasting email.",
+          "bn": "স্থায়ী ইমেইলসহ একটি iD।"
+        },
+        {
+          "en": "Works verified.",
+          "bn": "কাজ যাচাই করা।"
+        },
+        {
+          "en": "Visibility reviewed.",
+          "bn": "visibility দেখা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "ORCID",
+            "bn": "ORCID"
+          },
+          "url": "https://orcid.org"
+        },
+        {
+          "label": {
+            "en": "Google Scholar Profile",
+            "bn": "Google Scholar প্রোফাইল"
+          },
+          "url": "/sections/115-google-scholar-profile"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-114",
+  "related": [
+    "115-google-scholar-profile",
+    "116-researchgate-and-github",
+    "120-research-cv"
+  ],
+  "updated": "2026-11-28"
+}

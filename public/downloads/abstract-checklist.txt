@@ -1,0 +1,14 @@
+RI Research Lab - Abstract Checklist / Abstract চেকলিস্ট
+
+[ ] States the problem, method, main result and meaning.
+    সমস্যা, পদ্ধতি, মূল ফল ও তাৎপর্য বলা হয়েছে।
+[ ] Understandable without reading the paper.
+    পেপার না পড়েও বোঝা যায়।
+[ ] Every number matches the results section.
+    প্রতিটি সংখ্যা ফলাফল অংশের সাথে মেলে।
+[ ] No citations, figure numbers or undefined abbreviations (unless the venue allows them).
+    সাইটেশন, চিত্রের নম্বর বা অব্যাখ্যাত সংক্ষিপ্ত রূপ নেই (venue অনুমতি না দিলে)।
+[ ] Key terms appear naturally.
+    মূল শব্দগুলো স্বাভাবিকভাবে এসেছে।
+[ ] Follows the venue's word limit and format.
+    venue-র শব্দসীমা ও বিন্যাস মানা হয়েছে।

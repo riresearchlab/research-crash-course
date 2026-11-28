@@ -1,0 +1,1131 @@
+{
+  "regions": [
+    {
+      "id": "bd",
+      "title": {
+        "en": "Bangladesh",
+        "bn": "বাংলাদেশ"
+      }
+    },
+    {
+      "id": "intl",
+      "title": {
+        "en": "International",
+        "bn": "আন্তর্জাতিক"
+      }
+    },
+    {
+      "id": "eu",
+      "title": {
+        "en": "Europe",
+        "bn": "ইউরোপ"
+      }
+    },
+    {
+      "id": "gb",
+      "title": {
+        "en": "United Kingdom",
+        "bn": "যুক্তরাজ্য"
+      }
+    },
+    {
+      "id": "de",
+      "title": {
+        "en": "Germany",
+        "bn": "জার্মানি"
+      }
+    },
+    {
+      "id": "us",
+      "title": {
+        "en": "United States",
+        "bn": "যুক্তরাষ্ট্র"
+      }
+    },
+    {
+      "id": "jp",
+      "title": {
+        "en": "Japan",
+        "bn": "জাপান"
+      }
+    },
+    {
+      "id": "cn",
+      "title": {
+        "en": "China",
+        "bn": "চীন"
+      }
+    }
+  ],
+  "levels": [
+    {
+      "id": "undergraduate",
+      "title": {
+        "en": "Undergraduate",
+        "bn": "স্নাতক (Undergraduate)"
+      }
+    },
+    {
+      "id": "masters",
+      "title": {
+        "en": "Master's",
+        "bn": "মাস্টার্স"
+      }
+    },
+    {
+      "id": "mphil",
+      "title": {
+        "en": "MPhil",
+        "bn": "MPhil"
+      }
+    },
+    {
+      "id": "phd",
+      "title": {
+        "en": "PhD",
+        "bn": "PhD"
+      }
+    },
+    {
+      "id": "postdoc",
+      "title": {
+        "en": "Postdoctoral",
+        "bn": "Postdoctoral"
+      }
+    },
+    {
+      "id": "faculty",
+      "title": {
+        "en": "Faculty and researchers",
+        "bn": "শিক্ষক ও গবেষক"
+      }
+    },
+    {
+      "id": "startup",
+      "title": {
+        "en": "Startups and innovators",
+        "bn": "Startup ও উদ্ভাবক"
+      }
+    }
+  ],
+  "types": [
+    {
+      "id": "study",
+      "title": {
+        "en": "Scholarship or fellowship",
+        "bn": "Scholarship বা fellowship"
+      }
+    },
+    {
+      "id": "project",
+      "title": {
+        "en": "Research or project grant",
+        "bn": "গবেষণা বা প্রজেক্ট গ্রান্ট"
+      }
+    },
+    {
+      "id": "travel",
+      "title": {
+        "en": "Conference travel",
+        "bn": "কনফারেন্স ভ্রমণ"
+      }
+    },
+    {
+      "id": "credits",
+      "title": {
+        "en": "Computing credits",
+        "bn": "Computing credit"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "grant-ictd-fellowship",
+      "name": "ICT Research Fellowship",
+      "funder": "ICT Division, Government of Bangladesh",
+      "region": "bd",
+      "type": "study",
+      "levels": [
+        "masters",
+        "mphil",
+        "phd",
+        "postdoc"
+      ],
+      "what": {
+        "en": "Support for ICT research at Master's, MPhil, PhD and postdoctoral level, in Bangladesh and abroad. The page lists ৳25,000 per month (home) for Master's (up to 1.5 years) and MPhil (up to 2 years).",
+        "bn": "দেশে ও বিদেশে মাস্টার্স, MPhil, PhD ও postdoctoral পর্যায়ে ICT গবেষণায় সহায়তা। পাতায় দেশে মাস্টার্স (সর্বোচ্চ ১.৫ বছর) ও MPhil-এর (সর্বোচ্চ ২ বছর) জন্য মাসে ৳২৫,০০০ উল্লেখ আছে।"
+      },
+      "who": {
+        "en": "Citizens of Bangladesh. The research topic must relate to the development of information and communication technology.",
+        "bn": "বাংলাদেশের নাগরিক। গবেষণার বিষয় তথ্য ও যোগাযোগ প্রযুক্তির উন্নয়ন সম্পর্কিত হতে হবে।"
+      },
+      "steps": [
+        {
+          "en": "Create an account on the grant portal.",
+          "bn": "grant portal-এ account খুলুন।"
+        },
+        {
+          "en": "Confirm the link sent to your email and the code sent to your mobile.",
+          "bn": "email-এ আসা লিংক ও মোবাইলে আসা code দিয়ে নিশ্চিত করুন।"
+        },
+        {
+          "en": "Choose the fellowship programme, complete the form and upload the documents.",
+          "bn": "fellowship programme বাছুন, form পূরণ করে কাগজপত্র upload করুন।"
+        },
+        {
+          "en": "Track the application online.",
+          "bn": "অনলাইনে আবেদনের অগ্রগতি দেখুন।"
+        }
+      ],
+      "url": "https://ims.ictd.gov.bd/grant/fellowship",
+      "sources": [
+        "https://ims.ictd.gov.bd/"
+      ],
+      "lastChecked": "2026-11-28",
+      "note": {
+        "en": "The portal says applications are accepted online all year. Check the current policy before you apply.",
+        "bn": "portal-এ বলা আছে সারা বছর অনলাইনে আবেদন নেওয়া হয়। আবেদনের আগে বর্তমান নীতিমালা দেখুন।"
+      }
+    },
+    {
+      "id": "grant-ictd-innovation",
+      "name": "ICT Innovation Grant",
+      "funder": "ICT Division, Government of Bangladesh",
+      "region": "bd",
+      "type": "project",
+      "levels": [
+        "startup"
+      ],
+      "what": {
+        "en": "Equity-free government funding for ICT innovations. The portal lists up to ৳20 lakh in three tiers, and up to ৳25 lakh for exceptional national-impact projects.",
+        "bn": "ICT উদ্ভাবনের জন্য equity ছাড়া সরকারি অর্থায়ন। portal-এ তিনটি ধাপে সর্বোচ্চ ৳২০ লাখ এবং ব্যতিক্রমী জাতীয় প্রভাবের প্রজেক্টে সর্বোচ্চ ৳২৫ লাখ উল্লেখ আছে।"
+      },
+      "who": {
+        "en": "Individuals and startups. The portal also names academic institutions and registered organisations among those who can apply.",
+        "bn": "ব্যক্তি ও startup। portal-এ আবেদনযোগ্যদের মধ্যে শিক্ষা প্রতিষ্ঠান ও নিবন্ধিত সংস্থার কথাও আছে।"
+      },
+      "steps": [
+        {
+          "en": "Write a project proposal with clear objectives.",
+          "bn": "স্পষ্ট উদ্দেশ্যসহ প্রজেক্ট proposal লিখুন।"
+        },
+        {
+          "en": "Add a detailed budget and the CV or portfolio of team members.",
+          "bn": "বিস্তারিত বাজেট ও দলের সদস্যদের CV বা portfolio যোগ করুন।"
+        },
+        {
+          "en": "Add legal documents if you apply as a registered organisation.",
+          "bn": "নিবন্ধিত প্রতিষ্ঠান হিসেবে আবেদন করলে আইনি কাগজপত্র দিন।"
+        },
+        {
+          "en": "Submit online. A committee evaluates proposals in cycles.",
+          "bn": "অনলাইনে জমা দিন। একটি কমিটি পর্যায়ক্রমে proposal মূল্যায়ন করে।"
+        }
+      ],
+      "url": "https://ims.ictd.gov.bd/grant/innovation",
+      "sources": [
+        "https://ims.ictd.gov.bd/"
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "grant-most-special",
+      "name": "Special Research Grant",
+      "funder": "Ministry of Science and Technology, Bangladesh",
+      "region": "bd",
+      "type": "project",
+      "levels": [
+        "faculty"
+      ],
+      "what": {
+        "en": "A grant for research projects in science and technology, given in four subject groups, including biology, medicine and nutrition, and applied science and engineering.",
+        "bn": "বিজ্ঞান ও প্রযুক্তির গবেষণা প্রজেক্টে অনুদান; চারটি বিষয় গ্রুপে দেওয়া হয়, যার মধ্যে আছে জীববিদ্যা, চিকিৎসা ও পুষ্টি এবং applied science ও engineering।"
+      },
+      "who": {
+        "en": "Scientists in Bangladesh who do research at universities or research institutes, or on their own.",
+        "bn": "বিশ্ববিদ্যালয়, গবেষণা প্রতিষ্ঠান অথবা ব্যক্তিগতভাবে গবেষণারত দেশীয় বিজ্ঞানী।"
+      },
+      "steps": [
+        {
+          "en": "Watch the ministry website for the yearly call.",
+          "bn": "মন্ত্রণালয়ের ওয়েবসাইটে বার্ষিক আহ্বান খেয়াল রাখুন।"
+        },
+        {
+          "en": "Sign up on the ministry's service portal, then log in.",
+          "bn": "মন্ত্রণালয়ের service portal-এ sign up করে login করুন।"
+        },
+        {
+          "en": "Complete the Special Research Grant application and submit the proposal.",
+          "bn": "বিশেষ গবেষণা অনুদানের আবেদন পূরণ করে proposal জমা দিন।"
+        }
+      ],
+      "url": "https://grant.most.gov.bd/en/services/most/special-research-grant",
+      "sources": [
+        "https://most.gov.bd/site/page/7cc33690-ddd3-4d6c-b3b5-478c6d84faaf/Research-and-Grants"
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "grant-most-rd",
+      "name": "Grant for R&D Projects",
+      "funder": "Ministry of Science and Technology, Bangladesh",
+      "region": "bd",
+      "type": "project",
+      "levels": [
+        "faculty"
+      ],
+      "what": {
+        "en": "Grants for research and development projects that aim to create new technology and improve the quality of scientific research.",
+        "bn": "নতুন প্রযুক্তি উদ্ভাবন ও বৈজ্ঞানিক গবেষণার মান উন্নয়নের লক্ষ্যে R&D প্রজেক্টে অনুদান।"
+      },
+      "who": {
+        "en": "Scientists and researchers. Check the eligibility rules on the application page.",
+        "bn": "বিজ্ঞানী ও গবেষক। আবেদন পাতায় যোগ্যতার শর্ত দেখে নিন।"
+      },
+      "steps": [
+        {
+          "en": "Read the eligibility requirements shown before the application.",
+          "bn": "আবেদনের আগে দেওয়া যোগ্যতার শর্ত পড়ুন।"
+        },
+        {
+          "en": "Sign up on the ministry's service portal, then log in.",
+          "bn": "মন্ত্রণালয়ের service portal-এ sign up করে login করুন।"
+        },
+        {
+          "en": "Submit the project application during the open call.",
+          "bn": "আহ্বান চলাকালীন প্রজেক্টের আবেদন জমা দিন।"
+        }
+      ],
+      "url": "https://grant.most.gov.bd/en/services/most/grants-application-r-and-d-project/",
+      "sources": [],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "grant-most-nst",
+      "name": "National Science and Technology (NST) Fellowship",
+      "funder": "Ministry of Science and Technology, Bangladesh",
+      "region": "bd",
+      "type": "study",
+      "levels": [
+        "masters",
+        "mphil",
+        "phd",
+        "postdoc"
+      ],
+      "what": {
+        "en": "A long-running fellowship, introduced in the 1977-78 financial year, for graduate and postdoctoral research in science and technology.",
+        "bn": "১৯৭৭-৭৮ অর্থবছর থেকে চালু ফেলোশিপ; বিজ্ঞান ও প্রযুক্তিতে স্নাতকোত্তর ও postdoctoral গবেষণার জন্য।"
+      },
+      "who": {
+        "en": "MS, MPhil, PhD and postdoctoral students or researchers at public universities or research institutes.",
+        "bn": "পাবলিক বিশ্ববিদ্যালয় বা গবেষণা প্রতিষ্ঠানে অধ্যয়ন বা গবেষণারত MS, MPhil, PhD ও postdoctoral আবেদনকারী।"
+      },
+      "steps": [
+        {
+          "en": "Wait for the call for the financial year.",
+          "bn": "সংশ্লিষ্ট অর্থবছরের আহ্বানের জন্য অপেক্ষা করুন।"
+        },
+        {
+          "en": "Sign up on the ministry's service portal, then log in.",
+          "bn": "মন্ত্রণালয়ের service portal-এ sign up করে login করুন।"
+        },
+        {
+          "en": "Submit the online application for your subject group and level.",
+          "bn": "আপনার বিষয় গ্রুপ ও পর্যায় অনুযায়ী অনলাইন আবেদন জমা দিন।"
+        }
+      ],
+      "url": "https://grant.most.gov.bd/en/services/most/nst-fellowship",
+      "sources": [
+        "https://most.gov.bd/site/page/e75c394a-535a-4851-a837-d97c5c2c5ee7/NST-Fellowship"
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "grant-ugc-phd",
+      "name": "UGC PhD Scholarship",
+      "funder": "University Grants Commission of Bangladesh",
+      "region": "bd",
+      "type": "study",
+      "levels": [
+        "phd",
+        "faculty"
+      ],
+      "what": {
+        "en": "The 2026-2027 circular offers 100 scholarships of Tk. 50,000 per month for up to 36 months.",
+        "bn": "২০২৬-২০২৭ সালের বিজ্ঞপ্তিতে ১০০টি বৃত্তি; মাসে ৫০,০০০ টাকা, সর্বোচ্চ ৩৬ মাস।"
+      },
+      "who": {
+        "en": "Full-time researchers enrolled in a PhD at a public university in Bangladesh. Places are set aside for university and college teachers and for meritorious students.",
+        "bn": "বাংলাদেশের পাবলিক বিশ্ববিদ্যালয়ে PhD-তে ভর্তি পূর্ণকালীন গবেষক। বিশ্ববিদ্যালয় ও কলেজ শিক্ষক এবং মেধাবী শিক্ষার্থীদের জন্য আলাদা সংখ্যা নির্ধারিত।"
+      },
+      "steps": [
+        {
+          "en": "Read the circular and check which group you belong to.",
+          "bn": "বিজ্ঞপ্তি পড়ে দেখুন আপনি কোন শ্রেণিতে পড়েন।"
+        },
+        {
+          "en": "Make sure your PhD enrolment at a public university is in place.",
+          "bn": "পাবলিক বিশ্ববিদ্যালয়ে আপনার PhD ভর্তি নিশ্চিত করুন।"
+        },
+        {
+          "en": "If you are in service, use the prescribed application form.",
+          "bn": "চাকরিরত হলে নির্ধারিত আবেদন ফরম ব্যবহার করুন।"
+        },
+        {
+          "en": "Submit by the date in the circular.",
+          "bn": "বিজ্ঞপ্তির নির্ধারিত তারিখের মধ্যে জমা দিন।"
+        }
+      ],
+      "url": "https://ugc.gov.bd/storage/upload/service-table-data/20260930/20260930_75StCE4dkw0r85oqv9sF.pdf",
+      "sources": [],
+      "lastChecked": "2026-11-28",
+      "note": {
+        "en": "These figures belong to the 2026-2027 circular. Its closing date may have passed.",
+        "bn": "এই তথ্য ২০২৬-২০২৭ সালের বিজ্ঞপ্তির। আবেদনের শেষ তারিখ পেরিয়ে যেতে পারে।"
+      }
+    },
+    {
+      "id": "grant-ugc-postdoc",
+      "name": "UGC Post-Doctoral Fellowship",
+      "funder": "University Grants Commission of Bangladesh",
+      "region": "bd",
+      "type": "study",
+      "levels": [
+        "postdoc",
+        "faculty"
+      ],
+      "what": {
+        "en": "A full-time postdoctoral fellowship for university faculty in Bangladesh.",
+        "bn": "বাংলাদেশের বিশ্ববিদ্যালয় শিক্ষকদের জন্য পূর্ণকালীন postdoctoral fellowship।"
+      },
+      "who": {
+        "en": "PhD holders who are regular faculty of a public or private university or a government university-college. A private university must have a permanent campus.",
+        "bn": "PhD ডিগ্রিধারী এবং পাবলিক বা বেসরকারি বিশ্ববিদ্যালয় অথবা সরকারি বিশ্ববিদ্যালয় কলেজের নিয়মিত শিক্ষক। বেসরকারি বিশ্ববিদ্যালয়ের স্থায়ী ক্যাম্পাস থাকতে হবে।"
+      },
+      "steps": [
+        {
+          "en": "Read the fellowship policy.",
+          "bn": "fellowship নীতিমালা পড়ুন।"
+        },
+        {
+          "en": "Arrange study leave or deputation from your institution.",
+          "bn": "প্রতিষ্ঠান থেকে শিক্ষা ছুটি বা প্রেষণের ব্যবস্থা করুন।"
+        },
+        {
+          "en": "Attach the required undertaking and documents.",
+          "bn": "প্রয়োজনীয় অঙ্গীকারনামা ও কাগজপত্র যুক্ত করুন।"
+        },
+        {
+          "en": "Send the application through the proper channel of your university or institute.",
+          "bn": "বিশ্ববিদ্যালয় বা প্রতিষ্ঠানের যথাযথ কর্তৃপক্ষের মাধ্যমে আবেদন পাঠান।"
+        }
+      ],
+      "url": "https://ugc.gov.bd/storage/upload/service-table-data/20260704/20260704_DqET7KkWtpc6dmv2mTge.pdf",
+      "sources": [],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "grant-ugc-project",
+      "name": "UGC Research Project Grant",
+      "funder": "University Grants Commission of Bangladesh",
+      "region": "bd",
+      "type": "project",
+      "levels": [
+        "faculty"
+      ],
+      "what": {
+        "en": "Funding for research projects. The UGC page links the call for proposals and the grant terms.",
+        "bn": "গবেষণা প্রজেক্টে অর্থায়ন। UGC-র পাতায় প্রস্তাব আহ্বান ও অনুদানের শর্তাবলির লিংক আছে।"
+      },
+      "who": {
+        "en": "See the UGC grant terms for who may apply.",
+        "bn": "কে আবেদন করতে পারেন তা UGC-র অনুদানের শর্তাবলিতে দেখুন।"
+      },
+      "steps": [
+        {
+          "en": "Open the UGC research project page and read the grant terms.",
+          "bn": "UGC-র গবেষণা প্রকল্প পাতা খুলে শর্তাবলি পড়ুন।"
+        },
+        {
+          "en": "Wait for the call for the financial year and prepare your proposal.",
+          "bn": "অর্থবছরের আহ্বানের অপেক্ষা করুন ও proposal তৈরি করুন।"
+        },
+        {
+          "en": "Ask your university research office whether it must forward the proposal.",
+          "bn": "proposal বিশ্ববিদ্যালয়ের মাধ্যমে পাঠাতে হবে কি না research office-এ জেনে নিন।"
+        },
+        {
+          "en": "Apply through the online link given in the call.",
+          "bn": "বিজ্ঞপ্তির অনলাইন লিংকে আবেদন করুন।"
+        }
+      ],
+      "url": "https://ugc.gov.bd/pages/static-pages/6922dfd0933eb65569e2419e",
+      "sources": [],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "grant-ugc-overseas",
+      "name": "UGC Overseas Master's, MPhil and PhD Scholarship for University Teachers",
+      "funder": "University Grants Commission of Bangladesh",
+      "region": "bd",
+      "type": "study",
+      "levels": [
+        "masters",
+        "mphil",
+        "phd",
+        "faculty"
+      ],
+      "what": {
+        "en": "Scholarships for university teachers to take a Master's, MPhil or PhD abroad.",
+        "bn": "বিশ্ববিদ্যালয় শিক্ষকদের বিদেশে মাস্টার্স, MPhil বা PhD করার বৃত্তি।"
+      },
+      "who": {
+        "en": "University teachers in Bangladesh who meet the scholarship policy.",
+        "bn": "বৃত্তি নীতিমালার শর্ত পূরণকারী বাংলাদেশের বিশ্ববিদ্যালয় শিক্ষক।"
+      },
+      "steps": [
+        {
+          "en": "Find the latest call on the UGC scholarship page.",
+          "bn": "UGC-র বৃত্তি পাতায় সর্বশেষ আহ্বান খুঁজুন।"
+        },
+        {
+          "en": "Read the policy and the list of universities attached to the call.",
+          "bn": "নীতিমালা ও আহ্বানের সাথে দেওয়া বিশ্ববিদ্যালয়ের তালিকা পড়ুন।"
+        },
+        {
+          "en": "Fill in the application form and submit it as the call says.",
+          "bn": "আবেদন ফরম পূরণ করে বিজ্ঞপ্তি অনুযায়ী জমা দিন।"
+        }
+      ],
+      "url": "https://ugc.gov.bd/service-details/scholarshipfellowship",
+      "sources": [],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "grant-twas-basic",
+      "name": "TWAS Research Grants in Basic Sciences (individuals)",
+      "funder": "The World Academy of Sciences (TWAS)",
+      "region": "intl",
+      "type": "project",
+      "levels": [
+        "faculty"
+      ],
+      "what": {
+        "en": "Grants for young scientists to buy what their research needs, in biology, chemistry, mathematics and physics only.",
+        "bn": "তরুণ বিজ্ঞানীদের গবেষণার প্রয়োজনীয় সরঞ্জাম কেনার অনুদান; শুধু biology, chemistry, mathematics ও physics-এ।"
+      },
+      "who": {
+        "en": "Nationals of developing countries with a PhD, early in their career (age limit about 45), holding a position in one of the countries TWAS lists as lagging in science and technology.",
+        "bn": "PhD-ধারী উন্নয়নশীল দেশের নাগরিক, কর্মজীবনের শুরুতে (বয়সসীমা প্রায় ৪৫), এবং TWAS-এর তালিকাভুক্ত science ও technology-তে পিছিয়ে থাকা দেশে কর্মরত।"
+      },
+      "steps": [
+        {
+          "en": "Check that your country, subject and age fit the current guidelines.",
+          "bn": "বর্তমান নির্দেশিকায় আপনার দেশ, বিষয় ও বয়স মেলে কি না দেখুন।"
+        },
+        {
+          "en": "Read the guidelines and prepare the proposal and budget.",
+          "bn": "নির্দেশিকা পড়ে proposal ও বাজেট তৈরি করুন।"
+        },
+        {
+          "en": "Apply online with the “Apply Now” link. Only online applications are accepted.",
+          "bn": "“Apply Now” লিংকে অনলাইনে আবেদন করুন। শুধু অনলাইন আবেদন গ্রহণ করা হয়।"
+        }
+      ],
+      "url": "https://twas.org/opportunity/twas-research-grants-programme-basic-sciences-individuals",
+      "sources": [],
+      "lastChecked": "2026-11-28",
+      "note": {
+        "en": "This grant does not list computer science. TWAS also runs fellowships in other fields.",
+        "bn": "এই গ্রান্টের বিষয়ে computer science নেই। TWAS অন্য বিষয়েও fellowship পরিচালনা করে।"
+      }
+    },
+    {
+      "id": "grant-msca-pf",
+      "name": "Marie Skłodowska-Curie Actions Postdoctoral Fellowships",
+      "funder": "European Union (Horizon Europe)",
+      "region": "eu",
+      "type": "study",
+      "levels": [
+        "postdoc"
+      ],
+      "what": {
+        "en": "Fellowships for research and training abroad after the PhD, in any scientific field.",
+        "bn": "যেকোনো বৈজ্ঞানিক বিষয়ে PhD-র পরে বিদেশে গবেষণা ও প্রশিক্ষণের fellowship।"
+      },
+      "who": {
+        "en": "PhD holders with at most 8 years of research experience after the PhD. A mobility rule applies. Global Fellowships are only for nationals or long-term residents of EU or associated countries.",
+        "bn": "PhD-র পর সর্বোচ্চ ৮ বছরের গবেষণা অভিজ্ঞতাসম্পন্ন PhD-ধারী। mobility rule প্রযোজ্য। Global Fellowship শুধু EU বা associated দেশের নাগরিক বা দীর্ঘমেয়াদি বাসিন্দাদের জন্য।"
+      },
+      "steps": [
+        {
+          "en": "Find a host organisation and supervisor.",
+          "bn": "host প্রতিষ্ঠান ও supervisor খুঁজুন।"
+        },
+        {
+          "en": "Check your eligibility, including the mobility rule.",
+          "bn": "mobility rule-সহ নিজের যোগ্যতা যাচাই করুন।"
+        },
+        {
+          "en": "Write the proposal together with the host.",
+          "bn": "host-এর সাথে মিলে proposal লিখুন।"
+        },
+        {
+          "en": "Ask experts or a National Contact Point to check the draft.",
+          "bn": "বিশেষজ্ঞ বা National Contact Point-কে খসড়া দেখান।"
+        },
+        {
+          "en": "Submit to the open call on the EU Funding and Tenders Portal.",
+          "bn": "EU Funding and Tenders Portal-এর খোলা call-এ জমা দিন।"
+        }
+      ],
+      "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships",
+      "sources": [
+        "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships/6-steps-to-prepare-your-application-postdoctoral-fellowships-call",
+        "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/how-to-apply"
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "grant-erc-starting",
+      "name": "ERC Starting Grant",
+      "funder": "European Research Council",
+      "region": "eu",
+      "type": "project",
+      "levels": [
+        "postdoc",
+        "faculty"
+      ],
+      "what": {
+        "en": "Up to €1.5 million over 5 years to build an independent research team at a host institution in the EU or an associated country.",
+        "bn": "EU বা associated দেশের host প্রতিষ্ঠানে স্বাধীন গবেষণা দল গড়তে ৫ বছরে সর্বোচ্চ €১.৫ মিলিয়ন।"
+      },
+      "who": {
+        "en": "Researchers of any nationality with a strong track record. For the 2027 call, the PhD must have been defended no more than 10 years before 1 January 2027.",
+        "bn": "যেকোনো দেশের শক্তিশালী গবেষণা রেকর্ডধারী গবেষক। ২০২৭ সালের call-এ ১ জানুয়ারি ২০২৭-এর আগের ১০ বছরের মধ্যে PhD defence হতে হবে।"
+      },
+      "steps": [
+        {
+          "en": "Agree with a host institution in an eligible country.",
+          "bn": "যোগ্য দেশের একটি host প্রতিষ্ঠানের সম্মতি নিন।"
+        },
+        {
+          "en": "Read the call documents and the work programme carefully.",
+          "bn": "call-এর নথি ও work programme মন দিয়ে পড়ুন।"
+        },
+        {
+          "en": "Prepare the research proposal. National Contact Points can give advice.",
+          "bn": "গবেষণা proposal তৈরি করুন। National Contact Point পরামর্শ দিতে পারে।"
+        },
+        {
+          "en": "Submit through the EU Funding and Tenders Portal.",
+          "bn": "EU Funding and Tenders Portal-এ জমা দিন।"
+        }
+      ],
+      "url": "https://erc.europa.eu/apply-grant/starting-grant",
+      "sources": [
+        "https://erc.europa.eu/news-events/news/applying-erc-grant-2027-competitions-what-you-need-know",
+        "https://erc.europa.eu/system/files/2026-07/ERC_Work_Programme_2027.pdf"
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "grant-erasmus-mundus",
+      "name": "Erasmus Mundus Joint Masters Scholarships",
+      "funder": "European Union (Erasmus+)",
+      "region": "eu",
+      "type": "study",
+      "levels": [
+        "masters"
+      ],
+      "what": {
+        "en": "Joint master's programmes of 1 to 2 academic years taught by several universities. Full scholarships are available for the best students.",
+        "bn": "কয়েকটি বিশ্ববিদ্যালয়ের যৌথ ১-২ বছরের মাস্টার্স প্রোগ্রাম। সেরা শিক্ষার্থীদের জন্য পূর্ণ বৃত্তি আছে।"
+      },
+      "who": {
+        "en": "Students from all over the world. Each programme sets its own entry rules.",
+        "bn": "বিশ্বের যেকোনো দেশের শিক্ষার্থী। প্রতিটি প্রোগ্রামের ভর্তির নিয়ম আলাদা।"
+      },
+      "steps": [
+        {
+          "en": "Search the course catalogue for programmes in your subject.",
+          "bn": "course catalogue-এ আপনার বিষয়ের প্রোগ্রাম খুঁজুন।"
+        },
+        {
+          "en": "Read the entry rules and deadline of each chosen programme.",
+          "bn": "বাছাই করা প্রতিটি প্রোগ্রামের শর্ত ও deadline পড়ুন।"
+        },
+        {
+          "en": "Apply directly to the institution that runs the programme.",
+          "bn": "প্রোগ্রাম পরিচালনাকারী প্রতিষ্ঠানে সরাসরি আবেদন করুন।"
+        }
+      ],
+      "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+      "sources": [],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "grant-chevening",
+      "name": "Chevening Scholarship",
+      "funder": "UK Government",
+      "region": "gb",
+      "type": "study",
+      "levels": [
+        "masters"
+      ],
+      "what": {
+        "en": "A scholarship for a master's degree in the United Kingdom.",
+        "bn": "যুক্তরাজ্যে মাস্টার্স ডিগ্রির বৃত্তি।"
+      },
+      "who": {
+        "en": "Citizens of an eligible country with an undergraduate degree and at least two years (2,800 hours) of work experience, who commit to return home for at least two years.",
+        "bn": "যোগ্য দেশের নাগরিক, স্নাতক ডিগ্রি ও অন্তত দুই বছর (২,৮০০ ঘণ্টা) কাজের অভিজ্ঞতা, এবং বৃত্তি শেষে অন্তত দুই বছরের জন্য দেশে ফেরার অঙ্গীকার।"
+      },
+      "steps": [
+        {
+          "en": "Open the Chevening page for your country and check the dates.",
+          "bn": "আপনার দেশের Chevening পাতা খুলে তারিখ দেখুন।"
+        },
+        {
+          "en": "Choose three eligible courses and name two referees.",
+          "bn": "তিনটি যোগ্য course ও দুজন referee বাছুন।"
+        },
+        {
+          "en": "Submit the application in the online system while it is open.",
+          "bn": "আবেদন খোলা থাকাকালে অনলাইন system-এ জমা দিন।"
+        },
+        {
+          "en": "Apply to the universities separately. The Chevening form is not a course application.",
+          "bn": "বিশ্ববিদ্যালয়ে আলাদাভাবে আবেদন করুন। Chevening form course-এর আবেদন নয়।"
+        }
+      ],
+      "url": "https://www.chevening.org/resource-hub/guidance/prepare-your-application/",
+      "sources": [
+        "https://www.chevening.org/resource-hub/guidance/online-application-system/",
+        "https://www.chevening.org/scholarships/find-a-course/",
+        "https://www.chevening.org/scholarships/application-timeline/"
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "grant-commonwealth-phd",
+      "name": "Commonwealth PhD Scholarships (least developed countries and vulnerable states)",
+      "funder": "Commonwealth Scholarship Commission in the UK",
+      "region": "gb",
+      "type": "study",
+      "levels": [
+        "phd"
+      ],
+      "what": {
+        "en": "A scholarship for PhD study in the United Kingdom.",
+        "bn": "যুক্তরাজ্যে PhD পড়ার বৃত্তি।"
+      },
+      "who": {
+        "en": "Applicants from the eligible countries listed on the scheme page. Check that your country is on the list.",
+        "bn": "স্কিমের পাতায় উল্লেখিত যোগ্য দেশের আবেদনকারী। আপনার দেশ তালিকায় আছে কি না দেখুন।"
+      },
+      "steps": [
+        {
+          "en": "Read the eligibility rules and the list of countries.",
+          "bn": "যোগ্যতার নিয়ম ও দেশের তালিকা পড়ুন।"
+        },
+        {
+          "en": "Find your nominating agency, if the scheme needs one, and check its deadline.",
+          "bn": "প্রয়োজন হলে nominating agency খুঁজে তাদের deadline দেখুন।"
+        },
+        {
+          "en": "Write your answers, including the development impact statement.",
+          "bn": "development impact statement-সহ উত্তরগুলো লিখুন।"
+        },
+        {
+          "en": "Submit through CSC Central. Other routes are not accepted by the commission.",
+          "bn": "CSC Central-এ জমা দিন। কমিশন অন্য কোনো পথে আবেদন নেয় না।"
+        }
+      ],
+      "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-phd-scholarships-for-least-developed-countries-and-vulnerable-states/",
+      "sources": [
+        "https://cscuk.fcdo.gov.uk/commonwealth-scholarships-frequently-asked-questions/"
+      ],
+      "lastChecked": "2026-11-28",
+      "note": {
+        "en": "Applications for 2027/28 closed on 20 October 2026.",
+        "bn": "২০২৭/২৮ সালের আবেদন ২০ অক্টোবর ২০২৬-এ বন্ধ হয়েছে।"
+      }
+    },
+    {
+      "id": "grant-daad-research",
+      "name": "DAAD Research Grants in Germany",
+      "funder": "German Academic Exchange Service (DAAD)",
+      "region": "de",
+      "type": "study",
+      "levels": [
+        "phd",
+        "postdoc"
+      ],
+      "what": {
+        "en": "Funding for a research project or research stay in Germany during the doctorate or the early postdoctoral stage.",
+        "bn": "PhD চলাকালে বা postdoc-এর শুরুতে জার্মানিতে গবেষণা প্রজেক্ট বা গবেষণা অবস্থানের অর্থায়ন।"
+      },
+      "who": {
+        "en": "Doctoral candidates outside Germany, or postdocs within 4 years of the doctorate. Not for people doing the whole doctorate at a German university.",
+        "bn": "জার্মানির বাইরের PhD গবেষক, অথবা PhD-র ৪ বছরের মধ্যে থাকা postdoc। পুরো PhD জার্মান বিশ্ববিদ্যালয়ে করলে প্রযোজ্য নয়।"
+      },
+      "steps": [
+        {
+          "en": "Find the programme for your country in the DAAD scholarship database.",
+          "bn": "DAAD scholarship database-এ আপনার দেশের প্রোগ্রাম খুঁজুন।"
+        },
+        {
+          "en": "Read the call, especially the deadline and documents.",
+          "bn": "call পড়ুন, বিশেষ করে deadline ও কাগজপত্র।"
+        },
+        {
+          "en": "Register on the DAAD portal and complete the online application.",
+          "bn": "DAAD portal-এ register করে অনলাইন আবেদন পূরণ করুন।"
+        },
+        {
+          "en": "Upload the documents in the attachments section.",
+          "bn": "attachment অংশে কাগজপত্র upload করুন।"
+        }
+      ],
+      "url": "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/",
+      "sources": [
+        "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?origin=26&status=4&subjectGrps=&daad=&q=&page=1&detail=57742121"
+      ],
+      "lastChecked": "2026-11-28",
+      "note": {
+        "en": "Rules differ between countries. Use the call shown for your own country.",
+        "bn": "দেশভেদে নিয়ম আলাদা। নিজের দেশের জন্য দেখানো call অনুসরণ করুন।"
+      }
+    },
+    {
+      "id": "grant-fulbright-student",
+      "name": "Fulbright Foreign Student Program (Bangladesh)",
+      "funder": "U.S. Department of State, administered by IIE",
+      "region": "us",
+      "type": "study",
+      "levels": [
+        "masters"
+      ],
+      "what": {
+        "en": "A scholarship for a master's degree in the United States. The U.S. Embassy in Dhaka names February to June as the usual application period.",
+        "bn": "যুক্তরাষ্ট্রে মাস্টার্স ডিগ্রির বৃত্তি। ঢাকার U.S. Embassy সাধারণত ফেব্রুয়ারি থেকে জুনকে আবেদনের সময় হিসেবে উল্লেখ করে।"
+      },
+      "who": {
+        "en": "Applicants living in Bangladesh with a degree equal to a U.S. bachelor's and good English, not holding U.S. citizenship. The embassy prefers junior faculty and junior to mid-level staff of research organisations, think tanks and NGOs.",
+        "bn": "বাংলাদেশে বসবাসকারী, U.S. bachelor's-এর সমমান ডিগ্রি ও ভালো ইংরেজি দক্ষতাসম্পন্ন, যাঁদের U.S. নাগরিকত্ব নেই। embassy জুনিয়র শিক্ষক এবং গবেষণা প্রতিষ্ঠান, think tank ও NGO-র জুনিয়র থেকে মধ্যম পর্যায়ের কর্মীদের অগ্রাধিকার দেয়।"
+      },
+      "steps": [
+        {
+          "en": "Read the current announcement on the embassy website.",
+          "bn": "embassy ওয়েবসাইটে চলতি ঘোষণা পড়ুন।"
+        },
+        {
+          "en": "Take an English test such as TOEFL or IELTS and check the recommended score.",
+          "bn": "TOEFL বা IELTS-এর মতো পরীক্ষা দিন ও প্রস্তাবিত score মিলিয়ে নিন।"
+        },
+        {
+          "en": "Complete the online application with all documents before the deadline.",
+          "bn": "deadline-এর আগে সব কাগজপত্রসহ অনলাইন আবেদন সম্পন্ন করুন।"
+        },
+        {
+          "en": "Prepare for an interview if you are shortlisted.",
+          "bn": "বাছাই হলে সাক্ষাৎকারের প্রস্তুতি নিন।"
+        }
+      ],
+      "url": "https://bd.usembassy.gov/fulbright-foreign-student-program-announcement/",
+      "sources": [
+        "https://foreign.fulbrightonline.org/apply?country=bangladesh",
+        "https://bd.usembassy.gov/programs-for-academics-educators-and-researchers/",
+        "https://bd.usembassy.gov/25254/"
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "grant-fulbright-scholar",
+      "name": "Fulbright Visiting Scholar Program (Bangladesh)",
+      "funder": "U.S. Department of State",
+      "region": "us",
+      "type": "study",
+      "levels": [
+        "postdoc",
+        "faculty"
+      ],
+      "what": {
+        "en": "A six to nine month grant for postdoctoral research or teaching at a U.S. institution.",
+        "bn": "U.S. প্রতিষ্ঠানে postdoctoral গবেষণা বা পাঠদানের জন্য ছয় থেকে নয় মাসের গ্রান্ট।"
+      },
+      "who": {
+        "en": "Experienced Bangladeshi faculty, researchers and professionals with 10 or more years of professional experience and excellent English.",
+        "bn": "১০ বা তার বেশি বছরের পেশাগত অভিজ্ঞতা ও চমৎকার ইংরেজি দক্ষতাসম্পন্ন বাংলাদেশি শিক্ষক, গবেষক ও পেশাজীবী।"
+      },
+      "steps": [
+        {
+          "en": "Get an invitation letter from a U.S. institution.",
+          "bn": "একটি U.S. প্রতিষ্ঠান থেকে invitation letter নিন।"
+        },
+        {
+          "en": "Prepare a project statement, CV, three reference letters and a support letter from your institution.",
+          "bn": "project statement, CV, তিনটি reference letter ও নিজ প্রতিষ্ঠানের support letter তৈরি করুন।"
+        },
+        {
+          "en": "Apply online as the announcement says.",
+          "bn": "ঘোষণা অনুযায়ী অনলাইনে আবেদন করুন।"
+        }
+      ],
+      "url": "https://bd.usembassy.gov/fulbright-visiting-scholar-program-announcement/",
+      "sources": [],
+      "lastChecked": "2026-11-28",
+      "note": {
+        "en": "The deadline of the call announced in June 2026 was 31 October 2026.",
+        "bn": "জুন ২০২৬-এ ঘোষিত call-এর শেষ তারিখ ছিল ৩১ অক্টোবর ২০২৬।"
+      }
+    },
+    {
+      "id": "grant-mext-research",
+      "name": "MEXT Scholarship for Research Students (Embassy Recommendation)",
+      "funder": "Government of Japan",
+      "region": "jp",
+      "type": "study",
+      "levels": [
+        "masters",
+        "phd"
+      ],
+      "what": {
+        "en": "A Japanese Government scholarship for research students. There is also a university recommendation route.",
+        "bn": "research student-দের জন্য জাপান সরকারের বৃত্তি। university recommendation নামে আরেকটি পথও আছে।"
+      },
+      "who": {
+        "en": "Rules depend on your nationality. Read the application guidelines.",
+        "bn": "নিয়ম আপনার জাতীয়তার উপর নির্ভর করে। application guideline পড়ুন।"
+      },
+      "steps": [
+        {
+          "en": "Ask the Japanese embassy or consulate for your country's schedule. Recruitment is usually in April and May of the year before arrival.",
+          "bn": "আপনার দেশের সময়সূচি জানতে Japanese embassy বা consulate-এ খোঁজ নিন। সাধারণত যাওয়ার আগের বছরের এপ্রিল-মে মাসে আবেদন নেওয়া হয়।"
+        },
+        {
+          "en": "Prepare the application forms, health certificate and recommendation letter.",
+          "bn": "আবেদন ফরম, স্বাস্থ্য সনদ ও recommendation letter তৈরি করুন।"
+        },
+        {
+          "en": "Submit them to the embassy or consulate.",
+          "bn": "embassy বা consulate-এ জমা দিন।"
+        },
+        {
+          "en": "Attend the first screening, usually held from May to July.",
+          "bn": "সাধারণত মে থেকে জুলাইয়ে হওয়া প্রথম বাছাইয়ে অংশ নিন।"
+        }
+      ],
+      "url": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+      "sources": [
+        "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "grant-csc-china",
+      "name": "Chinese Government Scholarship",
+      "funder": "China Scholarship Council",
+      "region": "cn",
+      "type": "study",
+      "levels": [
+        "masters",
+        "phd"
+      ],
+      "what": {
+        "en": "A government scholarship for international students to study in China.",
+        "bn": "চীনে পড়ার জন্য আন্তর্জাতিক শিক্ষার্থীদের সরকারি বৃত্তি।"
+      },
+      "who": {
+        "en": "International applicants who meet the rules for the level of study.",
+        "bn": "পড়ার পর্যায়ের শর্ত পূরণকারী আন্তর্জাতিক আবেদনকারী।"
+      },
+      "steps": [
+        {
+          "en": "Ask the Chinese embassy or a designated university which agency receives your application.",
+          "bn": "কোন সংস্থায় আবেদন দিতে হবে তা Chinese embassy বা নির্ধারিত বিশ্ববিদ্যালয়ে জেনে নিন।"
+        },
+        {
+          "en": "Prepare the application form and documents.",
+          "bn": "আবেদন ফরম ও কাগজপত্র তৈরি করুন।"
+        },
+        {
+          "en": "Send them to that agency before its deadline. The usual window is early January to early April.",
+          "bn": "সংস্থার deadline-এর আগে পাঠান। সাধারণ সময় জানুয়ারির শুরু থেকে এপ্রিলের শুরু।"
+        }
+      ],
+      "url": "https://www.campuschina.org/content/details27_100758.html",
+      "sources": [],
+      "lastChecked": "2026-11-28",
+      "note": {
+        "en": "This question and answer page may be old. Confirm the current rules and the study levels covered on the official site.",
+        "bn": "এই প্রশ্নোত্তর পাতাটি পুরোনো হতে পারে। বর্তমান নিয়ম ও কোন পর্যায়গুলো অন্তর্ভুক্ত তা অফিসিয়াল সাইটে নিশ্চিত করুন।"
+      }
+    },
+    {
+      "id": "grant-google-phd",
+      "name": "Google PhD Fellowship",
+      "funder": "Google",
+      "region": "intl",
+      "type": "study",
+      "levels": [
+        "phd"
+      ],
+      "what": {
+        "en": "A fellowship for outstanding PhD students in computer science and related areas.",
+        "bn": "computer science ও সংশ্লিষ্ট বিষয়ের অসাধারণ PhD শিক্ষার্থীদের fellowship।"
+      },
+      "who": {
+        "en": "PhD students. In the regions named on the page, the university must nominate the student.",
+        "bn": "PhD শিক্ষার্থী। পাতায় উল্লেখিত অঞ্চলগুলোতে বিশ্ববিদ্যালয়কে শিক্ষার্থী মনোনয়ন দিতে হয়।"
+      },
+      "steps": [
+        {
+          "en": "Check on the page that students in your country can be nominated.",
+          "bn": "আপনার দেশের শিক্ষার্থী মনোনয়ন পেতে পারেন কি না পাতায় দেখুন।"
+        },
+        {
+          "en": "Ask your department or graduate school about its internal nomination.",
+          "bn": "বিভাগ বা graduate school-এ অভ্যন্তরীণ মনোনয়ন প্রক্রিয়া জেনে নিন।"
+        },
+        {
+          "en": "Prepare the documents listed for your region.",
+          "bn": "আপনার অঞ্চলের জন্য চাওয়া কাগজপত্র তৈরি করুন।"
+        },
+        {
+          "en": "An official university representative submits the application.",
+          "bn": "বিশ্ববিদ্যালয়ের অনুমোদিত প্রতিনিধি আবেদন জমা দেন।"
+        }
+      ],
+      "url": "https://research.google/programs-and-events/phd-fellowship/",
+      "sources": [
+        "https://research.google/programs-and-events/frequently-asked-questions/?filtertab=phd-fellowships"
+      ],
+      "lastChecked": "2026-11-28",
+      "note": {
+        "en": "The 2026 window ran from 5 March to 30 April 2026.",
+        "bn": "২০২৬ সালের আবেদন চলেছে ৫ মার্চ থেকে ৩০ এপ্রিল ২০২৬।"
+      }
+    },
+    {
+      "id": "grant-gcloud-credits",
+      "name": "Google Cloud Research Credits",
+      "funder": "Google Cloud",
+      "region": "intl",
+      "type": "credits",
+      "levels": [
+        "phd",
+        "faculty"
+      ],
+      "what": {
+        "en": "Cloud computing credits for research. The page offers an application for $5,000 in research credits.",
+        "bn": "গবেষণার জন্য cloud computing credit। পাতায় $৫,০০০ research credit-এর আবেদনের সুযোগ দেখানো আছে।"
+      },
+      "who": {
+        "en": "Researchers and some students at eligible institutions. Eligibility depends on the country and institution.",
+        "bn": "যোগ্য প্রতিষ্ঠানের গবেষক ও কিছু শিক্ষার্থী। যোগ্যতা দেশ ও প্রতিষ্ঠানের উপর নির্ভর করে।"
+      },
+      "steps": [
+        {
+          "en": "Check that your country and institution are eligible.",
+          "bn": "আপনার দেশ ও প্রতিষ্ঠান যোগ্য কি না দেখুন।"
+        },
+        {
+          "en": "Estimate how much computing your experiments need.",
+          "bn": "পরীক্ষণে কতটা computing লাগবে হিসাব করুন।"
+        },
+        {
+          "en": "Fill in the credit application on the page.",
+          "bn": "পাতার credit আবেদন পূরণ করুন।"
+        }
+      ],
+      "url": "https://cloud.google.com/edu/researchers",
+      "sources": [],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "grant-aws-credits",
+      "name": "AWS Cloud Credit for Research",
+      "funder": "Amazon Web Services",
+      "region": "intl",
+      "type": "credits",
+      "levels": [
+        "masters",
+        "phd",
+        "faculty"
+      ],
+      "what": {
+        "en": "Promotional credit for using AWS cloud services in research. Proposals are reviewed throughout the year, typically in 90 to 120 days.",
+        "bn": "গবেষণায় AWS cloud service ব্যবহারের promotional credit। সারা বছর proposal মূল্যায়ন হয়, সাধারণত ৯০ থেকে ১২০ দিনে।"
+      },
+      "who": {
+        "en": "Full-time faculty and research staff at accredited research institutions, and graduate or PhD students.",
+        "bn": "স্বীকৃত গবেষণা প্রতিষ্ঠানের পূর্ণকালীন শিক্ষক ও গবেষণা কর্মী, এবং graduate বা PhD শিক্ষার্থী।"
+      },
+      "steps": [
+        {
+          "en": "Read the current eligibility rules and terms.",
+          "bn": "বর্তমান যোগ্যতা ও শর্ত পড়ুন।"
+        },
+        {
+          "en": "Write a short proposal and estimate the cost.",
+          "bn": "সংক্ষিপ্ত proposal লিখুন ও খরচ হিসাব করুন।"
+        },
+        {
+          "en": "Apply with the “Apply now” link on the page.",
+          "bn": "পাতার “Apply now” লিংকে আবেদন করুন।"
+        }
+      ],
+      "url": "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/",
+      "sources": [
+        "https://aws.amazon.com/grants/",
+        "https://aws.amazon.com/ar/braket/quantum-computing-research/"
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "grant-acmw-travel",
+      "name": "ACM-W Scholarship to Attend Research Conferences",
+      "funder": "ACM-W (Association for Computing Machinery)",
+      "region": "intl",
+      "type": "travel",
+      "levels": [
+        "undergraduate",
+        "masters",
+        "phd"
+      ],
+      "what": {
+        "en": "Support to attend a computer science research conference, including conferences not run by ACM.",
+        "bn": "computer science গবেষণা কনফারেন্সে অংশ নেওয়ার সহায়তা; ACM-এর বাইরের কনফারেন্সও অন্তর্ভুক্ত।"
+      },
+      "who": {
+        "en": "Women students in computer science and related programmes. You do not need to present a paper.",
+        "bn": "computer science ও সংশ্লিষ্ট প্রোগ্রামের নারী শিক্ষার্থী। পেপার উপস্থাপন করা আবশ্যক নয়।"
+      },
+      "steps": [
+        {
+          "en": "Pick a conference and check the application deadline for its dates.",
+          "bn": "কনফারেন্স বাছুন ও তার তারিখ অনুযায়ী আবেদনের deadline দেখুন।"
+        },
+        {
+          "en": "Create an ACM web account.",
+          "bn": "ACM web account খুলুন।"
+        },
+        {
+          "en": "Write why you want to attend and get a support letter from your advisor.",
+          "bn": "কেন যেতে চান লিখুন এবং advisor-এর support letter নিন।"
+        },
+        {
+          "en": "Submit the scholarship form with your details and the conference details.",
+          "bn": "নিজের ও কনফারেন্সের তথ্যসহ scholarship form জমা দিন।"
+        }
+      ],
+      "url": "https://women.acm.org/scholarships/",
+      "sources": [
+        "https://women.acm.org/celebrating-the-evolution-of-acm-w-scholarships-empowering-women-in-computing/"
+      ],
+      "lastChecked": "2026-11-28"
+    }
+  ]
+}

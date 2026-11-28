@@ -1,0 +1,81 @@
+{
+  "id": "q-121",
+  "sectionId": "121-statement-of-purpose",
+  "questions": [
+    {
+      "question": {
+        "en": "Which rule overrides general SoP advice?",
+        "bn": "কোন নিয়ম সাধারণ পরামর্শের ওপরে?"
+      },
+      "options": [
+        {
+          "en": "A blog template",
+          "bn": "blog টেমপ্লেট"
+        },
+        {
+          "en": "The programme's own prompt and limit",
+          "bn": "প্রোগ্রামের নিজস্ব প্রশ্ন ও সীমা"
+        },
+        {
+          "en": "A friend's essay",
+          "bn": "বন্ধুর লেখা"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Follow the instructions you were given.",
+        "bn": "দেওয়া নির্দেশ মানুন।"
+      }
+    },
+    {
+      "question": {
+        "en": "What shows fit convincingly?",
+        "bn": "উপযুক্ততা বিশ্বাসযোগ্য হয় কীভাবে?"
+      },
+      "options": [
+        {
+          "en": "Specific work you have read there",
+          "bn": "সেখানকার পড়া নির্দিষ্ট কাজ"
+        },
+        {
+          "en": "General praise of the university",
+          "bn": "বিশ্ববিদ্যালয়ের সাধারণ প্রশংসা"
+        },
+        {
+          "en": "Its ranking only",
+          "bn": "শুধু র‍্যাঙ্ক"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Specifics show real interest.",
+        "bn": "নির্দিষ্টতা প্রকৃত আগ্রহ দেখায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Is copying a sample statement acceptable?",
+        "bn": "নমুনা SoP কপি চলে?"
+      },
+      "options": [
+        {
+          "en": "Yes",
+          "bn": "হ্যাঁ"
+        },
+        {
+          "en": "If names change",
+          "bn": "নাম বদলালে"
+        },
+        {
+          "en": "No",
+          "bn": "না"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "It is plagiarism and misrepresents you.",
+        "bn": "এটি plagiarism ও ভুল পরিচয়।"
+      }
+    }
+  ]
+}

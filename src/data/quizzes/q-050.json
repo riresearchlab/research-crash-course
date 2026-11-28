@@ -1,0 +1,81 @@
+{
+  "id": "q-050",
+  "sectionId": "050-correlation-and-regression",
+  "questions": [
+    {
+      "question": {
+        "en": "What does Pearson's r describe?",
+        "bn": "Pearson's r কী বোঝায়?"
+      },
+      "options": [
+        {
+          "en": "Proof of cause",
+          "bn": "কারণের প্রমাণ"
+        },
+        {
+          "en": "File size",
+          "bn": "ফাইলের আকার"
+        },
+        {
+          "en": "Linear association",
+          "bn": "রৈখিক সম্পর্ক"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "It measures how closely points follow a straight-line pattern.",
+        "bn": "বিন্দুগুলো সরলরেখার ধারা কতটা মানে তা মাপে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which value cannot be a correlation coefficient?",
+        "bn": "কোনটি correlation সহগ হতে পারে না?"
+      },
+      "options": [
+        {
+          "en": "−0.8",
+          "bn": "−০.৮"
+        },
+        {
+          "en": "1.4",
+          "bn": "১.৪"
+        },
+        {
+          "en": "0",
+          "bn": "০"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Coefficients lie from −1 to +1.",
+        "bn": "সহগ −১ থেকে +১-এর মধ্যে থাকে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Two variables are correlated. What follows?",
+        "bn": "দুটি চলক correlated। কী বলা যায়?"
+      },
+      "options": [
+        {
+          "en": "They are associated; cause needs more evidence",
+          "bn": "সম্পর্ক আছে; কারণ বলতে আরও প্রমাণ লাগে"
+        },
+        {
+          "en": "The first causes the second",
+          "bn": "প্রথমটি দ্বিতীয়টির কারণ"
+        },
+        {
+          "en": "The data are false",
+          "bn": "ডেটা মিথ্যা"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Other variables or reverse direction may explain it.",
+        "bn": "অন্য চলক বা উল্টো দিকও ব্যাখ্যা হতে পারে।"
+      }
+    }
+  ]
+}

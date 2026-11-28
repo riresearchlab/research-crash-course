@@ -1,0 +1,81 @@
+{
+  "id": "q-099",
+  "sectionId": "099-scopus-and-web-of-science",
+  "questions": [
+    {
+      "question": {
+        "en": "Who runs Scopus?",
+        "bn": "Scopus কার?"
+      },
+      "options": [
+        {
+          "en": "Elsevier",
+          "bn": "Elsevier"
+        },
+        {
+          "en": "Clarivate",
+          "bn": "Clarivate"
+        },
+        {
+          "en": "arXiv",
+          "bn": "arXiv"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Web of Science is Clarivate's database.",
+        "bn": "Web of Science হলো Clarivate-এর।"
+      }
+    },
+    {
+      "question": {
+        "en": "What identifies a journal more reliably than a similar name?",
+        "bn": "কাছাকাছি নামের চেয়ে নির্ভরযোগ্য পরিচয় কোনটি?"
+      },
+      "options": [
+        {
+          "en": "Its logo",
+          "bn": "লোগো"
+        },
+        {
+          "en": "Its page colour",
+          "bn": "পাতার রং"
+        },
+        {
+          "en": "Its ISSN with the exact title",
+          "bn": "হুবহু নামসহ ISSN"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Names can be imitated.",
+        "bn": "নাম নকল করা যায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why check coverage near submission time?",
+        "bn": "জমার সময় coverage কেন দেখবেন?"
+      },
+      "options": [
+        {
+          "en": "ISSNs change daily",
+          "bn": "ISSN রোজ বদলায়"
+        },
+        {
+          "en": "A journal's coverage can be discontinued",
+          "bn": "coverage বন্ধ হতে পারে"
+        },
+        {
+          "en": "It speeds review",
+          "bn": "রিভিউ দ্রুত হয়"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Old information can mislead.",
+        "bn": "পুরোনো তথ্য বিভ্রান্ত করে।"
+      }
+    }
+  ]
+}

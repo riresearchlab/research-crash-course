@@ -1,0 +1,494 @@
+[
+  {
+    "id": "ma-cs-01",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Agent team for literature search, screening and summaries",
+      "bn": "লিটারেচার খোঁজা, বাছাই ও সারাংশের জন্য Agent দল"
+    },
+    "problem": {
+      "en": "Searching and screening many papers takes long, and automatic help may miss or invent items.",
+      "bn": "বহু পেপার খোঁজা ও বাছাই সময়সাপেক্ষ, আর স্বয়ংক্রিয় সাহায্য কিছু বাদ দিতে বা বানাতে পারে।"
+    },
+    "context": {
+      "en": "Imagine separate agents that search, screen by criteria and summarise for a student's review.",
+      "bn": "ধরা যাক, শিক্ষার্থীর review-এর জন্য আলাদা agent খোঁজে, মানদণ্ডে বাছে ও সারাংশ করে।"
+    },
+    "researchQuestion": {
+      "en": "Does a multi-agent pipeline find and screen papers more accurately than a single agent?",
+      "bn": "multi-agent pipeline কি একক agent-এর চেয়ে নির্ভুলভাবে পেপার খোঁজে ও বাছে?"
+    },
+    "method": {
+      "en": "Give both designs the same search tool, criteria and budget, and compare with a list screened by two humans.",
+      "bn": "দুই design-কে একই search tool, মানদণ্ড ও budget দিন; দুই মানুষের বাছাই করা তালিকার সাথে মেলান।"
+    },
+    "data": {
+      "en": "A fixed set of paper records from an open scholarly source, with human labels.",
+      "bn": "উন্মুক্ত গবেষণা-উৎসের নির্দিষ্ট রেকর্ড সেট ও মানুষের label।"
+    },
+    "metrics": [
+      "Recall",
+      "Precision",
+      "Unsupported statements per summary"
+    ],
+    "challenges": {
+      "en": "References may be fabricated, search results change over time, and agreement between humans is imperfect.",
+      "bn": "reference বানানো হতে পারে, search ফল সময়ে বদলায়, মানুষের মধ্যেও পূর্ণ ঐকমত্য থাকে না।"
+    },
+    "extensionIdea": {
+      "en": "Require each summary sentence to point to a passage and check whether errors fall.",
+      "bn": "প্রতিটি সারাংশ-বাক্যে অনুচ্ছেদ নির্দেশ বাধ্য করে দেখুন ভুল কমে কি না।"
+    }
+  },
+  {
+    "id": "ma-cs-02",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Peer-review simulation with reviewer agents",
+      "bn": "Reviewer Agent দিয়ে Peer-review সিমুলেশন"
+    },
+    "problem": {
+      "en": "Students rarely get early critical feedback on drafts.",
+      "bn": "শিক্ষার্থীরা খসড়ার আগাম সমালোচনামূলক মতামত কম পান।"
+    },
+    "context": {
+      "en": "Imagine reviewer agents with different roles commenting on a student's own draft before submission to a supervisor.",
+      "bn": "ধরা যাক, সুপারভাইজারকে দেওয়ার আগে ভিন্ন ভূমিকার reviewer agent শিক্ষার্থীর নিজের খসড়ায় মন্তব্য করে।"
+    },
+    "researchQuestion": {
+      "en": "Do role-specific agents raise more valid issues than one general reviewer prompt?",
+      "bn": "ভূমিকাভিত্তিক agent কি একটি সাধারণ reviewer prompt-এর চেয়ে বেশি বৈধ সমস্যা তোলে?"
+    },
+    "method": {
+      "en": "Compare one reviewer with three roles on the same drafts; experts judge each comment blind to its source.",
+      "bn": "একই খসড়ায় এক reviewer ও তিন ভূমিকা তুলনা করুন; উৎস না জেনে বিশেষজ্ঞ প্রতিটি মন্তব্য বিচার করেন।"
+    },
+    "data": {
+      "en": "Drafts donated with consent, with seeded weaknesses added to copies.",
+      "bn": "সম্মতিতে দেওয়া খসড়া, কপিতে ইচ্ছাকৃত দুর্বলতা যোগ।"
+    },
+    "metrics": [
+      "Valid comments",
+      "Seeded weaknesses found",
+      "Incorrect comments"
+    ],
+    "challenges": {
+      "en": "Unpublished work is confidential, agents must not replace real peer review, and comments may repeat each other.",
+      "bn": "অপ্রকাশিত কাজ গোপনীয়, agent আসল peer review-এর বিকল্প নয়, মন্তব্য পুনরাবৃত্তি হতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Add a step that merges duplicates and asks for evidence from the draft.",
+      "bn": "duplicate একত্র করে খসড়া থেকে প্রমাণ চাওয়ার ধাপ যোগ করুন।"
+    }
+  },
+  {
+    "id": "ma-cs-03",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Planner, coder and tester agents for software tasks",
+      "bn": "সফটওয়্যার কাজে Planner, Coder ও Tester Agent"
+    },
+    "problem": {
+      "en": "Code from one generation step often looks right but fails tests.",
+      "bn": "এক ধাপে তৈরি কোড প্রায়ই দেখতে ঠিক হলেও test-এ ফেল করে।"
+    },
+    "context": {
+      "en": "Imagine planner, coder and tester agents solving small programming tasks.",
+      "bn": "ধরা যাক, planner, coder ও tester agent ছোট programming কাজ করছে।"
+    },
+    "researchQuestion": {
+      "en": "How much does a tester feedback loop improve correctness for the extra cost?",
+      "bn": "tester feedback loop অতিরিক্ত খরচের বিনিময়ে সঠিকতা কতটা বাড়ায়?"
+    },
+    "method": {
+      "en": "Compare single generation, self-revision and three-role designs under the same model and token budget, with hidden tests.",
+      "bn": "একই model ও token budget-এ একবার তৈরি, self-revision ও তিন-ভূমিকা design লুকানো test দিয়ে তুলনা করুন।"
+    },
+    "data": {
+      "en": "Public programming problems with tests, used under their licences, plus newly written ones.",
+      "bn": "licence মেনে test-সহ পাবলিক programming সমস্যা ও নতুন লেখা সমস্যা।"
+    },
+    "metrics": [
+      "Hidden-test pass rate",
+      "Tokens used",
+      "Number of iterations"
+    ],
+    "challenges": {
+      "en": "Models may have seen public problems, generated code must run in a sandbox, and loops may not end.",
+      "bn": "model পাবলিক সমস্যা আগে দেখে থাকতে পারে, কোড sandbox-এ চালাতে হবে, loop শেষ না-ও হতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Study which failures remain and whether a different test strategy catches them.",
+      "bn": "বাকি ব্যর্থতা বিশ্লেষণ করে দেখুন ভিন্ন test কৌশল ধরে কি না।"
+    }
+  },
+  {
+    "id": "ma-cs-04",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Debating agents for fact-checking",
+      "bn": "Fact-checking-এর জন্য বিতর্ককারী Agent"
+    },
+    "problem": {
+      "en": "A single model answer to a claim may be wrong yet confident.",
+      "bn": "কোনো দাবিতে একক model-এর উত্তর ভুল হয়েও আত্মবিশ্বাসী হতে পারে।"
+    },
+    "context": {
+      "en": "Imagine agents arguing for and against a claim using retrieved passages, with a judge giving a label.",
+      "bn": "ধরা যাক, agent-রা খুঁজে আনা অনুচ্ছেদ দিয়ে দাবির পক্ষে-বিপক্ষে যুক্তি দেয়, একজন judge label দেয়।"
+    },
+    "researchQuestion": {
+      "en": "Does debate improve verification accuracy over one agent with the same evidence?",
+      "bn": "একই প্রমাণে এক agent-এর চেয়ে বিতর্ক কি যাচাইয়ের accuracy বাড়ায়?"
+    },
+    "method": {
+      "en": "Hold evidence and model fixed, vary the number of debate rounds and include an answer of \"not enough evidence\".",
+      "bn": "প্রমাণ ও model স্থির রেখে বিতর্কের দফা বদলান এবং \"প্রমাণ অপর্যাপ্ত\" উত্তর রাখুন।"
+    },
+    "data": {
+      "en": "A public fact-verification dataset or claims labelled by trained annotators.",
+      "bn": "পাবলিক fact-verification dataset বা প্রশিক্ষিত annotator-এর label করা দাবি।"
+    },
+    "metrics": [
+      "Macro F1",
+      "Evidence support rate",
+      "Cost per claim"
+    ],
+    "challenges": {
+      "en": "Persuasive arguments may mislead the judge, agents may simply agree, and sensitive claims need care.",
+      "bn": "জোরালো যুক্তি judge-কে ভুল পথে নিতে পারে, agent-রা শুধু একমত হতে পারে, সংবেদনশীল দাবিতে সতর্কতা চাই।"
+    },
+    "extensionIdea": {
+      "en": "Test the method on Bangla claims and analyse errors by topic.",
+      "bn": "বাংলা দাবিতে পরীক্ষা করে বিষয়ভিত্তিক ভুল বিশ্লেষণ করুন।"
+    }
+  },
+  {
+    "id": "ma-cs-05",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Tutor, quiz and feedback agents for learning",
+      "bn": "শেখার জন্য Tutor, Quiz ও Feedback Agent"
+    },
+    "problem": {
+      "en": "One chatbot may give answers away instead of helping a learner reason.",
+      "bn": "একটি chatbot শিক্ষার্থীকে ভাবতে সাহায্য না করে উত্তর বলে দিতে পারে।"
+    },
+    "context": {
+      "en": "Imagine separate tutor, quiz and feedback agents for an introductory programming topic.",
+      "bn": "ধরা যাক, প্রাথমিক programming বিষয়ে আলাদা tutor, quiz ও feedback agent আছে।"
+    },
+    "researchQuestion": {
+      "en": "Do separated roles follow teaching rules more reliably than a single agent?",
+      "bn": "আলাদা ভূমিকা কি একক agent-এর চেয়ে শিক্ষাদানের নিয়ম বেশি নির্ভরযোগ্যভাবে মানে?"
+    },
+    "method": {
+      "en": "Write teaching rules, run scripted student conversations on both designs, and have teachers rate them; study real learners only with approval.",
+      "bn": "শিক্ষাদান নিয়ম লিখুন, দুই design-এ scripted কথোপকথন চালিয়ে শিক্ষক দিয়ে রেট করান; আসল শিক্ষার্থী নিলে অনুমোদন নিন।"
+    },
+    "data": {
+      "en": "Scripted dialogues and course questions written by the team.",
+      "bn": "দলের লেখা scripted সংলাপ ও কোর্সের প্রশ্ন।"
+    },
+    "metrics": [
+      "Rule violations",
+      "Correctness of feedback",
+      "Teacher rating"
+    ],
+    "challenges": {
+      "en": "Scripts do not capture real learners, wrong feedback can teach errors, and minors need extra protection.",
+      "bn": "script আসল শিক্ষার্থীকে পুরো ধরে না, ভুল feedback ভুল শেখায়, অপ্রাপ্তবয়স্কদের বাড়তি সুরক্ষা চাই।"
+    },
+    "extensionIdea": {
+      "en": "With ethics approval, compare short-term learning on a small controlled task.",
+      "bn": "ethics অনুমোদন নিয়ে ছোট নিয়ন্ত্রিত কাজে স্বল্পমেয়াদি শেখা তুলনা করুন।"
+    }
+  },
+  {
+    "id": "ma-cs-06",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Cloud incident diagnosis with specialist agents",
+      "bn": "বিশেষজ্ঞ Agent দিয়ে Cloud সমস্যার কারণ নির্ণয়"
+    },
+    "problem": {
+      "en": "Finding the cause of a service failure needs logs, metrics and configuration knowledge together.",
+      "bn": "service ব্যর্থতার কারণ খুঁজতে log, metric ও configuration একসাথে লাগে।"
+    },
+    "context": {
+      "en": "Imagine specialist agents for logs, metrics and recent changes working on a test application.",
+      "bn": "ধরা যাক, পরীক্ষামূলক application-এ log, metric ও সাম্প্রতিক পরিবর্তনের বিশেষজ্ঞ agent কাজ করছে।"
+    },
+    "researchQuestion": {
+      "en": "Do specialist agents locate injected faults better than one agent given all data?",
+      "bn": "সব ডেটা পাওয়া এক agent-এর চেয়ে বিশেষজ্ঞ agent-রা কি ঢোকানো ত্রুটি ভালো ধরে?"
+    },
+    "method": {
+      "en": "Inject known faults in a sandbox, give both designs the same read-only access and compare diagnoses with the truth.",
+      "bn": "sandbox-এ জানা ত্রুটি ঢোকান, দুই design-কে একই read-only প্রবেশ দিন, নির্ণয় সত্যের সাথে মেলান।"
+    },
+    "data": {
+      "en": "Logs and metrics generated by your own test deployment.",
+      "bn": "নিজের পরীক্ষামূলক deployment-এর log ও metric।"
+    },
+    "metrics": [
+      "Correct root cause",
+      "Time to diagnosis",
+      "Tool calls made"
+    ],
+    "challenges": {
+      "en": "Injected faults are simpler than real incidents, logs are long, and agents must not change systems.",
+      "bn": "ঢোকানো ত্রুটি বাস্তবের চেয়ে সরল, log দীর্ঘ, agent যেন সিস্টেম না বদলায়।"
+    },
+    "extensionIdea": {
+      "en": "Add a proposed fix that a human must approve before testing.",
+      "bn": "প্রস্তাবিত সমাধান যোগ করুন যা পরীক্ষার আগে মানুষ অনুমোদন করবেন।"
+    }
+  },
+  {
+    "id": "ma-cs-07",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Data analysis agents with a verifier agent",
+      "bn": "Verifier Agent-সহ ডেটা বিশ্লেষণ Agent"
+    },
+    "problem": {
+      "en": "Automated analysis can run without errors and still give a wrong conclusion.",
+      "bn": "স্বয়ংক্রিয় বিশ্লেষণ error ছাড়া চলেও ভুল সিদ্ধান্ত দিতে পারে।"
+    },
+    "context": {
+      "en": "Imagine an analyst agent writing code and a verifier agent checking assumptions and numbers.",
+      "bn": "ধরা যাক, analyst agent কোড লেখে আর verifier agent অনুমান ও সংখ্যা যাচাই করে।"
+    },
+    "researchQuestion": {
+      "en": "Which kinds of analysis errors does a verifier catch?",
+      "bn": "verifier কোন ধরনের বিশ্লেষণ-ভুল ধরে?"
+    },
+    "method": {
+      "en": "Prepare tasks with traps such as missing values or wrong tests, run with and without verification and label the errors.",
+      "bn": "missing value বা ভুল test-এর ফাঁদসহ কাজ বানান, verifier সহ ও ছাড়া চালিয়ে ভুল label করুন।"
+    },
+    "data": {
+      "en": "Synthetic datasets with known answers.",
+      "bn": "জানা উত্তরসহ কৃত্রিম dataset।"
+    },
+    "metrics": [
+      "Correct conclusions",
+      "Errors detected",
+      "False alarms"
+    ],
+    "challenges": {
+      "en": "The same model may share blind spots, code must be sandboxed, and traps may be too obvious.",
+      "bn": "একই model-এর একই অন্ধবিন্দু থাকতে পারে, কোড sandbox-এ রাখতে হবে, ফাঁদ বেশি স্পষ্ট হতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Use a rule-based verifier for some checks and compare.",
+      "bn": "কিছু যাচাইয়ে rule-ভিত্তিক verifier ব্যবহার করে তুলনা করুন।"
+    }
+  },
+  {
+    "id": "ma-cs-08",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Routing student support requests between agents",
+      "bn": "শিক্ষার্থীদের সহায়তার অনুরোধ Agent-দের মধ্যে ভাগ করা (Routing)"
+    },
+    "problem": {
+      "en": "Student requests reach the wrong office and wait too long.",
+      "bn": "শিক্ষার্থীর অনুরোধ ভুল দপ্তরে গিয়ে দীর্ঘ অপেক্ষা করে।"
+    },
+    "context": {
+      "en": "Imagine a router agent sending questions to admission, accounts or exam agents, with a human fallback.",
+      "bn": "ধরা যাক, router agent প্রশ্ন ভর্তি, হিসাব বা পরীক্ষা agent-এ পাঠায়, মানুষের কাছে ফেরার ব্যবস্থাসহ।"
+    },
+    "researchQuestion": {
+      "en": "How accurately can requests in Bangla, English and mixed text be routed, and when should the system hand over?",
+      "bn": "বাংলা, ইংরেজি ও মিশ্র লেখার অনুরোধ কতটা সঠিক route হয়, কখন মানুষের হাতে যাবে?"
+    },
+    "method": {
+      "en": "Compare keyword rules, a classifier and a language-model router with a confidence threshold.",
+      "bn": "keyword নিয়ম, classifier ও confidence threshold-সহ language model router তুলনা করুন।"
+    },
+    "data": {
+      "en": "Invented or fully anonymised request messages labelled by staff or the team.",
+      "bn": "বানানো বা সম্পূর্ণ anonymise করা বার্তা, কর্মী বা দলের label।"
+    },
+    "metrics": [
+      "Routing accuracy",
+      "Handover precision",
+      "Response delay"
+    ],
+    "challenges": {
+      "en": "Requests may contain personal details, some belong to two offices, and wrong answers have consequences.",
+      "bn": "অনুরোধে ব্যক্তিগত তথ্য থাকতে পারে, কিছু দুই দপ্তরের, ভুল উত্তরের পরিণতি আছে।"
+    },
+    "extensionIdea": {
+      "en": "Let the router ask one clarifying question and measure whether errors fall.",
+      "bn": "router-কে একটি স্পষ্টীকরণ প্রশ্ন করতে দিয়ে ভুল কমে কি না মাপুন।"
+    }
+  },
+  {
+    "id": "ma-cs-09",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Disaster response coordination simulation",
+      "bn": "দুর্যোগ মোকাবিলার সমন্বয় সিমুলেশন"
+    },
+    "problem": {
+      "en": "Teams with limited information must share tasks quickly during a disaster.",
+      "bn": "দুর্যোগে সীমিত তথ্যে দলগুলোকে দ্রুত কাজ ভাগ করতে হয়।"
+    },
+    "context": {
+      "en": "Imagine a simulated flood area where rescue agents see only nearby locations and can send short messages.",
+      "bn": "ধরা যাক, অনুকৃত বন্যা এলাকায় উদ্ধার agent শুধু আশপাশ দেখে ও ছোট বার্তা পাঠায়।"
+    },
+    "researchQuestion": {
+      "en": "How do communication limits change coordination performance?",
+      "bn": "যোগাযোগ-সীমা সমন্বয়ের ফল কীভাবে বদলায়?"
+    },
+    "method": {
+      "en": "Build a grid simulation, compare no communication, broadcast and auction-based task allocation across many random maps.",
+      "bn": "grid simulation বানিয়ে বহু random map-এ যোগাযোগহীন, broadcast ও auction-ভিত্তিক বণ্টন তুলনা করুন।"
+    },
+    "data": {
+      "en": "Generated maps and incidents with recorded seeds.",
+      "bn": "seed-সহ তৈরি করা map ও ঘটনা।"
+    },
+    "metrics": [
+      "Locations reached in time",
+      "Messages sent",
+      "Duplicate visits"
+    ],
+    "challenges": {
+      "en": "A simulation omits much of reality, so it must not be presented as an operational tool.",
+      "bn": "simulation বাস্তবের অনেক কিছু বাদ দেয়, তাই একে কার্যকর উদ্ধার টুল বলা যাবে না।"
+    },
+    "extensionIdea": {
+      "en": "Introduce lost or delayed messages and compare robustness.",
+      "bn": "বার্তা হারানো বা বিলম্ব যোগ করে robustness তুলনা করুন।"
+    }
+  },
+  {
+    "id": "ma-cs-10",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Cooperative agents for traffic signal control",
+      "bn": "ট্রাফিক সিগন্যাল নিয়ন্ত্রণে সহযোগী Agent"
+    },
+    "problem": {
+      "en": "Fixed signal timings cannot respond well to changing traffic.",
+      "bn": "স্থির সিগন্যাল সময় পরিবর্তনশীল যানজটে ভালো সাড়া দেয় না।"
+    },
+    "context": {
+      "en": "Imagine a simulated set of nearby junctions, each controlled by one agent.",
+      "bn": "ধরা যাক, কাছাকাছি কয়েকটি অনুকৃত মোড়ের প্রতিটি একটি agent নিয়ন্ত্রণ করে।"
+    },
+    "researchQuestion": {
+      "en": "Does sharing information between junction agents reduce waiting compared with independent agents?",
+      "bn": "স্বাধীন agent-এর তুলনায় তথ্য ভাগাভাগি কি অপেক্ষা কমায়?"
+    },
+    "method": {
+      "en": "Use a traffic simulator such as SUMO; compare fixed timing, independent learning and cooperative learning on several demand patterns.",
+      "bn": "SUMO-র মতো simulator-এ নানা চাহিদায় স্থির সময়, স্বাধীন ও সহযোগী learning তুলনা করুন।"
+    },
+    "data": {
+      "en": "Synthetic demand, or counts collected legally and described honestly.",
+      "bn": "কৃত্রিম চাহিদা, বা বৈধভাবে সংগ্রহ ও সৎভাবে বর্ণিত গণনা।"
+    },
+    "metrics": [
+      "Average waiting time",
+      "Queue length",
+      "Training stability"
+    ],
+    "challenges": {
+      "en": "Mixed traffic is hard to simulate, training is unstable, and results may not transfer to real roads.",
+      "bn": "মিশ্র যানবাহন অনুকরণ কঠিন, training অস্থির, ফল আসল রাস্তায় না-ও খাটতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Test on demand patterns never seen during training.",
+      "bn": "training-এ না দেখা চাহিদায় পরীক্ষা করুন।"
+    }
+  },
+  {
+    "id": "ma-cs-11",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Cost and failure comparison of single and multiple agents",
+      "bn": "একক ও একাধিক Agent-এর খরচ ও ব্যর্থতার তুলনা"
+    },
+    "problem": {
+      "en": "Adding agents increases cost and new failure points without guaranteed benefit.",
+      "bn": "agent বাড়ালে খরচ ও ব্যর্থতার জায়গা বাড়ে, লাভের নিশ্চয়তা ছাড়া।"
+    },
+    "context": {
+      "en": "Imagine the same report-writing and calculation tasks solved by one agent and by a team.",
+      "bn": "ধরা যাক, একই প্রতিবেদন ও হিসাবের কাজ এক agent ও একটি দল করছে।"
+    },
+    "researchQuestion": {
+      "en": "For which task types is a multi-agent design worth its additional cost?",
+      "bn": "কোন ধরনের কাজে multi-agent design বাড়তি খরচের যোগ্য?"
+    },
+    "method": {
+      "en": "Define task groups, equalise model and total budget, repeat runs and label failure types.",
+      "bn": "কাজের দল ঠিক করুন, model ও মোট budget সমান রাখুন, বারবার চালিয়ে ব্যর্থতার ধরন label করুন।"
+    },
+    "data": {
+      "en": "Tasks written by the team with checkable answers.",
+      "bn": "যাচাইযোগ্য উত্তরসহ দলের লেখা কাজ।"
+    },
+    "metrics": [
+      "Success rate",
+      "Total tokens",
+      "Failure categories"
+    ],
+    "challenges": {
+      "en": "Prompt effort may favour one design, outputs vary between runs, and model updates change results.",
+      "bn": "prompt-এ বাড়তি শ্রম একপক্ষকে সুবিধা দিতে পারে, run ভেদে output বদলায়, model হালনাগাদে ফল বদলায়।"
+    },
+    "extensionIdea": {
+      "en": "Remove one role at a time to see which role matters.",
+      "bn": "একবারে একটি ভূমিকা বাদ দিয়ে দেখুন কোনটি জরুরি।"
+    }
+  },
+  {
+    "id": "ma-cs-12",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Human approval inside an agent workflow",
+      "bn": "Agent Workflow-এর ভেতরে মানুষের অনুমোদন"
+    },
+    "problem": {
+      "en": "Agents may take unwanted actions if nobody checks important steps.",
+      "bn": "গুরুত্বপূর্ণ ধাপ কেউ না দেখলে agent অনাকাঙ্ক্ষিত কাজ করতে পারে।"
+    },
+    "context": {
+      "en": "Imagine an agent preparing emails and file changes that a person must approve in a test environment.",
+      "bn": "ধরা যাক, পরীক্ষামূলক পরিবেশে agent ইমেইল ও ফাইল পরিবর্তন প্রস্তুত করে, মানুষ অনুমোদন দেন।"
+    },
+    "researchQuestion": {
+      "en": "Which approval design catches harmful actions without exhausting the reviewer?",
+      "bn": "কোন অনুমোদন-design রিভিউয়ারকে ক্লান্ত না করে ক্ষতিকর কাজ ধরে?"
+    },
+    "method": {
+      "en": "Compare approving every step, approving only risky steps and approving a final summary, with seeded unsafe actions; obtain consent from participants.",
+      "bn": "প্রতি ধাপ, শুধু ঝুঁকিপূর্ণ ধাপ ও শেষ সারাংশ অনুমোদন তুলনা করুন, ইচ্ছাকৃত অনিরাপদ কাজসহ; অংশগ্রহণকারীর সম্মতি নিন।"
+    },
+    "data": {
+      "en": "Scripted tasks in a sandbox with no connection to real accounts.",
+      "bn": "আসল account-বিচ্ছিন্ন sandbox-এ scripted কাজ।"
+    },
+    "metrics": [
+      "Unsafe actions caught",
+      "Approval requests",
+      "Task completion time"
+    ],
+    "challenges": {
+      "en": "People may approve automatically after many prompts, and risk labels can be wrong.",
+      "bn": "বহু অনুরোধের পর মানুষ না দেখে অনুমোদন দিতে পারেন, ঝুঁকি-label ভুল হতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Show the exact change being approved and measure whether detection improves.",
+      "bn": "অনুমোদনের হুবহু পরিবর্তন দেখিয়ে ধরা পড়া বাড়ে কি না মাপুন।"
+    }
+  }
+]

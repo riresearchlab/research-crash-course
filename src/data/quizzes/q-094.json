@@ -1,0 +1,81 @@
+{
+  "id": "q-094",
+  "sectionId": "094-presentation-slides",
+  "questions": [
+    {
+      "question": {
+        "en": "What is a good goal for a talk?",
+        "bn": "talk-এর ভালো লক্ষ্য কী?"
+      },
+      "options": [
+        {
+          "en": "Read the whole paper",
+          "bn": "পুরো পেপার পড়া"
+        },
+        {
+          "en": "Make the main idea and evidence understood",
+          "bn": "মূল ভাবনা ও প্রমাণ বোঝানো"
+        },
+        {
+          "en": "Show every experiment",
+          "bn": "সব পরীক্ষা দেখানো"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "A talk invites people into the paper.",
+        "bn": "talk শ্রোতাকে পেপারের দিকে টানে।"
+      }
+    },
+    {
+      "question": {
+        "en": "How do you know the talk fits the time?",
+        "bn": "talk সময়ে আঁটে কি না কীভাবে জানবেন?"
+      },
+      "options": [
+        {
+          "en": "Rehearse aloud with a timer",
+          "bn": "timer দিয়ে জোরে অনুশীলন"
+        },
+        {
+          "en": "Count the words in the title",
+          "bn": "শিরোনামের শব্দ গোনা"
+        },
+        {
+          "en": "Guess on the day",
+          "bn": "সেদিন আন্দাজ"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Speaking takes longer than silent reading.",
+        "bn": "বলতে নীরব পড়ার চেয়ে বেশি সময় লাগে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which results slide is clearer?",
+        "bn": "কোন ফলাফল স্লাইড বেশি পরিষ্কার?"
+      },
+      "options": [
+        {
+          "en": "A dense table in tiny text",
+          "bn": "ক্ষুদ্র লেখার ঠাসা সারণি"
+        },
+        {
+          "en": "A page of text",
+          "bn": "লেখায় ভরা পাতা"
+        },
+        {
+          "en": "A message title with one readable chart",
+          "bn": "বার্তাধর্মী শিরোনাম ও একটি পাঠযোগ্য chart"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "The audience has seconds to read it.",
+        "bn": "শ্রোতার পড়ার সময় কয়েক সেকেন্ড।"
+      }
+    }
+  ]
+}

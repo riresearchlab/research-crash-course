@@ -1,0 +1,81 @@
+{
+  "id": "q-063",
+  "sectionId": "063-introduction",
+  "questions": [
+    {
+      "question": {
+        "en": "What is a usual direction for an Introduction?",
+        "bn": "Introduction-এর সাধারণ গতি কী?"
+      },
+      "options": [
+        {
+          "en": "From context to a specific gap and contribution",
+          "bn": "প্রেক্ষাপট থেকে নির্দিষ্ট ফাঁক ও অবদান"
+        },
+        {
+          "en": "From references to the title",
+          "bn": "রেফারেন্স থেকে শিরোনাম"
+        },
+        {
+          "en": "Random order",
+          "bn": "এলোমেলো"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "It narrows towards what the paper does.",
+        "bn": "ধীরে ধীরে পেপারের কাজে সংকুচিত হয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should support factual claims?",
+        "bn": "তথ্যমূলক দাবির সমর্থন কী?"
+      },
+      "options": [
+        {
+          "en": "Bold text",
+          "bn": "মোটা অক্ষর"
+        },
+        {
+          "en": "Repetition",
+          "bn": "পুনরাবৃত্তি"
+        },
+        {
+          "en": "Citations or your own evidence",
+          "bn": "সাইটেশন বা নিজের প্রমাণ"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Readers need a way to check them.",
+        "bn": "পাঠকের যাচাইয়ের উপায় দরকার।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why revisit the Introduction late?",
+        "bn": "শেষ দিকে Introduction আবার দেখবেন কেন?"
+      },
+      "options": [
+        {
+          "en": "To add new data secretly",
+          "bn": "গোপনে নতুন ডেটা যোগ করতে"
+        },
+        {
+          "en": "To match promises with delivered results",
+          "bn": "প্রতিশ্রুতি ও ফল মেলাতে"
+        },
+        {
+          "en": "To remove citations",
+          "bn": "সাইটেশন সরাতে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The study may have changed while you worked.",
+        "bn": "কাজের সময় গবেষণা বদলে যেতে পারে।"
+      }
+    }
+  ]
+}

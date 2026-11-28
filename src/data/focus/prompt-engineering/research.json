@@ -1,0 +1,397 @@
+[
+  {
+    "id": "pe-r-01",
+    "title": "Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods",
+    "authors": [],
+    "year": 2021,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "pe-r-02",
+    "title": "Prefix-Tuning: Optimizing Continuous Prompts for Generation",
+    "authors": [
+      "Xiang Lisa Li",
+      "Percy Liang"
+    ],
+    "year": 2021,
+    "venue": "ACL-IJCNLP 2021",
+    "url": "https://aclanthology.org/2021.acl-long.353/",
+    "doi": "",
+    "problem": {
+      "en": "Fine-tuning all the parameters of a language model separately for each generation task is costly.",
+      "bn": "প্রতিটি generation task-এর জন্য language model-এর সব parameter আলাদা করে fine-tune করা ব্যয়বহুল।"
+    },
+    "method": {
+      "en": "Keeps the model frozen and optimises a small set of continuous task-specific vectors, called a prefix.",
+      "bn": "model স্থির রেখে prefix নামে অল্প কিছু continuous, task-নির্দিষ্ট vector optimize করা হয়।"
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "Study idea (not a confirmed gap; search for existing work first): compare prefix tuning with a hand-written prompt on the same test set.",
+      "bn": "গবেষণার ধারণা (নিশ্চিত gap নয়; আগে বিদ্যমান কাজ খুঁজে দেখুন): একই test set-এ prefix tuning ও হাতে লেখা prompt তুলনা করুন।"
+    },
+    "verified": true,
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "pe-r-03",
+    "title": "The Power of Scale for Parameter-Efficient Prompt Tuning",
+    "authors": [
+      "Brian Lester",
+      "Rami Al-Rfou",
+      "Noah Constant"
+    ],
+    "year": 2021,
+    "venue": "EMNLP 2021",
+    "url": "https://aclanthology.org/2021.emnlp-main.243/",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": true,
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "pe-r-04",
+    "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+    "authors": [],
+    "year": 2022,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "pe-r-05",
+    "title": "Large Language Models are Zero-Shot Reasoners",
+    "authors": [],
+    "year": 2022,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "pe-r-06",
+    "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+    "authors": [],
+    "year": 2022,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "pe-r-07",
+    "title": "Least-to-Most Prompting Enables Complex Reasoning in Large Language Models",
+    "authors": [],
+    "year": 2022,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "pe-r-08",
+    "title": "Large Language Models Are Human-Level Prompt Engineers",
+    "authors": [],
+    "year": 2022,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "pe-r-09",
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "authors": [
+      "Shunyu Yao",
+      "Jeffrey Zhao",
+      "Dian Yu",
+      "Nan Du",
+      "Izhak Shafran",
+      "Karthik R. Narasimhan",
+      "Yuan Cao"
+    ],
+    "year": 2023,
+    "venue": "ICLR 2023",
+    "url": "https://openreview.net/forum?id=WE_vluYUL-X",
+    "doi": "",
+    "problem": {
+      "en": "Reasoning (such as chain-of-thought prompting) and acting (such as action plan generation) in language models had mainly been studied separately.",
+      "bn": "language model-এ reasoning (যেমন chain-of-thought prompting) ও acting (যেমন action plan তৈরি) মূলত আলাদাভাবে গবেষণা হয়েছিল।"
+    },
+    "method": {
+      "en": "Combines reasoning steps with actions so the two can support each other.",
+      "bn": "reasoning ধাপ ও action একসাথে যুক্ত করা হয়, যাতে একটি অন্যটিকে সহায়তা করে।"
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "Study idea (not a confirmed gap; search for existing work first): test whether showing the reasoning steps helps a person find an agent's mistakes.",
+      "bn": "গবেষণার ধারণা (নিশ্চিত gap নয়; আগে বিদ্যমান কাজ খুঁজে দেখুন): reasoning ধাপ দেখালে মানুষ agent-এর ভুল সহজে ধরতে পারে কি না পরীক্ষা করুন।"
+    },
+    "verified": true,
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "pe-r-10",
+    "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+    "authors": [
+      "Shunyu Yao",
+      "Dian Yu",
+      "Jeffrey Zhao",
+      "Izhak Shafran",
+      "T. L. Griffiths",
+      "Yuan Cao",
+      "Karthik Narasimhan"
+    ],
+    "year": 2023,
+    "venue": "NeurIPS 2023",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/271db9922b8d1f4dd7aaef84ed5ac703-Paper-Conference.pdf",
+    "doi": "",
+    "problem": {
+      "en": "Producing an answer token by token, left to right, can fail on tasks that need exploration or planning ahead.",
+      "bn": "বাম থেকে ডানে token ধরে ধরে উত্তর তৈরি করলে অনুসন্ধান বা আগাম পরিকল্পনা লাগে এমন task-এ ব্যর্থতা হতে পারে।"
+    },
+    "method": {
+      "en": "Tree of Thoughts lets the model explore several intermediate reasoning steps (\"thoughts\"), generalising chain-of-thought prompting.",
+      "bn": "Tree of Thoughts model-কে একাধিক মধ্যবর্তী reasoning ধাপ (\"thought\") অনুসন্ধান করতে দেয়; এটি chain-of-thought prompting-এর সাধারণীকৃত রূপ।"
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "Study idea (not a confirmed gap; search for existing work first): report accuracy together with the number of model calls, compared with chain-of-thought.",
+      "bn": "গবেষণার ধারণা (নিশ্চিত gap নয়; আগে বিদ্যমান কাজ খুঁজে দেখুন): chain-of-thought-এর সাথে তুলনায় accuracy-র পাশাপাশি model call-এর সংখ্যাও জানান।"
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "pe-r-11",
+    "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+    "authors": [],
+    "year": 2023,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "pe-r-12",
+    "title": "The Prompt Report: A Systematic Survey of Prompting Techniques",
+    "authors": [],
+    "year": 2024,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  }
+]

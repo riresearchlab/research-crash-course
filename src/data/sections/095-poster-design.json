@@ -1,0 +1,202 @@
+{
+  "id": "095-poster-design",
+  "number": 95,
+  "module": "conferences",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Poster Design",
+    "bn": "পোস্টার ডিজাইন"
+  },
+  "summary": {
+    "en": "Designing a poster that can be understood quickly and starts conversations.",
+    "bn": "দ্রুত বোঝা যায় ও আলাপ শুরু করে এমন poster ডিজাইন।"
+  },
+  "level": "beginner",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A research poster presents one study on a single large sheet. Visitors walk past, glance and decide whether to stop, so the main message must be visible from a distance while the presenter explains the rest.",
+        "bn": "রিসার্চ poster একটি বড় পাতায় একটি গবেষণা দেখায়। দর্শক হেঁটে যেতে যেতে এক নজর দেখে থামবেন কি না ঠিক করেন, তাই মূল বার্তা দূর থেকে চোখে পড়তে হবে, বাকিটা উপস্থাপক বলবেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A poster session gives longer one-to-one discussion than a talk and is a common place for a first presentation.",
+        "bn": "poster session talk-এর চেয়ে দীর্ঘ একান্ত আলোচনার সুযোগ দেয় এবং প্রথম উপস্থাপনার পরিচিত জায়গা।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Check the required size and orientation before designing.",
+          "bn": "ডিজাইনের আগে নির্ধারিত আকার ও orientation জানুন।"
+        },
+        {
+          "en": "Make the title and main finding the largest text.",
+          "bn": "শিরোনাম ও প্রধান ফল সবচেয়ে বড় লেখায় দিন।"
+        },
+        {
+          "en": "Arrange sections in a clear reading order.",
+          "bn": "অংশগুলো পরিষ্কার পড়ার ক্রমে সাজান।"
+        },
+        {
+          "en": "Prefer figures and short bullets to paragraphs.",
+          "bn": "অনুচ্ছেদের বদলে চিত্র ও ছোট বিন্দু দিন।"
+        },
+        {
+          "en": "Add contact details and a link or QR code to the paper.",
+          "bn": "যোগাযোগ ও পেপারের লিংক বা QR code দিন।"
+        },
+        {
+          "en": "Print a small proof and read it before the final print.",
+          "bn": "চূড়ান্ত print-এর আগে ছোট proof পড়ে দেখুন।"
+        },
+        {
+          "en": "Practise a one-minute explanation.",
+          "bn": "এক মিনিটের ব্যাখ্যা অনুশীলন করুন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": {
+        "en": "Distance test",
+        "bn": "দূরত্ব পরীক্ষা"
+      },
+      "text": {
+        "en": "View the poster on screen at a small size. If the title and main result disappear, enlarge them and remove detail.",
+        "bn": "পর্দায় ছোট করে দেখুন। শিরোনাম ও প্রধান ফল হারিয়ে গেলে সেগুলো বড় করুন ও খুঁটিনাটি কমান।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A one-minute pitch",
+        "bn": "এক মিনিটের পরিচিতি"
+      },
+      "text": {
+        "en": "\"We wanted to know whether a small model can classify Bangla comments on a laptop. We compared it with a simple baseline. This chart shows where it helped and where it failed. Which part would you like to hear about?\" (Illustrative wording only.)",
+        "bn": "\"আমরা জানতে চেয়েছিলাম ছোট model laptop-এ বাংলা মন্তব্য শ্রেণিকরণ পারে কি না। সরল baseline-এর সাথে তুলনা করেছি। এই chart দেখায় কোথায় কাজ হয়েছে, কোথায় হয়নি। কোন অংশটি শুনবেন?\" (কেবল উদাহরণ।)"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Shrinking the whole paper onto one sheet.",
+          "bn": "পুরো পেপার ছোট করে এক পাতায় বসানো।"
+        },
+        {
+          "en": "Using low-resolution images.",
+          "bn": "কম resolution-এর ছবি।"
+        },
+        {
+          "en": "Relying on colour alone to distinguish results.",
+          "bn": "শুধু রঙ দিয়ে ফল আলাদা করা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Size matches the rules.",
+          "bn": "আকার নিয়ম অনুযায়ী।"
+        },
+        {
+          "en": "Main message is visible at a glance.",
+          "bn": "মূল বার্তা এক নজরে দৃশ্যমান।"
+        },
+        {
+          "en": "Figures are sharp and accessible.",
+          "bn": "চিত্র স্পষ্ট ও সবার পাঠযোগ্য।"
+        },
+        {
+          "en": "Pitch is practised.",
+          "bn": "pitch অনুশীলিত।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Contribution Statements",
+            "bn": "অবদানের বিবৃতি (Contribution Statements)"
+          },
+          "url": "/sections/064-contribution-statements"
+        },
+        {
+          "label": {
+            "en": "Q&A and Networking",
+            "bn": "প্রশ্নোত্তর ও নেটওয়ার্কিং"
+          },
+          "url": "/sections/096-q-and-a-and-networking"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-095",
+  "related": [
+    "094-presentation-slides",
+    "096-q-and-a-and-networking",
+    "064-contribution-statements"
+  ],
+  "updated": "2026-11-28"
+}

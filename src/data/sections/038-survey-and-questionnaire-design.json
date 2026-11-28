@@ -1,0 +1,251 @@
+{
+  "id": "038-survey-and-questionnaire-design",
+  "number": 38,
+  "module": "methodology-and-data",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Survey and Questionnaire Design",
+    "bn": "জরিপ ও প্রশ্নপত্র তৈরি"
+  },
+  "summary": {
+    "en": "Writing clear, unbiased survey questions and testing a questionnaire before use.",
+    "bn": "স্পষ্ট ও পক্ষপাতহীন survey প্রশ্ন লেখা এবং ব্যবহারের আগে প্রশ্নমালা পরীক্ষা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 7,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A survey collects comparable answers from many people. Its quality depends on who is asked, how questions are worded and who actually replies.",
+        "bn": "Survey অনেক মানুষের কাছ থেকে তুলনাযোগ্য উত্তর নেয়। মান নির্ভর করে কাকে জিজ্ঞেস করছেন, প্রশ্নের ভাষা কেমন এবং আসলে কে উত্তর দিচ্ছে তার ওপর।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Repairing weak questions",
+        "bn": "দুর্বল প্রশ্ন সংশোধন"
+      },
+      "headers": [
+        {
+          "en": "Weak",
+          "bn": "দুর্বল"
+        },
+        {
+          "en": "Problem",
+          "bn": "সমস্যা"
+        },
+        {
+          "en": "Better",
+          "bn": "ভালো রূপ"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "How great is our app?",
+            "bn": "আমাদের অ্যাপ কত চমৎকার?"
+          },
+          {
+            "en": "Leading",
+            "bn": "উত্তর ইঙ্গিতকারী"
+          },
+          {
+            "en": "How would you rate the app?",
+            "bn": "অ্যাপটিকে কেমন মূল্যায়ন করবেন?"
+          }
+        ],
+        [
+          {
+            "en": "Is it fast and easy?",
+            "bn": "এটি কি দ্রুত ও সহজ?"
+          },
+          {
+            "en": "Two questions in one",
+            "bn": "একসাথে দুই প্রশ্ন"
+          },
+          {
+            "en": "Ask speed and ease separately",
+            "bn": "গতি ও সহজতা আলাদা জিজ্ঞেস"
+          }
+        ],
+        [
+          {
+            "en": "Do you study often?",
+            "bn": "আপনি কি প্রায়ই পড়েন?"
+          },
+          {
+            "en": "\"Often\" is vague",
+            "bn": "\"প্রায়ই\" অস্পষ্ট"
+          },
+          {
+            "en": "On how many days last week did you study?",
+            "bn": "গত সপ্তাহে কয় দিন পড়েছেন?"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A confusing question produces numbers that look precise but mean different things to different people.",
+        "bn": "বিভ্রান্তিকর প্রশ্নের সংখ্যা নিখুঁত দেখালেও একেকজনের কাছে একেক অর্থ বহন করে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "List what each research question needs to know.",
+          "bn": "প্রতিটি গবেষণা প্রশ্নে কী জানা দরকার লিখুন।"
+        },
+        {
+          "en": "Reuse a validated scale where a suitable licensed one exists.",
+          "bn": "উপযুক্ত অনুমোদিত validated scale থাকলে ব্যবহার করুন।"
+        },
+        {
+          "en": "Write short, neutral questions with complete, non-overlapping options.",
+          "bn": "ছোট নিরপেক্ষ প্রশ্ন, সম্পূর্ণ ও পরস্পর না-মেশা অপশনসহ লিখুন।"
+        },
+        {
+          "en": "Explain purpose, voluntary participation and data use.",
+          "bn": "উদ্দেশ্য, স্বেচ্ছা অংশগ্রহণ ও ডেটা ব্যবহার জানান।"
+        },
+        {
+          "en": "Pilot with a few similar people and ask what they understood.",
+          "bn": "অনুরূপ কয়েকজনের ওপর pilot করে কী বুঝলেন জিজ্ঞেস করুন।"
+        },
+        {
+          "en": "Report how many were invited and how many replied.",
+          "bn": "কতজনকে ডাকা হলো, কতজন উত্তর দিল জানান।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Fixing answer options (teaching scenario)",
+        "bn": "অপশন ঠিক করা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "\"0–5 hours, 5–10 hours\" overlaps at five. \"Less than 5, 5 to less than 10, 10 or more\" gives every person exactly one choice.",
+        "bn": "\"০–৫ ঘণ্টা, ৫–১০ ঘণ্টা\"-তে ৫ দুই ঘরে পড়ে। \"৫-এর কম, ৫ থেকে ১০-এর কম, ১০ বা বেশি\" দিলে প্রত্যেকের ঠিক একটি অপশন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Asking for personal data you will not use.",
+          "bn": "ব্যবহার করবেন না এমন ব্যক্তিগত তথ্য চাওয়া।"
+        },
+        {
+          "en": "Sharing a link in one group and generalising to all students.",
+          "bn": "এক গ্রুপে লিংক দিয়ে সব শিক্ষার্থীর ওপর সিদ্ধান্ত।"
+        },
+        {
+          "en": "Changing questions in the middle of collection.",
+          "bn": "সংগ্রহের মাঝে প্রশ্ন বদলানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Each item serves a question.",
+          "bn": "প্রতিটি আইটেম কোনো প্রশ্নে কাজে লাগে।"
+        },
+        {
+          "en": "No leading or double questions.",
+          "bn": "ইঙ্গিতপূর্ণ বা দ্বৈত প্রশ্ন নেই।"
+        },
+        {
+          "en": "Consent text is included.",
+          "bn": "সম্মতির বিবরণ আছে।"
+        },
+        {
+          "en": "A pilot was done.",
+          "bn": "pilot হয়েছে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Sampling Techniques",
+            "bn": "নমুনায়ন (Sampling) কৌশল"
+          },
+          "url": "/sections/039-sampling-techniques"
+        },
+        {
+          "label": {
+            "en": "Consent and Data Privacy",
+            "bn": "সম্মতি ও ডেটার গোপনীয়তা"
+          },
+          "url": "/sections/081-consent-and-data-privacy"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-038",
+  "related": [
+    "039-sampling-techniques",
+    "081-consent-and-data-privacy",
+    "035-quantitative-methods"
+  ],
+  "updated": "2026-11-28"
+}

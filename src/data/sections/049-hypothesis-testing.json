@@ -1,0 +1,262 @@
+{
+  "id": "049-hypothesis-testing",
+  "number": 49,
+  "module": "analysis-and-results",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Hypothesis Testing",
+    "bn": "অনুকল্প পরীক্ষা (Hypothesis Testing)"
+  },
+  "summary": {
+    "en": "The logic of hypothesis tests, p-values, effect sizes and common ways of misreading them.",
+    "bn": "hypothesis test-এর যুক্তি, p-value, effect size এবং ভুল ব্যাখ্যার প্রচলিত ধরন।"
+  },
+  "level": "beginner",
+  "readingMinutes": 8,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A hypothesis test assumes a null hypothesis and asks how unusual the observed result, or a more extreme one, would be under that assumption and the test's conditions. That probability is the p-value.",
+        "bn": "hypothesis test null hypothesis ধরে নিয়ে জিজ্ঞেস করে, সেই অনুমান ও test-এর শর্তে পাওয়া ফল বা তার চেয়ে চরম ফল কতটা অস্বাভাবিক। সেই সম্ভাবনাই p-value।"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A p-value is not the probability that the null hypothesis is true, and it does not tell you how large or useful the effect is.",
+        "bn": "p-value মানে null hypothesis সত্য হওয়ার সম্ভাবনা নয়, এবং প্রভাব কত বড় বা কাজের তাও বলে না।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Tests often met by students (check assumptions)",
+        "bn": "শিক্ষার্থীদের পরিচিত test (শর্ত যাচাই করুন)"
+      },
+      "headers": [
+        {
+          "en": "Situation",
+          "bn": "পরিস্থিতি"
+        },
+        {
+          "en": "Possible test",
+          "bn": "সম্ভাব্য test"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Means of two independent groups",
+            "bn": "দুই স্বাধীন দলের গড়"
+          },
+          {
+            "en": "Welch's t-test",
+            "bn": "Welch's t-test"
+          }
+        ],
+        [
+          {
+            "en": "Paired measurements",
+            "bn": "জোড়া পরিমাপ"
+          },
+          {
+            "en": "Paired t-test or Wilcoxon signed-rank",
+            "bn": "Paired t-test বা Wilcoxon signed-rank"
+          }
+        ],
+        [
+          {
+            "en": "Two independent ordinal or skewed samples",
+            "bn": "দুই স্বাধীন ক্রমবাচক বা বাঁকা নমুনা"
+          },
+          {
+            "en": "Mann–Whitney U",
+            "bn": "Mann–Whitney U"
+          }
+        ],
+        [
+          {
+            "en": "Counts in categories",
+            "bn": "শ্রেণিতে সংখ্যা"
+          },
+          {
+            "en": "Chi-square test",
+            "bn": "Chi-square test"
+          }
+        ],
+        [
+          {
+            "en": "Two classifiers on the same items",
+            "bn": "একই আইটেমে দুই classifier"
+          },
+          {
+            "en": "McNemar's test",
+            "bn": "McNemar's test"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "It helps judge whether a difference could easily arise from chance variation, within the limits of the design.",
+        "bn": "নকশার সীমার ভেতরে, পার্থক্যটি দৈব ওঠানামায় সহজেই ঘটতে পারত কি না বিচারে এটি সাহায্য করে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "State H0, H1 and the significance level before the analysis.",
+          "bn": "বিশ্লেষণের আগে H0, H1 ও significance level ঠিক করুন।"
+        },
+        {
+          "en": "Choose a test from the design and data type.",
+          "bn": "নকশা ও ডেটার ধরন অনুযায়ী test বাছুন।"
+        },
+        {
+          "en": "Check assumptions such as independence.",
+          "bn": "স্বাধীনতার মতো শর্ত যাচাই করুন।"
+        },
+        {
+          "en": "Report the statistic, exact p-value, effect size and confidence interval.",
+          "bn": "test statistic, সঠিক p-value, effect size ও confidence interval জানান।"
+        },
+        {
+          "en": "Correct for multiple comparisons when many tests are run.",
+          "bn": "অনেক test চালালে multiple comparison সংশোধন করুন।"
+        },
+        {
+          "en": "Interpret in practical terms.",
+          "bn": "বাস্তব অর্থে ব্যাখ্যা করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Significant but tiny (teaching scenario)",
+        "bn": "তাৎপর্যপূর্ণ কিন্তু নগণ্য (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "With a very large invented log, a new page loads 2 milliseconds faster and p < 0.001. The difference is unlikely under the null model, yet users may never notice it. Report the size and discuss whether it matters.",
+        "bn": "বিশাল কাল্পনিক log-এ নতুন পেজ ২ মিলিসেকেন্ড দ্রুত, p < ০.০০১। null মডেলে এমন পার্থক্য অসম্ভাব্য, তবু ব্যবহারকারী টের নাও পেতে পারেন। পার্থক্যের আকার জানিয়ে গুরুত্ব আলোচনা করুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Saying p > 0.05 proves there is no difference.",
+          "bn": "p > ০.০৫ মানে পার্থক্য নেই প্রমাণিত বলা।"
+        },
+        {
+          "en": "Trying many tests and reporting only the successful one.",
+          "bn": "অনেক test করে শুধু সফলটি জানানো।"
+        },
+        {
+          "en": "Using independent-sample tests on paired data.",
+          "bn": "জোড়া ডেটায় স্বাধীন-নমুনার test।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Hypotheses were set in advance.",
+          "bn": "hypothesis আগে ঠিক করা।"
+        },
+        {
+          "en": "The test fits the design.",
+          "bn": "test নকশার সাথে মানানসই।"
+        },
+        {
+          "en": "Effect size and uncertainty are reported.",
+          "bn": "effect size ও অনিশ্চয়তা জানানো।"
+        },
+        {
+          "en": "All tests run are disclosed.",
+          "bn": "চালানো সব test প্রকাশ করা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Hypothesis",
+            "bn": "অনুকল্প (Hypothesis)"
+          },
+          "url": "/sections/017-hypothesis"
+        },
+        {
+          "label": {
+            "en": "Descriptive Statistics",
+            "bn": "বর্ণনামূলক পরিসংখ্যান"
+          },
+          "url": "/sections/048-descriptive-statistics"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-049",
+  "related": [
+    "017-hypothesis",
+    "048-descriptive-statistics",
+    "050-correlation-and-regression"
+  ],
+  "updated": "2026-11-28"
+}

@@ -1,0 +1,245 @@
+{
+  "id": "042-inter-annotator-agreement",
+  "number": 42,
+  "module": "methodology-and-data",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Inter-Annotator Agreement",
+    "bn": "অ্যানোটেটরদের মতৈক্য (Inter-Annotator Agreement)"
+  },
+  "summary": {
+    "en": "Measuring how consistently annotators label data, using percentage agreement and kappa measures.",
+    "bn": "শতকরা মিল ও kappa দিয়ে annotator-দের লেবেলের সুসংগতি মাপা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 7,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Inter-annotator agreement shows how often independent annotators give matching labels. Percentage agreement is simple, but some agreement would happen by chance. Cohen's kappa adjusts for this for two annotators.",
+        "bn": "Inter-Annotator Agreement (IAA) দেখায় স্বাধীন annotator-রা কত ঘনঘন একই লেবেল দেন। শতকরা মিল সহজ, তবে কিছু মিল দৈবভাবেও হয়। দুই annotator-এর জন্য Cohen's kappa তা হিসাবে আনে।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Common measures",
+        "bn": "প্রচলিত মাপ"
+      },
+      "headers": [
+        {
+          "en": "Measure",
+          "bn": "মাপ"
+        },
+        {
+          "en": "Typical use",
+          "bn": "সাধারণ ব্যবহার"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Percentage agreement",
+            "bn": "শতকরা মিল"
+          },
+          {
+            "en": "Simple description",
+            "bn": "সরল বর্ণনা"
+          }
+        ],
+        [
+          {
+            "en": "Cohen's kappa",
+            "bn": "Cohen's kappa"
+          },
+          {
+            "en": "Two annotators, categories",
+            "bn": "দুই annotator, শ্রেণি-লেবেল"
+          }
+        ],
+        [
+          {
+            "en": "Fleiss' kappa",
+            "bn": "Fleiss' kappa"
+          },
+          {
+            "en": "More than two annotators, categories",
+            "bn": "দুইয়ের বেশি annotator, শ্রেণি-লেবেল"
+          }
+        ],
+        [
+          {
+            "en": "Krippendorff's alpha",
+            "bn": "Krippendorff's alpha"
+          },
+          {
+            "en": "Several data types, allows missing labels",
+            "bn": "নানা ধরনের ডেটা, লেবেল বাদ থাকলেও চলে"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Low agreement may show unclear rules, an ambiguous task or insufficient training. A model score is hard to interpret without knowing this.",
+        "bn": "কম agreement অস্পষ্ট নিয়ম, দ্ব্যর্থক কাজ বা অপর্যাপ্ত প্রশিক্ষণের ইঙ্গিত। এটি না জানলে মডেলের স্কোর বোঝা কঠিন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Give annotators the same items to label independently.",
+          "bn": "একই আইটেম আলাদাভাবে লেবেল করতে দিন।"
+        },
+        {
+          "en": "Count the matching labels to get observed agreement po.",
+          "bn": "মিল গুনে observed agreement po বের করুন।"
+        },
+        {
+          "en": "Compute expected chance agreement pe from each person's label proportions.",
+          "bn": "প্রত্যেকের লেবেল-অনুপাত থেকে দৈব মিল pe বের করুন।"
+        },
+        {
+          "en": "Calculate kappa = (po − pe) / (1 − pe).",
+          "bn": "kappa = (po − pe) / (1 − pe) হিসাব করুন।"
+        },
+        {
+          "en": "Inspect disagreements by label and improve the guide.",
+          "bn": "লেবেলভিত্তিক মতভেদ দেখে নির্দেশিকা উন্নত করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Calculating kappa (teaching scenario)",
+        "bn": "kappa হিসাব (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Two people label 100 messages as spam or not. Both say spam for 20 and not spam for 65, so po = 0.85. A says spam for 30 and B for 25. Chance agreement is 0.30×0.25 + 0.70×0.75 = 0.60. Kappa = (0.85 − 0.60) / 0.40 = 0.625.",
+        "bn": "দুজন ১০০ বার্তাকে spam বা নয় লেবেল দেন। দুজনই ২০টিকে spam ও ৬৫টিকে নয় বলেন, তাই po = ০.৮৫। A spam বলেন ৩০টি, B ২৫টি। দৈব মিল ০.৩০×০.২৫ + ০.৭০×০.৭৫ = ০.৬০। Kappa = (০.৮৫ − ০.৬০) / ০.৪০ = ০.৬২৫।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Letting annotators discuss before the independent round.",
+          "bn": "স্বাধীন রাউন্ডের আগে annotator-দের আলোচনা।"
+        },
+        {
+          "en": "Reporting only percentage agreement when one class dominates.",
+          "bn": "এক class বেশি থাকলে শুধু শতকরা মিল জানানো।"
+        },
+        {
+          "en": "Applying fixed cut-off words without context.",
+          "bn": "প্রসঙ্গ ছাড়া নির্দিষ্ট সীমার বিশেষণ বসানো।"
+        },
+        {
+          "en": "Dropping hard items to raise the score.",
+          "bn": "স্কোর বাড়াতে কঠিন আইটেম বাদ দেওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Labelling was independent.",
+          "bn": "লেবেলিং স্বাধীন ছিল।"
+        },
+        {
+          "en": "The measure fits the number of annotators and data type.",
+          "bn": "মাপ annotator-সংখ্যা ও ডেটার সাথে মানানসই।"
+        },
+        {
+          "en": "The number of shared items is reported.",
+          "bn": "ভাগ করা আইটেম-সংখ্যা জানানো।"
+        },
+        {
+          "en": "Disagreements are analysed.",
+          "bn": "মতভেদ বিশ্লেষিত।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Dataset Creation and Annotation",
+            "bn": "ডেটাসেট তৈরি ও Annotation"
+          },
+          "url": "/sections/041-dataset-creation-and-annotation"
+        },
+        {
+          "label": {
+            "en": "Evaluation Metrics",
+            "bn": "মূল্যায়ন মেট্রিক (Evaluation Metrics)"
+          },
+          "url": "/sections/051-evaluation-metrics"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-042",
+  "related": [
+    "041-dataset-creation-and-annotation",
+    "051-evaluation-metrics",
+    "035-quantitative-methods"
+  ],
+  "updated": "2026-11-28"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "q-126",
+  "sectionId": "126-checklists",
+  "questions": [
+    {
+      "question": {
+        "en": "What does a checklist replace?",
+        "bn": "চেকলিস্ট কিসের বিকল্প?"
+      },
+      "options": [
+        {
+          "en": "Nothing; it only supports memory",
+          "bn": "কিছুর নয়; শুধু মনে করায়"
+        },
+        {
+          "en": "Venue rules",
+          "bn": "venue-র নিয়ম"
+        },
+        {
+          "en": "Supervision",
+          "bn": "তত্ত্বাবধান"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "It is an aid to careful work.",
+        "bn": "এটি যত্নশীল কাজের সহায়ক।"
+      }
+    },
+    {
+      "question": {
+        "en": "How should an item be ticked?",
+        "bn": "কখন টিক দেবেন?"
+      },
+      "options": [
+        {
+          "en": "From memory",
+          "bn": "স্মৃতি থেকে"
+        },
+        {
+          "en": "All at once",
+          "bn": "একবারে সব"
+        },
+        {
+          "en": "After checking the actual evidence",
+          "bn": "প্রকৃত প্রমাণ দেখে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "A tick should mean verified.",
+        "bn": "টিক মানে যাচাই হওয়া।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why use a second checker?",
+        "bn": "দ্বিতীয় যাচাইকারী কেন?"
+      },
+      "options": [
+        {
+          "en": "To avoid responsibility",
+          "bn": "দায় এড়াতে"
+        },
+        {
+          "en": "Others notice errors you miss",
+          "bn": "অন্যরা বাদ পড়া ভুল ধরেন"
+        },
+        {
+          "en": "To slow the work",
+          "bn": "কাজ ধীর করতে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Independent checks catch mistakes.",
+        "bn": "স্বাধীন যাচাই ভুল ধরে।"
+      }
+    }
+  ]
+}

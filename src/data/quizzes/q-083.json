@@ -1,0 +1,81 @@
+{
+  "id": "q-083",
+  "sectionId": "083-conflicts-of-interest-and-retractions",
+  "questions": [
+    {
+      "question": {
+        "en": "What is a conflict of interest?",
+        "bn": "Conflict of interest কী?"
+      },
+      "options": [
+        {
+          "en": "A disagreement about fonts",
+          "bn": "ফন্ট নিয়ে মতভেদ"
+        },
+        {
+          "en": "Any citation",
+          "bn": "যেকোনো সাইটেশন"
+        },
+        {
+          "en": "A tie that could influence or appear to influence judgement",
+          "bn": "বিচারকে প্রভাবিত করতে পারে এমন সম্পর্ক"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Such ties should be declared.",
+        "bn": "এমন সম্পর্ক ঘোষণা করা উচিত।"
+      }
+    },
+    {
+      "question": {
+        "en": "Does every retraction prove misconduct?",
+        "bn": "প্রতিটি retraction কি অসদাচরণ প্রমাণ করে?"
+      },
+      "options": [
+        {
+          "en": "Yes",
+          "bn": "হ্যাঁ"
+        },
+        {
+          "en": "No, some result from honest error",
+          "bn": "না, কিছু সৎ ভুল থেকে"
+        },
+        {
+          "en": "Only in computing",
+          "bn": "শুধু কম্পিউটিংয়ে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Read the notice for the reason.",
+        "bn": "কারণ জানতে notice পড়ুন।"
+      }
+    },
+    {
+      "question": {
+        "en": "Asked to review a close friend's paper, what should you do?",
+        "bn": "ঘনিষ্ঠ বন্ধুর পেপার রিভিউ করতে বলা হলে?"
+      },
+      "options": [
+        {
+          "en": "Tell the editor about the relationship",
+          "bn": "editor-কে সম্পর্কের কথা জানাবেন"
+        },
+        {
+          "en": "Accept silently and praise it",
+          "bn": "চুপচাপ নিয়ে প্রশংসা"
+        },
+        {
+          "en": "Forward it to others",
+          "bn": "অন্যদের পাঠিয়ে দেবেন"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The editor must know of the conflict.",
+        "bn": "editor-এর সংঘাতটি জানা দরকার।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "q-061",
+  "sectionId": "061-abstract",
+  "questions": [
+    {
+      "question": {
+        "en": "When is it usually best to finalise the abstract?",
+        "bn": "Abstract সাধারণত কখন চূড়ান্ত করা ভালো?"
+      },
+      "options": [
+        {
+          "en": "Before collecting any data",
+          "bn": "ডেটা সংগ্রহের আগে"
+        },
+        {
+          "en": "After the main results and the paper draft are ready",
+          "bn": "মূল ফল ও পেপারের খসড়া তৈরি হওয়ার পর"
+        },
+        {
+          "en": "Only after publication",
+          "bn": "প্রকাশের পর"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The abstract summarises the finished work, so it must match the final results.",
+        "bn": "Abstract শেষ হওয়া কাজের সারাংশ, তাই চূড়ান্ত ফলের সাথে মিলতে হবে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which sentence is the strongest results sentence?",
+        "bn": "ফলাফলের কোন বাক্যটি সবচেয়ে ভালো?"
+      },
+      "options": [
+        {
+          "en": "Very good results were obtained.",
+          "bn": "খুব ভালো ফল পাওয়া গেছে।"
+        },
+        {
+          "en": "The model is the best ever made.",
+          "bn": "মডেলটি এ পর্যন্ত সেরা।"
+        },
+        {
+          "en": "The model reached [X] macro-F1, compared with [Y] for the baseline.",
+          "bn": "মডেলটি [X] macro-F1 পেয়েছে, যেখানে baseline পেয়েছে [Y]।"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "It names the metric and the comparison, using values you must measure yourself.",
+        "bn": "এতে metric ও তুলনা দুটিই আছে; মানগুলো আপনাকে নিজে মাপতে হবে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should usually be left out of an abstract?",
+        "bn": "Abstract থেকে সাধারণত কী বাদ দিতে হয়?"
+      },
+      "options": [
+        {
+          "en": "Citations and unexplained abbreviations",
+          "bn": "সাইটেশন ও অব্যাখ্যাত সংক্ষিপ্ত রূপ"
+        },
+        {
+          "en": "The method",
+          "bn": "পদ্ধতি"
+        },
+        {
+          "en": "The main finding",
+          "bn": "মূল ফলাফল"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The abstract must stand on its own, so readers should not need the reference list.",
+        "bn": "Abstract স্বয়ংসম্পূর্ণ হতে হবে, যাতে পাঠকের রেফারেন্স তালিকা দেখতে না হয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Where should you check the word limit?",
+        "bn": "শব্দসীমা কোথায় দেখবেন?"
+      },
+      "options": [
+        {
+          "en": "Use 500 words for every venue",
+          "bn": "সব venue-র জন্য ৫০০ শব্দ ধরে নিন"
+        },
+        {
+          "en": "In the author instructions of the venue",
+          "bn": "venue-র লেখক-নির্দেশিকায়"
+        },
+        {
+          "en": "There are never any limits",
+          "bn": "কোনো সীমা থাকে না"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Each journal and conference sets its own limit and format.",
+        "bn": "প্রতিটি জার্নাল ও কনফারেন্স নিজস্ব সীমা ও বিন্যাস ঠিক করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which part says what is still missing in existing work?",
+        "bn": "আগের কাজে কী নেই তা কোন অংশে বলা হয়?"
+      },
+      "options": [
+        {
+          "en": "Conclusion",
+          "bn": "উপসংহার"
+        },
+        {
+          "en": "Problem",
+          "bn": "সমস্যা"
+        },
+        {
+          "en": "Keywords",
+          "bn": "কিওয়ার্ড"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The problem sentence shows the gap that your method addresses.",
+        "bn": "সমস্যার বাক্যটি সেই ফাঁক দেখায় যা আপনার পদ্ধতি পূরণ করতে চায়।"
+      }
+    }
+  ]
+}

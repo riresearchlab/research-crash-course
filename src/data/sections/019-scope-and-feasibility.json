@@ -1,0 +1,242 @@
+{
+  "id": "019-scope-and-feasibility",
+  "number": 19,
+  "module": "topic-and-problem",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Scope and Feasibility",
+    "bn": "গবেষণার পরিসর ও বাস্তবায়নযোগ্যতা"
+  },
+  "summary": {
+    "en": "Setting clear boundaries and checking whether the study can be completed with your time, data and resources.",
+    "bn": "গবেষণার স্পষ্ট সীমানা ঠিক করা এবং সময়, ডেটা ও সামর্থ্যে শেষ করা যাবে কি না যাচাই করা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Scope states what the study includes and excludes. Feasibility asks whether it can actually be done: time, data, equipment, skills, money and ethics approval.",
+        "bn": "Scope বলে গবেষণায় কী আছে ও কী নেই। Feasibility দেখে আসলে করা সম্ভব কি না: সময়, ডেটা, যন্ত্র, দক্ষতা, অর্থ ও নৈতিক অনুমোদন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Many student projects struggle because the plan was too large, not because the idea was bad.",
+        "bn": "অনেক ছাত্র-প্রজেক্ট আটকে যায় ভাবনা খারাপ বলে নয়, পরিকল্পনা বেশি বড় বলে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Write an \"included\" list and an \"excluded\" list.",
+          "bn": "\"থাকবে\" ও \"থাকবে না\" দুটি তালিকা করুন।"
+        },
+        {
+          "en": "Estimate the time for each objective and add a buffer.",
+          "bn": "প্রতিটি objective-এর সময় ধরে কিছু বাড়তি সময় রাখুন।"
+        },
+        {
+          "en": "Run a small pilot with a little data from start to end.",
+          "bn": "অল্প ডেটা দিয়ে শুরু থেকে শেষ পর্যন্ত একটি ছোট pilot চালান।"
+        },
+        {
+          "en": "List risks and a fallback for each.",
+          "bn": "ঝুঁকি ও প্রতিটির বিকল্প পথ লিখুন।"
+        },
+        {
+          "en": "Agree on changes with your supervisor and record them.",
+          "bn": "পরিবর্তন সুপারভাইজারের সাথে ঠিক করে লিখে রাখুন।"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "A simple risk list (teaching scenario)",
+        "bn": "সহজ ঝুঁকি-তালিকা (শিক্ষামূলক উদাহরণ)"
+      },
+      "headers": [
+        {
+          "en": "Risk",
+          "bn": "ঝুঁকি"
+        },
+        {
+          "en": "Fallback",
+          "bn": "বিকল্প"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Permission for new data is delayed",
+            "bn": "নতুন ডেটার অনুমতি দেরি হচ্ছে"
+          },
+          {
+            "en": "Start with a public dataset with a suitable licence",
+            "bn": "উপযুক্ত লাইসেন্সের public dataset দিয়ে শুরু"
+          }
+        ],
+        [
+          {
+            "en": "Training needs more GPU time",
+            "bn": "প্রশিক্ষণে বেশি GPU সময় লাগছে"
+          },
+          {
+            "en": "Use smaller models or fewer settings",
+            "bn": "ছোট মডেল বা কম setting"
+          }
+        ],
+        [
+          {
+            "en": "Too few participants",
+            "bn": "অংশগ্রহণকারী খুব কম"
+          },
+          {
+            "en": "Change to an exploratory study and say so",
+            "bn": "অনুসন্ধানমূলক গবেষণায় বদলে তা জানানো"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Cutting the scope (teaching scenario)",
+        "bn": "Scope কমানো (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A four-month plan to detect diseases of ten crops and build mobile and web apps is reduced to one crop, a fixed set of diseases and an offline test on one phone. The apps move to future work. The smaller study can now include proper error analysis.",
+        "bn": "চার মাসে দশটি ফসলের রোগ শনাক্ত এবং মোবাইল ও ওয়েব অ্যাপ বানানোর পরিকল্পনা কমিয়ে করা হলো একটি ফসল, নির্দিষ্ট কয়েকটি রোগ এবং একটি ফোনে offline পরীক্ষা। অ্যাপ গেল Future Work-এ। ছোট গবেষণায় এখন ভালো ভুল-বিশ্লেষণ সম্ভব।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Assuming data will arrive on time.",
+          "bn": "ডেটা সময়মতো আসবে ধরে নেওয়া।"
+        },
+        {
+          "en": "Leaving no time for analysis and writing.",
+          "bn": "বিশ্লেষণ ও লেখার সময় না রাখা।"
+        },
+        {
+          "en": "Adding features until the question is lost.",
+          "bn": "ফিচার বাড়াতে বাড়াতে প্রশ্ন হারিয়ে ফেলা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Boundaries are written down.",
+          "bn": "সীমানা লিখে রেখেছি।"
+        },
+        {
+          "en": "A pilot has been run.",
+          "bn": "pilot চালিয়েছি।"
+        },
+        {
+          "en": "Main risks have fallbacks.",
+          "bn": "প্রধান ঝুঁকির বিকল্প আছে।"
+        },
+        {
+          "en": "Writing time is in the schedule.",
+          "bn": "সময়সূচিতে লেখার সময় আছে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Vitae Researcher Development Framework",
+            "bn": "Vitae Researcher Development Framework"
+          },
+          "url": "https://vitae.ac.uk/vitae-researcher-development-framework/",
+          "note": {
+            "en": "A detailed framework of researcher skills",
+            "bn": "গবেষকের দক্ষতার বিস্তারিত কাঠামো"
+          }
+        },
+        {
+          "label": {
+            "en": "Research Objectives",
+            "bn": "গবেষণার উদ্দেশ্য (Research Objectives)"
+          },
+          "url": "/sections/016-research-objectives"
+        },
+        {
+          "label": {
+            "en": "Limitations",
+            "bn": "সীমাবদ্ধতা (Limitations)"
+          },
+          "url": "/sections/067-limitations"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-019",
+  "related": [
+    "012-finding-a-topic",
+    "016-research-objectives",
+    "020-working-with-a-supervisor"
+  ],
+  "updated": "2026-11-28"
+}

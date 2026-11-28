@@ -1,0 +1,81 @@
+{
+  "id": "q-093",
+  "sectionId": "093-camera-ready-submission",
+  "questions": [
+    {
+      "question": {
+        "en": "What belongs in the camera-ready copy?",
+        "bn": "camera-ready কপিতে কী থাকে?"
+      },
+      "options": [
+        {
+          "en": "Promised revisions, author details and correct format",
+          "bn": "প্রতিশ্রুত সংশোধন, লেখক তথ্য ও সঠিক format"
+        },
+        {
+          "en": "A completely different study",
+          "bn": "সম্পূর্ণ ভিন্ন গবেষণা"
+        },
+        {
+          "en": "Reviewer names",
+          "bn": "রিভিউয়ারের নাম"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "It is the reviewed work, finalised.",
+        "bn": "এটি রিভিউ হওয়া কাজের চূড়ান্ত রূপ।"
+      }
+    },
+    {
+      "question": {
+        "en": "How should you handle the page limit?",
+        "bn": "পৃষ্ঠাসীমা কীভাবে সামলাবেন?"
+      },
+      "options": [
+        {
+          "en": "Change the margins",
+          "bn": "margin বদলানো"
+        },
+        {
+          "en": "Use a tiny font",
+          "bn": "অতি ছোট font"
+        },
+        {
+          "en": "Edit the content and keep the template",
+          "bn": "লেখা সম্পাদনা করে template অটুট রাখা"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Template changes break publisher rules.",
+        "bn": "template বদল প্রকাশকের নিয়ম ভাঙে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why check registration rules?",
+        "bn": "নিবন্ধনের নিয়ম কেন দেখবেন?"
+      },
+      "options": [
+        {
+          "en": "They change your results",
+          "bn": "ফল বদলে দেয়"
+        },
+        {
+          "en": "Publication may depend on registering and presenting",
+          "bn": "প্রকাশনা নিবন্ধন ও উপস্থাপনের ওপর নির্ভর করতে পারে"
+        },
+        {
+          "en": "They replace review",
+          "bn": "রিভিউয়ের বিকল্প"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Many venues require both.",
+        "bn": "অনেক venue দুটোই চায়।"
+      }
+    }
+  ]
+}

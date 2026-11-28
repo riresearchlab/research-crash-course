@@ -1,0 +1,22 @@
+{
+  "id": "131-progress-tracker",
+  "number": 131,
+  "module": "career-and-resources",
+  "kind": "page",
+  "status": "ready",
+  "title": {
+    "en": "Progress Tracker",
+    "bn": "অগ্রগতি ট্র্যাকার"
+  },
+  "summary": {
+    "en": "",
+    "bn": ""
+  },
+  "level": "beginner",
+  "readingMinutes": 0,
+  "blocks": [],
+  "quizId": "",
+  "related": [],
+  "updated": "",
+  "page": "progress"
+}

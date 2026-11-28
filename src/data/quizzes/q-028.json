@@ -1,0 +1,81 @@
+{
+  "id": "q-028",
+  "sectionId": "028-prisma-method",
+  "questions": [
+    {
+      "question": {
+        "en": "What is PRISMA 2020 mainly?",
+        "bn": "PRISMA 2020 মূলত কী?"
+      },
+      "options": [
+        {
+          "en": "A programming language",
+          "bn": "প্রোগ্রামিং ভাষা"
+        },
+        {
+          "en": "A reporting guideline",
+          "bn": "রিপোর্টিং নির্দেশিকা"
+        },
+        {
+          "en": "A journal ranking",
+          "bn": "জার্নাল ranking"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "It sets out items that a review report should include.",
+        "bn": "রিভিউ রিপোর্টে কী কী থাকা উচিত তা এতে আছে।"
+      }
+    },
+    {
+      "question": {
+        "en": "When should counts be recorded?",
+        "bn": "সংখ্যা কখন লিখবেন?"
+      },
+      "options": [
+        {
+          "en": "During each step of the review",
+          "bn": "রিভিউয়ের প্রতিটি ধাপে"
+        },
+        {
+          "en": "Guessed after publication",
+          "bn": "প্রকাশের পর অনুমানে"
+        },
+        {
+          "en": "Only if they look large",
+          "bn": "বড় দেখালে তবেই"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Live records keep the diagram accurate.",
+        "bn": "সাথে সাথে লিখলে diagram সঠিক থাকে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which extension is meant for scoping reviews?",
+        "bn": "Scoping review-এর সম্প্রসারণ কোনটি?"
+      },
+      "options": [
+        {
+          "en": "PRISMA-GPU",
+          "bn": "PRISMA-GPU"
+        },
+        {
+          "en": "IMRaD",
+          "bn": "IMRaD"
+        },
+        {
+          "en": "PRISMA-ScR",
+          "bn": "PRISMA-ScR"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "PRISMA-ScR addresses reporting of scoping reviews.",
+        "bn": "PRISMA-ScR scoping review রিপোর্টিংয়ের জন্য।"
+      }
+    }
+  ]
+}

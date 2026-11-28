@@ -1,0 +1,106 @@
+{
+  "id": "q-006",
+  "sectionId": "006-types-of-research",
+  "questions": [
+    {
+      "question": {
+        "en": "Which kind of research directs new knowledge at a practical aim?",
+        "bn": "কোন ধরনের গবেষণা বাস্তব লক্ষ্য সামনে রেখে নতুন জ্ঞান খোঁজে?"
+      },
+      "options": [
+        {
+          "en": "Basic research",
+          "bn": "মৌলিক গবেষণা"
+        },
+        {
+          "en": "Applied research",
+          "bn": "ফলিত গবেষণা"
+        },
+        {
+          "en": "A literature summary",
+          "bn": "লিটারেচারের সারাংশ"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Applied research seeks new knowledge with a particular practical target.",
+        "bn": "ফলিত গবেষণা নির্দিষ্ট বাস্তব লক্ষ্যে নতুন জ্ঞান খোঁজে।"
+      }
+    },
+    {
+      "question": {
+        "en": "\"Why do students find recursion difficult?\" Which evidence fits best?",
+        "bn": "\"শিক্ষার্থীদের কাছে recursion কেন কঠিন লাগে?\" কোন প্রমাণ সবচেয়ে মানানসই?"
+      },
+      "options": [
+        {
+          "en": "Interviews and observations",
+          "bn": "সাক্ষাৎকার ও পর্যবেক্ষণ"
+        },
+        {
+          "en": "Only program running time",
+          "bn": "শুধু প্রোগ্রাম চলার সময়"
+        },
+        {
+          "en": "Only the number of lines of code",
+          "bn": "শুধু কোডের লাইন সংখ্যা"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "A \"why\" question about experience usually needs qualitative evidence.",
+        "bn": "অভিজ্ঞতা নিয়ে \"কেন\" প্রশ্নে সাধারণত গুণগত প্রমাণ লাগে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What makes a review systematic?",
+        "bn": "একটি রিভিউকে কী সিস্টেমেটিক করে?"
+      },
+      "options": [
+        {
+          "en": "It is very long",
+          "bn": "এটি খুব দীর্ঘ"
+        },
+        {
+          "en": "It lists only famous papers",
+          "bn": "শুধু বিখ্যাত পেপার থাকে"
+        },
+        {
+          "en": "It follows stated search and selection rules",
+          "bn": "ঘোষিত সার্চ ও বাছাই-নিয়ম মেনে করা হয়"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "The stated method lets others see how papers were found and chosen.",
+        "bn": "ঘোষিত পদ্ধতি থেকে বোঝা যায় পেপারগুলো কীভাবে খোঁজা ও বাছা হয়েছে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should decide your method?",
+        "bn": "পদ্ধতি কী দেখে ঠিক করা উচিত?"
+      },
+      "options": [
+        {
+          "en": "Your research question",
+          "bn": "গবেষণা প্রশ্ন"
+        },
+        {
+          "en": "The most popular software",
+          "bn": "সবচেয়ে জনপ্রিয় সফটওয়্যার"
+        },
+        {
+          "en": "The length of the paper",
+          "bn": "পেপারের দৈর্ঘ্য"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The question determines what evidence, and so which method, is needed.",
+        "bn": "কোন প্রমাণ ও কোন পদ্ধতি লাগবে তা প্রশ্নই নির্ধারণ করে।"
+      }
+    }
+  ]
+}

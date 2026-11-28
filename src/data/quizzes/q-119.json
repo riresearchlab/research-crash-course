@@ -1,0 +1,81 @@
+{
+  "id": "q-119",
+  "sectionId": "119-thesis-writing",
+  "questions": [
+    {
+      "question": {
+        "en": "Which rules come first for a thesis?",
+        "bn": "থিসিসে কোন নিয়ম আগে?"
+      },
+      "options": [
+        {
+          "en": "A random website's",
+          "bn": "অচেনা ওয়েবসাইটের"
+        },
+        {
+          "en": "A conference's page limit",
+          "bn": "কনফারেন্সের পৃষ্ঠাসীমা"
+        },
+        {
+          "en": "Your department's",
+          "bn": "বিভাগের"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Degree requirements decide the format.",
+        "bn": "ডিগ্রির শর্তই format ঠিক করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "When should writing begin?",
+        "bn": "লেখা কখন শুরু?"
+      },
+      "options": [
+        {
+          "en": "After the deadline",
+          "bn": "সময়সীমার পরে"
+        },
+        {
+          "en": "Early, alongside the research",
+          "bn": "আগে, গবেষণার সাথে সাথে"
+        },
+        {
+          "en": "Only after all results",
+          "bn": "সব ফলের পরে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Early writing reveals gaps.",
+        "bn": "আগে লিখলে ফাঁক ধরা পড়ে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What protects against losing work?",
+        "bn": "কাজ হারানো ঠেকায় কী?"
+      },
+      "options": [
+        {
+          "en": "Backups in two places",
+          "bn": "দুই জায়গায় backup"
+        },
+        {
+          "en": "One USB drive",
+          "bn": "একটি USB drive"
+        },
+        {
+          "en": "Memory",
+          "bn": "স্মৃতি"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "One copy can fail.",
+        "bn": "একটি কপি নষ্ট হতে পারে।"
+      }
+    }
+  ]
+}

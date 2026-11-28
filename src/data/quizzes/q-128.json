@@ -1,0 +1,81 @@
+{
+  "id": "q-128",
+  "sectionId": "128-video-lessons",
+  "questions": [
+    {
+      "question": {
+        "en": "Does this course host videos now?",
+        "bn": "কোর্সে এখন কি ভিডিও আছে?"
+      },
+      "options": [
+        {
+          "en": "One for every lesson",
+          "bn": "প্রতি পাঠে একটি"
+        },
+        {
+          "en": "Only paid ones",
+          "bn": "শুধু পেইড"
+        },
+        {
+          "en": "Not yet",
+          "bn": "এখনো না"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "The lessons are currently written.",
+        "bn": "পাঠগুলো আপাতত লিখিত।"
+      }
+    },
+    {
+      "question": {
+        "en": "What makes video learning active?",
+        "bn": "ভিডিও-শেখা সক্রিয় হয় কীভাবে?"
+      },
+      "options": [
+        {
+          "en": "Playing at high speed only",
+          "bn": "শুধু দ্রুত চালিয়ে"
+        },
+        {
+          "en": "Trying the idea yourself",
+          "bn": "নিজে প্রয়োগ করে"
+        },
+        {
+          "en": "Watching without notes",
+          "bn": "নোট ছাড়া দেখে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Practice builds skill.",
+        "bn": "অনুশীলনেই দক্ষতা।"
+      }
+    },
+    {
+      "question": {
+        "en": "How do you confirm an important claim?",
+        "bn": "গুরুত্বপূর্ণ দাবি কীভাবে নিশ্চিত করবেন?"
+      },
+      "options": [
+        {
+          "en": "Check an official or primary source",
+          "bn": "অফিসিয়াল বা মূল উৎস দেখে"
+        },
+        {
+          "en": "Read comments",
+          "bn": "comment পড়ে"
+        },
+        {
+          "en": "Count views",
+          "bn": "view গুনে"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Popularity is not evidence.",
+        "bn": "জনপ্রিয়তা প্রমাণ নয়।"
+      }
+    }
+  ]
+}

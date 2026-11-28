@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "publications.schema.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1
+      },
+      "authors": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 1
+      },
+      "year": {
+        "type": "integer"
+      },
+      "venue": {
+        "type": "string"
+      },
+      "url": {
+        "type": "string",
+        "pattern": "^(https?://\\S+)?$"
+      }
+    },
+    "required": [
+      "id",
+      "title",
+      "authors",
+      "year"
+    ],
+    "additionalProperties": false
+  }
+}

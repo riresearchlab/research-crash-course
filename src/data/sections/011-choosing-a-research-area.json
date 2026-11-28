@@ -1,0 +1,189 @@
+{
+  "id": "011-choosing-a-research-area",
+  "number": 11,
+  "module": "topic-and-problem",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Choosing a Research Area",
+    "bn": "গবেষণার ক্ষেত্র বাছাই"
+  },
+  "summary": {
+    "en": "How to pick a broad research area that matches your interest, skills, guidance and resources.",
+    "bn": "আগ্রহ, দক্ষতা, গাইডেন্স ও সামর্থ্যের সাথে মেলে এমন একটি বড় গবেষণা ক্ষেত্র কীভাবে বাছবেন।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A research area is a broad field such as computer vision, computer networks or software engineering. A topic is a smaller part of that area, and a research question is smaller still. Choose the area first, but keep it open to change while you read.",
+        "bn": "গবেষণার ক্ষেত্র (Research Area) হলো বড় একটি শাখা, যেমন Computer Vision, Computer Networks বা Software Engineering। টপিক সেই ক্ষেত্রের ছোট অংশ, আর গবেষণা প্রশ্ন আরও ছোট। আগে ক্ষেত্র বাছুন, তবে পড়তে পড়তে বদলানোর সুযোগ রাখুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "You will read, build and write in this area for months. A poor fit in interest, guidance or resources slows every later step.",
+        "bn": "কয়েক মাস ধরে এই ক্ষেত্রেই পড়বেন, বানাবেন ও লিখবেন। আগ্রহ, গাইডেন্স বা সামর্থ্যের সাথে না মিললে পরের প্রতিটি ধাপ ধীর হয়ে যায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "List three to five areas whose courses or projects you enjoyed.",
+          "bn": "যেসব ক্ষেত্রের কোর্স বা প্রজেক্ট ভালো লেগেছে, এমন তিন থেকে পাঁচটি লিখুন।"
+        },
+        {
+          "en": "Find out which areas your department's teachers actively work in.",
+          "bn": "আপনার বিভাগের শিক্ষকেরা কোন কোন ক্ষেত্রে এখন কাজ করছেন, জেনে নিন।"
+        },
+        {
+          "en": "Check what data, hardware and software each area needs.",
+          "bn": "প্রতিটি ক্ষেত্রে কী ডেটা, হার্ডওয়্যার ও সফটওয়্যার লাগে, যাচাই করুন।"
+        },
+        {
+          "en": "Read two recent survey papers in your top two areas.",
+          "bn": "পছন্দের শীর্ষ দুটি ক্ষেত্রের দুটি করে সাম্প্রতিক সার্ভে পেপার পড়ুন।"
+        },
+        {
+          "en": "Score each area, discuss it with a possible supervisor and decide for a trial period.",
+          "bn": "প্রতিটি ক্ষেত্রকে নম্বর দিন, সম্ভাব্য সুপারভাইজারের সাথে আলোচনা করুন এবং পরীক্ষামূলক সময়ের জন্য একটি বেছে নিন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Scoring two areas (teaching scenario)",
+        "bn": "দুটি ক্ষেত্রের তুলনা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A student scores each area from 1 to 5 on interest, background, supervision and resources. Natural language processing gets 5, 3, 4, 4, a total of 16. Robotics gets 5, 2, 2, 1, a total of 10. Both are interesting, but robotics lacks guidance and equipment, so the student starts with language processing.",
+        "bn": "একজন শিক্ষার্থী আগ্রহ, পূর্বজ্ঞান, তত্ত্বাবধান ও সামর্থ্য, এই চার দিকে ১ থেকে ৫ নম্বর দেয়। Natural Language Processing পায় ৫, ৩, ৪, ৪, মোট ১৬। Robotics পায় ৫, ২, ২, ১, মোট ১০। দুটোই আকর্ষণীয়, কিন্তু Robotics-এ গাইডেন্স ও যন্ত্রপাতি কম, তাই সে Language Processing দিয়ে শুরু করে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Choosing an area only because it is in the news.",
+          "bn": "শুধু আলোচনায় আছে বলে কোনো ক্ষেত্র বেছে নেওয়া।"
+        },
+        {
+          "en": "Ignoring whether anyone can supervise or give feedback.",
+          "bn": "কেউ তত্ত্বাবধান বা মতামত দিতে পারবেন কি না তা না ভাবা।"
+        },
+        {
+          "en": "Waiting for a perfect choice and never starting to read.",
+          "bn": "নিখুঁত পছন্দের অপেক্ষায় পড়া শুরুই না করা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "I can describe my area in two sentences.",
+          "bn": "আমার ক্ষেত্রটি দুই বাক্যে বোঝাতে পারি।"
+        },
+        {
+          "en": "I know at least one person who can give feedback.",
+          "bn": "মতামত দিতে পারেন এমন অন্তত একজনকে চিনি।"
+        },
+        {
+          "en": "I can get the basic data and tools.",
+          "bn": "প্রাথমিক ডেটা ও টুল জোগাড় করতে পারব।"
+        },
+        {
+          "en": "I have read an overview paper in the area.",
+          "bn": "ক্ষেত্রটির একটি সার্বিক পেপার পড়েছি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Richard Hamming, \"You and Your Research\" (1986 talk)",
+            "bn": "Richard Hamming, \"You and Your Research\" (১৯৮৬ সালের বক্তৃতা)"
+          },
+          "url": "https://www.cs.virginia.edu/~robins/YouAndYourResearch.html"
+        },
+        {
+          "label": {
+            "en": "Finding a Topic",
+            "bn": "গবেষণার বিষয় খুঁজে বের করা"
+          },
+          "url": "/sections/012-finding-a-topic"
+        },
+        {
+          "label": {
+            "en": "Working with a Supervisor",
+            "bn": "সুপারভাইজারের সাথে কাজ করা"
+          },
+          "url": "/sections/020-working-with-a-supervisor"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-011",
+  "related": [
+    "012-finding-a-topic",
+    "013-identifying-research-gaps",
+    "020-working-with-a-supervisor"
+  ],
+  "updated": "2026-11-28"
+}

@@ -1,0 +1,182 @@
+{
+  "id": "077-paraphrasing",
+  "number": 77,
+  "module": "research-ethics",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Paraphrasing",
+    "bn": "নিজের ভাষায় পুনর্লিখন (Paraphrasing)"
+  },
+  "summary": {
+    "en": "How to restate an idea faithfully in your own words and cite it.",
+    "bn": "কোনো ভাবনা বিশ্বস্তভাবে নিজের ভাষায় বলা ও সাইট করা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A paraphrase expresses someone's idea with new wording and sentence structure while keeping the meaning. It still needs a citation.",
+        "bn": "Paraphrase অন্যের ভাবনা নতুন শব্দ ও বাক্যগঠনে প্রকাশ করে অর্থ ঠিক রেখে। সাইটেশন তবুও লাগে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Good paraphrasing shows understanding and lets you connect sources smoothly without copying.",
+        "bn": "ভালো paraphrase বোঝাপড়া দেখায় এবং কপি ছাড়া উৎসগুলো যুক্ত করতে দেয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Read the passage until you understand it.",
+          "bn": "বোঝা পর্যন্ত অংশটি পড়ুন।"
+        },
+        {
+          "en": "Close or hide the source.",
+          "bn": "উৎস বন্ধ বা আড়াল করুন।"
+        },
+        {
+          "en": "Explain the idea as if to a classmate.",
+          "bn": "সহপাঠীকে বোঝানোর মতো লিখুন।"
+        },
+        {
+          "en": "Compare with the original for meaning and copied phrases.",
+          "bn": "অর্থ ও কপি হওয়া শব্দগুচ্ছ মূলের সাথে মেলান।"
+        },
+        {
+          "en": "Add the citation; quote exact phrases that must remain.",
+          "bn": "সাইটেশন দিন; হুবহু রাখতেই হলে উদ্ধৃতিচিহ্ন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Poor and good (teaching scenario)",
+        "bn": "দুর্বল ও ভালো (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Invented source: \"Frequent small tests help programmers detect faults soon after they appear.\" Poor: \"Frequent short tests assist developers to detect bugs soon after they occur.\" Better: \"When code is checked often in small steps, a new fault is likely to be noticed close to the change that caused it [source].\"",
+        "bn": "কাল্পনিক মূল: \"ঘনঘন ছোট test programmer-দের ত্রুটি দেখা দেওয়ার অল্প পরেই ধরতে সাহায্য করে।\" দুর্বল: \"বারবার ক্ষুদ্র test developer-দের bug ঘটার অল্প পরেই ধরতে সহায়তা করে।\" ভালো: \"কোড অল্প অল্প ধাপে নিয়মিত যাচাই হলে নতুন ত্রুটি সেই পরিবর্তনের কাছাকাছি সময়েই চোখে পড়ার সম্ভাবনা থাকে [source]।\""
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Replacing words with synonyms one by one.",
+          "bn": "এক এক করে সমার্থক শব্দ বসানো।"
+        },
+        {
+          "en": "Changing the meaning or strength of the claim.",
+          "bn": "দাবির অর্থ বা জোর বদলানো।"
+        },
+        {
+          "en": "Relying on a paraphrasing tool without checking, or to hide copying.",
+          "bn": "যাচাই ছাড়া বা কপি আড়াল করতে paraphrasing টুল।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Meaning is preserved.",
+          "bn": "অর্থ অক্ষুণ্ণ।"
+        },
+        {
+          "en": "Structure and wording are new.",
+          "bn": "গঠন ও ভাষা নতুন।"
+        },
+        {
+          "en": "The source is cited.",
+          "bn": "উৎস সাইট করা।"
+        },
+        {
+          "en": "Necessary exact phrases are quoted.",
+          "bn": "হুবহু অংশ উদ্ধৃতিচিহ্নে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Plagiarism",
+            "bn": "চৌর্যবৃত্তি (Plagiarism)"
+          },
+          "url": "/sections/076-plagiarism"
+        },
+        {
+          "label": {
+            "en": "Writing Related Work",
+            "bn": "Related Work অংশ লেখা"
+          },
+          "url": "/sections/031-writing-related-work"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-077",
+  "related": [
+    "076-plagiarism",
+    "070-academic-writing-style",
+    "071-ieee-and-apa-citation"
+  ],
+  "updated": "2026-11-28"
+}

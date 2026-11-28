@@ -1,0 +1,343 @@
+{
+  "id": "130-practice-assignments",
+  "number": 130,
+  "module": "career-and-resources",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Practice Assignments",
+    "bn": "অনুশীলনী অ্যাসাইনমেন্ট"
+  },
+  "summary": {
+    "en": "Practical tasks for each course module, with a way to check your own work.",
+    "bn": "প্রতিটি মডিউলের ব্যবহারিক কাজ, নিজের কাজ যাচাইয়ের উপায়সহ।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Each assignment produces something small that you can show a supervisor or study group. Do them in order or choose the stage you are at. Nothing is uploaded to this website; keep your files yourself.",
+        "bn": "প্রতিটি কাজে ছোট কিছু তৈরি হয় যা সুপারভাইজার বা study group-কে দেখানো যায়। ক্রমানুসারে করুন অথবা নিজের ধাপ বেছে নিন। এই ওয়েবসাইটে কিছু upload হয় না; ফাইল নিজের কাছে রাখুন।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Assignments",
+        "bn": "অ্যাসাইনমেন্ট"
+      },
+      "headers": [
+        {
+          "en": "Stage",
+          "bn": "ধাপ"
+        },
+        {
+          "en": "Task",
+          "bn": "কাজ"
+        },
+        {
+          "en": "Done when",
+          "bn": "শেষ হয় যখন"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Start Here",
+            "bn": "শুরু করুন"
+          },
+          {
+            "en": "Rate your skills and pick two to improve",
+            "bn": "দক্ষতা মূল্যায়ন করে উন্নতির দুটি বাছুন"
+          },
+          {
+            "en": "Each has a first action",
+            "bn": "প্রতিটির প্রথম পদক্ষেপ আছে"
+          }
+        ],
+        [
+          {
+            "en": "Topic and problem",
+            "bn": "বিষয় ও সমস্যা"
+          },
+          {
+            "en": "Write a problem statement and two research questions",
+            "bn": "problem statement ও দুটি প্রশ্ন লিখুন"
+          },
+          {
+            "en": "Each question can be answered with obtainable evidence",
+            "bn": "প্রতিটির উত্তর সংগ্রহযোগ্য প্রমাণে সম্ভব"
+          }
+        ],
+        [
+          {
+            "en": "Literature review",
+            "bn": "Literature review"
+          },
+          {
+            "en": "Complete a matrix for eight related papers",
+            "bn": "আটটি পেপারের matrix পূরণ"
+          },
+          {
+            "en": "Every entry is checked against the paper",
+            "bn": "প্রতিটি তথ্য পেপারে যাচাই"
+          }
+        ],
+        [
+          {
+            "en": "Methodology",
+            "bn": "পদ্ধতি"
+          },
+          {
+            "en": "Draw the study workflow and list risks",
+            "bn": "workflow আঁকুন ও ঝুঁকি লিখুন"
+          },
+          {
+            "en": "A peer can repeat the plan",
+            "bn": "সহপাঠী পরিকল্পনা অনুসরণ করতে পারেন"
+          }
+        ],
+        [
+          {
+            "en": "Analysis",
+            "bn": "বিশ্লেষণ"
+          },
+          {
+            "en": "Describe a small public dataset with one table and chart",
+            "bn": "ছোট public dataset-এর একটি সারণি ও chart"
+          },
+          {
+            "en": "Source and licence are recorded",
+            "bn": "উৎস ও licence লেখা"
+          }
+        ],
+        [
+          {
+            "en": "Paper writing",
+            "bn": "পেপার লেখা"
+          },
+          {
+            "en": "Write a structured abstract for your plan or finished study",
+            "bn": "পরিকল্পনা বা সম্পন্ন কাজের abstract লিখুন"
+          },
+          {
+            "en": "No result is claimed that you do not have",
+            "bn": "নেই এমন ফল দাবি নেই"
+          }
+        ],
+        [
+          {
+            "en": "Ethics",
+            "bn": "নৈতিকতা"
+          },
+          {
+            "en": "Paraphrase one paragraph and cite it",
+            "bn": "একটি অনুচ্ছেদ paraphrase ও cite করুন"
+          },
+          {
+            "en": "Meaning is kept and wording is yours",
+            "bn": "অর্থ অটুট, ভাষা নিজের"
+          }
+        ],
+        [
+          {
+            "en": "Venues",
+            "bn": "Venue"
+          },
+          {
+            "en": "Compare two venues with sources and check dates",
+            "bn": "উৎস ও যাচাই-তারিখসহ দুটি venue তুলনা"
+          },
+          {
+            "en": "Every claim has an official link",
+            "bn": "প্রতিটি দাবির অফিসিয়াল লিংক"
+          }
+        ],
+        [
+          {
+            "en": "Career",
+            "bn": "ক্যারিয়ার"
+          },
+          {
+            "en": "Update a CV and draft one supervisor email",
+            "bn": "CV হালনাগাদ ও একটি ইমেইল খসড়া"
+          },
+          {
+            "en": "All statements are true",
+            "bn": "সব তথ্য সত্য"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Reading alone rarely builds research skill; producing and revising work does.",
+        "bn": "শুধু পড়ে গবেষণা-দক্ষতা কমই গড়ে; কাজ তৈরি ও সংশোধনে গড়ে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Choose one assignment and set a date.",
+          "bn": "একটি কাজ বাছুন ও তারিখ ঠিক করুন।"
+        },
+        {
+          "en": "Read the related lesson.",
+          "bn": "সংশ্লিষ্ট পাঠ পড়ুন।"
+        },
+        {
+          "en": "Produce a first version without waiting for perfection.",
+          "bn": "নিখুঁতের অপেক্ষা না করে প্রথম সংস্করণ করুন।"
+        },
+        {
+          "en": "Check it against \"Done when\".",
+          "bn": "\"শেষ হয় যখন\" মিলিয়ে দেখুন।"
+        },
+        {
+          "en": "Exchange feedback with a peer or supervisor and revise.",
+          "bn": "সহপাঠী বা সুপারভাইজারের মতামত নিয়ে সংশোধন করুন।"
+        }
+      ]
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Literature review matrix (CSV)",
+        "bn": "Literature review ম্যাট্রিক্স (CSV)"
+      },
+      "file": "/downloads/literature-review-matrix.csv"
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Problem statement template",
+        "bn": "Problem statement টেমপ্লেট"
+      },
+      "file": "/downloads/problem-statement-template.txt"
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Peer feedback (teaching scenario)",
+        "bn": "সহপাঠীর মতামত (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Two students swap problem statements. Each marks one unclear word and one claim without evidence, then both revise.",
+        "bn": "দুই শিক্ষার্থী problem statement বিনিময় করেন। প্রত্যেকে একটি অস্পষ্ট শব্দ ও একটি প্রমাণহীন দাবি চিহ্নিত করেন, তারপর দুজনই সংশোধন করেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Doing every task superficially.",
+          "bn": "সব কাজ ভাসাভাসা করা।"
+        },
+        {
+          "en": "Copying a classmate's output.",
+          "bn": "সহপাঠীর কাজ কপি।"
+        },
+        {
+          "en": "Skipping the self-check.",
+          "bn": "আত্ম-যাচাই বাদ।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Output saved.",
+          "bn": "কাজ সংরক্ষিত।"
+        },
+        {
+          "en": "Success condition met.",
+          "bn": "সফলতার শর্ত পূরণ।"
+        },
+        {
+          "en": "Feedback applied.",
+          "bn": "মতামত প্রয়োগ।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Quizzes",
+            "bn": "কুইজ"
+          },
+          "url": "/sections/129-quizzes"
+        },
+        {
+          "label": {
+            "en": "Progress Tracker",
+            "bn": "অগ্রগতি ট্র্যাকার"
+          },
+          "url": "/sections/131-progress-tracker"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-130",
+  "related": [
+    "129-quizzes",
+    "004-learning-roadmap",
+    "125-downloadable-templates"
+  ],
+  "updated": "2026-11-28"
+}

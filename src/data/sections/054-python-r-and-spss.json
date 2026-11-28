@@ -1,0 +1,272 @@
+{
+  "id": "054-python-r-and-spss",
+  "number": 54,
+  "module": "analysis-and-results",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Python, R and SPSS",
+    "bn": "Python, R ও SPSS"
+  },
+  "summary": {
+    "en": "Choosing a tool for analysis and keeping the analysis repeatable.",
+    "bn": "বিশ্লেষণের টুল বাছাই এবং বিশ্লেষণ পুনরায় করার উপযোগী রাখা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Python, R and SPSS can all analyse research data. Choose by your task, your skills, your supervisor's practice and licence access. The method matters more than the tool.",
+        "bn": "Python, R ও SPSS তিনটিতেই গবেষণা ডেটা বিশ্লেষণ করা যায়। কাজ, দক্ষতা, সুপারভাইজারের রীতি ও licence দেখে বাছুন। টুলের চেয়ে পদ্ধতি বেশি গুরুত্বপূর্ণ।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Quick comparison",
+        "bn": "সংক্ষিপ্ত তুলনা"
+      },
+      "headers": [
+        {
+          "en": "Tool",
+          "bn": "টুল"
+        },
+        {
+          "en": "Strength",
+          "bn": "সুবিধা"
+        },
+        {
+          "en": "Note",
+          "bn": "মন্তব্য"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Python",
+            "bn": "Python"
+          },
+          {
+            "en": "Data processing and machine learning",
+            "bn": "ডেটা প্রক্রিয়া ও machine learning"
+          },
+          {
+            "en": "Free; libraries such as pandas, SciPy and scikit-learn",
+            "bn": "বিনামূল্যে; pandas, SciPy, scikit-learn"
+          }
+        ],
+        [
+          {
+            "en": "R",
+            "bn": "R"
+          },
+          {
+            "en": "Statistics and graphics",
+            "bn": "পরিসংখ্যান ও গ্রাফ"
+          },
+          {
+            "en": "Free; many statistical packages",
+            "bn": "বিনামূল্যে; অনেক পরিসংখ্যান package"
+          }
+        ],
+        [
+          {
+            "en": "SPSS",
+            "bn": "SPSS"
+          },
+          {
+            "en": "Menu-driven statistical analysis",
+            "bn": "menu-ভিত্তিক পরিসংখ্যান"
+          },
+          {
+            "en": "Commercial licence; save syntax to repeat work",
+            "bn": "বাণিজ্যিক licence; পুনরাবৃত্তির জন্য syntax সংরক্ষণ"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A saved script shows exactly how each number was produced and can be rerun after the data are corrected.",
+        "bn": "সংরক্ষিত script দেখায় প্রতিটি সংখ্যা কীভাবে এল এবং ডেটা সংশোধনের পর আবার চালানো যায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Choose one main tool.",
+          "bn": "একটি প্রধান টুল বাছুন।"
+        },
+        {
+          "en": "Keep raw data read-only.",
+          "bn": "মূল ডেটা শুধু পড়ার জন্য রাখুন।"
+        },
+        {
+          "en": "Write scripts or save syntax instead of only clicking.",
+          "bn": "শুধু ক্লিক নয়, script লিখুন বা syntax সংরক্ষণ করুন।"
+        },
+        {
+          "en": "Check results on a tiny example you can calculate by hand.",
+          "bn": "হাতে হিসাবযোগ্য ছোট উদাহরণে ফল মেলান।"
+        },
+        {
+          "en": "Record the tool and package versions and cite them where expected.",
+          "bn": "টুল ও package-এর version লিখুন এবং প্রয়োজনে সাইট করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Same summary in two languages",
+        "bn": "দুই ভাষায় একই সারাংশ"
+      },
+      "text": {
+        "en": "Both snippets read a file named scores.csv with columns group and score, then compute the group means.",
+        "bn": "দুটি কোডই group ও score কলামের scores.csv পড়ে দলভিত্তিক গড় বের করে।"
+      }
+    },
+    {
+      "type": "code",
+      "language": "python",
+      "code": "import pandas as pd\ndf = pd.read_csv(\"scores.csv\")\nprint(df.groupby(\"group\")[\"score\"].mean())",
+      "caption": {
+        "en": "Python version",
+        "bn": "Python-এ"
+      }
+    },
+    {
+      "type": "code",
+      "language": "r",
+      "code": "df <- read.csv(\"scores.csv\")\naggregate(score ~ group, data = df, FUN = mean)",
+      "caption": {
+        "en": "R version",
+        "bn": "R-এ"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Running a method because a button exists.",
+          "bn": "বোতাম আছে বলেই কোনো পদ্ধতি চালানো।"
+        },
+        {
+          "en": "Copying numbers by hand into tables.",
+          "bn": "হাতে সংখ্যা টেবিলে তোলা।"
+        },
+        {
+          "en": "Using unlicensed commercial software.",
+          "bn": "licence ছাড়া বাণিজ্যিক সফটওয়্যার।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "The analysis can be rerun.",
+          "bn": "বিশ্লেষণ আবার চালানো যায়।"
+        },
+        {
+          "en": "Results were spot-checked.",
+          "bn": "কিছু ফল হাতে মিলিয়েছি।"
+        },
+        {
+          "en": "Versions are recorded.",
+          "bn": "version লেখা।"
+        },
+        {
+          "en": "Software use is lawful.",
+          "bn": "সফটওয়্যার ব্যবহার বৈধ।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "pandas documentation",
+            "bn": "pandas ডকুমেন্টেশন"
+          },
+          "url": "https://pandas.pydata.org/docs/"
+        },
+        {
+          "label": {
+            "en": "The R Project",
+            "bn": "The R Project"
+          },
+          "url": "https://www.r-project.org"
+        },
+        {
+          "label": {
+            "en": "IBM SPSS Statistics",
+            "bn": "IBM SPSS Statistics"
+          },
+          "url": "https://www.ibm.com/products/spss-statistics"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-054",
+  "related": [
+    "048-descriptive-statistics",
+    "046-reproducibility",
+    "056-figures-and-visualization"
+  ],
+  "updated": "2026-11-28"
+}

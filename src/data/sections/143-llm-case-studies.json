@@ -1,0 +1,49 @@
+{
+  "id": "143-llm-case-studies",
+  "number": 143,
+  "module": "focus-areas",
+  "kind": "focus",
+  "status": "ready",
+  "title": {
+    "en": "LLM: Case Studies",
+    "bn": "LLM: কেস স্টাডি"
+  },
+  "summary": {
+    "en": "Twelve teaching scenarios for studying large language models, each with a question, method, data, metrics and an idea to extend it.",
+    "bn": "Large Language Models শেখার জন্য বারোটি শিক্ষামূলক দৃশ্যকল্প; প্রতিটিতে আছে গবেষণা প্রশ্ন, পদ্ধতি, ডেটা, metric ও বিস্তারের ধারণা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 25,
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Large language model studies need a fixed test set, recorded model versions and careful error analysis.",
+        "bn": "large language model গবেষণায় স্থির test set, লিখিত model version ও যত্নশীল error analysis দরকার।"
+      }
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": {
+        "en": "These are teaching scenarios",
+        "bn": "এগুলো শিক্ষামূলক দৃশ্যকল্প"
+      },
+      "text": {
+        "en": "They are not reports of real deployments and contain no results. Use them to practise planning a study. Check licences, consent and ethics rules before collecting any data.",
+        "bn": "এগুলো বাস্তবে চালু কোনো সিস্টেমের প্রতিবেদন নয় এবং এতে কোনো ফলাফল নেই। গবেষণা পরিকল্পনার অনুশীলনে ব্যবহার করুন। ডেটা সংগ্রহের আগে license, সম্মতি ও নৈতিকতার নিয়ম যাচাই করুন।"
+      }
+    }
+  ],
+  "quizId": "",
+  "related": [
+    "144-llm-existing-research",
+    "051-evaluation-metrics",
+    "053-error-analysis"
+  ],
+  "updated": "2026-11-28",
+  "focus": {
+    "topic": "llm",
+    "type": "case-studies"
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "id": "121-statement-of-purpose",
+  "number": 121,
+  "module": "career-and-resources",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Statement of Purpose",
+    "bn": "Statement of Purpose (SoP)"
+  },
+  "summary": {
+    "en": "Planning an honest, specific Statement of Purpose.",
+    "bn": "সৎ ও নির্দিষ্ট Statement of Purpose পরিকল্পনা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A Statement of Purpose (SoP) explains what you want to study, what prepares you, why that programme and what you plan next. Each programme sets its own prompt and length, which override general advice.",
+        "bn": "Statement of Purpose (SoP) জানায় আপনি কী পড়তে চান, কী আপনাকে প্রস্তুত করেছে, কেন সেই প্রোগ্রাম এবং পরের পরিকল্পনা। প্রতিটি প্রোগ্রামের নিজস্ব প্রশ্ন ও দৈর্ঘ্য আছে, যা সাধারণ পরামর্শের ওপরে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Grades show part of your record; the statement shows direction, judgement and fit.",
+        "bn": "ফলাফল আপনার রেকর্ডের একটি অংশ; বিবৃতি দেখায় লক্ষ্য, বিচারবোধ ও উপযুক্ততা।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Copy the exact prompt and word limit.",
+          "bn": "হুবহু প্রশ্ন ও শব্দসীমা নিন।"
+        },
+        {
+          "en": "List experiences with your role, a difficulty and a lesson.",
+          "bn": "অভিজ্ঞতা, আপনার ভূমিকা, বাধা ও শিক্ষা তালিকা করুন।"
+        },
+        {
+          "en": "Choose a clear research direction.",
+          "bn": "স্পষ্ট গবেষণা-দিক বাছুন।"
+        },
+        {
+          "en": "Read the programme pages and faculty papers you mention.",
+          "bn": "যে প্রোগ্রাম পাতা ও শিক্ষকের পেপার উল্লেখ করবেন সেগুলো পড়ুন।"
+        },
+        {
+          "en": "Draft in your own words, cut general sentences and ask for feedback.",
+          "bn": "নিজের ভাষায় লিখুন, সাধারণ বাক্য ছাঁটুন ও মতামত নিন।"
+        },
+        {
+          "en": "Check the programme's rule on AI assistance.",
+          "bn": "AI সহায়তা নিয়ে প্রোগ্রামের নিয়ম দেখুন।"
+        }
+      ]
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Download the SoP outline",
+        "bn": "SoP আউটলাইন ডাউনলোড"
+      },
+      "file": "/downloads/sop-outline.txt"
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "From general to specific (illustrative)",
+        "bn": "সাধারণ থেকে নির্দিষ্ট (উদাহরণ)"
+      },
+      "text": {
+        "en": "General: \"I have been passionate about computers since childhood.\" Specific: \"While annotating comments for a course project, I saw that labellers disagreed on sarcasm, and I want to study how to measure that.\" Use only experiences that happened to you.",
+        "bn": "সাধারণ: \"ছোটবেলা থেকে কম্পিউটার আমার নেশা।\" নির্দিষ্ট: \"কোর্স প্রকল্পে মন্তব্য annotate করতে গিয়ে দেখি ব্যঙ্গ নিয়ে labeller-রা একমত নন; এটি মাপার উপায় নিয়ে পড়তে চাই।\" কেবল নিজের সত্য অভিজ্ঞতা লিখুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Sending the same letter with the university name swapped.",
+          "bn": "বিশ্ববিদ্যালয়ের নাম বদলে একই চিঠি।"
+        },
+        {
+          "en": "Repeating the CV line by line.",
+          "bn": "CV হুবহু পুনরাবৃত্তি।"
+        },
+        {
+          "en": "Copying a sample statement.",
+          "bn": "নমুনা SoP কপি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Prompt and limit followed.",
+          "bn": "প্রশ্ন ও সীমা মানা।"
+        },
+        {
+          "en": "Examples are true and specific.",
+          "bn": "উদাহরণ সত্য ও নির্দিষ্ট।"
+        },
+        {
+          "en": "Fit is based on what I read.",
+          "bn": "উপযুক্ততা নিজের পড়ার ভিত্তিতে।"
+        },
+        {
+          "en": "Names are correct.",
+          "bn": "নাম সঠিক।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Scholarships and Higher Study",
+            "bn": "স্কলারশিপ ও উচ্চশিক্ষা"
+          },
+          "url": "/sections/123-scholarships-and-higher-study"
+        },
+        {
+          "label": {
+            "en": "Plagiarism",
+            "bn": "চৌর্যবৃত্তি (Plagiarism)"
+          },
+          "url": "/sections/076-plagiarism"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-121",
+  "related": [
+    "120-research-cv",
+    "122-emailing-professors",
+    "123-scholarships-and-higher-study"
+  ],
+  "updated": "2026-11-28"
+}

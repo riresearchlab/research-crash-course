@@ -1,0 +1,81 @@
+{
+  "id": "q-026",
+  "sectionId": "026-how-to-read-a-paper",
+  "questions": [
+    {
+      "question": {
+        "en": "What is the first pass mainly for?",
+        "bn": "প্রথম পাঠ মূলত কীসের জন্য?"
+      },
+      "options": [
+        {
+          "en": "Reproducing every equation",
+          "bn": "প্রতিটি সমীকরণ পুনর্গঠন"
+        },
+        {
+          "en": "Translating the whole paper",
+          "bn": "পুরো পেপার অনুবাদ"
+        },
+        {
+          "en": "Deciding whether the paper deserves more time",
+          "bn": "আরও সময় দেবেন কি না ঠিক করা"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "It is a quick overview.",
+        "bn": "এটি দ্রুত একটি সার্বিক ধারণা।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should you examine to judge a claim?",
+        "bn": "দাবি বিচার করতে কী দেখবেন?"
+      },
+      "options": [
+        {
+          "en": "Only the authors' fame",
+          "bn": "শুধু লেখকের খ্যাতি"
+        },
+        {
+          "en": "The evidence in methods, tables and figures",
+          "bn": "পদ্ধতি, টেবিল ও চিত্রের প্রমাণ"
+        },
+        {
+          "en": "The page colour",
+          "bn": "পৃষ্ঠার রং"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "A claim is only as strong as its evidence.",
+        "bn": "দাবির জোর প্রমাণের সমান।"
+      }
+    },
+    {
+      "question": {
+        "en": "How should copied sentences appear in notes?",
+        "bn": "নোটে কপি করা বাক্য কীভাবে রাখবেন?"
+      },
+      "options": [
+        {
+          "en": "In quotation marks with source and page",
+          "bn": "উদ্ধৃতিচিহ্নে, উৎস ও পৃষ্ঠাসহ"
+        },
+        {
+          "en": "Mixed with your own words",
+          "bn": "নিজের কথার সাথে মিশিয়ে"
+        },
+        {
+          "en": "Without any source",
+          "bn": "উৎস ছাড়া"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Clear marking prevents accidental plagiarism.",
+        "bn": "স্পষ্ট চিহ্ন অনিচ্ছাকৃত plagiarism ঠেকায়।"
+      }
+    }
+  ]
+}

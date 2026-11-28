@@ -1,0 +1,268 @@
+{
+  "id": "056-figures-and-visualization",
+  "number": 56,
+  "module": "analysis-and-results",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Figures and Visualization",
+    "bn": "চিত্র ও ভিজ্যুয়ালাইজেশন"
+  },
+  "summary": {
+    "en": "Choosing the right chart and making figures honest, readable and accessible.",
+    "bn": "সঠিক chart বাছাই এবং চিত্রকে সৎ, পাঠযোগ্য ও সবার ব্যবহারযোগ্য করা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A figure shows patterns that are hard to see in numbers. Choose the chart from the question, not from what looks impressive.",
+        "bn": "চিত্র সংখ্যায় ধরা কঠিন ধারা দেখায়। জমকালো চেহারা নয়, প্রশ্ন দেখে chart বাছুন।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Matching chart to purpose",
+        "bn": "উদ্দেশ্য অনুযায়ী chart"
+      },
+      "headers": [
+        {
+          "en": "Purpose",
+          "bn": "উদ্দেশ্য"
+        },
+        {
+          "en": "Chart",
+          "bn": "Chart"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Compare categories",
+            "bn": "শ্রেণি তুলনা"
+          },
+          {
+            "en": "Bar chart",
+            "bn": "Bar chart"
+          }
+        ],
+        [
+          {
+            "en": "Change over an ordered variable",
+            "bn": "ক্রমিক চলকে পরিবর্তন"
+          },
+          {
+            "en": "Line chart",
+            "bn": "Line chart"
+          }
+        ],
+        [
+          {
+            "en": "Relationship of two numbers",
+            "bn": "দুই সংখ্যার সম্পর্ক"
+          },
+          {
+            "en": "Scatter plot",
+            "bn": "Scatter plot"
+          }
+        ],
+        [
+          {
+            "en": "Distribution",
+            "bn": "বণ্টন"
+          },
+          {
+            "en": "Histogram or box plot",
+            "bn": "Histogram বা box plot"
+          }
+        ],
+        [
+          {
+            "en": "Classification errors",
+            "bn": "classification-এর ভুল"
+          },
+          {
+            "en": "Confusion matrix",
+            "bn": "Confusion matrix"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Readers may remember your figure more than your text, so a distorted one misleads strongly.",
+        "bn": "পাঠক লেখার চেয়ে চিত্র বেশি মনে রাখেন, তাই বিকৃত চিত্র জোরালোভাবে বিভ্রান্ত করে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "State the message in one sentence.",
+          "bn": "বার্তাটি এক বাক্যে লিখুন।"
+        },
+        {
+          "en": "Select the simplest chart that shows it.",
+          "bn": "তা দেখানোর সবচেয়ে সরল chart নিন।"
+        },
+        {
+          "en": "Label axes with units and keep bar-chart axes starting at zero.",
+          "bn": "axis-এ একক দিন; bar chart-এর axis শূন্য থেকে রাখুন।"
+        },
+        {
+          "en": "Use markers or line styles besides colour.",
+          "bn": "রঙের পাশাপাশি marker বা line style ব্যবহার করুন।"
+        },
+        {
+          "en": "Show uncertainty and define it.",
+          "bn": "অনিশ্চয়তা দেখিয়ে সংজ্ঞা দিন।"
+        },
+        {
+          "en": "Export vector graphics where possible and write a descriptive caption.",
+          "bn": "সম্ভব হলে vector আকারে export করে বর্ণনামূলক caption দিন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Plot from code",
+        "bn": "কোড থেকে chart"
+      },
+      "text": {
+        "en": "The values below are invented. The script labels the axis, starts bars at zero and saves a vector file.",
+        "bn": "নিচের মানগুলো কাল্পনিক। script axis-এ নাম দেয়, bar শূন্য থেকে শুরু করে এবং vector ফাইল সংরক্ষণ করে।"
+      }
+    },
+    {
+      "type": "code",
+      "language": "python",
+      "code": "import matplotlib.pyplot as plt\nplt.bar([\"Baseline\", \"Proposed\"], [0.71, 0.76], yerr=[0.02, 0.01], capsize=4)\nplt.ylim(0, 1)\nplt.ylabel(\"Macro F1 (mean and SD, 5 runs)\")\nplt.savefig(\"f1.pdf\", bbox_inches=\"tight\")",
+      "caption": {
+        "en": "Bar chart with matplotlib",
+        "bn": "matplotlib-এ bar chart"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Cutting a bar axis to exaggerate a small gap.",
+          "bn": "ছোট ব্যবধান বড় দেখাতে bar axis কাটা।"
+        },
+        {
+          "en": "Using 3D effects that distort values.",
+          "bn": "মান বিকৃত করে এমন 3D effect।"
+        },
+        {
+          "en": "Text too small to read in two columns.",
+          "bn": "দুই কলামে পড়া যায় না এমন ছোট লেখা।"
+        },
+        {
+          "en": "Reusing a figure without permission.",
+          "bn": "অনুমতি ছাড়া চিত্র ব্যবহার।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "The chart fits the question.",
+          "bn": "chart প্রশ্নের সাথে মানানসই।"
+        },
+        {
+          "en": "Axes, units and legend are clear.",
+          "bn": "axis, একক ও legend স্পষ্ট।"
+        },
+        {
+          "en": "It works without colour.",
+          "bn": "রং ছাড়াও বোঝা যায়।"
+        },
+        {
+          "en": "Alternative text is provided where supported.",
+          "bn": "সুযোগ থাকলে alt text দেওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Matplotlib documentation",
+            "bn": "Matplotlib ডকুমেন্টেশন"
+          },
+          "url": "https://matplotlib.org/stable/"
+        },
+        {
+          "label": {
+            "en": "Designing Tables",
+            "bn": "টেবিল সাজানো"
+          },
+          "url": "/sections/055-designing-tables"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-056",
+  "related": [
+    "055-designing-tables",
+    "057-writing-results",
+    "044-proposed-method-and-workflow-diagrams"
+  ],
+  "updated": "2026-11-28"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "q-064",
+  "sectionId": "064-contribution-statements",
+  "questions": [
+    {
+      "question": {
+        "en": "Which is the best contribution statement?",
+        "bn": "কোনটি সবচেয়ে ভালো অবদান-বিবৃতি?"
+      },
+      "options": [
+        {
+          "en": "We worked very hard",
+          "bn": "আমরা অনেক পরিশ্রম করেছি"
+        },
+        {
+          "en": "We compare two methods on a described dataset",
+          "bn": "বর্ণিত ডেটাসেটে আমরা দুটি পদ্ধতি তুলনা করি"
+        },
+        {
+          "en": "Computers are important",
+          "bn": "কম্পিউটার গুরুত্বপূর্ণ"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "It names an action, object and scope.",
+        "bn": "এতে কাজ, বিষয় ও পরিধি আছে।"
+      }
+    },
+    {
+      "question": {
+        "en": "How many points are typical?",
+        "bn": "সাধারণত কয়টি পয়েন্ট?"
+      },
+      "options": [
+        {
+          "en": "A few, often two to four",
+          "bn": "অল্প, সাধারণত দুই থেকে চার"
+        },
+        {
+          "en": "Twenty or more",
+          "bn": "বিশ বা বেশি"
+        },
+        {
+          "en": "Exactly none",
+          "bn": "একটিও না"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "A short list is clearer.",
+        "bn": "ছোট তালিকা স্পষ্ট।"
+      }
+    },
+    {
+      "question": {
+        "en": "A promised dataset cannot be shared. What should you do?",
+        "bn": "প্রতিশ্রুত ডেটাসেট শেয়ার করা না গেলে?"
+      },
+      "options": [
+        {
+          "en": "Keep the promise anyway",
+          "bn": "তবু প্রতিশ্রুতি রাখা লেখায়"
+        },
+        {
+          "en": "Share private data",
+          "bn": "ব্যক্তিগত ডেটা দেওয়া"
+        },
+        {
+          "en": "Remove or correct the promise and explain",
+          "bn": "প্রতিশ্রুতি সংশোধন করে ব্যাখ্যা"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Statements must be true and lawful.",
+        "bn": "বক্তব্য সত্য ও বৈধ হতে হবে।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "q-103",
+  "sectionId": "103-top-ai-and-data-science-journals",
+  "questions": [
+    {
+      "question": {
+        "en": "Which listed journal focuses on Asian and low-resource languages?",
+        "bn": "তালিকার কোনটি এশীয় ও low-resource ভাষা নিয়ে?"
+      },
+      "options": [
+        {
+          "en": "IEEE Transactions on Computers",
+          "bn": "IEEE Transactions on Computers"
+        },
+        {
+          "en": "ACM TALLIP",
+          "bn": "ACM TALLIP"
+        },
+        {
+          "en": "Journal of the ACM",
+          "bn": "Journal of the ACM"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Its full title states that focus.",
+        "bn": "পূর্ণ নামেই তা বলা আছে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Where can your shortlist start?",
+        "bn": "shortlist কোথা থেকে শুরু করা যায়?"
+      },
+      "options": [
+        {
+          "en": "The venues of your closest references",
+          "bn": "ঘনিষ্ঠ reference-এর venue"
+        },
+        {
+          "en": "Spam invitations",
+          "bn": "spam আমন্ত্রণ"
+        },
+        {
+          "en": "Random choice",
+          "bn": "এলোমেলো বাছাই"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Related work shows where the audience is.",
+        "bn": "related work দেখায় পাঠক কোথায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Where should current metrics come from?",
+        "bn": "চলতি metric কোথা থেকে?"
+      },
+      "options": [
+        {
+          "en": "A banner advertisement",
+          "bn": "ব্যানার বিজ্ঞাপন"
+        },
+        {
+          "en": "A friend's memory",
+          "bn": "বন্ধুর স্মৃতি"
+        },
+        {
+          "en": "The official database",
+          "bn": "অফিসিয়াল database"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Official sources are checkable.",
+        "bn": "অফিসিয়াল উৎস যাচাইযোগ্য।"
+      }
+    }
+  ]
+}

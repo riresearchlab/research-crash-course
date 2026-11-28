@@ -1,0 +1,81 @@
+{
+  "id": "q-011",
+  "sectionId": "011-choosing-a-research-area",
+  "questions": [
+    {
+      "question": {
+        "en": "Which is the smallest of the three?",
+        "bn": "তিনটির মধ্যে সবচেয়ে ছোট পরিসর কোনটি?"
+      },
+      "options": [
+        {
+          "en": "Research area",
+          "bn": "গবেষণার ক্ষেত্র"
+        },
+        {
+          "en": "Topic",
+          "bn": "টপিক"
+        },
+        {
+          "en": "Research question",
+          "bn": "গবেষণা প্রশ্ন"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "A question is a specific part of a topic, which is part of an area.",
+        "bn": "প্রশ্ন হলো টপিকের নির্দিষ্ট অংশ, আর টপিক ক্ষেত্রের অংশ।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should you check besides interest?",
+        "bn": "আগ্রহের পাশাপাশি কী যাচাই করা উচিত?"
+      },
+      "options": [
+        {
+          "en": "Only how popular the area is",
+          "bn": "শুধু ক্ষেত্রটি কত জনপ্রিয়"
+        },
+        {
+          "en": "Guidance and resources",
+          "bn": "গাইডেন্স ও সামর্থ্য"
+        },
+        {
+          "en": "The length of its name",
+          "bn": "নামটি কত বড়"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Without feedback, data and tools, interest alone is not enough.",
+        "bn": "মতামত, ডেটা ও টুল ছাড়া শুধু আগ্রহ যথেষ্ট নয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "What is a useful first reading in a new area?",
+        "bn": "নতুন ক্ষেত্রে প্রথমে কী পড়া কাজে দেয়?"
+      },
+      "options": [
+        {
+          "en": "A recent survey paper",
+          "bn": "সাম্প্রতিক একটি সার্ভে পেপার"
+        },
+        {
+          "en": "The hardest paper available",
+          "bn": "সবচেয়ে কঠিন পেপারটি"
+        },
+        {
+          "en": "Only social media posts",
+          "bn": "শুধু সোশ্যাল মিডিয়ার পোস্ট"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "A survey gives the main problems, methods and key references.",
+        "bn": "সার্ভে থেকে প্রধান সমস্যা, পদ্ধতি ও গুরুত্বপূর্ণ রেফারেন্স জানা যায়।"
+      }
+    }
+  ]
+}

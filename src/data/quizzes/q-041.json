@@ -1,0 +1,81 @@
+{
+  "id": "q-041",
+  "sectionId": "041-dataset-creation-and-annotation",
+  "questions": [
+    {
+      "question": {
+        "en": "What is an annotation guide for?",
+        "bn": "annotation নির্দেশিকা কীসের জন্য?"
+      },
+      "options": [
+        {
+          "en": "Decoration",
+          "bn": "সাজসজ্জা"
+        },
+        {
+          "en": "Hiding the labels",
+          "bn": "লেবেল লুকানো"
+        },
+        {
+          "en": "Consistent labelling decisions",
+          "bn": "লেবেল সিদ্ধান্তে সুসংগতি"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Definitions and edge cases align annotators.",
+        "bn": "সংজ্ঞা ও জটিল ক্ষেত্র annotator-দের এক সুরে আনে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why do a pilot round?",
+        "bn": "pilot রাউন্ড কেন?"
+      },
+      "options": [
+        {
+          "en": "To finish all labels at once",
+          "bn": "সব লেবেল একবারে শেষ করতে"
+        },
+        {
+          "en": "To find unclear rules early",
+          "bn": "অস্পষ্ট নিয়ম আগে ধরতে"
+        },
+        {
+          "en": "To remove the test set",
+          "bn": "test set বাদ দিতে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Early disagreement shows where the guide fails.",
+        "bn": "শুরুর মতভেদ নির্দেশিকার দুর্বলতা দেখায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which creates data leakage?",
+        "bn": "কোনটি data leakage ঘটায়?"
+      },
+      "options": [
+        {
+          "en": "Near-duplicates across train and test",
+          "bn": "train ও test-এ প্রায়-অভিন্ন আইটেম"
+        },
+        {
+          "en": "Documenting the licence",
+          "bn": "licence লেখা"
+        },
+        {
+          "en": "Training annotators",
+          "bn": "annotator প্রশিক্ষণ"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The model may effectively see test content during training.",
+        "bn": "মডেল প্রশিক্ষণেই test-এর বিষয় দেখে ফেলে।"
+      }
+    }
+  ]
+}

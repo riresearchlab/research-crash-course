@@ -1,0 +1,199 @@
+{
+  "id": "122-emailing-professors",
+  "number": 122,
+  "module": "career-and-resources",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Emailing Professors",
+    "bn": "অধ্যাপকদের ইমেইল করা"
+  },
+  "summary": {
+    "en": "Writing a short, specific email to a potential supervisor.",
+    "bn": "সম্ভাব্য সুপারভাইজারকে ছোট ও নির্দিষ্ট ইমেইল লেখা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A first email asks a professor to consider you. Professors receive many messages, so show quickly who you are, why their work specifically and what you are asking. Some departments ask applicants not to email; read their instructions first.",
+        "bn": "প্রথম ইমেইল অধ্যাপককে আপনাকে বিবেচনার অনুরোধ। অধ্যাপকেরা অনেক বার্তা পান, তাই দ্রুত জানান আপনি কে, কেন তাঁর কাজ এবং কী চান। কিছু বিভাগ আবেদনকারীদের ইমেইল করতে নিষেধ করে; আগে নির্দেশনা পড়ুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A careful message shows real interest; a mass message is easy to ignore.",
+        "bn": "যত্নে লেখা বার্তা প্রকৃত আগ্রহ দেখায়; গণ-বার্তা সহজেই উপেক্ষিত হয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Check the faculty page for rules on prospective students.",
+          "bn": "ভর্তিচ্ছুদের নিয়ম ফ্যাকাল্টি পাতায় দেখুন।"
+        },
+        {
+          "en": "Read at least one recent paper.",
+          "bn": "অন্তত একটি সাম্প্রতিক পেপার পড়ুন।"
+        },
+        {
+          "en": "Write a clear subject line.",
+          "bn": "স্পষ্ট subject দিন।"
+        },
+        {
+          "en": "In a few short paragraphs, introduce yourself, connect to the work and ask one question.",
+          "bn": "কয়েকটি ছোট অনুচ্ছেদে পরিচয়, কাজের সাথে যোগ ও একটি প্রশ্ন দিন।"
+        },
+        {
+          "en": "Attach a PDF CV if appropriate.",
+          "bn": "প্রযোজ্য হলে PDF CV দিন।"
+        },
+        {
+          "en": "Wait about one to two weeks before one polite follow-up.",
+          "bn": "প্রায় এক-দুই সপ্তাহ অপেক্ষার পর একবার ভদ্র follow-up।"
+        }
+      ]
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Download the email template",
+        "bn": "ইমেইল টেমপ্লেট ডাউনলোড"
+      },
+      "file": "/downloads/professor-email-template.txt"
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A focused question (illustrative)",
+        "bn": "কেন্দ্রীভূত প্রশ্ন (উদাহরণ)"
+      },
+      "text": {
+        "en": "\"In your paper on evaluating retrieval systems, the test questions were written by hand. Have you studied how results change with questions from real users?\" Ask only about something you actually read.",
+        "bn": "\"Retrieval system মূল্যায়ন নিয়ে আপনার পেপারে পরীক্ষার প্রশ্ন হাতে লেখা। প্রকৃত ব্যবহারকারীর প্রশ্নে ফল কীভাবে বদলায় তা কি দেখেছেন?\" কেবল আসলে পড়া বিষয়েই প্রশ্ন করুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "\"Dear Sir/Madam\" sent to many people.",
+          "bn": "বহুজনকে \"Dear Sir/Madam\"।"
+        },
+        {
+          "en": "A very long life story.",
+          "bn": "অতি দীর্ঘ জীবনকাহিনি।"
+        },
+        {
+          "en": "Wrong name or another professor's research.",
+          "bn": "ভুল নাম বা অন্য অধ্যাপকের গবেষণা।"
+        },
+        {
+          "en": "Daily reminders.",
+          "bn": "প্রতিদিন মনে করানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Name, title and spelling correct.",
+          "bn": "নাম, পদবি ও বানান ঠিক।"
+        },
+        {
+          "en": "Connection to the work is real.",
+          "bn": "কাজের সাথে যোগ প্রকৃত।"
+        },
+        {
+          "en": "Request is clear.",
+          "bn": "অনুরোধ স্পষ্ট।"
+        },
+        {
+          "en": "Attachment opens.",
+          "bn": "attachment খোলে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Research CV",
+            "bn": "রিসার্চ CV"
+          },
+          "url": "/sections/120-research-cv"
+        },
+        {
+          "label": {
+            "en": "Working with a Supervisor",
+            "bn": "সুপারভাইজারের সাথে কাজ করা"
+          },
+          "url": "/sections/020-working-with-a-supervisor"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-122",
+  "related": [
+    "120-research-cv",
+    "121-statement-of-purpose",
+    "096-q-and-a-and-networking",
+    "147-well-known-research-labs"
+  ],
+  "updated": "2026-11-28"
+}

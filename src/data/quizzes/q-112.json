@@ -1,0 +1,81 @@
+{
+  "id": "q-112",
+  "sectionId": "112-proofs-copyright-and-doi",
+  "questions": [
+    {
+      "question": {
+        "en": "What are proofs?",
+        "bn": "proof কী?"
+      },
+      "options": [
+        {
+          "en": "Mathematical theorems only",
+          "bn": "শুধু গাণিতিক উপপাদ্য"
+        },
+        {
+          "en": "The typeset version for authors to check",
+          "bn": "লেখকের যাচাইয়ের সাজানো সংস্করণ"
+        },
+        {
+          "en": "Payment receipts",
+          "bn": "অর্থের রসিদ"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "This is the last chance to catch production errors.",
+        "bn": "প্রস্তুতিজনিত ভুল ধরার শেষ সুযোগ।"
+      }
+    },
+    {
+      "question": {
+        "en": "What does a DOI do?",
+        "bn": "DOI কী করে?"
+      },
+      "options": [
+        {
+          "en": "Identifies a work persistently",
+          "bn": "কাজকে স্থায়ীভাবে চিহ্নিত করে"
+        },
+        {
+          "en": "Proves the results are correct",
+          "bn": "ফল সঠিক প্রমাণ করে"
+        },
+        {
+          "en": "Ranks the journal",
+          "bn": "জার্নাল র‍্যাঙ্ক করে"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "It is an identifier, not a quality mark.",
+        "bn": "এটি পরিচায়ক, মানচিহ্ন নয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should you do before signing a rights form?",
+        "bn": "অধিকার ফর্মে সইয়ের আগে?"
+      },
+      "options": [
+        {
+          "en": "Sign unread",
+          "bn": "না পড়ে সই"
+        },
+        {
+          "en": "Ignore it",
+          "bn": "উপেক্ষা"
+        },
+        {
+          "en": "Read it and note permitted sharing",
+          "bn": "পড়ে অনুমোদিত sharing টুকুন"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "It controls future reuse.",
+        "bn": "ভবিষ্যৎ পুনর্ব্যবহার এতে নির্ধারিত।"
+      }
+    }
+  ]
+}

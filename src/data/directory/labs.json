@@ -1,0 +1,662 @@
+{
+  "countries": [
+    {
+      "id": "bd",
+      "title": {
+        "en": "Bangladesh",
+        "bn": "বাংলাদেশ"
+      }
+    },
+    {
+      "id": "in",
+      "title": {
+        "en": "India",
+        "bn": "ভারত"
+      }
+    },
+    {
+      "id": "jp",
+      "title": {
+        "en": "Japan",
+        "bn": "জাপান"
+      }
+    },
+    {
+      "id": "kr",
+      "title": {
+        "en": "South Korea",
+        "bn": "দক্ষিণ কোরিয়া"
+      }
+    },
+    {
+      "id": "hk",
+      "title": {
+        "en": "Hong Kong",
+        "bn": "হংকং"
+      }
+    },
+    {
+      "id": "sg",
+      "title": {
+        "en": "Singapore",
+        "bn": "সিঙ্গাপুর"
+      }
+    },
+    {
+      "id": "ae",
+      "title": {
+        "en": "United Arab Emirates",
+        "bn": "সংযুক্ত আরব আমিরাত"
+      }
+    },
+    {
+      "id": "gb",
+      "title": {
+        "en": "United Kingdom",
+        "bn": "যুক্তরাজ্য"
+      }
+    },
+    {
+      "id": "de",
+      "title": {
+        "en": "Germany",
+        "bn": "জার্মানি"
+      }
+    },
+    {
+      "id": "fr",
+      "title": {
+        "en": "France",
+        "bn": "ফ্রান্স"
+      }
+    },
+    {
+      "id": "ch",
+      "title": {
+        "en": "Switzerland",
+        "bn": "সুইজারল্যান্ড"
+      }
+    },
+    {
+      "id": "us",
+      "title": {
+        "en": "United States",
+        "bn": "যুক্তরাষ্ট্র"
+      }
+    },
+    {
+      "id": "ca",
+      "title": {
+        "en": "Canada",
+        "bn": "কানাডা"
+      }
+    },
+    {
+      "id": "br",
+      "title": {
+        "en": "Brazil",
+        "bn": "ব্রাজিল"
+      }
+    },
+    {
+      "id": "cl",
+      "title": {
+        "en": "Chile",
+        "bn": "চিলি"
+      }
+    },
+    {
+      "id": "za",
+      "title": {
+        "en": "South Africa",
+        "bn": "দক্ষিণ আফ্রিকা"
+      }
+    }
+  ],
+  "fields": [
+    {
+      "id": "ai",
+      "title": {
+        "en": "Artificial intelligence",
+        "bn": "Artificial Intelligence"
+      }
+    },
+    {
+      "id": "ml",
+      "title": {
+        "en": "Machine learning",
+        "bn": "Machine Learning"
+      }
+    },
+    {
+      "id": "nlp",
+      "title": {
+        "en": "Natural language processing",
+        "bn": "Natural Language Processing"
+      }
+    },
+    {
+      "id": "vision",
+      "title": {
+        "en": "Computer vision",
+        "bn": "Computer Vision"
+      }
+    },
+    {
+      "id": "robotics",
+      "title": {
+        "en": "Robotics",
+        "bn": "Robotics"
+      }
+    },
+    {
+      "id": "data",
+      "title": {
+        "en": "Data science",
+        "bn": "Data Science"
+      }
+    },
+    {
+      "id": "cs",
+      "title": {
+        "en": "Computer science (broad)",
+        "bn": "Computer Science (বিস্তৃত)"
+      }
+    },
+    {
+      "id": "responsible",
+      "title": {
+        "en": "Responsible AI",
+        "bn": "Responsible AI"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "lab-buet-cse",
+      "name": "Department of Computer Science and Engineering",
+      "institution": "Bangladesh University of Engineering and Technology (BUET)",
+      "country": "bd",
+      "fields": [
+        "cs",
+        "ml",
+        "nlp"
+      ],
+      "summary": {
+        "en": "A university department. Its research areas include algorithms, AI and machine learning, bioinformatics, security, NLP, software engineering and networking.",
+        "bn": "এটি বিশ্ববিদ্যালয়ের একটি বিভাগ। গবেষণার ক্ষেত্রের মধ্যে আছে algorithm, AI ও machine learning, bioinformatics, security, NLP, software engineering ও networking।"
+      },
+      "url": "https://cse.buet.ac.bd/",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-diu-nlp",
+      "name": "NLP and Machine Learning Research Lab",
+      "institution": "Daffodil International University",
+      "country": "bd",
+      "fields": [
+        "nlp",
+        "ml"
+      ],
+      "summary": {
+        "en": "A university lab working on core natural language processing problems.",
+        "bn": "Natural language processing-এর মৌলিক সমস্যা নিয়ে কাজ করা একটি বিশ্ববিদ্যালয় ল্যাব।"
+      },
+      "url": "https://nlp.daffodilvarsity.edu.bd/",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-bracu-cvis",
+      "name": "Computer Vision and Intelligent Systems (CVIS) Lab",
+      "institution": "BRAC University",
+      "country": "bd",
+      "fields": [
+        "vision",
+        "ai"
+      ],
+      "summary": {
+        "en": "A lab for research on computer vision and intelligent systems.",
+        "bn": "Computer vision ও intelligent system বিষয়ে গবেষণার ল্যাব।"
+      },
+      "url": "https://cvis.bracu.ac.bd/",
+      "lastChecked": "2026-11-28",
+      "note": {
+        "en": "The web page looks old. Check that the lab is still active before you write to it.",
+        "bn": "ওয়েবপেজটি পুরোনো মনে হয়। যোগাযোগের আগে ল্যাবটি এখনো সক্রিয় কি না দেখে নিন।"
+      }
+    },
+    {
+      "id": "lab-iitm-cerai",
+      "name": "Centre for Responsible AI (CeRAI)",
+      "institution": "Indian Institute of Technology Madras",
+      "country": "in",
+      "fields": [
+        "responsible",
+        "ai"
+      ],
+      "summary": {
+        "en": "A research centre on responsible artificial intelligence.",
+        "bn": "Responsible AI বিষয়ক গবেষণা কেন্দ্র।"
+      },
+      "url": "https://cerai.iitm.ac.in/",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-iitm-rbcdsai",
+      "name": "Robert Bosch Centre for Data Science and AI (RBCDSAI)",
+      "institution": "Indian Institute of Technology Madras",
+      "country": "in",
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "summary": {
+        "en": "A centre for data science and AI research, set up in 2017.",
+        "bn": "২০১৭ সালে প্রতিষ্ঠিত data science ও AI গবেষণা কেন্দ্র।"
+      },
+      "url": "https://rbcdsai.iitm.ac.in/",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-riken-aip",
+      "name": "RIKEN Center for Advanced Intelligence Project (AIP)",
+      "institution": "RIKEN",
+      "country": "jp",
+      "fields": [
+        "ai",
+        "ml"
+      ],
+      "summary": {
+        "en": "A national research centre for advanced intelligence, launched in 2016.",
+        "bn": "২০১৬ সালে চালু হওয়া advanced intelligence বিষয়ক জাতীয় গবেষণা কেন্দ্র।"
+      },
+      "url": "https://aip.riken.jp/about-aip/",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-utokyo-matsuo",
+      "name": "Matsuo-Iwasawa Lab",
+      "institution": "The University of Tokyo",
+      "country": "jp",
+      "fields": [
+        "ml",
+        "robotics",
+        "ai"
+      ],
+      "summary": {
+        "en": "A university lab working on deep learning, world models, robotics and large language models.",
+        "bn": "Deep learning, world model, robotics ও large language model নিয়ে কাজ করা বিশ্ববিদ্যালয় ল্যাব।"
+      },
+      "url": "https://weblab.t.u-tokyo.ac.jp/en/",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-kaist-ai",
+      "name": "Kim Jaechul Graduate School of AI (KAIST AI)",
+      "institution": "KAIST",
+      "country": "kr",
+      "fields": [
+        "ai",
+        "ml",
+        "vision",
+        "nlp",
+        "robotics"
+      ],
+      "summary": {
+        "en": "A graduate school established in 2019, with faculty in machine learning, computer vision, NLP, robotics and applied AI.",
+        "bn": "২০১৯ সালে প্রতিষ্ঠিত graduate school; machine learning, computer vision, NLP, robotics ও applied AI-এর শিক্ষক আছেন।"
+      },
+      "url": "https://gsai.kaist.ac.kr/",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-hkust-caire",
+      "name": "Centre for Artificial Intelligence Research (CAiRE)",
+      "institution": "The Hong Kong University of Science and Technology",
+      "country": "hk",
+      "fields": [
+        "ai"
+      ],
+      "summary": {
+        "en": "A centre for interdisciplinary AI research with faculty and students from four schools of the university.",
+        "bn": "বিশ্ববিদ্যালয়ের চারটি school-এর শিক্ষক ও শিক্ষার্থীদের নিয়ে আন্তঃবিষয়ক AI গবেষণা কেন্দ্র।"
+      },
+      "url": "https://caire.hkust.edu.hk/",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-nus-nusai",
+      "name": "NUS Artificial Intelligence Institute",
+      "institution": "National University of Singapore",
+      "country": "sg",
+      "fields": [
+        "ai"
+      ],
+      "summary": {
+        "en": "The university's AI institute. The linked page lists institutes and centres.",
+        "bn": "বিশ্ববিদ্যালয়ের AI institute। লিংকের পাতায় institute ও centre-এর তালিকা আছে।"
+      },
+      "url": "https://ai.nus.edu.sg/institutes-centres/",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-mbzuai",
+      "name": "MBZUAI Research Centers",
+      "institution": "Mohamed bin Zayed University of Artificial Intelligence",
+      "country": "ae",
+      "fields": [
+        "ai",
+        "ml",
+        "vision",
+        "nlp",
+        "robotics"
+      ],
+      "summary": {
+        "en": "A graduate research university in Abu Dhabi dedicated to AI, with several research centres.",
+        "bn": "আবুধাবির AI-কেন্দ্রিক graduate research university, যার কয়েকটি গবেষণা কেন্দ্র আছে।"
+      },
+      "url": "https://mbzuai.ac.ae/research/research-centers/",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-turing",
+      "name": "The Alan Turing Institute",
+      "institution": "National institute, London",
+      "country": "gb",
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "summary": {
+        "en": "The United Kingdom's national institute for data science and artificial intelligence.",
+        "bn": "Data science ও artificial intelligence বিষয়ে যুক্তরাজ্যের জাতীয় institute।"
+      },
+      "url": "https://www.turing.ac.uk/about-us",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-oxford-vgg",
+      "name": "Visual Geometry Group (VGG)",
+      "institution": "University of Oxford",
+      "country": "gb",
+      "fields": [
+        "vision"
+      ],
+      "summary": {
+        "en": "A computer vision research group.",
+        "bn": "Computer vision গবেষণা দল।"
+      },
+      "url": "https://www.robots.ox.ac.uk/~vgg/",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-ucl-ai",
+      "name": "UCL Centre for Artificial Intelligence",
+      "institution": "University College London",
+      "country": "gb",
+      "fields": [
+        "ai",
+        "ml"
+      ],
+      "summary": {
+        "en": "A university centre for foundational AI research.",
+        "bn": "মৌলিক (foundational) AI গবেষণার বিশ্ববিদ্যালয় কেন্দ্র।"
+      },
+      "url": "https://ucl.ac.uk/ai-centre",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-ucl-sofair",
+      "name": "SOFAIR Lab",
+      "institution": "University College London, with Cambridge, Edinburgh and Oxford",
+      "country": "gb",
+      "fields": [
+        "ai"
+      ],
+      "summary": {
+        "en": "A lab hosted by UCL together with the universities of Cambridge, Edinburgh and Oxford. See the page for its research topics.",
+        "bn": "UCL-এ অবস্থিত ল্যাব; সাথে আছে Cambridge, Edinburgh ও Oxford বিশ্ববিদ্যালয়। গবেষণার বিষয় জানতে পাতাটি দেখুন।"
+      },
+      "url": "https://www.ucl.ac.uk/engineering/computer-science/research/research-groups-and-centres/sofair-lab",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-mpi-inf",
+      "name": "Max Planck Institute for Informatics",
+      "institution": "Max Planck Society, Saarbrücken",
+      "country": "de",
+      "fields": [
+        "cs",
+        "ml",
+        "vision",
+        "ai"
+      ],
+      "summary": {
+        "en": "A research institute working on algorithms, computer vision, graphics, databases, machine learning and AI.",
+        "bn": "Algorithm, computer vision, graphics, database, machine learning ও AI নিয়ে কাজ করা গবেষণা institute।"
+      },
+      "url": "https://www.mpi-inf.mpg.de/home",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-dfki",
+      "name": "German Research Center for Artificial Intelligence (DFKI)",
+      "institution": "Research centre",
+      "country": "de",
+      "fields": [
+        "ai"
+      ],
+      "summary": {
+        "en": "A German research centre for AI. The linked news page is about a French-German AI centre with Inria.",
+        "bn": "জার্মানির AI গবেষণা কেন্দ্র। লিংকের সংবাদটি Inria-র সাথে ফরাসি-জার্মান AI centre বিষয়ে।"
+      },
+      "url": "https://www.dfki.de/en/web/news/milestone-for-europes-digital-sovereignty-dfki-and-inria-establish-french-german-center-on-ai",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-inria",
+      "name": "Inria",
+      "institution": "French National Institute for Research in Digital Science and Technology",
+      "country": "fr",
+      "fields": [
+        "cs",
+        "ai"
+      ],
+      "summary": {
+        "en": "France's national institute for research in digital science and technology.",
+        "bn": "Digital science ও technology গবেষণার ফরাসি জাতীয় institute।"
+      },
+      "url": "https://www.inria.fr/en/signature-dfki-binational-center-ai",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-eth-ai",
+      "name": "ETH AI Center",
+      "institution": "ETH Zurich",
+      "country": "ch",
+      "fields": [
+        "ai",
+        "ml"
+      ],
+      "summary": {
+        "en": "ETH Zurich's centre for AI research, established in 2020.",
+        "bn": "২০২০ সালে প্রতিষ্ঠিত ETH Zurich-এর AI গবেষণা কেন্দ্র।"
+      },
+      "url": "https://ai.ethz.ch/about-us.html",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-epfl-ai",
+      "name": "EPFL AI Center",
+      "institution": "EPFL",
+      "country": "ch",
+      "fields": [
+        "ai"
+      ],
+      "summary": {
+        "en": "A multidisciplinary hub for artificial intelligence at EPFL.",
+        "bn": "EPFL-এর বহুবিষয়ক artificial intelligence কেন্দ্র।"
+      },
+      "url": "https://ai.epfl.ch/",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-mit-csail",
+      "name": "Computer Science and Artificial Intelligence Laboratory (CSAIL)",
+      "institution": "Massachusetts Institute of Technology",
+      "country": "us",
+      "fields": [
+        "cs",
+        "ai",
+        "robotics"
+      ],
+      "summary": {
+        "en": "A large laboratory for computing and AI research with more than 60 research groups.",
+        "bn": "Computing ও AI গবেষণার বড় ল্যাবরেটরি; ৬০টির বেশি গবেষণা দল।"
+      },
+      "url": "https://www.csail.mit.edu/about",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-stanford-sail",
+      "name": "Stanford Artificial Intelligence Laboratory (SAIL)",
+      "institution": "Stanford University",
+      "country": "us",
+      "fields": [
+        "ai",
+        "ml"
+      ],
+      "summary": {
+        "en": "An AI laboratory founded in 1963 by John McCarthy.",
+        "bn": "১৯৬৩ সালে John McCarthy প্রতিষ্ঠিত AI ল্যাবরেটরি।"
+      },
+      "url": "https://ai.stanford.edu/about/",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-berkeley-bair",
+      "name": "Berkeley Artificial Intelligence Research (BAIR) Lab",
+      "institution": "University of California, Berkeley",
+      "country": "us",
+      "fields": [
+        "ai",
+        "ml"
+      ],
+      "summary": {
+        "en": "UC Berkeley's artificial intelligence research lab.",
+        "bn": "UC Berkeley-র artificial intelligence গবেষণা ল্যাব।"
+      },
+      "url": "https://bair.berkeley.edu/",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-cmu-ri",
+      "name": "The Robotics Institute",
+      "institution": "Carnegie Mellon University",
+      "country": "us",
+      "fields": [
+        "robotics",
+        "ai"
+      ],
+      "summary": {
+        "en": "A robotics institute made up of many faculty labs and groups.",
+        "bn": "অনেক শিক্ষক-পরিচালিত ল্যাব ও দল নিয়ে গঠিত robotics institute।"
+      },
+      "url": "https://www.ri.cmu.edu/research/labs-groups/",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-mila",
+      "name": "Mila - Quebec AI Institute",
+      "institution": "Montreal",
+      "country": "ca",
+      "fields": [
+        "ai",
+        "ml"
+      ],
+      "summary": {
+        "en": "An AI institute bringing together researchers from Université de Montréal, McGill, Polytechnique Montréal and HEC Montréal.",
+        "bn": "Université de Montréal, McGill, Polytechnique Montréal ও HEC Montréal-এর গবেষকদের নিয়ে AI institute।"
+      },
+      "url": "https://mila.quebec/en",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-vector",
+      "name": "Vector Institute",
+      "institution": "Toronto",
+      "country": "ca",
+      "fields": [
+        "ai",
+        "ml"
+      ],
+      "summary": {
+        "en": "An independent AI research institute launched in 2017, working on machine learning, deep learning and AI safety.",
+        "bn": "২০১৭ সালে চালু হওয়া স্বাধীন AI গবেষণা institute; machine learning, deep learning ও AI safety নিয়ে কাজ করে।"
+      },
+      "url": "https://vectorinstitute.ai/about/",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-amii",
+      "name": "Alberta Machine Intelligence Institute (Amii)",
+      "institution": "Alberta",
+      "country": "ca",
+      "fields": [
+        "ai",
+        "ml"
+      ],
+      "summary": {
+        "en": "One of Canada's three national AI institutes, together with Mila and the Vector Institute.",
+        "bn": "Mila ও Vector Institute-এর সাথে কানাডার তিনটি জাতীয় AI institute-এর একটি।"
+      },
+      "url": "https://www.amii.ca/about",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-usp-c4ai",
+      "name": "Center for Artificial Intelligence (C4AI)",
+      "institution": "University of São Paulo",
+      "country": "br",
+      "fields": [
+        "ai"
+      ],
+      "summary": {
+        "en": "An AI research centre established in 2020 and sponsored by IBM and FAPESP.",
+        "bn": "২০২০ সালে প্রতিষ্ঠিত AI গবেষণা কেন্দ্র; পৃষ্ঠপোষক IBM ও FAPESP।"
+      },
+      "url": "https://c4ai.inova.usp.br/about/",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-cenia",
+      "name": "National Center for Artificial Intelligence (CENIA)",
+      "institution": "National centre",
+      "country": "cl",
+      "fields": [
+        "ai"
+      ],
+      "summary": {
+        "en": "Chile's national centre for artificial intelligence.",
+        "bn": "চিলির জাতীয় artificial intelligence কেন্দ্র।"
+      },
+      "url": "https://cenia.cl/en/home/",
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "id": "lab-wits-mind",
+      "name": "MIND Institute",
+      "institution": "University of the Witwatersrand (Wits)",
+      "country": "za",
+      "fields": [
+        "ai"
+      ],
+      "summary": {
+        "en": "An interdisciplinary AI research hub at Wits University.",
+        "bn": "Wits University-র আন্তঃবিষয়ক AI গবেষণা কেন্দ্র।"
+      },
+      "url": "https://www.wits.ac.za/mind/about-mind/",
+      "lastChecked": "2026-11-28"
+    }
+  ]
+}

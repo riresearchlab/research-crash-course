@@ -1,0 +1,22 @@
+{
+  "id": "133-projects-and-publications",
+  "number": 133,
+  "module": "lab",
+  "kind": "page",
+  "status": "ready",
+  "title": {
+    "en": "Projects and Publications",
+    "bn": "প্রজেক্ট ও প্রকাশনা"
+  },
+  "summary": {
+    "en": "",
+    "bn": ""
+  },
+  "level": "beginner",
+  "readingMinutes": 0,
+  "blocks": [],
+  "quizId": "",
+  "related": [],
+  "updated": "",
+  "page": "projects-publications"
+}

@@ -1,0 +1,273 @@
+{
+  "id": "033-research-design",
+  "number": 33,
+  "module": "methodology-and-data",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Research Design",
+    "bn": "গবেষণা নকশা (Research Design)"
+  },
+  "summary": {
+    "en": "How a research design connects your question to participants or data, procedure and analysis.",
+    "bn": "গবেষণা নকশা কীভাবে প্রশ্নকে ডেটা বা অংশগ্রহণকারী, প্রক্রিয়া ও বিশ্লেষণের সাথে যুক্ত করে।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A research design is the plan for producing evidence that can answer your question. It states what you will study, what you will compare, how you will collect data and how you will analyse it.",
+        "bn": "গবেষণা নকশা (Research Design) হলো প্রশ্নের উত্তর দেওয়ার মতো প্রমাণ তৈরির পরিকল্পনা। কী নিয়ে গবেষণা, কী তুলনা, কীভাবে ডেটা সংগ্রহ ও বিশ্লেষণ, সবই এতে থাকে।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Parts of a design",
+        "bn": "নকশার অংশ"
+      },
+      "headers": [
+        {
+          "en": "Part",
+          "bn": "অংশ"
+        },
+        {
+          "en": "Decide",
+          "bn": "যা ঠিক করবেন"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Question",
+            "bn": "প্রশ্ন"
+          },
+          {
+            "en": "What must be answered",
+            "bn": "কোন উত্তর দরকার"
+          }
+        ],
+        [
+          {
+            "en": "Unit",
+            "bn": "একক"
+          },
+          {
+            "en": "Person, image, message, program or system",
+            "bn": "মানুষ, ছবি, বার্তা, প্রোগ্রাম বা সিস্টেম"
+          }
+        ],
+        [
+          {
+            "en": "Comparison",
+            "bn": "তুলনা"
+          },
+          {
+            "en": "Baseline, control group or before and after",
+            "bn": "baseline, control group বা আগে-পরে"
+          }
+        ],
+        [
+          {
+            "en": "Measures",
+            "bn": "মেট্রিক"
+          },
+          {
+            "en": "What is observed and how",
+            "bn": "কী পর্যবেক্ষণ হবে ও কীভাবে"
+          }
+        ],
+        [
+          {
+            "en": "Analysis",
+            "bn": "বিশ্লেষণ"
+          },
+          {
+            "en": "Planned summaries, tests or coding",
+            "bn": "পরিকল্পিত সারাংশ, test বা coding"
+          }
+        ],
+        [
+          {
+            "en": "Risks",
+            "bn": "ঝুঁকি"
+          },
+          {
+            "en": "Bias, ethics and validity",
+            "bn": "পক্ষপাত, নৈতিকতা ও validity"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A design mistake often cannot be repaired by clever analysis after the data are collected.",
+        "bn": "নকশার ভুল ডেটা সংগ্রহের পর চতুর বিশ্লেষণে প্রায়ই শোধরানো যায় না।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Start with the research question.",
+          "bn": "গবেষণা প্রশ্ন দিয়ে শুরু করুন।"
+        },
+        {
+          "en": "Choose quantitative, qualitative or mixed evidence.",
+          "bn": "পরিমাণগত, গুণগত বা মিশ্র প্রমাণ বাছুন।"
+        },
+        {
+          "en": "Fill in every part in the table.",
+          "bn": "টেবিলের প্রতিটি অংশ পূরণ করুন।"
+        },
+        {
+          "en": "Ask what else could explain a likely result.",
+          "bn": "সম্ভাব্য ফলের অন্য কী ব্যাখ্যা হতে পারে ভাবুন।"
+        },
+        {
+          "en": "Pilot the procedure and revise before the main study.",
+          "bn": "মূল গবেষণার আগে pilot করে সংশোধন করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A one-page design (teaching scenario)",
+        "bn": "এক পাতার নকশা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Question: does a code review checklist help students find defects? Unit: one student reviewing one program. Comparison: with and without the checklist, assigned at random. Measure: number of seeded defects found in 20 minutes. Analysis: compare group distributions. Risk: students share the checklist, so sessions run at the same time.",
+        "bn": "প্রশ্ন: code review checklist কি ত্রুটি খুঁজতে সাহায্য করে? একক: একজন শিক্ষার্থীর একটি প্রোগ্রাম রিভিউ। তুলনা: দৈবভাবে ভাগ করে checklist সহ ও ছাড়া। মেট্রিক: ২০ মিনিটে ইচ্ছা করে রাখা কয়টি ত্রুটি পাওয়া গেল। বিশ্লেষণ: দুই দলের বণ্টন তুলনা। ঝুঁকি: checklist ভাগাভাগি, তাই একই সময়ে সেশন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Collecting data first and inventing a question later.",
+          "bn": "আগে ডেটা নিয়ে পরে প্রশ্ন বানানো।"
+        },
+        {
+          "en": "Comparing groups that differ in many ways.",
+          "bn": "অনেক দিক থেকে ভিন্ন দলের তুলনা।"
+        },
+        {
+          "en": "Having no plan for analysis.",
+          "bn": "বিশ্লেষণের পরিকল্পনা না থাকা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Every question has evidence and an analysis.",
+          "bn": "প্রতিটি প্রশ্নের প্রমাণ ও বিশ্লেষণ আছে।"
+        },
+        {
+          "en": "The comparison is fair.",
+          "bn": "তুলনাটি ন্যায্য।"
+        },
+        {
+          "en": "Ethics needs are checked.",
+          "bn": "নৈতিক অনুমোদনের প্রয়োজন যাচাই করা।"
+        },
+        {
+          "en": "A pilot is planned.",
+          "bn": "pilot পরিকল্পিত।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Definitions of research and development (US National Science Foundation)",
+            "bn": "গবেষণা ও উন্নয়নের সংজ্ঞা (US National Science Foundation)"
+          },
+          "url": "https://ncses.nsf.gov/pubs/ncses22209",
+          "note": {
+            "en": "Quotes the OECD Frascati Manual definitions",
+            "bn": "OECD-এর Frascati Manual-এর সংজ্ঞা উদ্ধৃত করা আছে"
+          }
+        },
+        {
+          "label": {
+            "en": "Experimental Design",
+            "bn": "পরীক্ষণ নকশা (Experimental Design)"
+          },
+          "url": "/sections/037-experimental-design"
+        },
+        {
+          "label": {
+            "en": "Threats to Validity",
+            "bn": "বৈধতার ঝুঁকি (Threats to Validity)"
+          },
+          "url": "/sections/047-threats-to-validity"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-033",
+  "related": [
+    "015-research-questions",
+    "034-qualitative-methods",
+    "035-quantitative-methods",
+    "037-experimental-design"
+  ],
+  "updated": "2026-11-28"
+}

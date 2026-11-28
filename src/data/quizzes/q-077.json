@@ -1,0 +1,81 @@
+{
+  "id": "q-077",
+  "sectionId": "077-paraphrasing",
+  "questions": [
+    {
+      "question": {
+        "en": "Does a paraphrase need a citation?",
+        "bn": "paraphrase-এ সাইটেশন লাগে?"
+      },
+      "options": [
+        {
+          "en": "No",
+          "bn": "না"
+        },
+        {
+          "en": "Only if it is in English",
+          "bn": "ইংরেজি হলেই"
+        },
+        {
+          "en": "Yes",
+          "bn": "হ্যাঁ"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "The idea came from the source.",
+        "bn": "ভাবনাটি উৎস থেকে এসেছে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What is a good technique?",
+        "bn": "ভালো কৌশল কোনটি?"
+      },
+      "options": [
+        {
+          "en": "Replace every third word",
+          "bn": "প্রতি তৃতীয় শব্দ বদল"
+        },
+        {
+          "en": "Write from understanding, then compare",
+          "bn": "বুঝে লিখে পরে মেলানো"
+        },
+        {
+          "en": "Reorder letters",
+          "bn": "অক্ষর ওলটানো"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Writing from memory of the meaning avoids copied structure.",
+        "bn": "অর্থ মনে রেখে লিখলে গঠন কপি হয় না।"
+      }
+    },
+    {
+      "question": {
+        "en": "The source says \"may reduce\". What should you write?",
+        "bn": "মূলে \"কমাতে পারে\"। কী লিখবেন?"
+      },
+      "options": [
+        {
+          "en": "Keep the uncertainty",
+          "bn": "অনিশ্চয়তা রাখবেন"
+        },
+        {
+          "en": "\"always eliminates\"",
+          "bn": "\"সব সময় দূর করে\""
+        },
+        {
+          "en": "\"proves\"",
+          "bn": "\"প্রমাণ করে\""
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "A paraphrase must not strengthen the claim.",
+        "bn": "paraphrase দাবির জোর বাড়াবে না।"
+      }
+    }
+  ]
+}

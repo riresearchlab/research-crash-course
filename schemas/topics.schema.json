@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "topics.schema.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "title": {
+        "$ref": "common.schema.json#/definitions/text"
+      },
+      "description": {
+        "$ref": "common.schema.json#/definitions/text"
+      },
+      "caseStudiesSection": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "researchSection": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    },
+    "required": [
+      "id",
+      "title",
+      "description",
+      "caseStudiesSection",
+      "researchSection"
+    ],
+    "additionalProperties": false
+  }
+}

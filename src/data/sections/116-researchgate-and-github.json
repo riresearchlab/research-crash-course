@@ -1,0 +1,266 @@
+{
+  "id": "116-researchgate-and-github",
+  "number": 116,
+  "module": "career-and-resources",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "ResearchGate and GitHub",
+    "bn": "ResearchGate ও GitHub"
+  },
+  "summary": {
+    "en": "Using ResearchGate and GitHub to share work responsibly.",
+    "bn": "ResearchGate ও GitHub-এ দায়িত্বশীলভাবে কাজ শেয়ার।"
+  },
+  "level": "beginner",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "ResearchGate is a networking site where researchers list work and ask questions. GitHub hosts code with version history. Both are optional commercial services; they do not replace publication, ORCID or your institution's repository.",
+        "bn": "ResearchGate গবেষকদের নেটওয়ার্কিং সাইট, যেখানে কাজ তালিকা ও প্রশ্ন করা যায়। GitHub version history-সহ কোড রাখে। দুটিই ঐচ্ছিক বাণিজ্যিক সেবা; প্রকাশনা, ORCID বা প্রাতিষ্ঠানিক repository-র বিকল্প নয়।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "What to share where",
+        "bn": "কোথায় কী"
+      },
+      "headers": [
+        {
+          "en": "Item",
+          "bn": "বিষয়"
+        },
+        {
+          "en": "Suitable place",
+          "bn": "উপযুক্ত স্থান"
+        },
+        {
+          "en": "Check first",
+          "bn": "আগে যাচাই"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Code",
+            "bn": "কোড"
+          },
+          {
+            "en": "GitHub or a similar host",
+            "bn": "GitHub বা সমজাতীয়"
+          },
+          {
+            "en": "Licence, secrets, permission",
+            "bn": "licence, গোপন তথ্য, অনুমতি"
+          }
+        ],
+        [
+          {
+            "en": "Paper copy",
+            "bn": "পেপারের কপি"
+          },
+          {
+            "en": "Repository or profile",
+            "bn": "repository বা প্রোফাইল"
+          },
+          {
+            "en": "Publisher's sharing policy",
+            "bn": "প্রকাশকের sharing নীতি"
+          }
+        ],
+        [
+          {
+            "en": "Dataset",
+            "bn": "Dataset"
+          },
+          {
+            "en": "A research data repository",
+            "bn": "গবেষণা ডেটা repository"
+          },
+          {
+            "en": "Consent, privacy, licence",
+            "bn": "সম্মতি, গোপনীয়তা, licence"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Clear, runnable code and honest profiles let others check and build on your work, and show your skills to supervisors.",
+        "bn": "পরিষ্কার, চালানো যায় এমন কোড ও সৎ প্রোফাইল অন্যকে যাচাই ও ব্যবহার করতে দেয় এবং সুপারভাইজারকে আপনার দক্ষতা দেখায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Ask your supervisor and co-authors before sharing.",
+          "bn": "শেয়ারের আগে সুপারভাইজার ও সহলেখকদের জিজ্ঞেস করুন।"
+        },
+        {
+          "en": "Add a README with purpose, setup and how to reproduce results.",
+          "bn": "উদ্দেশ্য, setup ও ফল পুনরুৎপাদনের নিয়মসহ README দিন।"
+        },
+        {
+          "en": "Choose a licence.",
+          "bn": "একটি licence বাছুন।"
+        },
+        {
+          "en": "Remove passwords, keys and personal data, including from history.",
+          "bn": "password, key ও ব্যক্তিগত তথ্য history থেকেও সরান।"
+        },
+        {
+          "en": "Tag the version used in the paper and archive it if a DOI is needed, for example through Zenodo.",
+          "bn": "পেপারে ব্যবহৃত version tag করুন; DOI লাগলে archive করুন, যেমন Zenodo-তে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "README outline",
+        "bn": "README কাঠামো"
+      },
+      "text": {
+        "en": "A short README answers what the project is, how to run it and how to cite it.",
+        "bn": "ছোট README জানায় প্রকল্পটি কী, কীভাবে চালাবেন ও কীভাবে cite করবেন।"
+      }
+    },
+    {
+      "type": "code",
+      "language": "text",
+      "code": "# Project title\nWhat it does and which paper it supports\n## Setup\nRequired versions and install steps\n## Reproduce\nCommands, data source, expected outputs\n## Licence and citation",
+      "caption": {
+        "en": "A README outline",
+        "bn": "README কাঠামো"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Uploading a publisher PDF without permission.",
+          "bn": "অনুমতি ছাড়া প্রকাশকের PDF upload।"
+        },
+        {
+          "en": "Committing passwords or private data.",
+          "bn": "password বা ব্যক্তিগত ডেটা commit।"
+        },
+        {
+          "en": "Sharing code with no instructions.",
+          "bn": "নির্দেশনা ছাড়া কোড শেয়ার।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Permission obtained.",
+          "bn": "অনুমতি নেওয়া।"
+        },
+        {
+          "en": "README and licence added.",
+          "bn": "README ও licence আছে।"
+        },
+        {
+          "en": "No secrets or personal data.",
+          "bn": "গোপন বা ব্যক্তিগত তথ্য নেই।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "GitHub",
+            "bn": "GitHub"
+          },
+          "url": "https://github.com"
+        },
+        {
+          "label": {
+            "en": "ResearchGate",
+            "bn": "ResearchGate"
+          },
+          "url": "https://www.researchgate.net"
+        },
+        {
+          "label": {
+            "en": "Zenodo research repository",
+            "bn": "Zenodo গবেষণা repository"
+          },
+          "url": "https://zenodo.org"
+        },
+        {
+          "label": {
+            "en": "Reproducibility",
+            "bn": "পুনরুৎপাদনযোগ্যতা (Reproducibility)"
+          },
+          "url": "/sections/046-reproducibility"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-116",
+  "related": [
+    "114-orcid",
+    "118-promoting-your-research",
+    "046-reproducibility"
+  ],
+  "updated": "2026-11-28"
+}

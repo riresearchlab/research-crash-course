@@ -1,0 +1,81 @@
+{
+  "id": "q-019",
+  "sectionId": "019-scope-and-feasibility",
+  "questions": [
+    {
+      "question": {
+        "en": "What is scope?",
+        "bn": "Scope কী?"
+      },
+      "options": [
+        {
+          "en": "The number of authors",
+          "bn": "লেখকের সংখ্যা"
+        },
+        {
+          "en": "What the study includes and excludes",
+          "bn": "গবেষণায় কী থাকবে ও কী থাকবে না"
+        },
+        {
+          "en": "The font used",
+          "bn": "ব্যবহৃত ফন্ট"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Scope sets the boundaries of claims and work.",
+        "bn": "Scope কাজ ও দাবির সীমানা ঠিক করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why run a pilot?",
+        "bn": "pilot কেন চালাবেন?"
+      },
+      "options": [
+        {
+          "en": "To find practical problems early",
+          "bn": "বাস্তব সমস্যা আগে ধরতে"
+        },
+        {
+          "en": "To publish final results immediately",
+          "bn": "সাথে সাথে চূড়ান্ত ফল প্রকাশ করতে"
+        },
+        {
+          "en": "To avoid keeping records",
+          "bn": "নথি না রাখতে"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "A small end-to-end run reveals problems while change is cheap.",
+        "bn": "শুরু-থেকে-শেষ ছোট পরীক্ষায় সমস্যা আগেভাগে ধরা পড়ে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What is a good response to an oversized plan?",
+        "bn": "পরিকল্পনা বেশি বড় হলে কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Report work that was not done",
+          "bn": "না-করা কাজ রিপোর্ট করা"
+        },
+        {
+          "en": "Drop the evaluation",
+          "bn": "মূল্যায়ন বাদ দেওয়া"
+        },
+        {
+          "en": "Narrow it and record what is excluded",
+          "bn": "ছোট করে কী বাদ গেল লিখে রাখা"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "A smaller, well-tested study is more useful than an unfinished large one.",
+        "bn": "অসমাপ্ত বড় কাজের চেয়ে ভালোভাবে যাচাই করা ছোট কাজ বেশি মূল্যবান।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "q-107",
+  "sectionId": "107-cover-letter",
+  "questions": [
+    {
+      "question": {
+        "en": "What should a cover letter show?",
+        "bn": "cover letter কী দেখাবে?"
+      },
+      "options": [
+        {
+          "en": "The whole paper",
+          "bn": "পুরো পেপার"
+        },
+        {
+          "en": "Personal life story",
+          "bn": "ব্যক্তিগত জীবনকাহিনি"
+        },
+        {
+          "en": "The contribution, fit and required declarations",
+          "bn": "অবদান, মিল ও প্রয়োজনীয় ঘোষণা"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Editors need a focused introduction.",
+        "bn": "সম্পাদকের দরকার সংক্ষিপ্ত, কেন্দ্রীভূত পরিচয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "An earlier conference version exists. What do you do?",
+        "bn": "আগে কনফারেন্স সংস্করণ আছে। কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Omit it",
+          "bn": "বাদ দেওয়া"
+        },
+        {
+          "en": "Disclose it and explain the new work",
+          "bn": "জানিয়ে নতুন অংশ ব্যাখ্যা"
+        },
+        {
+          "en": "Deny it",
+          "bn": "অস্বীকার করা"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Editors must know about overlap.",
+        "bn": "overlap সম্পাদকের জানা চাই।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which mistake is common when reusing a letter?",
+        "bn": "চিঠি পুনর্ব্যবহারে প্রচলিত ভুল কী?"
+      },
+      "options": [
+        {
+          "en": "Leaving another journal's name",
+          "bn": "অন্য জার্নালের নাম থেকে যাওয়া"
+        },
+        {
+          "en": "Signing it",
+          "bn": "স্বাক্ষর করা"
+        },
+        {
+          "en": "Giving an email",
+          "bn": "ইমেইল দেওয়া"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Proofread every detail.",
+        "bn": "প্রতিটি তথ্য যাচাই করুন।"
+      }
+    }
+  ]
+}

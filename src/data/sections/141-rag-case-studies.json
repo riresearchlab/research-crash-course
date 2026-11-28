@@ -1,0 +1,49 @@
+{
+  "id": "141-rag-case-studies",
+  "number": 141,
+  "module": "focus-areas",
+  "kind": "focus",
+  "status": "ready",
+  "title": {
+    "en": "RAG: Case Studies",
+    "bn": "RAG: কেস স্টাডি"
+  },
+  "summary": {
+    "en": "Twelve teaching scenarios for studying Retrieval-Augmented Generation (RAG), each with a question, method, data, metrics and an idea to extend it.",
+    "bn": "Retrieval-Augmented Generation (RAG) শেখার জন্য বারোটি শিক্ষামূলক দৃশ্যকল্প; প্রতিটিতে আছে গবেষণা প্রশ্ন, পদ্ধতি, ডেটা, metric ও বিস্তারের ধারণা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 25,
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A RAG system first retrieves passages from a document collection and then asks a language model to answer using those passages. This makes it a good topic for student research: you can change one part, such as the retriever, and measure what happens.",
+        "bn": "RAG সিস্টেম প্রথমে নথির সংগ্রহ থেকে প্রাসঙ্গিক অনুচ্ছেদ খুঁজে আনে, তারপর সেই অনুচ্ছেদ ব্যবহার করে ভাষা মডেলকে (language model) উত্তর দিতে বলে। শিক্ষার্থী গবেষণার জন্য এটি ভালো বিষয়: retriever-এর মতো একটি অংশ বদলে ফলাফল মাপা যায়।"
+      }
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": {
+        "en": "These are teaching scenarios",
+        "bn": "এগুলো শিক্ষামূলক দৃশ্যকল্প"
+      },
+      "text": {
+        "en": "They are not reports of real deployments and contain no results. Use them to practise planning a study. Check licences, consent and ethics rules before collecting any data.",
+        "bn": "এগুলো বাস্তবে চালু কোনো সিস্টেমের প্রতিবেদন নয় এবং এতে কোনো ফলাফল নেই। গবেষণা পরিকল্পনার অনুশীলনে ব্যবহার করুন। ডেটা সংগ্রহের আগে license, সম্মতি ও নৈতিকতার নিয়ম যাচাই করুন।"
+      }
+    }
+  ],
+  "quizId": "",
+  "related": [
+    "142-rag-existing-research",
+    "013-identifying-research-gaps",
+    "045-baselines-and-ablation-studies"
+  ],
+  "updated": "2026-11-27",
+  "focus": {
+    "topic": "rag",
+    "type": "case-studies"
+  }
+}

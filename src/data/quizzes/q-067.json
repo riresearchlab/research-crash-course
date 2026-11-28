@@ -1,0 +1,81 @@
+{
+  "id": "q-067",
+  "sectionId": "067-limitations",
+  "questions": [
+    {
+      "question": {
+        "en": "Which limitation statement is most useful?",
+        "bn": "কোন বিবৃতি সবচেয়ে কাজের?"
+      },
+      "options": [
+        {
+          "en": "Nothing is perfect",
+          "bn": "কিছুই নিখুঁত নয়"
+        },
+        {
+          "en": "Tested only with Android phones, so iOS behaviour is unknown",
+          "bn": "শুধু Android-এ পরীক্ষা, তাই iOS-এ আচরণ অজানা"
+        },
+        {
+          "en": "We were busy",
+          "bn": "আমরা ব্যস্ত ছিলাম"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "It names the restriction and consequence.",
+        "bn": "এতে সীমা ও পরিণতি আছে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should follow from a major limit?",
+        "bn": "বড় সীমা থাকলে কী করা উচিত?"
+      },
+      "options": [
+        {
+          "en": "Narrow the claims",
+          "bn": "দাবি সীমিত করা"
+        },
+        {
+          "en": "Enlarge the claims",
+          "bn": "দাবি বাড়ানো"
+        },
+        {
+          "en": "Remove the data section",
+          "bn": "ডেটা অংশ বাদ"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Claims must fit the evidence.",
+        "bn": "দাবি প্রমাণ অনুযায়ী হতে হবে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Does a good study have limitations?",
+        "bn": "ভালো গবেষণায় কি সীমাবদ্ধতা থাকে?"
+      },
+      "options": [
+        {
+          "en": "No",
+          "bn": "না"
+        },
+        {
+          "en": "Only rejected ones",
+          "bn": "শুধু বাতিল হওয়াগুলোতে"
+        },
+        {
+          "en": "Yes, and it states them",
+          "bn": "হ্যাঁ, এবং তা বলে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "All evidence has boundaries.",
+        "bn": "সব প্রমাণের সীমা আছে।"
+      }
+    }
+  ]
+}

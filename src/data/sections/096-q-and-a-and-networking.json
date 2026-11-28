@@ -1,0 +1,198 @@
+{
+  "id": "096-q-and-a-and-networking",
+  "number": 96,
+  "module": "conferences",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Q&A and Networking",
+    "bn": "প্রশ্নোত্তর ও নেটওয়ার্কিং"
+  },
+  "summary": {
+    "en": "Answering questions calmly and making respectful research contacts.",
+    "bn": "শান্তভাবে প্রশ্নের উত্তর এবং সম্মানজনক গবেষণা-যোগাযোগ গড়া।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Questions after a talk show what people understood and where they doubt. Networking means building honest professional contact around shared interests. Neither needs perfect English or a famous institution; it needs preparation and courtesy.",
+        "bn": "talk-এর পরের প্রশ্ন দেখায় মানুষ কী বুঝেছেন ও কোথায় সন্দেহ। Networking মানে অভিন্ন আগ্রহ ঘিরে সৎ পেশাগত যোগাযোগ। এর জন্য নিখুঁত ইংরেজি বা নামী প্রতিষ্ঠান নয়, দরকার প্রস্তুতি ও সৌজন্য।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Feedback and contacts from a conference can improve the next version of your work and open collaboration.",
+        "bn": "কনফারেন্সের মতামত ও পরিচয় কাজের পরের সংস্করণ ভালো করে ও সহযোগিতার পথ খোলে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Prepare answers to likely questions and keep backup slides.",
+          "bn": "সম্ভাব্য প্রশ্নের উত্তর ও backup স্লাইড রাখুন।"
+        },
+        {
+          "en": "Listen to the whole question; repeat or rephrase it.",
+          "bn": "পুরো প্রশ্ন শুনুন; পুনরায় বলুন।"
+        },
+        {
+          "en": "Answer briefly and say what the evidence supports.",
+          "bn": "সংক্ষেপে উত্তর দিন, প্রমাণ যতটুকু বলে ততটুকু।"
+        },
+        {
+          "en": "If you do not know, say so and offer to follow up.",
+          "bn": "না জানলে স্বীকার করুন ও পরে জানানোর প্রস্তাব দিন।"
+        },
+        {
+          "en": "Introduce yourself in two sentences and ask about others' work.",
+          "bn": "দুই বাক্যে পরিচয় দিন ও অন্যের কাজ জানতে চান।"
+        },
+        {
+          "en": "Send a short, specific follow-up within a few days.",
+          "bn": "কয়েক দিনের মধ্যে ছোট, নির্দিষ্ট follow-up পাঠান।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Useful sentences (illustrative)",
+        "bn": "কাজের বাক্য (উদাহরণ)"
+      },
+      "text": {
+        "en": "\"That is a good point; we did not test that setting.\" \"May I explain it with one backup slide?\" \"I enjoyed your talk on evaluation. Could I ask how you chose the baseline?\"",
+        "bn": "\"ভালো প্রশ্ন; আমরা ওই পরিস্থিতি পরীক্ষা করিনি।\" \"একটি backup স্লাইড দিয়ে বোঝাতে পারি?\" \"মূল্যায়ন নিয়ে আপনার talk ভালো লেগেছে। baseline কীভাবে বাছলেন?\""
+      }
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": {
+        "en": "A follow-up that gets read",
+        "bn": "যে follow-up পড়া হয়"
+      },
+      "text": {
+        "en": "Say where you met, name the topic discussed and ask for one small thing, if anything.",
+        "bn": "কোথায় দেখা হয়েছিল ও কী নিয়ে কথা হয়েছিল লিখুন, কিছু চাইলে ছোট একটি বিষয় চান।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Guessing an answer to avoid saying \"I don't know\".",
+          "bn": "\"জানি না\" এড়াতে আন্দাজে উত্তর।"
+        },
+        {
+          "en": "Arguing with the questioner.",
+          "bn": "প্রশ্নকর্তার সাথে তর্ক।"
+        },
+        {
+          "en": "Asking a new contact immediately for a large favour.",
+          "bn": "প্রথম পরিচয়েই বড় অনুরোধ।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Backup slides are ready.",
+          "bn": "backup স্লাইড প্রস্তুত।"
+        },
+        {
+          "en": "A short introduction is practised.",
+          "bn": "ছোট পরিচিতি অনুশীলিত।"
+        },
+        {
+          "en": "Notes from questions are recorded.",
+          "bn": "প্রশ্নের নোট রাখা।"
+        },
+        {
+          "en": "Follow-ups are sent.",
+          "bn": "follow-up পাঠানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Emailing Professors",
+            "bn": "অধ্যাপকদের ইমেইল করা"
+          },
+          "url": "/sections/122-emailing-professors"
+        },
+        {
+          "label": {
+            "en": "Presentation Slides",
+            "bn": "প্রেজেন্টেশন স্লাইড"
+          },
+          "url": "/sections/094-presentation-slides"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-096",
+  "related": [
+    "094-presentation-slides",
+    "095-poster-design",
+    "122-emailing-professors"
+  ],
+  "updated": "2026-11-28"
+}

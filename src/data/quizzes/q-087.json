@@ -1,0 +1,81 @@
+{
+  "id": "q-087",
+  "sectionId": "087-top-nlp-and-computer-vision-conferences",
+  "questions": [
+    {
+      "question": {
+        "en": "What is a good first search for NLP papers?",
+        "bn": "NLP পেপারের জন্য ভালো প্রথম খোঁজ কোনটি?"
+      },
+      "options": [
+        {
+          "en": "ACL Anthology",
+          "bn": "ACL Anthology"
+        },
+        {
+          "en": "A recipe site",
+          "bn": "রান্নার সাইট"
+        },
+        {
+          "en": "A shopping catalogue",
+          "bn": "কেনাকাটার তালিকা"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "It collects many language processing venues.",
+        "bn": "এতে বহু language processing venue-র পেপার আছে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Does a workshop automatically carry its host's rank?",
+        "bn": "workshop কি আয়োজক কনফারেন্সের র‍্যাঙ্ক পায়?"
+      },
+      "options": [
+        {
+          "en": "Yes",
+          "bn": "হ্যাঁ"
+        },
+        {
+          "en": "Only online",
+          "bn": "শুধু অনলাইনে"
+        },
+        {
+          "en": "No",
+          "bn": "না"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Workshops are separate events.",
+        "bn": "workshop আলাদা আয়োজন।"
+      }
+    },
+    {
+      "question": {
+        "en": "What must a dataset paper explain?",
+        "bn": "dataset পেপারে কী ব্যাখ্যা করতেই হয়?"
+      },
+      "options": [
+        {
+          "en": "Only its file size",
+          "bn": "শুধু ফাইলের আকার"
+        },
+        {
+          "en": "How data were collected and annotated, and their rights",
+          "bn": "ডেটা সংগ্রহ, annotation ও অধিকার"
+        },
+        {
+          "en": "The authors' hobbies",
+          "bn": "লেখকদের শখ"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Without that, others cannot judge or reuse the data.",
+        "bn": "এ ছাড়া অন্যরা ডেটা বিচার বা ব্যবহার করতে পারেন না।"
+      }
+    }
+  ]
+}

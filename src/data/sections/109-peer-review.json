@@ -1,0 +1,239 @@
+{
+  "id": "109-peer-review",
+  "number": 109,
+  "module": "journals-and-publishing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Peer Review",
+    "bn": "পিয়ার রিভিউ (Peer Review)"
+  },
+  "summary": {
+    "en": "How peer review works, what the decisions mean and what stays confidential.",
+    "bn": "peer review কীভাবে চলে, সিদ্ধান্তগুলোর অর্থ ও কী গোপন থাকে।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Peer review is assessment of a manuscript by people with relevant expertise. It advises the editor on soundness, originality, clarity and fit. It improves many papers but cannot guarantee that every published result is correct.",
+        "bn": "peer review হলো প্রাসঙ্গিক বিশেষজ্ঞদের দিয়ে পাণ্ডুলিপি মূল্যায়ন। এটি সম্পাদককে সঠিকতা, মৌলিকত্ব, স্পষ্টতা ও উপযুক্ততা নিয়ে পরামর্শ দেয়। এতে অনেক পেপার ভালো হয়, তবে প্রকাশিত সব ফল সঠিক হওয়ার নিশ্চয়তা দেয় না।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Review models",
+        "bn": "রিভিউয়ের ধরন"
+      },
+      "headers": [
+        {
+          "en": "Model",
+          "bn": "ধরন"
+        },
+        {
+          "en": "Who knows whom",
+          "bn": "কে কাকে জানেন"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Single-anonymous",
+            "bn": "Single-anonymous"
+          },
+          {
+            "en": "Reviewers know authors; authors do not know reviewers",
+            "bn": "রিভিউয়ার লেখক জানেন, লেখক রিভিউয়ার জানেন না"
+          }
+        ],
+        [
+          {
+            "en": "Double-anonymous",
+            "bn": "Double-anonymous"
+          },
+          {
+            "en": "Identities are hidden from both sides",
+            "bn": "দুই পক্ষের পরিচয় গোপন"
+          }
+        ],
+        [
+          {
+            "en": "Open",
+            "bn": "Open"
+          },
+          {
+            "en": "Identities or reports are disclosed, in varying ways",
+            "bn": "পরিচয় বা রিপোর্ট নানা মাত্রায় প্রকাশ্য"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Knowing the process helps you respond sensibly and review others fairly later.",
+        "bn": "প্রক্রিয়া জানলে বিবেচনার সাথে জবাব দেওয়া ও পরে অন্যের কাজ ন্যায্যভাবে রিভিউ করা সহজ হয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Read the decision letter and all reports calmly.",
+          "bn": "শান্তভাবে সিদ্ধান্তপত্র ও সব রিপোর্ট পড়ুন।"
+        },
+        {
+          "en": "Identify the decision: accept, minor revision, major revision or reject.",
+          "bn": "সিদ্ধান্ত চিনুন: accept, minor revision, major revision বা reject।"
+        },
+        {
+          "en": "Separate factual errors, requests and suggestions.",
+          "bn": "তথ্যভুল, অনুরোধ ও পরামর্শ আলাদা করুন।"
+        },
+        {
+          "en": "Discuss with co-authors and plan changes.",
+          "bn": "সহলেখকদের সাথে আলোচনা করে পরিবর্তন ঠিক করুন।"
+        },
+        {
+          "en": "Note the revision deadline.",
+          "bn": "সংশোধনের সময়সীমা টুকুন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": {
+        "en": "Confidentiality when you review",
+        "bn": "রিভিউ করলে গোপনীয়তা"
+      },
+      "text": {
+        "en": "A manuscript under review is confidential. Do not share it, use its ideas or upload it to public AI tools; follow the venue's policy.",
+        "bn": "রিভিউয়ের পাণ্ডুলিপি গোপনীয়। শেয়ার করবেন না, ভাবনা ব্যবহার করবেন না, পাবলিক AI টুলে upload করবেন না; venue-র নীতি মানুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Reading a report (teaching scenario)",
+        "bn": "রিপোর্ট পড়া (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A comment says \"The evaluation is unconvincing.\" The authors ask what evidence is missing: baseline, data size or statistical test. They answer the specific weakness instead of arguing with the tone.",
+        "bn": "মন্তব্য: \"মূল্যায়ন বিশ্বাসযোগ্য নয়।\" লেখকেরা খোঁজেন কোন প্রমাণ নেই: baseline, ডেটার আকার না statistical test। সুর নিয়ে তর্ক না করে নির্দিষ্ট দুর্বলতার জবাব দেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Treating \"major revision\" as rejection.",
+          "bn": "\"major revision\"-কে বাতিল ভাবা।"
+        },
+        {
+          "en": "Replying while angry.",
+          "bn": "রাগের মাথায় উত্তর।"
+        },
+        {
+          "en": "Trying to guess and contact reviewers.",
+          "bn": "রিভিউয়ার আন্দাজ করে যোগাযোগ।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Decision and deadline understood.",
+          "bn": "সিদ্ধান্ত ও সময়সীমা বোঝা।"
+        },
+        {
+          "en": "Comments grouped.",
+          "bn": "মন্তব্য ভাগ করা।"
+        },
+        {
+          "en": "Co-authors involved.",
+          "bn": "সহলেখক যুক্ত।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Committee on Publication Ethics (COPE), which publishes reviewer guidance",
+            "bn": "Committee on Publication Ethics (COPE), রিভিউয়ার নির্দেশিকা প্রকাশ করে"
+          },
+          "url": "https://publicationethics.org"
+        },
+        {
+          "label": {
+            "en": "Responding to Reviewers",
+            "bn": "রিভিউয়ারদের জবাব দেওয়া"
+          },
+          "url": "/sections/110-responding-to-reviewers"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-109",
+  "related": [
+    "110-responding-to-reviewers",
+    "111-handling-rejection",
+    "108-submission-process"
+  ],
+  "updated": "2026-11-28"
+}

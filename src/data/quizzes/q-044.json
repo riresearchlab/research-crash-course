@@ -1,0 +1,81 @@
+{
+  "id": "q-044",
+  "sectionId": "044-proposed-method-and-workflow-diagrams",
+  "questions": [
+    {
+      "question": {
+        "en": "What should a workflow diagram match?",
+        "bn": "workflow diagram কীসের সাথে মিলবে?"
+      },
+      "options": [
+        {
+          "en": "Another paper's method",
+          "bn": "অন্য পেপারের পদ্ধতি"
+        },
+        {
+          "en": "An advertisement",
+          "bn": "বিজ্ঞাপন"
+        },
+        {
+          "en": "The written method",
+          "bn": "লিখিত পদ্ধতি"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Text and figure must describe the same process.",
+        "bn": "লেখা ও চিত্র একই প্রক্রিয়া বলবে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why not rely on colour alone?",
+        "bn": "শুধু রঙের ওপর নির্ভর নয় কেন?"
+      },
+      "options": [
+        {
+          "en": "Colour is illegal",
+          "bn": "রং বেআইনি"
+        },
+        {
+          "en": "Some readers or grey printing cannot distinguish it",
+          "bn": "কিছু পাঠক বা সাদাকালো ছাপায় তা বোঝা যায় না"
+        },
+        {
+          "en": "Diagrams cannot have colour",
+          "bn": "diagram-এ রং চলে না"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "A second cue keeps the meaning clear.",
+        "bn": "দ্বিতীয় চিহ্ন অর্থ স্পষ্ট রাখে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What helps a crowded diagram?",
+        "bn": "ঠাসা diagram-এ কী সাহায্য করে?"
+      },
+      "options": [
+        {
+          "en": "Show main stages and explain details in text",
+          "bn": "প্রধান ধাপ দেখিয়ে খুঁটিনাটি লেখায়"
+        },
+        {
+          "en": "Shrink the font greatly",
+          "bn": "ফন্ট অনেক ছোট করা"
+        },
+        {
+          "en": "Add more arrows",
+          "bn": "আরও তীর যোগ"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Clarity matters more than completeness in one picture.",
+        "bn": "এক ছবিতে সব রাখার চেয়ে স্পষ্টতা বড়।"
+      }
+    }
+  ]
+}

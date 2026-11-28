@@ -1,0 +1,81 @@
+{
+  "id": "q-035",
+  "sectionId": "035-quantitative-methods",
+  "questions": [
+    {
+      "question": {
+        "en": "In \"does hint type change errors fixed?\", what is the dependent variable?",
+        "bn": "\"hint-এর ধরন কি ঠিক করা error বদলায়?\" নির্ভরশীল চলক কোনটি?"
+      },
+      "options": [
+        {
+          "en": "Hint type",
+          "bn": "hint-এর ধরন"
+        },
+        {
+          "en": "The university name",
+          "bn": "বিশ্ববিদ্যালয়ের নাম"
+        },
+        {
+          "en": "Errors fixed",
+          "bn": "ঠিক করা error"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "It is the measured outcome.",
+        "bn": "এটিই মাপা ফল।"
+      }
+    },
+    {
+      "question": {
+        "en": "What does reliability concern?",
+        "bn": "Reliability কী নিয়ে?"
+      },
+      "options": [
+        {
+          "en": "Popularity of the topic",
+          "bn": "বিষয়ের জনপ্রিয়তা"
+        },
+        {
+          "en": "Consistency of measurement",
+          "bn": "পরিমাপের সুসংগতি"
+        },
+        {
+          "en": "Number of authors",
+          "bn": "লেখকের সংখ্যা"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "A reliable measure behaves consistently under the same conditions.",
+        "bn": "নির্ভরযোগ্য মাপ একই শর্তে একই রকম আচরণ করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Programming language is which scale?",
+        "bn": "প্রোগ্রামিং ভাষা কোন স্কেল?"
+      },
+      "options": [
+        {
+          "en": "Nominal",
+          "bn": "Nominal"
+        },
+        {
+          "en": "Ratio",
+          "bn": "Ratio"
+        },
+        {
+          "en": "Interval",
+          "bn": "Interval"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The categories have no natural order.",
+        "bn": "শ্রেণিগুলোর স্বাভাবিক ক্রম নেই।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "q-038",
+  "sectionId": "038-survey-and-questionnaire-design",
+  "questions": [
+    {
+      "question": {
+        "en": "\"Is the site fast and attractive?\" What is the problem?",
+        "bn": "\"সাইটটি কি দ্রুত ও আকর্ষণীয়?\" সমস্যা কী?"
+      },
+      "options": [
+        {
+          "en": "It is too long",
+          "bn": "খুব লম্বা"
+        },
+        {
+          "en": "It has no problem",
+          "bn": "কোনো সমস্যা নেই"
+        },
+        {
+          "en": "It asks two things at once",
+          "bn": "একসাথে দুটি বিষয় জিজ্ঞেস করে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "A person may agree with only one part.",
+        "bn": "কেউ একটির সাথে একমত, অন্যটির সাথে নয় হতে পারেন।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why pilot a questionnaire?",
+        "bn": "প্রশ্নমালা pilot করবেন কেন?"
+      },
+      "options": [
+        {
+          "en": "To get the final results early",
+          "bn": "চূড়ান্ত ফল আগে পেতে"
+        },
+        {
+          "en": "To find misunderstandings before collection",
+          "bn": "সংগ্রহের আগে ভুল বোঝা ধরতে"
+        },
+        {
+          "en": "To avoid consent",
+          "bn": "সম্মতি এড়াতে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Pilot respondents reveal unclear wording.",
+        "bn": "pilot-এ অস্পষ্ট ভাষা ধরা পড়ে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which personal data should you collect?",
+        "bn": "কোন ব্যক্তিগত তথ্য নেবেন?"
+      },
+      "options": [
+        {
+          "en": "Only what the study needs",
+          "bn": "গবেষণায় যতটুকু দরকার"
+        },
+        {
+          "en": "Everything possible",
+          "bn": "যা পাওয়া যায় সব"
+        },
+        {
+          "en": "Passwords",
+          "bn": "পাসওয়ার্ড"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Collecting less reduces privacy risk.",
+        "bn": "কম তথ্য নিলে গোপনীয়তার ঝুঁকি কমে।"
+      }
+    }
+  ]
+}

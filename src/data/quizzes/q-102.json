@@ -1,0 +1,81 @@
+{
+  "id": "q-102",
+  "sectionId": "102-top-computer-science-journals",
+  "questions": [
+    {
+      "question": {
+        "en": "Is this journal list a ranking?",
+        "bn": "এই তালিকা কি র‍্যাঙ্কিং?"
+      },
+      "options": [
+        {
+          "en": "No, it is a starting list of examples",
+          "bn": "না, উদাহরণের প্রাথমিক তালিকা"
+        },
+        {
+          "en": "Yes, from best to worst",
+          "bn": "হ্যাঁ, সেরা থেকে খারাপ"
+        },
+        {
+          "en": "Yes, by fee",
+          "bn": "হ্যাঁ, ফি অনুযায়ী"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Current ranks must be checked separately.",
+        "bn": "চলতি র‍্যাঙ্ক আলাদা যাচাই করতে হয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should you read first on a journal site?",
+        "bn": "জার্নাল সাইটে প্রথমে কী পড়বেন?"
+      },
+      "options": [
+        {
+          "en": "Advertisements",
+          "bn": "বিজ্ঞাপন"
+        },
+        {
+          "en": "The cover colour",
+          "bn": "প্রচ্ছদের রং"
+        },
+        {
+          "en": "Aims and scope",
+          "bn": "Aims and scope"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Out-of-scope papers are rejected quickly.",
+        "bn": "scope-বহির্ভূত পেপার দ্রুত বাতিল হয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which journal on the list publishes surveys?",
+        "bn": "তালিকার কোন জার্নাল survey ছাপে?"
+      },
+      "options": [
+        {
+          "en": "ACM Transactions on Database Systems only",
+          "bn": "শুধু ACM Transactions on Database Systems"
+        },
+        {
+          "en": "ACM Computing Surveys",
+          "bn": "ACM Computing Surveys"
+        },
+        {
+          "en": "None",
+          "bn": "কোনোটি নয়"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Its name and scope are survey articles.",
+        "bn": "এর নাম ও scope-ই survey article।"
+      }
+    }
+  ]
+}

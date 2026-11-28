@@ -1,0 +1,81 @@
+{
+  "id": "q-030",
+  "sectionId": "030-critical-analysis-and-synthesis",
+  "questions": [
+    {
+      "question": {
+        "en": "Which criticism is most useful?",
+        "bn": "কোন সমালোচনা সবচেয়ে কাজের?"
+      },
+      "options": [
+        {
+          "en": "The test data come from one location only",
+          "bn": "test data শুধু এক জায়গার"
+        },
+        {
+          "en": "The paper is bad",
+          "bn": "পেপারটি বাজে"
+        },
+        {
+          "en": "I dislike the authors",
+          "bn": "লেখকদের পছন্দ করি না"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "It names a specific limit on the evidence.",
+        "bn": "এটি প্রমাণের নির্দিষ্ট সীমা দেখায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "What does synthesis do?",
+        "bn": "Synthesis কী করে?"
+      },
+      "options": [
+        {
+          "en": "Repeats one abstract",
+          "bn": "একটি abstract আবার লেখে"
+        },
+        {
+          "en": "Removes all citations",
+          "bn": "সব সাইটেশন সরায়"
+        },
+        {
+          "en": "Connects findings across studies",
+          "bn": "বিভিন্ন গবেষণার ফল যুক্ত করে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "It shows patterns and disagreements.",
+        "bn": "এটি ধারা ও মতভেদ দেখায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "How should an unproven explanation be worded?",
+        "bn": "অপ্রমাণিত ব্যাখ্যা কীভাবে লিখবেন?"
+      },
+      "options": [
+        {
+          "en": "As a certain fact",
+          "bn": "নিশ্চিত সত্য হিসেবে"
+        },
+        {
+          "en": "As a possibility, saying it was not tested",
+          "bn": "সম্ভাবনা হিসেবে, পরীক্ষা হয়নি জানিয়ে"
+        },
+        {
+          "en": "As another author's result",
+          "bn": "অন্য লেখকের ফল হিসেবে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Careful wording separates evidence from speculation.",
+        "bn": "সতর্ক ভাষা প্রমাণ ও অনুমান আলাদা করে।"
+      }
+    }
+  ]
+}

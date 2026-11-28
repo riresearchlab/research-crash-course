@@ -1,0 +1,81 @@
+{
+  "id": "q-101",
+  "sectionId": "101-impact-factor-citescore-and-sjr",
+  "questions": [
+    {
+      "question": {
+        "en": "Which metric uses a four-year window?",
+        "bn": "কোনটির চার বছরের window?"
+      },
+      "options": [
+        {
+          "en": "The two-year Journal Impact Factor",
+          "bn": "দুই বছরের Journal Impact Factor"
+        },
+        {
+          "en": "SJR",
+          "bn": "SJR"
+        },
+        {
+          "en": "CiteScore",
+          "bn": "CiteScore"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "SJR uses three years; the standard impact factor uses two.",
+        "bn": "SJR তিন বছর, প্রচলিত impact factor দুই বছর।"
+      }
+    },
+    {
+      "question": {
+        "en": "A journal metric directly measures what?",
+        "bn": "জার্নাল metric সরাসরি কী মাপে?"
+      },
+      "options": [
+        {
+          "en": "The correctness of each article",
+          "bn": "প্রতিটি article-এর সঠিকতা"
+        },
+        {
+          "en": "Citation patterns of the journal",
+          "bn": "জার্নালের সাইটেশন ধরন"
+        },
+        {
+          "en": "The author's honesty",
+          "bn": "লেখকের সততা"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "It is not a quality test of one paper.",
+        "bn": "এটি একটি পেপারের মানপরীক্ষা নয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "300 citations to 100 items gives what ratio?",
+        "bn": "১০০টি লেখায় ৩০০ সাইটেশন হলে অনুপাত কত?"
+      },
+      "options": [
+        {
+          "en": "3.0",
+          "bn": "3.0"
+        },
+        {
+          "en": "0.33",
+          "bn": "0.33"
+        },
+        {
+          "en": "200",
+          "bn": "200"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "300 divided by 100 is 3.",
+        "bn": "৩০০ ভাগ ১০০ সমান ৩।"
+      }
+    }
+  ]
+}

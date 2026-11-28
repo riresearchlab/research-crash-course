@@ -1,0 +1,197 @@
+{
+  "id": "025-accessing-papers-legally",
+  "number": 25,
+  "module": "literature-review",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Accessing Papers Legally",
+    "bn": "বৈধভাবে পেপার সংগ্রহ"
+  },
+  "summary": {
+    "en": "Legal ways to get full papers: library access, open access, author copies and polite requests.",
+    "bn": "পূর্ণ পেপার পাওয়ার বৈধ উপায়: লাইব্রেরি, open access, লেখকের কপি ও বিনীত অনুরোধ।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Many papers are free to read, and many others can be reached through an institution or the authors. Use sources that have the right to share them.",
+        "bn": "অনেক পেপার বিনামূল্যে পড়া যায়, আরও অনেকগুলো প্রতিষ্ঠান বা লেখকের মাধ্যমে পাওয়া যায়। যাদের শেয়ার করার অধিকার আছে সেই উৎস ব্যবহার করুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Lawful access respects publishers' and authors' terms and gives you the correct version to cite.",
+        "bn": "বৈধ উপায়ে প্রকাশক ও লেখকের শর্ত রক্ষা হয় এবং সাইট করার সঠিক সংস্করণ মেলে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Look for an open access or PDF link beside the search result.",
+          "bn": "সার্চ ফলের পাশে open access বা PDF লিংক দেখুন।"
+        },
+        {
+          "en": "Sign in through your university library or campus network.",
+          "bn": "বিশ্ববিদ্যালয়ের লাইব্রেরি বা ক্যাম্পাস নেটওয়ার্ক দিয়ে ঢুকুন।"
+        },
+        {
+          "en": "Ask the librarian about programmes such as Research4Life that serve eligible institutions.",
+          "bn": "যোগ্য প্রতিষ্ঠানের জন্য Research4Life-এর মতো কর্মসূচি নিয়ে গ্রন্থাগারিককে জিজ্ঞেস করুন।"
+        },
+        {
+          "en": "Check the author's page or institutional repository for an accepted version.",
+          "bn": "লেখকের পেজ বা প্রাতিষ্ঠানিক repository-তে accepted সংস্করণ খুঁজুন।"
+        },
+        {
+          "en": "Email the corresponding author and ask politely for a copy.",
+          "bn": "corresponding author-কে বিনীতভাবে ইমেইল করে কপি চান।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A short request (teaching scenario)",
+        "bn": "ছোট অনুরোধ (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Subject: Request for a copy of your paper. \"Dear Dr. Rahman, I am a student studying query optimisation. I could not access your paper titled [title]. If you are able to share a copy, I would be grateful. Regards, [name, university].\" The name and topic here are invented for illustration.",
+        "bn": "বিষয়: আপনার পেপারের কপির অনুরোধ। \"শ্রদ্ধেয় ড. রহমান, আমি query optimisation নিয়ে পড়া একজন শিক্ষার্থী। আপনার [শিরোনাম] পেপারটি পাইনি। কপি দেওয়া সম্ভব হলে কৃতজ্ঞ থাকব। বিনীত, [নাম, বিশ্ববিদ্যালয়]।\" নাম ও বিষয় কাল্পনিক।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Using websites that share papers without permission.",
+          "bn": "অনুমতি ছাড়া পেপার ছড়ানো সাইট ব্যবহার।"
+        },
+        {
+          "en": "Paying before checking free and library routes.",
+          "bn": "বিনামূল্যের ও লাইব্রেরির পথ না দেখেই টাকা দেওয়া।"
+        },
+        {
+          "en": "Sharing licensed PDFs publicly.",
+          "bn": "লাইসেন্সযুক্ত PDF প্রকাশ্যে ছড়ানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "I checked for an open version.",
+          "bn": "open সংস্করণ খুঁজেছি।"
+        },
+        {
+          "en": "I asked my library.",
+          "bn": "লাইব্রেরিতে খোঁজ নিয়েছি।"
+        },
+        {
+          "en": "I know which version I read.",
+          "bn": "কোন সংস্করণ পড়েছি জানি।"
+        },
+        {
+          "en": "I follow the licence terms.",
+          "bn": "লাইসেন্সের শর্ত মানি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Research4Life",
+            "bn": "Research4Life"
+          },
+          "url": "https://www.research4life.org",
+          "note": {
+            "en": "Check whether your institution is eligible",
+            "bn": "আপনার প্রতিষ্ঠান যোগ্য কি না দেখুন"
+          }
+        },
+        {
+          "label": {
+            "en": "Unpaywall",
+            "bn": "Unpaywall"
+          },
+          "url": "https://unpaywall.org",
+          "note": {
+            "en": "Finds legal open copies",
+            "bn": "বৈধ open কপি খোঁজে"
+          }
+        },
+        {
+          "label": {
+            "en": "Directory of Open Access Journals",
+            "bn": "Directory of Open Access Journals"
+          },
+          "url": "https://doaj.org"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-025",
+  "related": [
+    "023-research-databases",
+    "104-open-access-and-publication-fees",
+    "113-preprints-and-arxiv"
+  ],
+  "updated": "2026-11-28"
+}

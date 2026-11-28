@@ -1,0 +1,81 @@
+{
+  "id": "q-059",
+  "sectionId": "059-paper-structure-imrad",
+  "questions": [
+    {
+      "question": {
+        "en": "What does the M in IMRaD stand for?",
+        "bn": "IMRaD-এর M কী?"
+      },
+      "options": [
+        {
+          "en": "Money",
+          "bn": "Money"
+        },
+        {
+          "en": "Marks",
+          "bn": "Marks"
+        },
+        {
+          "en": "Methods",
+          "bn": "Methods"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "It stands for Introduction, Methods, Results and Discussion.",
+        "bn": "পূর্ণরূপ Introduction, Methods, Results and Discussion।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which part is usually finished last?",
+        "bn": "সাধারণত কোন অংশ শেষে চূড়ান্ত হয়?"
+      },
+      "options": [
+        {
+          "en": "Methods",
+          "bn": "Methods"
+        },
+        {
+          "en": "Abstract and title",
+          "bn": "Abstract ও শিরোনাম"
+        },
+        {
+          "en": "Data collection",
+          "bn": "ডেটা সংগ্রহ"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "They summarise the completed paper.",
+        "bn": "এগুলো সম্পূর্ণ পেপারের সারাংশ।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should you follow when structures differ?",
+        "bn": "গঠন ভিন্ন হলে কী অনুসরণ করবেন?"
+      },
+      "options": [
+        {
+          "en": "The venue's instructions",
+          "bn": "venue-র নির্দেশনা"
+        },
+        {
+          "en": "A random blog",
+          "bn": "যেকোনো blog"
+        },
+        {
+          "en": "No structure",
+          "bn": "কোনো গঠন নয়"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Each venue sets its own requirements.",
+        "bn": "প্রতিটি venue নিজের শর্ত দেয়।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": "072-latex-and-overleaf",
+  "number": 72,
+  "module": "paper-writing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "LaTeX and Overleaf",
+    "bn": "LaTeX ও Overleaf"
+  },
+  "summary": {
+    "en": "Starting a paper in LaTeX with Overleaf: structure, figures, references and common errors.",
+    "bn": "Overleaf-এ LaTeX দিয়ে পেপার শুরু: গঠন, চিত্র, রেফারেন্স ও সাধারণ error।"
+  },
+  "level": "beginner",
+  "readingMinutes": 7,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "LaTeX is a document preparation system in which you write text with commands and compile it to PDF. Overleaf is an online LaTeX editor that allows collaboration.",
+        "bn": "LaTeX এমন ব্যবস্থা যেখানে command-সহ লেখা compile করে PDF হয়। Overleaf অনলাইন LaTeX editor, যেখানে একসাথে কাজ করা যায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Many computing venues provide LaTeX templates, and it handles equations, cross-references and bibliographies well.",
+        "bn": "বহু computing venue LaTeX template দেয়, আর এটি সমীকরণ, cross-reference ও bibliography ভালো সামলায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Get the official template from the venue.",
+          "bn": "venue থেকে অফিশিয়াল template নিন।"
+        },
+        {
+          "en": "Upload or open it in Overleaf, or install a TeX distribution.",
+          "bn": "Overleaf-এ খুলুন বা TeX distribution install করুন।"
+        },
+        {
+          "en": "Compile before changing anything.",
+          "bn": "কিছু বদলানোর আগে একবার compile করুন।"
+        },
+        {
+          "en": "Write in sections; keep references in a .bib file.",
+          "bn": "section ধরে লিখুন; রেফারেন্স .bib ফাইলে।"
+        },
+        {
+          "en": "Use label and ref commands for figures, tables and equations.",
+          "bn": "চিত্র, টেবিল ও সমীকরণে label ও ref ব্যবহার করুন।"
+        },
+        {
+          "en": "Fix the first error in the log before the others.",
+          "bn": "log-এর প্রথম error আগে ঠিক করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A small document",
+        "bn": "ছোট একটি নথি"
+      },
+      "text": {
+        "en": "This minimal example compiles on its own. Your venue's template will use a different document class.",
+        "bn": "এই ন্যূনতম উদাহরণ নিজেই compile হয়। venue-র template-এ document class ভিন্ন হবে।"
+      }
+    },
+    {
+      "type": "code",
+      "language": "latex",
+      "code": "\\documentclass{article}\n\\title{Your Title}\n\\author{Your Name}\n\\begin{document}\n\\maketitle\n\\section{Introduction}\n\\label{sec:intro}\nThis is Section~\\ref{sec:intro}. Accuracy is $a = c / n$.\n\\end{document}",
+      "caption": {
+        "en": "Minimal LaTeX file",
+        "bn": "ন্যূনতম LaTeX ফাইল"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Changing margins or fonts set by the template.",
+          "bn": "template-এর margin বা ফন্ট বদলানো।"
+        },
+        {
+          "en": "Typing figure numbers by hand.",
+          "bn": "হাতে চিত্রের নম্বর।"
+        },
+        {
+          "en": "Forgetting to escape characters such as % and _ in normal text.",
+          "bn": "সাধারণ লেখায় % ও _ escape করতে ভোলা।"
+        },
+        {
+          "en": "Ignoring warnings about missing references.",
+          "bn": "রেফারেন্স না পাওয়ার warning উপেক্ষা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "The official template compiles.",
+          "bn": "অফিশিয়াল template compile হয়।"
+        },
+        {
+          "en": "No unresolved references remain.",
+          "bn": "অমীমাংসিত reference নেই।"
+        },
+        {
+          "en": "Text stays within the margins.",
+          "bn": "লেখা margin-এর ভেতরে।"
+        },
+        {
+          "en": "Source files are backed up.",
+          "bn": "source ফাইলের backup আছে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Learn LaTeX with Overleaf",
+            "bn": "Overleaf-এ LaTeX শিখুন"
+          },
+          "url": "https://www.overleaf.com/learn"
+        },
+        {
+          "label": {
+            "en": "The LaTeX Project",
+            "bn": "The LaTeX Project"
+          },
+          "url": "https://www.latex-project.org"
+        },
+        {
+          "label": {
+            "en": "IEEE Template Selector",
+            "bn": "IEEE Template Selector"
+          },
+          "url": "https://template-selector.ieee.org"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-072",
+  "related": [
+    "071-ieee-and-apa-citation",
+    "073-word-templates",
+    "032-reference-managers"
+  ],
+  "updated": "2026-11-28"
+}

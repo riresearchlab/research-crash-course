@@ -1,0 +1,186 @@
+{
+  "id": "060-title",
+  "number": 60,
+  "module": "paper-writing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Title",
+    "bn": "শিরোনাম (Title)"
+  },
+  "summary": {
+    "en": "Writing a title that is accurate, specific and easy to find.",
+    "bn": "সঠিক, নির্দিষ্ট ও সহজে খুঁজে পাওয়া যায় এমন শিরোনাম লেখা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A title is the shortest description of your paper. It should name the topic, and where useful the method, data or setting, without promising more than the paper shows.",
+        "bn": "শিরোনাম পেপারের সবচেয়ে ছোট বর্ণনা। এতে বিষয়, দরকারে পদ্ধতি, ডেটা বা পরিবেশ থাকে এবং পেপারে যা দেখানো হয়নি তার প্রতিশ্রুতি থাকে না।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Most readers meet your work through its title in search results, and databases match words in it.",
+        "bn": "অধিকাংশ পাঠক সার্চ ফলে শিরোনাম দিয়েই আপনার কাজ দেখেন, ডেটাবেজও এর শব্দ মেলায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "List the key ideas: problem, approach, data and setting.",
+          "bn": "মূল ধারণা লিখুন: সমস্যা, পদ্ধতি, ডেটা, পরিবেশ।"
+        },
+        {
+          "en": "Draft five different titles.",
+          "bn": "পাঁচটি ভিন্ন শিরোনাম খসড়া করুন।"
+        },
+        {
+          "en": "Remove empty phrases such as \"A Study on\".",
+          "bn": "\"A Study on\"-এর মতো ফাঁকা শব্দ বাদ দিন।"
+        },
+        {
+          "en": "Avoid unexplained short forms and unsupported words such as \"novel\" or \"best\".",
+          "bn": "অপরিচিত সংক্ষিপ্ত রূপ ও প্রমাণহীন \"novel\", \"best\" এড়ান।"
+        },
+        {
+          "en": "Ask someone what they expect after reading it.",
+          "bn": "কাউকে পড়িয়ে জিজ্ঞেস করুন কী আশা করছেন।"
+        },
+        {
+          "en": "Check the venue's length and capitalisation rules.",
+          "bn": "venue-র দৈর্ঘ্য ও বড় হাতের অক্ষরের নিয়ম দেখুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Three versions (teaching scenario)",
+        "bn": "তিনটি রূপ (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Too broad: \"Deep Learning in Agriculture\". Overclaimed: \"A Perfect Solution for All Crop Diseases\". Better: \"Rice Leaf Disease Classification from Field Photos Using Lightweight Convolutional Networks\".",
+        "bn": "অতি বিস্তৃত: \"Deep Learning in Agriculture\"। অতিরঞ্জিত: \"A Perfect Solution for All Crop Diseases\"। ভালো: \"Rice Leaf Disease Classification from Field Photos Using Lightweight Convolutional Networks\"।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "A clever title that hides the topic.",
+          "bn": "চটকদার কিন্তু বিষয় আড়াল করা শিরোনাম।"
+        },
+        {
+          "en": "Packing in every keyword.",
+          "bn": "সব keyword ঠেসে দেওয়া।"
+        },
+        {
+          "en": "Claiming a setting that was never tested.",
+          "bn": "পরীক্ষা না করা পরিবেশের দাবি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "The topic is clear to a neighbour field.",
+          "bn": "পাশের ক্ষেত্রের পাঠকও বিষয় বোঝেন।"
+        },
+        {
+          "en": "Important search words appear.",
+          "bn": "গুরুত্বপূর্ণ সার্চ-শব্দ আছে।"
+        },
+        {
+          "en": "Claims match the results.",
+          "bn": "দাবি ফলের সাথে মেলে।"
+        },
+        {
+          "en": "Venue rules are met.",
+          "bn": "venue-র নিয়ম মানা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Keywords",
+            "bn": "কিওয়ার্ড (Keywords)"
+          },
+          "url": "/sections/062-keywords"
+        },
+        {
+          "label": {
+            "en": "Abstract",
+            "bn": "সারসংক্ষেপ (Abstract)"
+          },
+          "url": "/sections/061-abstract"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-060",
+  "related": [
+    "061-abstract",
+    "062-keywords",
+    "059-paper-structure-imrad"
+  ],
+  "updated": "2026-11-28"
+}

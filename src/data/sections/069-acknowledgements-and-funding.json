@@ -1,0 +1,206 @@
+{
+  "id": "069-acknowledgements-and-funding",
+  "number": 69,
+  "module": "paper-writing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Acknowledgements and Funding",
+    "bn": "কৃতজ্ঞতা স্বীকার ও অর্থায়ন"
+  },
+  "summary": {
+    "en": "Thanking contributors properly and declaring funding, interests and required statements.",
+    "bn": "অবদানকারীদের যথাযথ কৃতজ্ঞতা এবং অর্থায়ন, স্বার্থ ও প্রয়োজনীয় বিবৃতি।"
+  },
+  "level": "beginner",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Acknowledgements credit people and organisations who helped but do not meet the authorship criteria. Funding and conflict-of-interest statements tell readers who supported the work and what might influence it.",
+        "bn": "Acknowledgements-এ থাকেন সাহায্যকারী কিন্তু authorship-এর শর্ত পূরণ না করা ব্যক্তি ও প্রতিষ্ঠান। অর্থায়ন ও conflict of interest বিবৃতি জানায় কে সহায়তা করেছে ও কী প্রভাব ফেলতে পারে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "These statements are part of research honesty, and many venues require them.",
+        "bn": "এগুলো গবেষণার সততার অংশ এবং বহু venue-তে বাধ্যতামূলক।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Read the venue's rules, including rules for anonymous review.",
+          "bn": "নাম-গোপন রিভিউয়ের নিয়মসহ venue-র নির্দেশ পড়ুন।"
+        },
+        {
+          "en": "Ask people before naming them.",
+          "bn": "নাম দেওয়ার আগে অনুমতি নিন।"
+        },
+        {
+          "en": "Describe their help specifically.",
+          "bn": "সাহায্যটি নির্দিষ্টভাবে লিখুন।"
+        },
+        {
+          "en": "Give funder names and grant numbers exactly.",
+          "bn": "অর্থদাতার নাম ও grant নম্বর হুবহু দিন।"
+        },
+        {
+          "en": "Declare competing interests, or state none if required.",
+          "bn": "প্রতিযোগী স্বার্থ জানান, বা চাইলে \"নেই\" লিখুন।"
+        },
+        {
+          "en": "Disclose use of AI tools as the venue requires.",
+          "bn": "venue যেমন চায় তেমন AI টুল ব্যবহার জানান।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Template with placeholders",
+        "bn": "স্থানধারকসহ template"
+      },
+      "text": {
+        "en": "Replace the bracketed parts with true information. Remove identifying text if review is anonymous.",
+        "bn": "বন্ধনীর অংশে সত্য তথ্য দিন। নাম-গোপন রিভিউ হলে পরিচয়সূচক লেখা সরান।"
+      }
+    },
+    {
+      "type": "code",
+      "language": "text",
+      "code": "We thank [name] for [specific help].\nThis work was supported by [funder] under grant [number].\nThe authors declare [competing interests / no competing interests].",
+      "caption": {
+        "en": "Replace every placeholder",
+        "bn": "প্রতিটি স্থানধারক বদলান"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Listing someone who deserves authorship only as a helper.",
+          "bn": "authorship-যোগ্য কাউকে শুধু সাহায্যকারী দেখানো।"
+        },
+        {
+          "en": "Naming people without permission.",
+          "bn": "অনুমতি ছাড়া নাম।"
+        },
+        {
+          "en": "Inventing or omitting funding.",
+          "bn": "অর্থায়ন বানানো বা বাদ দেওয়া।"
+        },
+        {
+          "en": "Breaking anonymity in a blind submission.",
+          "bn": "blind submission-এ পরিচয় প্রকাশ।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Named people agreed.",
+          "bn": "উল্লেখিত ব্যক্তিরা সম্মত।"
+        },
+        {
+          "en": "Funding details are exact.",
+          "bn": "অর্থায়নের তথ্য হুবহু।"
+        },
+        {
+          "en": "Interests are declared.",
+          "bn": "স্বার্থ ঘোষিত।"
+        },
+        {
+          "en": "Anonymity rules are respected.",
+          "bn": "anonymity-র নিয়ম মানা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "CRediT contributor roles",
+            "bn": "CRediT অবদান-ভূমিকা"
+          },
+          "url": "https://credit.niso.org"
+        },
+        {
+          "label": {
+            "en": "Authorship and Author Order",
+            "bn": "লেখকস্বত্ব (Authorship) ও লেখকের ক্রম"
+          },
+          "url": "/sections/080-authorship-and-author-order"
+        },
+        {
+          "label": {
+            "en": "Conflicts of Interest and Retractions",
+            "bn": "স্বার্থের সংঘাত ও পেপার প্রত্যাহার (Retraction)"
+          },
+          "url": "/sections/083-conflicts-of-interest-and-retractions"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-069",
+  "related": [
+    "080-authorship-and-author-order",
+    "083-conflicts-of-interest-and-retractions",
+    "068-conclusion-and-future-work"
+  ],
+  "updated": "2026-11-28"
+}

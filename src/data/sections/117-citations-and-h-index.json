@@ -1,0 +1,271 @@
+{
+  "id": "117-citations-and-h-index",
+  "number": 117,
+  "module": "career-and-resources",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Citations and h-index",
+    "bn": "সাইটেশন ও h-index"
+  },
+  "summary": {
+    "en": "What citation counts and the h-index show, and what they cannot show.",
+    "bn": "সাইটেশন সংখ্যা ও h-index কী দেখায় এবং কী দেখাতে পারে না।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A citation is a reference from one work to another. The h-index is the largest number h such that a researcher has h works each cited at least h times. It combines output and citations into one number.",
+        "bn": "সাইটেশন হলো এক কাজ থেকে অন্য কাজের উল্লেখ। h-index হলো সবচেয়ে বড় সংখ্যা h, যেখানে গবেষকের অন্তত h টি কাজ প্রতিটি কমপক্ষে h বার উদ্ধৃত। এটি কাজের সংখ্যা ও সাইটেশনকে এক অঙ্কে মেলায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "These numbers appear in applications, so you should read them correctly and not overvalue them.",
+        "bn": "আবেদনে এসব সংখ্যা আসে, তাই ঠিকভাবে পড়া ও অতিমূল্যায়ন না করা দরকার।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Choose one database and note the date.",
+          "bn": "একটি database বাছুন ও তারিখ লিখুন।"
+        },
+        {
+          "en": "Sort your works by citations, highest first.",
+          "bn": "সাইটেশন বেশি থেকে কম সাজান।"
+        },
+        {
+          "en": "Count down while the citation number is at least the position number.",
+          "bn": "যতক্ষণ সাইটেশন সংখ্যা ক্রমিক নম্বরের সমান বা বেশি, গুনতে থাকুন।"
+        },
+        {
+          "en": "Compare only people in similar fields and career stages.",
+          "bn": "কেবল সমজাতীয় ক্ষেত্র ও পর্যায়ে তুলনা করুন।"
+        },
+        {
+          "en": "Read the work before judging it.",
+          "bn": "বিচারের আগে কাজটি পড়ুন।"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Worked count (made-up numbers)",
+        "bn": "হিসাব (কাল্পনিক সংখ্যা)"
+      },
+      "headers": [
+        {
+          "en": "Position",
+          "bn": "ক্রম"
+        },
+        {
+          "en": "Citations",
+          "bn": "সাইটেশন"
+        },
+        {
+          "en": "At least the position?",
+          "bn": "ক্রমের সমান বা বেশি?"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "1",
+            "bn": "১"
+          },
+          {
+            "en": "25",
+            "bn": "২৫"
+          },
+          {
+            "en": "Yes",
+            "bn": "হ্যাঁ"
+          }
+        ],
+        [
+          {
+            "en": "2",
+            "bn": "২"
+          },
+          {
+            "en": "8",
+            "bn": "৮"
+          },
+          {
+            "en": "Yes",
+            "bn": "হ্যাঁ"
+          }
+        ],
+        [
+          {
+            "en": "3",
+            "bn": "৩"
+          },
+          {
+            "en": "5",
+            "bn": "৫"
+          },
+          {
+            "en": "Yes",
+            "bn": "হ্যাঁ"
+          }
+        ],
+        [
+          {
+            "en": "4",
+            "bn": "৪"
+          },
+          {
+            "en": "3",
+            "bn": "৩"
+          },
+          {
+            "en": "No",
+            "bn": "না"
+          }
+        ],
+        [
+          {
+            "en": "5",
+            "bn": "৫"
+          },
+          {
+            "en": "0",
+            "bn": "০"
+          },
+          {
+            "en": "No",
+            "bn": "না"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Reading the result",
+        "bn": "ফল পড়া"
+      },
+      "text": {
+        "en": "In the table, three works have at least three citations each, but there are not four works with at least four. The h-index is 3.",
+        "bn": "সারণিতে তিনটি কাজের প্রতিটিতে অন্তত তিনটি সাইটেশন আছে, কিন্তু অন্তত চার সাইটেশনের চারটি কাজ নেই। তাই h-index ৩।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Treating citations as proof of correctness; work may be cited to criticise it.",
+          "bn": "সাইটেশনকে সঠিকতার প্রমাণ ভাবা; সমালোচনার জন্যও cite করা হয়।"
+        },
+        {
+          "en": "Comparing a new student with a senior professor.",
+          "bn": "নতুন শিক্ষার্থীকে প্রবীণ অধ্যাপকের সাথে তুলনা।"
+        },
+        {
+          "en": "Inflating counts by needless self-citation or citation exchange.",
+          "bn": "অপ্রয়োজনীয় self-citation বা সাইটেশন বিনিময়ে সংখ্যা ফোলানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Database and date stated.",
+          "bn": "database ও তারিখ উল্লেখ।"
+        },
+        {
+          "en": "Comparison is fair.",
+          "bn": "তুলনা ন্যায্য।"
+        },
+        {
+          "en": "Citations are given only where relevant.",
+          "bn": "প্রাসঙ্গিক হলেই সাইটেশন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "San Francisco Declaration on Research Assessment (DORA)",
+            "bn": "San Francisco Declaration on Research Assessment (DORA)"
+          },
+          "url": "https://sfdora.org"
+        },
+        {
+          "label": {
+            "en": "Impact Factor, CiteScore and SJR",
+            "bn": "Impact Factor, CiteScore ও SJR"
+          },
+          "url": "/sections/101-impact-factor-citescore-and-sjr"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-117",
+  "related": [
+    "101-impact-factor-citescore-and-sjr",
+    "115-google-scholar-profile",
+    "118-promoting-your-research"
+  ],
+  "updated": "2026-11-28"
+}

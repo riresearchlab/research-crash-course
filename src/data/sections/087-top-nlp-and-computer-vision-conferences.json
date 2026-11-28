@@ -1,0 +1,202 @@
+{
+  "id": "087-top-nlp-and-computer-vision-conferences",
+  "number": 87,
+  "module": "conferences",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Top NLP and Computer Vision Conferences",
+    "bn": "শীর্ষ NLP ও Computer Vision কনফারেন্স"
+  },
+  "summary": {
+    "en": "Selected NLP and computer vision conferences, including where Bangla language work may fit.",
+    "bn": "বাছাই করা NLP ও computer vision কনফারেন্স, বাংলা ভাষার কাজ কোথায় মানাতে পারে সেটিসহ।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Natural language processing (NLP) studies language by computer; computer vision studies images and video. Both have their own major venues. The list is a selection with the ICORE rank, source and check date.",
+        "bn": "Natural language processing (NLP) কম্পিউটারে ভাষা নিয়ে কাজ; computer vision ছবি ও ভিডিও নিয়ে। দুটিরই আলাদা প্রধান venue আছে। নিচে ICORE র‍্যাঙ্ক, উৎস ও যাচাই-তারিখসহ একটি বাছাই।"
+      }
+    },
+    {
+      "type": "venues",
+      "list": "conferences",
+      "field": "NLP and Computer Vision"
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Work on Bangla or other low-resource languages and on local image data often finds knowledgeable reviewers in focused tracks and workshops.",
+        "bn": "বাংলা বা অন্য low-resource ভাষা এবং স্থানীয় ছবির ডেটা নিয়ে কাজ বিশেষায়িত track ও workshop-এ প্রায়ই জ্ঞানী রিভিউয়ার পায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Search the ACL Anthology for your language and task.",
+          "bn": "ACL Anthology-তে আপনার ভাষা ও task খুঁজুন।"
+        },
+        {
+          "en": "Note which workshops published similar studies.",
+          "bn": "কোন workshop-এ একই ধরনের কাজ ছাপা হয়েছে টুকুন।"
+        },
+        {
+          "en": "For vision, check the main conference and its workshops.",
+          "bn": "vision-এর জন্য মূল কনফারেন্স ও তার workshop দেখুন।"
+        },
+        {
+          "en": "Read the ethics, anonymity and dataset rules of the call.",
+          "bn": "call-এর ethics, anonymity ও dataset নিয়ম পড়ুন।"
+        },
+        {
+          "en": "Confirm whether a shared review system is used.",
+          "bn": "কোনো সম্মিলিত রিভিউ ব্যবস্থা আছে কি না নিশ্চিত হোন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": {
+        "en": "ACL Anthology",
+        "bn": "ACL Anthology"
+      },
+      "text": {
+        "en": "The ACL Anthology is a free online library of papers from ACL and many related venues. It is a practical first search for language research.",
+        "bn": "ACL Anthology হলো ACL ও বহু সংশ্লিষ্ট venue-র পেপারের বিনামূল্যের অনলাইন সংগ্রহ। ভাষা-গবেষণায় প্রথম খোঁজ এখানেই কাজের।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Finding a fit (teaching scenario)",
+        "bn": "উপযুক্ত venue খোঁজা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A team with a new Bangla annotation set searches the Anthology, finds workshops on regional languages and on language resources, and compares their scope before choosing.",
+        "bn": "নতুন বাংলা annotation সেট তৈরি করা দল Anthology-তে খুঁজে আঞ্চলিক ভাষা ও language resource-বিষয়ক workshop পায় এবং বাছার আগে scope তুলনা করে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Sending a dataset paper without documenting annotation.",
+          "bn": "annotation-এর বিবরণ ছাড়া dataset পেপার পাঠানো।"
+        },
+        {
+          "en": "Ignoring workshop options.",
+          "bn": "workshop-এর সুযোগ উপেক্ষা করা।"
+        },
+        {
+          "en": "Assuming all workshops share the main conference rank.",
+          "bn": "সব workshop মূল কনফারেন্সের র‍্যাঙ্ক পায় ভাবা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Similar work was located.",
+          "bn": "একই ধরনের কাজ খুঁজে পেয়েছি।"
+        },
+        {
+          "en": "Data rights and ethics are described.",
+          "bn": "ডেটার অধিকার ও ethics বর্ণিত।"
+        },
+        {
+          "en": "The venue's current call was read.",
+          "bn": "চলতি call পড়েছি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "ACL Anthology",
+            "bn": "ACL Anthology"
+          },
+          "url": "https://aclanthology.org"
+        },
+        {
+          "label": {
+            "en": "CVF Open Access (computer vision papers)",
+            "bn": "CVF Open Access (computer vision পেপার)"
+          },
+          "url": "https://openaccess.thecvf.com"
+        },
+        {
+          "label": {
+            "en": "ICORE conference rankings portal",
+            "bn": "ICORE কনফারেন্স র‍্যাঙ্কিং portal"
+          },
+          "url": "https://portal.core.edu.au/conf-ranks/"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-087",
+  "related": [
+    "086-top-ai-and-ml-conferences",
+    "088-top-networking-security-and-systems-conferences",
+    "085-conference-rankings-core"
+  ],
+  "updated": "2026-11-28"
+}

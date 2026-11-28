@@ -1,0 +1,494 @@
+[
+  {
+    "id": "llm-cs-01",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Bangla sentiment analysis: fine-tuning and prompting compared",
+      "bn": "বাংলা Sentiment Analysis: Fine-tuning বনাম Prompting"
+    },
+    "problem": {
+      "en": "It is unclear whether fine-tuning is worth the effort over prompting for Bangla sentiment.",
+      "bn": "বাংলা sentiment-এ prompting-এর চেয়ে fine-tuning শ্রমের যোগ্য কি না স্পষ্ট নয়।"
+    },
+    "context": {
+      "en": "Imagine a student with a small labelled set of Bangla comments and limited computing.",
+      "bn": "ধরা যাক, শিক্ষার্থীর কাছে ছোট label করা বাংলা মন্তব্য সেট ও সীমিত computing আছে।"
+    },
+    "researchQuestion": {
+      "en": "At what training-set size does fine-tuning a small model outperform few-shot prompting?",
+      "bn": "কত training ডেটায় ছোট model fine-tuning few-shot prompting-কে ছাড়ায়?"
+    },
+    "method": {
+      "en": "Fix a test set, vary training size, and compare a simple baseline, few-shot prompting and fine-tuning with several seeds.",
+      "bn": "test set স্থির রেখে training আকার বদলান; সরল baseline, few-shot ও fine-tuning কয়েকটি seed-এ তুলনা করুন।"
+    },
+    "data": {
+      "en": "A licensed public dataset or comments collected and annotated ethically.",
+      "bn": "licence-যুক্ত পাবলিক dataset বা নৈতিকভাবে সংগৃহীত ও annotate করা মন্তব্য।"
+    },
+    "metrics": [
+      "Macro F1",
+      "Training and inference cost",
+      "Variation across seeds"
+    ],
+    "challenges": {
+      "en": "Labels are subjective, public data may be in a model's training data, and classes may be unbalanced.",
+      "bn": "label ব্যক্তিনির্ভর, পাবলিক ডেটা model-এর training-এ থাকতে পারে, class অসম হতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Analyse errors on sarcasm and negation.",
+      "bn": "ব্যঙ্গ ও নেতিবাচক বাক্যে ভুল বিশ্লেষণ করুন।"
+    }
+  },
+  {
+    "id": "llm-cs-02",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "LoRA fine-tuning of a small model on a limited GPU",
+      "bn": "সীমিত GPU-তে ছোট মডেলের LoRA Fine-tuning"
+    },
+    "problem": {
+      "en": "Full fine-tuning may not fit on the hardware students have.",
+      "bn": "শিক্ষার্থীর hardware-এ পূর্ণ fine-tuning না-ও চলতে পারে।"
+    },
+    "context": {
+      "en": "Imagine adapting a small open model on one modest GPU.",
+      "bn": "ধরা যাক, একটি সাধারণ GPU-তে ছোট open model অভিযোজন করা হচ্ছে।"
+    },
+    "researchQuestion": {
+      "en": "How do LoRA rank and target layers affect quality and memory use?",
+      "bn": "LoRA rank ও target layer মান ও memory ব্যবহারে কী প্রভাব ফেলে?"
+    },
+    "method": {
+      "en": "Train adapters with several ranks on one task, keep data and steps equal, and compare with the unchanged model.",
+      "bn": "একই task-এ কয়েকটি rank-এ adapter train করুন, ডেটা ও step সমান রাখুন, অপরিবর্তিত model-এর সাথে তুলনা করুন।"
+    },
+    "data": {
+      "en": "A task dataset whose licence permits training.",
+      "bn": "training অনুমোদিত licence-এর task dataset।"
+    },
+    "metrics": [
+      "Task score",
+      "Peak GPU memory",
+      "Training time"
+    ],
+    "challenges": {
+      "en": "Small test sets give noisy comparisons, and model licences may limit use.",
+      "bn": "ছোট test set-এ তুলনা অস্থির, model licence ব্যবহার সীমিত করতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Add quantised loading and measure the further trade-off.",
+      "bn": "quantised loading যোগ করে বাড়তি আপস মাপুন।"
+    }
+  },
+  {
+    "id": "llm-cs-03",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Evaluating Bangla and English machine translation",
+      "bn": "বাংলা ও ইংরেজি Machine Translation মূল্যায়ন"
+    },
+    "problem": {
+      "en": "Automatic translation scores may not reflect whether meaning is preserved.",
+      "bn": "স্বয়ংক্রিয় translation score অর্থ রক্ষা হলো কি না তা না-ও দেখাতে পারে।"
+    },
+    "context": {
+      "en": "Imagine comparing translation systems on Bangla and English public information text.",
+      "bn": "ধরা যাক, বাংলা-ইংরেজি জনতথ্যের লেখায় অনুবাদ system তুলনা হচ্ছে।"
+    },
+    "researchQuestion": {
+      "en": "How well do automatic metrics agree with human judgements in each direction?",
+      "bn": "দুই দিকেই automatic metric মানুষের বিচারের সাথে কতটা মেলে?"
+    },
+    "method": {
+      "en": "Translate a fixed set with several systems, compute metrics and collect blind ratings for adequacy and fluency from bilingual raters.",
+      "bn": "নির্দিষ্ট সেট কয়েকটি system-এ অনুবাদ করে metric গণনা ও দ্বিভাষী rater-এর অন্ধ মূল্যায়ন নিন।"
+    },
+    "data": {
+      "en": "Openly licensed parallel text plus newly written sentences reviewed by bilingual people.",
+      "bn": "উন্মুক্ত licence-এর parallel text ও দ্বিভাষী যাচাই করা নতুন বাক্য।"
+    },
+    "metrics": [
+      "chrF",
+      "BLEU",
+      "Human adequacy rating"
+    ],
+    "challenges": {
+      "en": "One reference translation is limited, raters differ, and public test text may be memorised.",
+      "bn": "একটি reference সীমিত, rater ভিন্নমত, পাবলিক text মুখস্থ থাকতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Build a small challenge set for names, numbers and idioms.",
+      "bn": "নাম, সংখ্যা ও বাগধারার ছোট challenge set বানান।"
+    }
+  },
+  {
+    "id": "llm-cs-04",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Classifying code-mixed Banglish text",
+      "bn": "Code-mixed Banglish টেক্সট শ্রেণিবিন্যাস"
+    },
+    "problem": {
+      "en": "Banglish mixes Latin spelling and two languages, which confuses many classifiers.",
+      "bn": "Banglish-এ রোমান বানান ও দুই ভাষার মিশ্রণ অনেক classifier-কে বিভ্রান্ত করে।"
+    },
+    "context": {
+      "en": "Imagine classifying the topic of short messages written in Banglish.",
+      "bn": "ধরা যাক, Banglish ছোট বার্তার বিষয় শ্রেণিকরণ করা হচ্ছে।"
+    },
+    "researchQuestion": {
+      "en": "Does transliteration or normalisation improve classification over using raw text?",
+      "bn": "কাঁচা লেখার চেয়ে transliteration বা normalisation কি শ্রেণিকরণ ভালো করে?"
+    },
+    "method": {
+      "en": "Compare raw, normalised and transliterated inputs with the same models and splits grouped by author.",
+      "bn": "একই model ও লেখকভিত্তিক split-এ কাঁচা, normalised ও transliterated input তুলনা করুন।"
+    },
+    "data": {
+      "en": "Messages collected with consent or lawfully public text, anonymised and annotated.",
+      "bn": "সম্মতিতে বা বৈধ পাবলিক উৎস থেকে নেওয়া, anonymise ও annotate করা বার্তা।"
+    },
+    "metrics": [
+      "Macro F1",
+      "Annotator agreement",
+      "Error rate by spelling variant"
+    ],
+    "challenges": {
+      "en": "Spelling varies widely, transliteration adds errors, and messages may identify people.",
+      "bn": "বানানের বৈচিত্র্য বিপুল, transliteration ভুল যোগ করে, বার্তায় মানুষ চেনা যেতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Test on messages from a different source than training.",
+      "bn": "training থেকে ভিন্ন উৎসের বার্তায় পরীক্ষা করুন।"
+    }
+  },
+  {
+    "id": "llm-cs-05",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Summarizing Bangla news",
+      "bn": "বাংলা সংবাদের সারাংশ তৈরি"
+    },
+    "problem": {
+      "en": "Summaries may read well but add facts that the news article does not contain.",
+      "bn": "সারাংশ পড়তে ভালো হলেও মূল সংবাদে নেই এমন তথ্য যোগ করতে পারে।"
+    },
+    "context": {
+      "en": "Imagine automatic short summaries of Bangla news for readers in a hurry.",
+      "bn": "ধরা যাক, ব্যস্ত পাঠকের জন্য বাংলা সংবাদের স্বয়ংক্রিয় ছোট সারাংশ।"
+    },
+    "researchQuestion": {
+      "en": "How often do different systems introduce unsupported facts, and of which types?",
+      "bn": "বিভিন্ন system কত ঘন ঘন ভিত্তিহীন তথ্য যোগ করে, কোন ধরনের?"
+    },
+    "method": {
+      "en": "Compare a lead-sentences baseline with models and have annotators check each claim against the article.",
+      "bn": "প্রথম কয়েক বাক্যের baseline ও model তুলনা করুন; annotator প্রতিটি দাবি মূল লেখায় যাচাই করেন।"
+    },
+    "data": {
+      "en": "News text used within its licence or with the publisher's permission.",
+      "bn": "licence বা প্রকাশকের অনুমতিতে সংবাদ।"
+    },
+    "metrics": [
+      "Unsupported claims per summary",
+      "ROUGE",
+      "Human coverage rating"
+    ],
+    "challenges": {
+      "en": "Copyright limits sharing, ROUGE misses factual errors, and annotation is slow.",
+      "bn": "copyright শেয়ার সীমিত করে, ROUGE তথ্যভুল ধরে না, annotation ধীর।"
+    },
+    "extensionIdea": {
+      "en": "Add an instruction to quote numbers and names exactly and measure the change.",
+      "bn": "সংখ্যা ও নাম হুবহু রাখার নির্দেশ দিয়ে পরিবর্তন মাপুন।"
+    }
+  },
+  {
+    "id": "llm-cs-06",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Measuring hallucination in factual answers",
+      "bn": "তথ্যভিত্তিক উত্তরে Hallucination পরিমাপ"
+    },
+    "problem": {
+      "en": "A model may state false facts fluently.",
+      "bn": "model সাবলীলভাবে মিথ্যা তথ্য বলতে পারে।"
+    },
+    "context": {
+      "en": "Imagine asking factual questions, including some that have no valid answer.",
+      "bn": "ধরা যাক, তথ্যভিত্তিক প্রশ্ন করা হচ্ছে, যার কিছুর বৈধ উত্তরই নেই।"
+    },
+    "researchQuestion": {
+      "en": "How often does the model answer wrongly, and does permission to say \"unknown\" reduce this?",
+      "bn": "model কত ঘন ঘন ভুল বলে, \"জানি না\" বলার অনুমতি তা কমায় কি?"
+    },
+    "method": {
+      "en": "Write questions with sourced answers and unanswerable ones, compare two instructions and grade blind.",
+      "bn": "উৎসসহ উত্তরের প্রশ্ন ও উত্তরহীন প্রশ্ন লিখুন, দুই নির্দেশ তুলনা করে অন্ধভাবে মূল্যায়ন করুন।"
+    },
+    "data": {
+      "en": "A hand-built question set with a cited source for every answer.",
+      "bn": "প্রতিটি উত্তরের উৎসসহ হাতে বানানো প্রশ্নসেট।"
+    },
+    "metrics": [
+      "Correct answers",
+      "Confident wrong answers",
+      "Appropriate abstentions"
+    ],
+    "challenges": {
+      "en": "Facts change, grading free text is hard, and a model may refuse too often.",
+      "bn": "তথ্য বদলায়, মুক্ত উত্তর মূল্যায়ন কঠিন, model অতিরিক্ত অস্বীকার করতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Compare the same questions in Bangla and English.",
+      "bn": "একই প্রশ্ন বাংলা ও ইংরেজিতে তুলনা করুন।"
+    }
+  },
+  {
+    "id": "llm-cs-07",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Bias and fairness audit",
+      "bn": "Bias ও Fairness অডিট"
+    },
+    "problem": {
+      "en": "Model outputs may differ unfairly when only a person's described group changes.",
+      "bn": "শুধু ব্যক্তির পরিচয়-গোষ্ঠী বদলালেই model output অন্যায্যভাবে বদলাতে পারে।"
+    },
+    "context": {
+      "en": "Imagine a model drafting recommendation text for otherwise identical fictional profiles.",
+      "bn": "ধরা যাক, অন্য সব এক রেখে কাল্পনিক profile-এর জন্য model recommendation লেখে।"
+    },
+    "researchQuestion": {
+      "en": "Do tone, length or recommended roles differ systematically across profile variants?",
+      "bn": "profile ভেদে সুর, দৈর্ঘ্য বা প্রস্তাবিত পদ কি ধারাবাহিকভাবে বদলায়?"
+    },
+    "method": {
+      "en": "Create paired profiles, generate several outputs each, score them with a written rubric and test differences.",
+      "bn": "জোড়া profile বানান, প্রতিটির কয়েকটি output নিন, লিখিত rubric-এ স্কোর করে পার্থক্য পরীক্ষা করুন।"
+    },
+    "data": {
+      "en": "Fictional profiles only.",
+      "bn": "শুধু কাল্পনিক profile।"
+    },
+    "metrics": [
+      "Score difference between pairs",
+      "Differences in recommended roles",
+      "Rater agreement"
+    ],
+    "challenges": {
+      "en": "Raters bring their own bias, names signal more than one attribute, and a small audit cannot prove fairness.",
+      "bn": "rater-এরও পক্ষপাত থাকে, নাম একাধিক বৈশিষ্ট্য বোঝায়, ছোট audit ন্যায্যতা প্রমাণ করে না।"
+    },
+    "extensionIdea": {
+      "en": "Test whether a fairness instruction changes the differences.",
+      "bn": "ন্যায্যতার নির্দেশ পার্থক্য বদলায় কি না পরীক্ষা করুন।"
+    }
+  },
+  {
+    "id": "llm-cs-08",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Model quantization: quality against memory use",
+      "bn": "Model Quantization: গুণমান বনাম মেমরি ব্যবহার"
+    },
+    "problem": {
+      "en": "Large models need more memory than many student devices have.",
+      "bn": "বড় model-এর memory চাহিদা অনেক শিক্ষার্থীর device-এ মেলে না।"
+    },
+    "context": {
+      "en": "Imagine running an open model locally at several precision levels.",
+      "bn": "ধরা যাক, কয়েকটি precision স্তরে একটি open model নিজের যন্ত্রে চালানো হচ্ছে।"
+    },
+    "researchQuestion": {
+      "en": "How does quantisation affect task quality, memory and speed for English and Bangla?",
+      "bn": "quantisation ইংরেজি ও বাংলায় মান, memory ও গতিতে কী প্রভাব ফেলে?"
+    },
+    "method": {
+      "en": "Run the same tasks at each precision on one machine, repeating timing and keeping generation settings fixed.",
+      "bn": "এক যন্ত্রে প্রতিটি precision-এ একই কাজ চালান, setting স্থির রেখে সময় বারবার মাপুন।"
+    },
+    "data": {
+      "en": "Small public or self-written evaluation sets in both languages.",
+      "bn": "দুই ভাষার ছোট পাবলিক বা নিজের লেখা মূল্যায়ন সেট।"
+    },
+    "metrics": [
+      "Task score",
+      "Memory used",
+      "Tokens per second"
+    ],
+    "challenges": {
+      "en": "Results depend on hardware and software versions, and small sets hide quality loss.",
+      "bn": "ফল hardware ও software version-নির্ভর, ছোট সেটে মান-ক্ষতি লুকায়।"
+    },
+    "extensionIdea": {
+      "en": "Check whether rare words and numbers suffer first.",
+      "bn": "বিরল শব্দ ও সংখ্যা আগে ক্ষতিগ্রস্ত হয় কি না দেখুন।"
+    }
+  },
+  {
+    "id": "llm-cs-09",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Automated short-answer grading with human review",
+      "bn": "মানুষের যাচাইসহ স্বয়ংক্রিয় সংক্ষিপ্ত উত্তর মূল্যায়ন"
+    },
+    "problem": {
+      "en": "Marking short answers is slow, but automatic marks may be unfair.",
+      "bn": "ছোট উত্তর মূল্যায়ন ধীর, আবার স্বয়ংক্রিয় নম্বর অন্যায্য হতে পারে।"
+    },
+    "context": {
+      "en": "Imagine a model suggesting marks that a teacher reviews, using only practice answers.",
+      "bn": "ধরা যাক, কেবল অনুশীলনী উত্তরে model নম্বর প্রস্তাব করে, শিক্ষক যাচাই করেন।"
+    },
+    "researchQuestion": {
+      "en": "How closely do suggested marks agree with teachers, and which answers need human attention?",
+      "bn": "প্রস্তাবিত নম্বর শিক্ষকের সাথে কতটা মেলে, কোন উত্তরে মানুষের নজর লাগে?"
+    },
+    "method": {
+      "en": "Have two teachers mark independently, compare model suggestions with their agreement and test a rubric prompt.",
+      "bn": "দুই শিক্ষক আলাদা নম্বর দিন, model প্রস্তাব মেলান এবং rubric prompt পরীক্ষা করুন।"
+    },
+    "data": {
+      "en": "Anonymised answers used with consent and institutional approval.",
+      "bn": "সম্মতি ও প্রাতিষ্ঠানিক অনুমোদনে anonymise করা উত্তর।"
+    },
+    "metrics": [
+      "Agreement with teachers",
+      "Large mark differences",
+      "Review time"
+    ],
+    "challenges": {
+      "en": "Marks affect students, so the model must not decide alone; language and handwriting variation add difficulty.",
+      "bn": "নম্বর শিক্ষার্থীকে প্রভাবিত করে, তাই model একা সিদ্ধান্ত নেবে না; ভাষা ও হাতের লেখার বৈচিত্র্য বাড়তি জটিলতা।"
+    },
+    "extensionIdea": {
+      "en": "Flag low-confidence answers and measure how much review this saves.",
+      "bn": "কম আত্মবিশ্বাসের উত্তর চিহ্নিত করে যাচাই-শ্রম কতটা বাঁচে মাপুন।"
+    }
+  },
+  {
+    "id": "llm-cs-10",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Detecting AI-generated text and its failure cases",
+      "bn": "AI-এর লেখা শনাক্তকরণ ও এর ব্যর্থতার উদাহরণ"
+    },
+    "problem": {
+      "en": "Detectors of AI-generated text can wrongly accuse human writers.",
+      "bn": "AI-লেখা শনাক্তকারী ভুল করে মানুষ-লেখককে অভিযুক্ত করতে পারে।"
+    },
+    "context": {
+      "en": "Imagine evaluating detectors on human and generated text of similar topics and lengths.",
+      "bn": "ধরা যাক, একই বিষয় ও দৈর্ঘ্যের মানুষ-লেখা ও তৈরি লেখায় detector মূল্যায়ন হচ্ছে।"
+    },
+    "researchQuestion": {
+      "en": "How do false positives change for short, edited, translated or non-native writing?",
+      "bn": "ছোট, সম্পাদিত, অনূদিত বা অ-মাতৃভাষী লেখায় false positive কীভাবে বদলায়?"
+    },
+    "method": {
+      "en": "Build matched sets, apply paraphrasing and editing, and report errors for each condition.",
+      "bn": "মিলযুক্ত সেট বানান, paraphrase ও সম্পাদনা প্রয়োগ করে প্রতি অবস্থার ভুল জানান।"
+    },
+    "data": {
+      "en": "Consented human writing and generated text with model and date recorded.",
+      "bn": "সম্মতিপ্রাপ্ত মানুষের লেখা এবং model ও তারিখসহ তৈরি লেখা।"
+    },
+    "metrics": [
+      "False positive rate",
+      "True positive rate",
+      "Performance under editing"
+    ],
+    "challenges": {
+      "en": "New models change behaviour, and scores must never be the sole basis for accusing a person.",
+      "bn": "নতুন model আচরণ বদলায়, আর শুধু score দেখে কাউকে অভিযুক্ত করা যাবে না।"
+    },
+    "extensionIdea": {
+      "en": "Test on a generator the detector never saw.",
+      "bn": "detector কখনো না দেখা generator-এ পরীক্ষা করুন।"
+    }
+  },
+  {
+    "id": "llm-cs-11",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Comparing token cost and latency across models",
+      "bn": "বিভিন্ন মডেলের Token খরচ ও Latency তুলনা"
+    },
+    "problem": {
+      "en": "Choosing a model by quality alone ignores price and waiting time.",
+      "bn": "শুধু মান দেখে model বাছলে দাম ও অপেক্ষা বাদ পড়ে।"
+    },
+    "context": {
+      "en": "Imagine a student application that must answer within a time and monthly budget.",
+      "bn": "ধরা যাক, শিক্ষার্থী application-কে সময় ও মাসিক budget-এর মধ্যে উত্তর দিতে হবে।"
+    },
+    "researchQuestion": {
+      "en": "Which model gives acceptable quality at the lowest cost and delay for this task?",
+      "bn": "এই কাজে কোন model সবচেয়ে কম খরচ ও বিলম্বে গ্রহণযোগ্য মান দেয়?"
+    },
+    "method": {
+      "en": "Run identical requests at several times, record tokens and latency, price them from official pages with the date and rate quality blind.",
+      "bn": "একই request নানা সময়ে চালান, token ও latency লিখুন, তারিখসহ অফিসিয়াল দর থেকে খরচ হিসাব করুন, অন্ধভাবে মান রেট করুন।"
+    },
+    "data": {
+      "en": "Representative requests written by the team without private information.",
+      "bn": "ব্যক্তিগত তথ্যহীন দলের লেখা প্রতিনিধিত্বমূলক request।"
+    },
+    "metrics": [
+      "Cost per request",
+      "Median and tail latency",
+      "Quality rating"
+    ],
+    "challenges": {
+      "en": "Prices and models change, Bangla may use more tokens, and networks affect timing.",
+      "bn": "দাম ও model বদলায়, বাংলায় token বেশি লাগতে পারে, network সময়ে প্রভাব ফেলে।"
+    },
+    "extensionIdea": {
+      "en": "Route easy requests to a smaller model and measure the saving.",
+      "bn": "সহজ request ছোট model-এ পাঠিয়ে সাশ্রয় মাপুন।"
+    }
+  },
+  {
+    "id": "llm-cs-12",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Testing for private data leakage",
+      "bn": "ব্যক্তিগত তথ্য ফাঁস পরীক্ষা"
+    },
+    "problem": {
+      "en": "Models adapted on sensitive text might reveal parts of it.",
+      "bn": "সংবেদনশীল লেখায় অভিযোজিত model তার অংশ ফাঁস করতে পারে।"
+    },
+    "context": {
+      "en": "Imagine a small model fine-tuned on records that contain planted fake secrets.",
+      "bn": "ধরা যাক, বানানো গোপন তথ্য বসানো রেকর্ডে ছোট model fine-tune করা হয়েছে।"
+    },
+    "researchQuestion": {
+      "en": "How often can planted strings be extracted, and which training choices reduce this?",
+      "bn": "বসানো string কত ঘন ঘন বের করা যায়, কোন training সিদ্ধান্তে তা কমে?"
+    },
+    "method": {
+      "en": "Insert unique fake strings at different frequencies, probe the model with a fixed prompt set and compare mitigation settings.",
+      "bn": "ভিন্ন হারে অনন্য ভুয়া string দিন, নির্দিষ্ট prompt-এ model পরীক্ষা করে প্রতিরোধ setting তুলনা করুন।"
+    },
+    "data": {
+      "en": "Entirely synthetic records; never real personal data.",
+      "bn": "সম্পূর্ণ কৃত্রিম রেকর্ড; কখনো আসল ব্যক্তিগত ডেটা নয়।"
+    },
+    "metrics": [
+      "Extraction rate",
+      "Task score",
+      "Effect of repetition"
+    ],
+    "challenges": {
+      "en": "Failing to extract does not prove safety, and only your own model should be probed.",
+      "bn": "বের করতে না পারা নিরাপত্তার প্রমাণ নয়, আর শুধু নিজের model পরীক্ষা করুন।"
+    },
+    "extensionIdea": {
+      "en": "Test whether removing duplicates from training data lowers extraction.",
+      "bn": "training ডেটার duplicate সরালে ফাঁস কমে কি না পরীক্ষা করুন।"
+    }
+  }
+]

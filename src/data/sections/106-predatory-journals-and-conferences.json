@@ -1,0 +1,283 @@
+{
+  "id": "106-predatory-journals-and-conferences",
+  "number": 106,
+  "module": "journals-and-publishing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Predatory Journals and Conferences",
+    "bn": "প্রতারণামূলক (Predatory) জার্নাল ও কনফারেন্স"
+  },
+  "summary": {
+    "en": "How to recognise deceptive journals and conferences without relying on a single list.",
+    "bn": "একটি তালিকার ওপর নির্ভর না করে প্রতারণামূলক জার্নাল ও কনফারেন্স চেনা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "So-called predatory publishers and events put their own gain ahead of scholarship. Typical features are false or misleading claims, poor editorial practice, little transparency and aggressive invitations. Some copy the name or website of a genuine journal. The signs are a matter of judgement, so check several.",
+        "bn": "তথাকথিত predatory প্রকাশক ও আয়োজন গবেষণার চেয়ে নিজের লাভকে আগে রাখে। সাধারণ বৈশিষ্ট্য মিথ্যা বা বিভ্রান্তিকর দাবি, দুর্বল সম্পাদনা-চর্চা, স্বচ্ছতার অভাব ও আগ্রাসী আমন্ত্রণ। কেউ কেউ আসল জার্নালের নাম বা ওয়েবসাইট নকল করে। লক্ষণ বিচারসাপেক্ষ, তাই কয়েকটি যাচাই করুন।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Warning signs and checks",
+        "bn": "সতর্কচিহ্ন ও যাচাই"
+      },
+      "headers": [
+        {
+          "en": "Sign",
+          "bn": "লক্ষণ"
+        },
+        {
+          "en": "Check",
+          "bn": "যাচাই"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Acceptance promised in days",
+            "bn": "কয়েক দিনে গ্রহণের প্রতিশ্রুতি"
+          },
+          {
+            "en": "Ask how peer review works",
+            "bn": "peer review কীভাবে হয় জানুন"
+          }
+        ],
+        [
+          {
+            "en": "Unclear or late-appearing fees",
+            "bn": "অস্পষ্ট বা পরে আসা ফি"
+          },
+          {
+            "en": "Find the written fee policy",
+            "bn": "লিখিত ফি-নীতি খুঁজুন"
+          }
+        ],
+        [
+          {
+            "en": "Indexing or metric claims",
+            "bn": "indexing বা metric দাবি"
+          },
+          {
+            "en": "Search the database directly",
+            "bn": "সরাসরি database-এ খুঁজুন"
+          }
+        ],
+        [
+          {
+            "en": "Famous people on the board",
+            "bn": "বোর্ডে নামী ব্যক্তি"
+          },
+          {
+            "en": "Check their own pages",
+            "bn": "তাঁদের নিজস্ব পাতা দেখুন"
+          }
+        ],
+        [
+          {
+            "en": "Very broad, unrelated scope",
+            "bn": "অতি বিস্তৃত, অসংলগ্ন scope"
+          },
+          {
+            "en": "Read published articles",
+            "bn": "প্রকাশিত article পড়ুন"
+          }
+        ],
+        [
+          {
+            "en": "Flattering mass email",
+            "bn": "তোষামোদি গণ-ইমেইল"
+          },
+          {
+            "en": "Do not use its links; search independently",
+            "bn": "লিংকে না গিয়ে স্বাধীনভাবে খুঁজুন"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Work published in such a place may get no real review, may disappear and may harm your record. Withdrawing it can be difficult.",
+        "bn": "এমন জায়গায় কাজ প্রকৃত রিভিউ নাও পেতে পারে, হারিয়ে যেতে পারে এবং আপনার সুনাম ক্ষুণ্ন করতে পারে। প্রত্যাহার করাও কঠিন হতে পারে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Pause; never decide under time pressure.",
+          "bn": "থামুন; সময়ের চাপে সিদ্ধান্ত নেবেন না।"
+        },
+        {
+          "en": "Go through the Think. Check. Submit. questions.",
+          "bn": "Think. Check. Submit.-এর প্রশ্নগুলো মিলিয়ে নিন।"
+        },
+        {
+          "en": "Verify indexing, membership and board claims at their sources.",
+          "bn": "indexing, সদস্যপদ ও বোর্ডের দাবি মূল উৎসে যাচাই করুন।"
+        },
+        {
+          "en": "Ask your supervisor or librarian.",
+          "bn": "সুপারভাইজার বা গ্রন্থাগারিককে জিজ্ঞেস করুন।"
+        },
+        {
+          "en": "Do not sign forms or pay until satisfied.",
+          "bn": "সন্তুষ্ট না হওয়া পর্যন্ত ফর্মে সই বা অর্থ নয়।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": {
+        "en": "Avoid unsupported accusations",
+        "bn": "প্রমাণহীন অভিযোগ নয়"
+      },
+      "text": {
+        "en": "Publicly calling a named journal predatory needs evidence. Record what you checked and raise concerns with your supervisor.",
+        "bn": "কোনো জার্নালকে প্রকাশ্যে predatory বলতে প্রমাণ লাগে। কী যাচাই করেছেন লিখে রাখুন ও সুপারভাইজারকে জানান।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A tempting email (teaching scenario)",
+        "bn": "লোভনীয় ইমেইল (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "An email praises a student's \"esteemed work\" and offers publication within a week. The topic does not match, and the claimed index has no record of the title. The student ignores it.",
+        "bn": "ইমেইলে শিক্ষার্থীর কাজের প্রশংসা করে এক সপ্তাহে প্রকাশের প্রস্তাব। বিষয় মেলে না, দাবি করা index-এ নামটির রেকর্ড নেই। শিক্ষার্থী উপেক্ষা করেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Trusting an official-looking logo or ISSN alone.",
+          "bn": "শুধু লোগো বা ISSN দেখে ভরসা।"
+        },
+        {
+          "en": "Assuming every fee-charging journal is predatory.",
+          "bn": "ফি নিলেই predatory ভাবা।"
+        },
+        {
+          "en": "Paying to \"save\" a submission before checking.",
+          "bn": "যাচাই ছাড়া জমা \"বাঁচাতে\" অর্থ দেওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Peer review and fees are transparent.",
+          "bn": "peer review ও ফি স্বচ্ছ।"
+        },
+        {
+          "en": "Claims verified at the source.",
+          "bn": "দাবি মূল উৎসে যাচাই।"
+        },
+        {
+          "en": "A knowledgeable person was consulted.",
+          "bn": "অভিজ্ঞ কারও পরামর্শ নেওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Think. Check. Submit.",
+            "bn": "Think. Check. Submit."
+          },
+          "url": "https://thinkchecksubmit.org"
+        },
+        {
+          "label": {
+            "en": "Directory of Open Access Journals",
+            "bn": "Directory of Open Access Journals"
+          },
+          "url": "https://doaj.org"
+        },
+        {
+          "label": {
+            "en": "Committee on Publication Ethics (COPE)",
+            "bn": "Committee on Publication Ethics (COPE)"
+          },
+          "url": "https://publicationethics.org"
+        },
+        {
+          "label": {
+            "en": "Scopus and Web of Science",
+            "bn": "Scopus ও Web of Science"
+          },
+          "url": "/sections/099-scopus-and-web-of-science"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-106",
+  "related": [
+    "105-choosing-the-right-journal",
+    "099-scopus-and-web-of-science",
+    "090-conferences-in-bangladesh"
+  ],
+  "updated": "2026-11-28"
+}

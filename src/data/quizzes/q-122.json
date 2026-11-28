@@ -1,0 +1,81 @@
+{
+  "id": "q-122",
+  "sectionId": "122-emailing-professors",
+  "questions": [
+    {
+      "question": {
+        "en": "What should you do before writing?",
+        "bn": "লেখার আগে কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Collect many addresses",
+          "bn": "বহু ঠিকানা জোগাড়"
+        },
+        {
+          "en": "Write one text for all",
+          "bn": "সবার জন্য এক লেখা"
+        },
+        {
+          "en": "Read instructions and a relevant paper",
+          "bn": "নির্দেশনা ও প্রাসঙ্গিক পেপার পড়া"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Preparation makes the message specific.",
+        "bn": "প্রস্তুতি বার্তাকে নির্দিষ্ট করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "How long should the email be?",
+        "bn": "ইমেইল কত বড়?"
+      },
+      "options": [
+        {
+          "en": "Several pages",
+          "bn": "কয়েক পৃষ্ঠা"
+        },
+        {
+          "en": "Short and focused",
+          "bn": "ছোট ও কেন্দ্রীভূত"
+        },
+        {
+          "en": "Only one word",
+          "bn": "এক শব্দ"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Busy readers need clarity.",
+        "bn": "ব্যস্ত পাঠকের স্পষ্টতা চাই।"
+      }
+    },
+    {
+      "question": {
+        "en": "No reply after a few days. What now?",
+        "bn": "কয়েক দিনেও উত্তর নেই। এখন?"
+      },
+      "options": [
+        {
+          "en": "Wait, then send one polite follow-up",
+          "bn": "অপেক্ষা করে একবার ভদ্র follow-up"
+        },
+        {
+          "en": "Send daily messages",
+          "bn": "রোজ বার্তা"
+        },
+        {
+          "en": "Complain publicly",
+          "bn": "প্রকাশ্যে অভিযোগ"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "One reminder is courteous.",
+        "bn": "একবার মনে করানো সৌজন্যপূর্ণ।"
+      }
+    }
+  ]
+}

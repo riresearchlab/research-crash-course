@@ -1,0 +1,246 @@
+{
+  "id": "112-proofs-copyright-and-doi",
+  "number": 112,
+  "module": "journals-and-publishing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Proofs, Copyright and DOI",
+    "bn": "Proof, Copyright ও DOI"
+  },
+  "summary": {
+    "en": "Checking proofs, understanding rights agreements and using DOIs correctly.",
+    "bn": "proof যাচাই, অধিকার-চুক্তি বোঝা ও DOI সঠিকভাবে ব্যবহার।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "After acceptance the publisher prepares proofs: a typeset version for the authors to check. You also agree to a copyright transfer or a licence. A DOI (Digital Object Identifier) is a lasting identifier that links to the published record.",
+        "bn": "গ্রহণের পরে প্রকাশক proof তৈরি করেন: লেখকের যাচাইয়ের জন্য সাজানো সংস্করণ। আপনি copyright transfer বা licence-এ সম্মতিও দেন। DOI (Digital Object Identifier) স্থায়ী পরিচায়ক যা প্রকাশিত রেকর্ডে নিয়ে যায়।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Rights options in brief",
+        "bn": "অধিকারের ধরন সংক্ষেপে"
+      },
+      "headers": [
+        {
+          "en": "Agreement",
+          "bn": "চুক্তি"
+        },
+        {
+          "en": "General effect",
+          "bn": "সাধারণ ফল"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Copyright transfer",
+            "bn": "Copyright transfer"
+          },
+          {
+            "en": "Publisher holds copyright; authors keep stated rights",
+            "bn": "copyright প্রকাশকের; লেখকের উল্লেখিত অধিকার থাকে"
+          }
+        ],
+        [
+          {
+            "en": "Exclusive licence",
+            "bn": "Exclusive licence"
+          },
+          {
+            "en": "Authors hold copyright; publisher gets exclusive stated rights",
+            "bn": "copyright লেখকের; প্রকাশক নির্দিষ্ট একচেটিয়া অধিকার পান"
+          }
+        ],
+        [
+          {
+            "en": "Open licence",
+            "bn": "Open licence"
+          },
+          {
+            "en": "Others may reuse under licence terms",
+            "bn": "licence-এর শর্তে অন্যরা পুনর্ব্যবহার করতে পারেন"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Errors left in proofs become part of the public record, and the agreement controls how you can reuse your own work.",
+        "bn": "proof-এ থেকে যাওয়া ভুল স্থায়ী রেকর্ডে ঢোকে, আর চুক্তি ঠিক করে নিজের কাজ কীভাবে পুনর্ব্যবহার করবেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Check names, affiliations, equations, tables, figures and references.",
+          "bn": "নাম, affiliation, সমীকরণ, সারণি, figure ও reference যাচাই করুন।"
+        },
+        {
+          "en": "Answer the publisher's queries by the deadline.",
+          "bn": "সময়সীমার মধ্যে প্রকাশকের প্রশ্নের উত্তর দিন।"
+        },
+        {
+          "en": "Report corrections only; major changes need editor approval.",
+          "bn": "শুধু সংশোধন জানান; বড় পরিবর্তনে সম্পাদকের অনুমোদন লাগে।"
+        },
+        {
+          "en": "Read the rights form and note what you may share.",
+          "bn": "অধিকার ফর্ম পড়ে কী শেয়ার করা যাবে টুকুন।"
+        },
+        {
+          "en": "After publication, test the DOI link.",
+          "bn": "প্রকাশের পরে DOI লিংক পরীক্ষা করুন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": {
+        "en": "Using a DOI",
+        "bn": "DOI ব্যবহার"
+      },
+      "text": {
+        "en": "Put the DOI after https://doi.org/ to form a stable link. Do not guess a DOI; copy it from the publisher or a registry.",
+        "bn": "https://doi.org/ -এর পরে DOI বসালে স্থায়ী লিংক হয়। DOI আন্দাজ করবেন না; প্রকাশক বা registry থেকে কপি করুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Proof pass (teaching scenario)",
+        "bn": "proof দেখা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "One author compares every number with the accepted file while another checks references and names. They find a minus sign lost in a table and report it with page and line.",
+        "bn": "একজন লেখক গৃহীত ফাইলের সাথে প্রতিটি সংখ্যা মেলান, অন্যজন reference ও নাম দেখেন। সারণিতে হারানো একটি minus চিহ্ন পেয়ে পৃষ্ঠা ও লাইনসহ জানান।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Approving proofs without reading.",
+          "bn": "না পড়ে proof অনুমোদন।"
+        },
+        {
+          "en": "Rewriting sections at proof stage.",
+          "bn": "proof পর্যায়ে অংশ নতুন করে লেখা।"
+        },
+        {
+          "en": "Sharing a version the agreement forbids.",
+          "bn": "চুক্তি-নিষিদ্ধ সংস্করণ শেয়ার।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Proofs checked by more than one person.",
+          "bn": "একাধিক জন proof দেখেছেন।"
+        },
+        {
+          "en": "Rights form understood.",
+          "bn": "অধিকার ফর্ম বোঝা।"
+        },
+        {
+          "en": "DOI resolves correctly.",
+          "bn": "DOI সঠিক পাতায় যায়।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "DOI Foundation",
+            "bn": "DOI Foundation"
+          },
+          "url": "https://www.doi.org"
+        },
+        {
+          "label": {
+            "en": "Crossref metadata search",
+            "bn": "Crossref metadata search"
+          },
+          "url": "https://search.crossref.org"
+        },
+        {
+          "label": {
+            "en": "Authorship and Author Order",
+            "bn": "লেখকস্বত্ব (Authorship) ও লেখকের ক্রম"
+          },
+          "url": "/sections/080-authorship-and-author-order"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-112",
+  "related": [
+    "093-camera-ready-submission",
+    "104-open-access-and-publication-fees",
+    "080-authorship-and-author-order"
+  ],
+  "updated": "2026-11-28"
+}

@@ -1,0 +1,194 @@
+{
+  "id": "115-google-scholar-profile",
+  "number": 115,
+  "module": "career-and-resources",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Google Scholar Profile",
+    "bn": "Google Scholar প্রোফাইল"
+  },
+  "summary": {
+    "en": "Setting up an accurate Google Scholar profile and keeping it clean.",
+    "bn": "সঠিক Google Scholar প্রোফাইল তৈরি ও পরিচ্ছন্ন রাখা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A Google Scholar profile is a public page listing your scholarly works and the citations Google Scholar has found. It is automatic and broad, so it may include duplicates or other people's work unless you check it.",
+        "bn": "Google Scholar প্রোফাইল একটি প্রকাশ্য পাতা যেখানে আপনার গবেষণাকাজ ও Google Scholar-এর পাওয়া সাইটেশন থাকে। এটি স্বয়ংক্রিয় ও বিস্তৃত, তাই যাচাই না করলে duplicate বা অন্যের কাজ ঢুকতে পারে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Supervisors and admission committees may look you up. A wrong list damages trust more than a short one.",
+        "bn": "সুপারভাইজার ও ভর্তি কমিটি আপনাকে খুঁজতে পারেন। ছোট তালিকার চেয়ে ভুল তালিকা আস্থা বেশি নষ্ট করে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Create the profile with your name, affiliation and research interests.",
+          "bn": "নাম, affiliation ও গবেষণা আগ্রহ দিয়ে প্রোফাইল খুলুন।"
+        },
+        {
+          "en": "Verify an institutional email if you have one.",
+          "bn": "থাকলে প্রাতিষ্ঠানিক ইমেইল যাচাই করুন।"
+        },
+        {
+          "en": "Add only works you authored.",
+          "bn": "শুধু নিজের লেখা কাজ যোগ করুন।"
+        },
+        {
+          "en": "Choose to review updates yourself rather than applying all automatically.",
+          "bn": "সব স্বয়ংক্রিয় না করে হালনাগাদ নিজে অনুমোদনের ব্যবস্থা নিন।"
+        },
+        {
+          "en": "Merge duplicates and fix years or titles.",
+          "bn": "duplicate একত্র করুন, বছর ও শিরোনাম ঠিক করুন।"
+        },
+        {
+          "en": "Make the profile public when it is accurate.",
+          "bn": "সঠিক হলে প্রোফাইল প্রকাশ্য করুন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": {
+        "en": "Counts are not exact",
+        "bn": "সংখ্যা নিখুঁত নয়"
+      },
+      "text": {
+        "en": "Citation counts differ between Google Scholar, Scopus and Web of Science because they cover different sources. State which one you quote.",
+        "bn": "Google Scholar, Scopus ও Web of Science ভিন্ন উৎস ধরে বলে সাইটেশন সংখ্যা ভিন্ন। কোনটি উদ্ধৃত করছেন বলুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Monthly cleanup (teaching scenario)",
+        "bn": "মাসিক পরিচ্ছন্নতা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A student finds a chemistry paper by a namesake in the list, removes it, merges two copies of a conference paper and notes the date of the check.",
+        "bn": "শিক্ষার্থী তালিকায় একই নামের কারও রসায়নের পেপার পান, সেটি সরান, কনফারেন্স পেপারের দুই কপি একত্র করেন ও যাচাইয়ের তারিখ লেখেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Keeping others' papers to raise numbers.",
+          "bn": "সংখ্যা বাড়াতে অন্যের পেপার রাখা।"
+        },
+        {
+          "en": "Listing unpublished drafts as publications.",
+          "bn": "অপ্রকাশিত খসড়াকে প্রকাশনা দেখানো।"
+        },
+        {
+          "en": "Never reviewing automatic additions.",
+          "bn": "স্বয়ংক্রিয় সংযোজন কখনো না দেখা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Every listed work is mine.",
+          "bn": "তালিকার সব কাজ আমার।"
+        },
+        {
+          "en": "Duplicates merged.",
+          "bn": "duplicate একত্র।"
+        },
+        {
+          "en": "Affiliation current.",
+          "bn": "affiliation হালনাগাদ।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Google Scholar",
+            "bn": "Google Scholar"
+          },
+          "url": "https://scholar.google.com"
+        },
+        {
+          "label": {
+            "en": "Citations and h-index",
+            "bn": "সাইটেশন ও h-index"
+          },
+          "url": "/sections/117-citations-and-h-index"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-115",
+  "related": [
+    "114-orcid",
+    "117-citations-and-h-index",
+    "116-researchgate-and-github"
+  ],
+  "updated": "2026-11-28"
+}

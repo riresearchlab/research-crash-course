@@ -1,0 +1,261 @@
+{
+  "id": "066-experimental-setup",
+  "number": 66,
+  "module": "paper-writing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Experimental Setup",
+    "bn": "পরীক্ষণ ব্যবস্থা (Experimental Setup)"
+  },
+  "summary": {
+    "en": "Reporting data, splits, baselines, measures, settings and hardware for your experiments.",
+    "bn": "পরীক্ষণের ডেটা, split, baseline, মেট্রিক, setting ও হার্ডওয়্যার রিপোর্ট করা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The Experimental Setup describes the conditions under which results were obtained. Without it the numbers have no context.",
+        "bn": "Experimental Setup বলে কোন শর্তে ফল পাওয়া গেছে। এটি ছাড়া সংখ্যার প্রেক্ষাপট থাকে না।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "What to report",
+        "bn": "যা রিপোর্ট করবেন"
+      },
+      "headers": [
+        {
+          "en": "Item",
+          "bn": "বিষয়"
+        },
+        {
+          "en": "Details",
+          "bn": "বিবরণ"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Data",
+            "bn": "ডেটা"
+          },
+          {
+            "en": "Source, version, size, labels and licence",
+            "bn": "উৎস, version, আকার, লেবেল, licence"
+          }
+        ],
+        [
+          {
+            "en": "Splits",
+            "bn": "Split"
+          },
+          {
+            "en": "Sizes and rule used to divide",
+            "bn": "আকার ও ভাগের নিয়ম"
+          }
+        ],
+        [
+          {
+            "en": "Baselines",
+            "bn": "Baseline"
+          },
+          {
+            "en": "Which, from where and how tuned",
+            "bn": "কোনগুলো, উৎস ও tuning"
+          }
+        ],
+        [
+          {
+            "en": "Measures",
+            "bn": "মেট্রিক"
+          },
+          {
+            "en": "Definitions and averaging",
+            "bn": "সংজ্ঞা ও গড়ের ধরন"
+          }
+        ],
+        [
+          {
+            "en": "Settings",
+            "bn": "Setting"
+          },
+          {
+            "en": "Final hyperparameters and search ranges",
+            "bn": "চূড়ান্ত hyperparameter ও খোঁজার পরিসর"
+          }
+        ],
+        [
+          {
+            "en": "Environment",
+            "bn": "পরিবেশ"
+          },
+          {
+            "en": "Hardware, libraries, versions and seeds",
+            "bn": "হার্ডওয়্যার, library, version, seed"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Others can compare fairly and repeat the work only when conditions are known.",
+        "bn": "শর্ত জানা থাকলেই অন্যরা ন্যায্য তুলনা ও পুনরায় করতে পারেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Keep an experiment log from the first run.",
+          "bn": "প্রথম run থেকেই experiment log রাখুন।"
+        },
+        {
+          "en": "Organise the section by data, comparisons, measures and environment.",
+          "bn": "ডেটা, তুলনা, মেট্রিক ও পরিবেশ অনুযায়ী সাজান।"
+        },
+        {
+          "en": "State how settings were selected.",
+          "bn": "setting কীভাবে বাছা হলো বলুন।"
+        },
+        {
+          "en": "Report number of runs and what changed between them.",
+          "bn": "কতবার run এবং প্রতিবার কী বদলাল জানান।"
+        },
+        {
+          "en": "Compare the text with configuration files before submitting.",
+          "bn": "জমার আগে configuration ফাইলের সাথে লেখা মেলান।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A setup sentence (teaching scenario)",
+        "bn": "setup বাক্য (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "\"We selected the learning rate from 0.001, 0.0003 and 0.0001 using validation F1, then ran the chosen setting five times with different seeds.\" Report your own real values.",
+        "bn": "\"validation F1 দেখে ০.০০১, ০.০০০৩ ও ০.০০০১ থেকে learning rate বেছেছি, তারপর সেটিতে ভিন্ন seed-এ পাঁচবার run করেছি।\" আপনার আসল মান লিখবেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Giving settings for your method but not for baselines.",
+          "bn": "নিজের setting দিয়ে baseline-এর না দেওয়া।"
+        },
+        {
+          "en": "Omitting how the data were split.",
+          "bn": "split-এর নিয়ম বাদ।"
+        },
+        {
+          "en": "Writing versions from memory weeks later.",
+          "bn": "কয়েক সপ্তাহ পরে স্মৃতি থেকে version লেখা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Data and splits are complete.",
+          "bn": "ডেটা ও split-এর বিবরণ পূর্ণ।"
+        },
+        {
+          "en": "Baselines are described fairly.",
+          "bn": "baseline ন্যায্যভাবে বর্ণিত।"
+        },
+        {
+          "en": "Settings and selection are given.",
+          "bn": "setting ও বাছাই-পদ্ধতি দেওয়া।"
+        },
+        {
+          "en": "Environment matches the logs.",
+          "bn": "পরিবেশ log-এর সাথে মেলে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Reproducibility",
+            "bn": "পুনরুৎপাদনযোগ্যতা (Reproducibility)"
+          },
+          "url": "/sections/046-reproducibility"
+        },
+        {
+          "label": {
+            "en": "Data Splits and Cross-Validation",
+            "bn": "ডেটা বিভাজন ও Cross-Validation"
+          },
+          "url": "/sections/052-data-splits-and-cross-validation"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-066",
+  "related": [
+    "065-writing-the-methodology",
+    "051-evaluation-metrics",
+    "046-reproducibility"
+  ],
+  "updated": "2026-11-28"
+}

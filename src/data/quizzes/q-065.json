@@ -1,0 +1,81 @@
+{
+  "id": "q-065",
+  "sectionId": "065-writing-the-methodology",
+  "questions": [
+    {
+      "question": {
+        "en": "What test shows that a method description is sufficient?",
+        "bn": "পদ্ধতি-বর্ণনা যথেষ্ট কি না কোন পরীক্ষায় বোঝা যায়?"
+      },
+      "options": [
+        {
+          "en": "It is exactly one page",
+          "bn": "ঠিক এক পৃষ্ঠা"
+        },
+        {
+          "en": "It uses many symbols",
+          "bn": "অনেক প্রতীক আছে"
+        },
+        {
+          "en": "A skilled reader could repeat it",
+          "bn": "দক্ষ পাঠক পুনরায় করতে পারবেন"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Reproducible detail is the aim.",
+        "bn": "পুনরায় করার মতো বিবরণই লক্ষ্য।"
+      }
+    },
+    {
+      "question": {
+        "en": "How should a reused component appear?",
+        "bn": "অন্যের অংশ ব্যবহার করলে?"
+      },
+      "options": [
+        {
+          "en": "Renamed and claimed",
+          "bn": "নাম বদলে নিজের দাবি"
+        },
+        {
+          "en": "Cited and distinguished from your work",
+          "bn": "সাইট করে নিজের কাজ থেকে আলাদা"
+        },
+        {
+          "en": "Left unmentioned",
+          "bn": "উল্লেখ ছাড়া"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Credit and clarity are required.",
+        "bn": "কৃতিত্ব ও স্পষ্টতা আবশ্যক।"
+      }
+    },
+    {
+      "question": {
+        "en": "What belongs besides what was done?",
+        "bn": "কী করা হয়েছে ছাড়াও কী থাকবে?"
+      },
+      "options": [
+        {
+          "en": "Why important choices were made",
+          "bn": "গুরুত্বপূর্ণ সিদ্ধান্তের কারণ"
+        },
+        {
+          "en": "Your daily diary",
+          "bn": "দৈনন্দিন ডায়েরি"
+        },
+        {
+          "en": "Unrelated theory",
+          "bn": "অসম্পর্কিত তত্ত্ব"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Reasons let readers judge the design.",
+        "bn": "কারণ জানলে পাঠক নকশা বিচার করতে পারেন।"
+      }
+    }
+  ]
+}

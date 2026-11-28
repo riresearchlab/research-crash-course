@@ -1,0 +1,266 @@
+{
+  "id": "105-choosing-the-right-journal",
+  "number": 105,
+  "module": "journals-and-publishing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Choosing the Right Journal",
+    "bn": "সঠিক জার্নাল বাছাই"
+  },
+  "summary": {
+    "en": "A step-by-step method for selecting a suitable and trustworthy journal.",
+    "bn": "উপযুক্ত ও বিশ্বাসযোগ্য জার্নাল বাছাইয়ের ধাপে ধাপে পদ্ধতি।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The right journal is one whose scope and readers fit your work, whose review process is genuine and whose rules, time and cost you can accept. The \"highest\" metric is not automatically the best choice.",
+        "bn": "সঠিক জার্নাল সেটি যার scope ও পাঠক আপনার কাজের উপযোগী, রিভিউ প্রকৃত এবং নিয়ম, সময় ও খরচ আপনার গ্রহণযোগ্য। সর্বোচ্চ metric মানেই সেরা পছন্দ নয়।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Comparison sheet",
+        "bn": "তুলনা সারণি"
+      },
+      "headers": [
+        {
+          "en": "Question",
+          "bn": "প্রশ্ন"
+        },
+        {
+          "en": "What to look at",
+          "bn": "কী দেখবেন"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Does the topic fit?",
+            "bn": "বিষয় মেলে?"
+          },
+          {
+            "en": "Aims, scope and recent articles",
+            "bn": "aims, scope ও সাম্প্রতিক article"
+          }
+        ],
+        [
+          {
+            "en": "Is it genuine?",
+            "bn": "প্রকৃত?"
+          },
+          {
+            "en": "Editors, policies, indexing record",
+            "bn": "সম্পাদক, নীতি, indexing রেকর্ড"
+          }
+        ],
+        [
+          {
+            "en": "Can we afford it?",
+            "bn": "খরচ সাধ্যে?"
+          },
+          {
+            "en": "Fees and waivers",
+            "bn": "ফি ও waiver"
+          }
+        ],
+        [
+          {
+            "en": "Is the timeline workable?",
+            "bn": "সময় চলবে?"
+          },
+          {
+            "en": "Published handling times",
+            "bn": "প্রকাশিত প্রক্রিয়া-সময়"
+          }
+        ],
+        [
+          {
+            "en": "Can we share the work?",
+            "bn": "শেয়ার করা যাবে?"
+          },
+          {
+            "en": "Licence and preprint rules",
+            "bn": "licence ও preprint নিয়ম"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A poor match wastes months through desk rejection, and an untrustworthy journal can damage the work permanently.",
+        "bn": "ভুল বাছাইয়ে desk rejection-এ মাস নষ্ট হয়, আর অবিশ্বস্ত জার্নাল কাজের স্থায়ী ক্ষতি করতে পারে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Collect candidates from your references and supervisor.",
+          "bn": "reference ও সুপারভাইজার থেকে প্রার্থী নিন।"
+        },
+        {
+          "en": "Optionally use a publisher's journal finder, remembering it shows its own titles.",
+          "bn": "চাইলে প্রকাশকের journal finder দিন, মনে রাখুন সেটি নিজেদের জার্নাল দেখায়।"
+        },
+        {
+          "en": "Read two recent articles from each.",
+          "bn": "প্রতিটির দুটি সাম্প্রতিক article পড়ুন।"
+        },
+        {
+          "en": "Verify indexing and policies.",
+          "bn": "indexing ও নীতি যাচাই করুন।"
+        },
+        {
+          "en": "Rank three choices and submit to one at a time.",
+          "bn": "তিনটি পছন্দ ক্রমে রাখুন ও একবারে একটিতে জমা দিন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": {
+        "en": "Think. Check. Submit.",
+        "bn": "Think. Check. Submit."
+      },
+      "text": {
+        "en": "This international checklist helps you ask whether a journal can be trusted before you send your work.",
+        "bn": "এই আন্তর্জাতিক চেকলিস্ট কাজ পাঠানোর আগে জার্নাল বিশ্বাসযোগ্য কি না যাচাইয়ে সাহায্য করে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A ranked plan (teaching scenario)",
+        "bn": "ক্রমযুক্ত পরিকল্পনা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "First choice: best fit but slower. Second: good fit, moderate fee with waiver option. Third: no fee, narrower audience. The authors agree on this order before submitting.",
+        "bn": "প্রথম: সবচেয়ে উপযুক্ত কিন্তু ধীর। দ্বিতীয়: ভালো মিল, waiver-সহ মাঝারি ফি। তৃতীয়: ফি নেই, পাঠক সীমিত। জমার আগে লেখকেরা এই ক্রমে একমত হন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Submitting to several journals at once.",
+          "bn": "একসাথে একাধিক জার্নালে জমা।"
+        },
+        {
+          "en": "Trusting promised acceptance in a few days.",
+          "bn": "কয়েক দিনে গ্রহণের প্রতিশ্রুতিতে ভরসা।"
+        },
+        {
+          "en": "Not asking co-authors.",
+          "bn": "সহলেখকদের না জানানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Fit is demonstrated with recent articles.",
+          "bn": "সাম্প্রতিক article দিয়ে মিল প্রমাণিত।"
+        },
+        {
+          "en": "Indexing and fee verified.",
+          "bn": "indexing ও ফি যাচাই।"
+        },
+        {
+          "en": "All authors agree on the order.",
+          "bn": "ক্রমে সব লেখক সম্মত।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Think. Check. Submit.",
+            "bn": "Think. Check. Submit."
+          },
+          "url": "https://thinkchecksubmit.org"
+        },
+        {
+          "label": {
+            "en": "Elsevier Journal Finder",
+            "bn": "Elsevier Journal Finder"
+          },
+          "url": "https://journalfinder.elsevier.com"
+        },
+        {
+          "label": {
+            "en": "IEEE Publication Recommender",
+            "bn": "IEEE Publication Recommender"
+          },
+          "url": "https://publication-recommender.ieee.org"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-105",
+  "related": [
+    "102-top-computer-science-journals",
+    "104-open-access-and-publication-fees",
+    "106-predatory-journals-and-conferences"
+  ],
+  "updated": "2026-11-28"
+}

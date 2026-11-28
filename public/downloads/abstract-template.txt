@@ -1,0 +1,21 @@
+RI Research Lab - Abstract Template / Abstract টেমপ্লেট
+
+Replace the text in [brackets]. Use only results you really measured.
+[বন্ধনী]-র ভেতরের লেখা বদলান। শুধু নিজের সত্যিকার মাপা ফল ব্যবহার করুন।
+
+1. Background / পটভূমি
+   [Area] matters because [reason].
+
+2. Problem / সমস্যা
+   However, [what is missing or difficult].
+
+3. Method / পদ্ধতি
+   We [what you did] using [data] and compare it with [baseline].
+
+4. Results / ফলাফল
+   The results show that [main finding: number and metric].
+
+5. Conclusion / উপসংহার
+   This suggests [meaning]. The findings are limited to [scope].
+
+Word count / শব্দসংখ্যা: ______      Venue limit / venue-র সীমা: ______

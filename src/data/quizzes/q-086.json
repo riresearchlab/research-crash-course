@@ -1,0 +1,81 @@
+{
+  "id": "q-086",
+  "sectionId": "086-top-ai-and-ml-conferences",
+  "questions": [
+    {
+      "question": {
+        "en": "What does the list on this page represent?",
+        "bn": "এই পাতার তালিকা কী বোঝায়?"
+      },
+      "options": [
+        {
+          "en": "Every AI conference in the world",
+          "bn": "বিশ্বের সব AI কনফারেন্স"
+        },
+        {
+          "en": "A guarantee of acceptance",
+          "bn": "গ্রহণের নিশ্চয়তা"
+        },
+        {
+          "en": "A selection with source and date for each rank",
+          "bn": "প্রতিটি র‍্যাঙ্কের উৎস-তারিখসহ একটি বাছাই"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "It is deliberately partial and dated.",
+        "bn": "এটি ইচ্ছা করেই আংশিক এবং তারিখযুক্ত।"
+      }
+    },
+    {
+      "question": {
+        "en": "Where do current deadlines come from?",
+        "bn": "চলতি ডেডলাইন কোথা থেকে নেবেন?"
+      },
+      "options": [
+        {
+          "en": "Memory",
+          "bn": "স্মৃতি থেকে"
+        },
+        {
+          "en": "The official conference website",
+          "bn": "কনফারেন্সের অফিসিয়াল ওয়েবসাইট"
+        },
+        {
+          "en": "An old paper",
+          "bn": "পুরোনো পেপার"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Dates change every year.",
+        "bn": "তারিখ প্রতি বছর বদলায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why read leading venues even if you submit elsewhere?",
+        "bn": "অন্যত্র জমা দিলেও অগ্রগণ্য venue কেন পড়বেন?"
+      },
+      "options": [
+        {
+          "en": "To learn expected questions and evaluation practice",
+          "bn": "প্রত্যাশিত প্রশ্ন ও মূল্যায়নচর্চা শিখতে"
+        },
+        {
+          "en": "To copy sentences",
+          "bn": "বাক্য কপি করতে"
+        },
+        {
+          "en": "To avoid reading related work",
+          "bn": "related work এড়াতে"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Strong papers show the field's standards.",
+        "bn": "ভালো পেপার ক্ষেত্রের মান দেখায়।"
+      }
+    }
+  ]
+}

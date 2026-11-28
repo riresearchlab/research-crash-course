@@ -1,0 +1,267 @@
+{
+  "id": "094-presentation-slides",
+  "number": 94,
+  "module": "conferences",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Presentation Slides",
+    "bn": "প্রেজেন্টেশন স্লাইড"
+  },
+  "summary": {
+    "en": "Building a clear talk that fits the time and highlights one message.",
+    "bn": "সময়ের মধ্যে একটি মূল বার্তা তুলে ধরা পরিষ্কার উপস্থাপনা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A conference talk is not the paper read aloud. It helps listeners understand the problem, your main idea and the evidence, and makes them want to read the paper.",
+        "bn": "কনফারেন্স talk পেপার পড়ে শোনানো নয়। এটি শ্রোতাকে সমস্যা, মূল ভাবনা ও প্রমাণ বুঝতে সাহায্য করে এবং পেপার পড়তে আগ্রহী করে।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "A simple outline for a short talk",
+        "bn": "ছোট talk-এর সরল কাঠামো"
+      },
+      "headers": [
+        {
+          "en": "Part",
+          "bn": "অংশ"
+        },
+        {
+          "en": "Content",
+          "bn": "বিষয়বস্তু"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Opening",
+            "bn": "শুরু"
+          },
+          {
+            "en": "Problem and why it matters",
+            "bn": "সমস্যা ও গুরুত্ব"
+          }
+        ],
+        [
+          {
+            "en": "Gap",
+            "bn": "ফাঁক"
+          },
+          {
+            "en": "What was missing",
+            "bn": "কী অনুপস্থিত ছিল"
+          }
+        ],
+        [
+          {
+            "en": "Approach",
+            "bn": "পদ্ধতি"
+          },
+          {
+            "en": "Main idea with one diagram",
+            "bn": "একটি diagram-সহ মূল ভাবনা"
+          }
+        ],
+        [
+          {
+            "en": "Results",
+            "bn": "ফলাফল"
+          },
+          {
+            "en": "Two or three key findings",
+            "bn": "দুই-তিনটি প্রধান ফল"
+          }
+        ],
+        [
+          {
+            "en": "Close",
+            "bn": "শেষ"
+          },
+          {
+            "en": "Takeaway, limits and next step",
+            "bn": "মূল শিক্ষা, সীমা ও পরের ধাপ"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Good slides help the audience follow you; crowded slides force them to choose between reading and listening.",
+        "bn": "ভালো স্লাইড শ্রোতাকে সঙ্গে রাখে; ঠাসা স্লাইড তাদের পড়া ও শোনার মধ্যে বেছে নিতে বাধ্য করে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Check the allowed time, format and question period.",
+          "bn": "বরাদ্দ সময়, format ও প্রশ্নপর্ব জানুন।"
+        },
+        {
+          "en": "Write the one sentence listeners should remember.",
+          "bn": "শ্রোতা যে একটি বাক্য মনে রাখবেন তা লিখুন।"
+        },
+        {
+          "en": "Use one idea per slide with large text.",
+          "bn": "প্রতি স্লাইডে একটি ভাবনা, বড় লেখা।"
+        },
+        {
+          "en": "Redraw figures so axes and labels are readable.",
+          "bn": "axis ও label পড়া যায় এমনভাবে figure আবার আঁকুন।"
+        },
+        {
+          "en": "Rehearse aloud with a timer at least three times.",
+          "bn": "timer দিয়ে অন্তত তিনবার জোরে অনুশীলন করুন।"
+        },
+        {
+          "en": "Carry a PDF copy as a backup.",
+          "bn": "backup হিসেবে PDF রাখুন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": {
+        "en": "About one slide a minute",
+        "bn": "প্রতি মিনিটে প্রায় এক স্লাইড"
+      },
+      "text": {
+        "en": "This is only a starting guide. Rehearsal tells you the real number.",
+        "bn": "এটি শুধু শুরুর আন্দাজ। আসল সংখ্যা অনুশীলনেই জানা যায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Improving a slide (teaching scenario)",
+        "bn": "স্লাইড উন্নত করা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A slide titled \"Results\" with a 12-column table becomes \"Our method helps most on short texts\", with one bar chart and the two numbers that support the sentence.",
+        "bn": "\"Results\" শিরোনামের ১২-কলামের সারণির স্লাইড হয়ে যায় \"আমাদের পদ্ধতি ছোট লেখায় সবচেয়ে বেশি কাজে দেয়\", সাথে একটি bar chart ও বাক্যটির পক্ষে দুটি সংখ্যা।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Pasting paragraphs from the paper.",
+          "bn": "পেপার থেকে অনুচ্ছেদ বসানো।"
+        },
+        {
+          "en": "Spending most of the time on background.",
+          "bn": "পটভূমিতেই বেশি সময়।"
+        },
+        {
+          "en": "Running over time.",
+          "bn": "সময় ছাড়িয়ে যাওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "One clear takeaway.",
+          "bn": "একটি স্পষ্ট মূল বার্তা।"
+        },
+        {
+          "en": "Text and figures readable from the back.",
+          "bn": "পেছন থেকেও লেখা ও চিত্র পড়া যায়।"
+        },
+        {
+          "en": "Rehearsed within time.",
+          "bn": "সময়ের মধ্যে অনুশীলিত।"
+        },
+        {
+          "en": "Backup copy ready.",
+          "bn": "backup প্রস্তুত।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Q&A and Networking",
+            "bn": "প্রশ্নোত্তর ও নেটওয়ার্কিং"
+          },
+          "url": "/sections/096-q-and-a-and-networking"
+        },
+        {
+          "label": {
+            "en": "Contribution Statements",
+            "bn": "অবদানের বিবৃতি (Contribution Statements)"
+          },
+          "url": "/sections/064-contribution-statements"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-094",
+  "related": [
+    "095-poster-design",
+    "096-q-and-a-and-networking",
+    "084-what-is-a-conference"
+  ],
+  "updated": "2026-11-28"
+}

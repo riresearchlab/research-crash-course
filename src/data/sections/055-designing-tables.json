@@ -1,0 +1,237 @@
+{
+  "id": "055-designing-tables",
+  "number": 55,
+  "module": "analysis-and-results",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Designing Tables",
+    "bn": "টেবিল সাজানো"
+  },
+  "summary": {
+    "en": "Making tables that are easy to compare, correct and self-explanatory.",
+    "bn": "তুলনায় সহজ, নির্ভুল ও স্বয়ংব্যাখ্যায়িত টেবিল তৈরি।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A table is best when readers need exact values or compare several items on several measures. Its caption, headings and notes should let it be understood on its own.",
+        "bn": "সুনির্দিষ্ট মান বা একাধিক আইটেমের একাধিক মেট্রিক তুলনায় টেবিল সেরা। caption, শিরোনাম ও টীকা পড়েই যেন বোঝা যায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Reviewers often study the main results table closely. Confusing layout or inconsistent numbers damage trust.",
+        "bn": "রিভিউয়ার প্রায়ই প্রধান ফলাফল-টেবিল খুঁটিয়ে দেখেন। বিভ্রান্তিকর বিন্যাস বা অসংগত সংখ্যা আস্থা কমায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Decide the single message of the table.",
+          "bn": "টেবিলের মূল বার্তা ঠিক করুন।"
+        },
+        {
+          "en": "Put items in rows and measures in columns, with units in headings.",
+          "bn": "আইটেম সারিতে, মেট্রিক কলামে, একক শিরোনামে রাখুন।"
+        },
+        {
+          "en": "Use the same sensible number of decimals within a column.",
+          "bn": "এক কলামে যুক্তিসঙ্গত একই দশমিক ঘর।"
+        },
+        {
+          "en": "Show spread and the number of runs where relevant.",
+          "bn": "প্রযোজ্য হলে বিস্তার ও run-সংখ্যা দেখান।"
+        },
+        {
+          "en": "Mark the best value consistently and explain symbols in a note.",
+          "bn": "সেরা মান একইভাবে চিহ্নিত করে প্রতীক টীকায় বোঝান।"
+        },
+        {
+          "en": "Generate the table from result files and cite it in the text.",
+          "bn": "ফলাফল-ফাইল থেকে টেবিল তৈরি করে লেখায় উল্লেখ করুন।"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "A clear results table (invented values)",
+        "bn": "স্পষ্ট ফলাফল-টেবিল (কাল্পনিক মান)"
+      },
+      "headers": [
+        {
+          "en": "Method",
+          "bn": "পদ্ধতি"
+        },
+        {
+          "en": "Macro F1 (mean ± SD, 5 runs)",
+          "bn": "Macro F1 (mean ± SD, ৫ run)"
+        },
+        {
+          "en": "Time (ms)",
+          "bn": "সময় (ms)"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Baseline",
+            "bn": "Baseline"
+          },
+          {
+            "en": "0.71 ± 0.02",
+            "bn": "০.৭১ ± ০.০২"
+          },
+          {
+            "en": "8",
+            "bn": "৮"
+          }
+        ],
+        [
+          {
+            "en": "Proposed",
+            "bn": "প্রস্তাবিত"
+          },
+          {
+            "en": "0.76 ± 0.01",
+            "bn": "০.৭৬ ± ০.০১"
+          },
+          {
+            "en": "15",
+            "bn": "১৫"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "What the caption adds (teaching scenario)",
+        "bn": "caption যা যোগ করে (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Weak: \"Results.\" Better: \"Classification quality and per-item response time on the test set; higher F1 and lower time are better.\" The table above then shows a trade-off at a glance.",
+        "bn": "দুর্বল: \"ফলাফল।\" ভালো: \"test set-এ classification মান ও প্রতি আইটেমে সাড়ার সময়; F1 বেশি ও সময় কম হলে ভালো।\" তখন ওপরের টেবিলে এক নজরে trade-off দেখা যায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Giving six decimals that the data cannot support.",
+          "bn": "ডেটার সামর্থ্যের বাইরে ছয় দশমিক।"
+        },
+        {
+          "en": "Inserting tables as screenshots.",
+          "bn": "screenshot হিসেবে টেবিল বসানো।"
+        },
+        {
+          "en": "Repeating every cell in the text.",
+          "bn": "লেখায় প্রতিটি ঘর পুনরাবৃত্তি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Caption explains the content.",
+          "bn": "caption বিষয় বোঝায়।"
+        },
+        {
+          "en": "Units and sample information are present.",
+          "bn": "একক ও নমুনার তথ্য আছে।"
+        },
+        {
+          "en": "Numbers match the text and files.",
+          "bn": "সংখ্যা লেখা ও ফাইলের সাথে মেলে।"
+        },
+        {
+          "en": "It is readable at final size.",
+          "bn": "চূড়ান্ত আকারে পাঠযোগ্য।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Figures and Visualization",
+            "bn": "চিত্র ও ভিজ্যুয়ালাইজেশন"
+          },
+          "url": "/sections/056-figures-and-visualization"
+        },
+        {
+          "label": {
+            "en": "Writing Results",
+            "bn": "ফলাফল (Results) লেখা"
+          },
+          "url": "/sections/057-writing-results"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-055",
+  "related": [
+    "056-figures-and-visualization",
+    "057-writing-results",
+    "048-descriptive-statistics"
+  ],
+  "updated": "2026-11-28"
+}

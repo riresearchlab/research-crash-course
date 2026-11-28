@@ -1,0 +1,81 @@
+{
+  "id": "q-033",
+  "sectionId": "033-research-design",
+  "questions": [
+    {
+      "question": {
+        "en": "What should a research design be built around?",
+        "bn": "গবেষণা নকশা কীসের ওপর গড়া উচিত?"
+      },
+      "options": [
+        {
+          "en": "The research question",
+          "bn": "গবেষণা প্রশ্ন"
+        },
+        {
+          "en": "A favourite tool",
+          "bn": "পছন্দের টুল"
+        },
+        {
+          "en": "The page limit only",
+          "bn": "শুধু পৃষ্ঠাসীমা"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The design exists to answer the question.",
+        "bn": "প্রশ্নের উত্তর দিতেই নকশা।"
+      }
+    },
+    {
+      "question": {
+        "en": "When should the analysis be planned?",
+        "bn": "বিশ্লেষণের পরিকল্পনা কখন?"
+      },
+      "options": [
+        {
+          "en": "After publication",
+          "bn": "প্রকাশের পর"
+        },
+        {
+          "en": "Never",
+          "bn": "কখনো নয়"
+        },
+        {
+          "en": "Before collecting the main data",
+          "bn": "মূল ডেটা সংগ্রহের আগে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "It shows which data are needed and reduces biased choices.",
+        "bn": "এতে দরকারি ডেটা বোঝা যায় ও পক্ষপাত কমে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What is the \"unit\" in a design?",
+        "bn": "নকশায় \"একক\" কী?"
+      },
+      "options": [
+        {
+          "en": "The font size",
+          "bn": "ফন্টের আকার"
+        },
+        {
+          "en": "The individual thing being observed or measured",
+          "bn": "যে স্বতন্ত্র জিনিস পর্যবেক্ষণ বা মাপা হয়"
+        },
+        {
+          "en": "The journal name",
+          "bn": "জার্নালের নাম"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "It may be a person, file, program or session.",
+        "bn": "এটি মানুষ, ফাইল, প্রোগ্রাম বা সেশন হতে পারে।"
+      }
+    }
+  ]
+}

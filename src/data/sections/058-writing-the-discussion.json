@@ -1,0 +1,190 @@
+{
+  "id": "058-writing-the-discussion",
+  "number": 58,
+  "module": "analysis-and-results",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Writing the Discussion",
+    "bn": "Discussion অংশ লেখা"
+  },
+  "summary": {
+    "en": "Interpreting results: what they mean, how they relate to earlier work and where their limits are.",
+    "bn": "ফলাফলের ব্যাখ্যা: অর্থ, আগের কাজের সাথে সম্পর্ক ও সীমা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The Discussion explains what the results suggest and why that matters. It connects them to the research questions and published work and states limits.",
+        "bn": "Discussion বলে ফলাফল কী ইঙ্গিত করে এবং কেন গুরুত্বপূর্ণ। গবেষণা প্রশ্ন ও প্রকাশিত কাজের সাথে যুক্ত করে সীমা জানায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Numbers alone do not tell readers what to learn. This is where your reasoning shows.",
+        "bn": "শুধু সংখ্যা পাঠককে শিক্ষা জানায় না। আপনার যুক্তি এখানেই দেখা যায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Answer each research question directly.",
+          "bn": "প্রতিটি গবেষণা প্রশ্নের সরাসরি উত্তর দিন।"
+        },
+        {
+          "en": "Compare with the closest studies, noting differences in conditions.",
+          "bn": "শর্তের পার্থক্য উল্লেখ করে কাছের গবেষণার সাথে তুলনা করুন।"
+        },
+        {
+          "en": "Offer explanations and say which were tested.",
+          "bn": "ব্যাখ্যা দিন এবং কোনটি পরীক্ষিত বলুন।"
+        },
+        {
+          "en": "Discuss practical meaning, cost and who may be affected.",
+          "bn": "বাস্তব অর্থ, খরচ ও কারা প্রভাবিত তা আলোচনা করুন।"
+        },
+        {
+          "en": "State limitations and what they change.",
+          "bn": "সীমাবদ্ধতা ও তার প্রভাব লিখুন।"
+        },
+        {
+          "en": "Suggest specific next studies.",
+          "bn": "নির্দিষ্ট পরবর্তী গবেষণার প্রস্তাব দিন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Four sentences (teaching scenario)",
+        "bn": "চার বাক্য (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "\"The added module improved scores mainly on low-light images. This is consistent with its aim, although we did not test lighting effects separately from camera type. The extra processing time may matter on older phones. A controlled capture study would separate these factors.\"",
+        "bn": "\"যোগ করা module মূলত কম আলোর ছবিতে স্কোর বাড়িয়েছে। এটি লক্ষ্যের সাথে সংগতিপূর্ণ, যদিও আলোর প্রভাব ক্যামেরার ধরন থেকে আলাদা করে পরীক্ষা করিনি। পুরোনো ফোনে বাড়তি সময় গুরুত্বপূর্ণ হতে পারে। নিয়ন্ত্রিত ছবি-সংগ্রহ গবেষণায় কারণগুলো আলাদা করা যাবে।\""
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Repeating the Results without interpreting.",
+          "bn": "ব্যাখ্যা ছাড়া Results পুনরাবৃত্তি।"
+        },
+        {
+          "en": "Introducing important new results here only.",
+          "bn": "গুরুত্বপূর্ণ নতুন ফল শুধু এখানে আনা।"
+        },
+        {
+          "en": "Claiming general effects from a narrow test.",
+          "bn": "সীমিত পরীক্ষা থেকে সার্বিক দাবি।"
+        },
+        {
+          "en": "Ignoring studies that found something different.",
+          "bn": "ভিন্ন ফল পাওয়া গবেষণা উপেক্ষা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Research questions are answered.",
+          "bn": "প্রশ্নগুলোর উত্তর আছে।"
+        },
+        {
+          "en": "Comparisons are fair.",
+          "bn": "তুলনা ন্যায্য।"
+        },
+        {
+          "en": "Speculation is marked.",
+          "bn": "অনুমান চিহ্নিত।"
+        },
+        {
+          "en": "Limitations are discussed.",
+          "bn": "সীমাবদ্ধতা আলোচিত।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Limitations",
+            "bn": "সীমাবদ্ধতা (Limitations)"
+          },
+          "url": "/sections/067-limitations"
+        },
+        {
+          "label": {
+            "en": "Critical Analysis and Synthesis",
+            "bn": "সমালোচনামূলক বিশ্লেষণ ও সংশ্লেষণ"
+          },
+          "url": "/sections/030-critical-analysis-and-synthesis"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-058",
+  "related": [
+    "057-writing-results",
+    "067-limitations",
+    "068-conclusion-and-future-work"
+  ],
+  "updated": "2026-11-28"
+}

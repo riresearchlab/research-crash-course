@@ -1,0 +1,260 @@
+{
+  "id": "048-descriptive-statistics",
+  "number": 48,
+  "module": "analysis-and-results",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Descriptive Statistics",
+    "bn": "বর্ণনামূলক পরিসংখ্যান"
+  },
+  "summary": {
+    "en": "Summarising data with centre, spread and shape before drawing any conclusion.",
+    "bn": "কোনো সিদ্ধান্তের আগে কেন্দ্র, বিস্তার ও আকৃতি দিয়ে ডেটার সারসংক্ষেপ।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Descriptive statistics summarise the data you have. They show a typical value, how much values differ and what the distribution looks like.",
+        "bn": "বর্ণনামূলক পরিসংখ্যান (Descriptive Statistics) হাতে থাকা ডেটার সারসংক্ষেপ দেয়: সাধারণ মান, মানগুলোর ভিন্নতা এবং বণ্টনের আকৃতি।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Common summaries",
+        "bn": "প্রচলিত সারাংশ"
+      },
+      "headers": [
+        {
+          "en": "Summary",
+          "bn": "সারাংশ"
+        },
+        {
+          "en": "Meaning",
+          "bn": "অর্থ"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Mean",
+            "bn": "Mean (গড়)"
+          },
+          {
+            "en": "Sum divided by count; affected by extreme values",
+            "bn": "যোগফল ÷ সংখ্যা; চরম মানে প্রভাবিত"
+          }
+        ],
+        [
+          {
+            "en": "Median",
+            "bn": "Median (মধ্যক)"
+          },
+          {
+            "en": "Middle value; resists extremes",
+            "bn": "মাঝের মান; চরম মানে কম প্রভাবিত"
+          }
+        ],
+        [
+          {
+            "en": "Mode",
+            "bn": "Mode (প্রচুরক)"
+          },
+          {
+            "en": "Most frequent value",
+            "bn": "সবচেয়ে বেশিবার আসা মান"
+          }
+        ],
+        [
+          {
+            "en": "Standard deviation",
+            "bn": "Standard deviation"
+          },
+          {
+            "en": "Typical spread around the mean",
+            "bn": "গড়ের চারপাশে বিস্তার"
+          }
+        ],
+        [
+          {
+            "en": "Interquartile range",
+            "bn": "Interquartile range"
+          },
+          {
+            "en": "Width of the middle half",
+            "bn": "মাঝের অর্ধেকের বিস্তার"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Looking first reveals errors, odd values and shapes that affect which analysis makes sense.",
+        "bn": "আগে দেখলে ভুল, অদ্ভুত মান ও আকৃতি ধরা পড়ে, যা বিশ্লেষণ বাছাইকে প্রভাবিত করে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Check the count and missing values.",
+          "bn": "মোট সংখ্যা ও missing value দেখুন।"
+        },
+        {
+          "en": "Plot a histogram or box plot.",
+          "bn": "histogram বা box plot আঁকুন।"
+        },
+        {
+          "en": "Choose mean and standard deviation, or median and interquartile range, to suit the shape.",
+          "bn": "আকৃতি অনুযায়ী mean ও standard deviation, অথবা median ও IQR বাছুন।"
+        },
+        {
+          "en": "Report units and the number of observations.",
+          "bn": "একক ও পর্যবেক্ষণ-সংখ্যা জানান।"
+        },
+        {
+          "en": "Investigate surprising values.",
+          "bn": "অপ্রত্যাশিত মান খতিয়ে দেখুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "One slow request (teaching scenario)",
+        "bn": "একটি ধীর অনুরোধ (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Response times in milliseconds are 10, 12, 11, 13 and 204. The mean is 50 but the median is 12. One slow request pulls the mean far from a typical value, so report the median and mention the slow case.",
+        "bn": "সাড়ার সময় (মিলিসেকেন্ড) ১০, ১২, ১১, ১৩ ও ২০৪। mean ৫০ কিন্তু median ১২। একটি ধীর অনুরোধ গড়কে সাধারণ মান থেকে অনেক দূরে টানে, তাই median জানিয়ে ধীর ঘটনাটি উল্লেখ করুন।"
+      }
+    },
+    {
+      "type": "code",
+      "language": "python",
+      "code": "import statistics as st\ntimes = [10, 12, 11, 13, 204]\nprint(st.mean(times), st.median(times), st.stdev(times))",
+      "caption": {
+        "en": "Computing summaries",
+        "bn": "সারাংশ হিসাব"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Reporting a mean without any measure of spread.",
+          "bn": "বিস্তার ছাড়া শুধু গড়।"
+        },
+        {
+          "en": "Using the mean for ordered categories without justification.",
+          "bn": "যুক্তি ছাড়া ক্রমবাচক শ্রেণির গড়।"
+        },
+        {
+          "en": "Deleting extreme values just to tidy the summary.",
+          "bn": "সারাংশ সুন্দর করতে চরম মান মোছা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "I plotted the data.",
+          "bn": "ডেটা plot করেছি।"
+        },
+        {
+          "en": "Centre and spread fit the shape.",
+          "bn": "কেন্দ্র ও বিস্তার আকৃতির সাথে মানানসই।"
+        },
+        {
+          "en": "Counts and units are shown.",
+          "bn": "সংখ্যা ও একক দেওয়া।"
+        },
+        {
+          "en": "Missing data are reported.",
+          "bn": "missing data জানানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Figures and Visualization",
+            "bn": "চিত্র ও ভিজ্যুয়ালাইজেশন"
+          },
+          "url": "/sections/056-figures-and-visualization"
+        },
+        {
+          "label": {
+            "en": "Hypothesis Testing",
+            "bn": "অনুকল্প পরীক্ষা (Hypothesis Testing)"
+          },
+          "url": "/sections/049-hypothesis-testing"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-048",
+  "related": [
+    "049-hypothesis-testing",
+    "055-designing-tables",
+    "056-figures-and-visualization"
+  ],
+  "updated": "2026-11-28"
+}

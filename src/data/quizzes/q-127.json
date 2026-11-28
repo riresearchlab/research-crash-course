@@ -1,0 +1,81 @@
+{
+  "id": "q-127",
+  "sectionId": "127-ai-tools-for-research",
+  "questions": [
+    {
+      "question": {
+        "en": "Can an AI tool be listed as an author?",
+        "bn": "AI টুল কি লেখক হতে পারে?"
+      },
+      "options": [
+        {
+          "en": "Yes",
+          "bn": "হ্যাঁ"
+        },
+        {
+          "en": "No",
+          "bn": "না"
+        },
+        {
+          "en": "If it wrote much",
+          "bn": "অনেক লিখলে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Authors must take responsibility, which a tool cannot.",
+        "bn": "লেখককে দায় নিতে হয়, টুল তা পারে না।"
+      }
+    },
+    {
+      "question": {
+        "en": "What do you do with a suggested reference?",
+        "bn": "প্রস্তাবিত reference নিয়ে কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Find and read the real source",
+          "bn": "আসল উৎস খুঁজে পড়া"
+        },
+        {
+          "en": "Cite it immediately",
+          "bn": "সাথে সাথে cite"
+        },
+        {
+          "en": "Change its year",
+          "bn": "বছর বদলানো"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "It may not exist or may not support the claim.",
+        "bn": "এটি না-ও থাকতে পারে বা দাবি সমর্থন না-ও করতে পারে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should not be entered into a public tool?",
+        "bn": "পাবলিক টুলে কী দেবেন না?"
+      },
+      "options": [
+        {
+          "en": "A dictionary word",
+          "bn": "অভিধানের শব্দ"
+        },
+        {
+          "en": "Your own general question",
+          "bn": "সাধারণ প্রশ্ন"
+        },
+        {
+          "en": "Confidential data and manuscripts under review",
+          "bn": "গোপন ডেটা ও রিভিউয়ের পাণ্ডুলিপি"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Confidentiality must be protected.",
+        "bn": "গোপনীয়তা রক্ষা করতে হবে।"
+      }
+    }
+  ]
+}

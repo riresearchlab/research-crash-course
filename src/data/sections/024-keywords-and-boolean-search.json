@@ -1,0 +1,260 @@
+{
+  "id": "024-keywords-and-boolean-search",
+  "number": 24,
+  "module": "literature-review",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Keywords and Boolean Search",
+    "bn": "কিওয়ার্ড ও Boolean সার্চ"
+  },
+  "summary": {
+    "en": "Choosing search terms and combining them with AND, OR, NOT, quotation marks and brackets.",
+    "bn": "সার্চ-শব্দ বাছাই এবং AND, OR, NOT, উদ্ধৃতিচিহ্ন ও বন্ধনী দিয়ে জোড়া।"
+  },
+  "level": "beginner",
+  "readingMinutes": 7,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A good query lists the main ideas of your question, adds other words for each idea and joins them logically. Syntax differs between databases, so read the search help.",
+        "bn": "ভালো query প্রশ্নের মূল ধারণাগুলো নেয়, প্রতিটির সমার্থক শব্দ যোগ করে এবং যুক্তি অনুযায়ী জোড়ে। ডেটাবেজভেদে নিয়ম আলাদা, তাই search help পড়ুন।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Basic operators",
+        "bn": "মূল অপারেটর"
+      },
+      "headers": [
+        {
+          "en": "Operator",
+          "bn": "অপারেটর"
+        },
+        {
+          "en": "Effect",
+          "bn": "কাজ"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "AND",
+            "bn": "AND"
+          },
+          {
+            "en": "All joined ideas must appear; narrows",
+            "bn": "যুক্ত সব ধারণা থাকতে হবে; ফল কমে"
+          }
+        ],
+        [
+          {
+            "en": "OR",
+            "bn": "OR"
+          },
+          {
+            "en": "Any of the terms may appear; widens",
+            "bn": "যেকোনো একটি থাকলেই হয়; ফল বাড়ে"
+          }
+        ],
+        [
+          {
+            "en": "NOT",
+            "bn": "NOT"
+          },
+          {
+            "en": "Excludes a term; use carefully",
+            "bn": "শব্দটি বাদ দেয়; সাবধানে ব্যবহার করুন"
+          }
+        ],
+        [
+          {
+            "en": "\"...\"",
+            "bn": "\"...\""
+          },
+          {
+            "en": "Searches an exact phrase",
+            "bn": "হুবহু শব্দগুচ্ছ খোঁজে"
+          }
+        ],
+        [
+          {
+            "en": "( )",
+            "bn": "( )"
+          },
+          {
+            "en": "Groups terms so they are combined first",
+            "bn": "কোন অংশ আগে জোড়া হবে ঠিক করে"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A written query makes your search wider where needed, narrower where needed and repeatable.",
+        "bn": "লিখিত query দরকারমতো অনুসন্ধান বড় বা ছোট করে এবং আবার করা যায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Split the question into two or three concepts.",
+          "bn": "প্রশ্নকে দুই-তিনটি ধারণায় ভাঙুন।"
+        },
+        {
+          "en": "For each, list synonyms, short forms and spellings.",
+          "bn": "প্রতিটির সমার্থক, সংক্ষিপ্ত রূপ ও বানানভেদ লিখুন।"
+        },
+        {
+          "en": "Join words for one concept with OR.",
+          "bn": "এক ধারণার শব্দগুলো OR দিয়ে জুড়ুন।"
+        },
+        {
+          "en": "Join different concepts with AND.",
+          "bn": "ভিন্ন ধারণাগুলো AND দিয়ে জুড়ুন।"
+        },
+        {
+          "en": "Test the query: are papers you already know found? Revise.",
+          "bn": "পরীক্ষা করুন: জানা পেপারগুলো আসে কি? দরকারে সংশোধন করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Building a query (teaching scenario)",
+        "bn": "query তৈরি (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Question: how is fake news detected in Bangla? Concepts are fake news, detection and Bangla. Each group in brackets holds alternatives.",
+        "bn": "প্রশ্ন: বাংলায় ভুয়া খবর কীভাবে শনাক্ত করা হয়? ধারণা তিনটি: ভুয়া খবর, শনাক্তকরণ ও বাংলা। প্রতিটি বন্ধনীতে বিকল্প শব্দ।"
+      }
+    },
+    {
+      "type": "code",
+      "language": "text",
+      "code": "(\"fake news\" OR misinformation OR disinformation)\nAND (detection OR classification)\nAND (Bangla OR Bengali)",
+      "caption": {
+        "en": "Example query; adapt it to each database",
+        "bn": "উদাহরণ query; প্রতিটি ডেটাবেজ অনুযায়ী বদলান"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Using AND between synonyms, which loses results.",
+          "bn": "সমার্থক শব্দের মাঝে AND দেওয়া, এতে ফল হারায়।"
+        },
+        {
+          "en": "Using NOT carelessly and removing useful papers.",
+          "bn": "অসাবধানে NOT দিয়ে দরকারি পেপার বাদ দেওয়া।"
+        },
+        {
+          "en": "Assuming every database reads the query the same way.",
+          "bn": "সব ডেটাবেজ query একইভাবে পড়ে ধরে নেওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Each concept has synonyms.",
+          "bn": "প্রতিটি ধারণার সমার্থক আছে।"
+        },
+        {
+          "en": "OR groups are in brackets.",
+          "bn": "OR-দল বন্ধনীতে আছে।"
+        },
+        {
+          "en": "Known key papers appear.",
+          "bn": "জানা গুরুত্বপূর্ণ পেপার আসে।"
+        },
+        {
+          "en": "The final query is saved.",
+          "bn": "চূড়ান্ত query সংরক্ষিত।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Research Databases",
+            "bn": "গবেষণা ডেটাবেস"
+          },
+          "url": "/sections/023-research-databases"
+        },
+        {
+          "label": {
+            "en": "Inclusion and Exclusion Criteria",
+            "bn": "অন্তর্ভুক্তি ও বর্জনের মানদণ্ড"
+          },
+          "url": "/sections/027-inclusion-and-exclusion-criteria"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-024",
+  "related": [
+    "023-research-databases",
+    "027-inclusion-and-exclusion-criteria",
+    "013-identifying-research-gaps"
+  ],
+  "updated": "2026-11-28"
+}

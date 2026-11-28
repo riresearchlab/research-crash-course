@@ -1,0 +1,81 @@
+{
+  "id": "q-124",
+  "sectionId": "124-grant-proposals",
+  "questions": [
+    {
+      "question": {
+        "en": "What may a proposal honestly promise?",
+        "bn": "proposal সততার সাথে কী প্রতিশ্রুতি দিতে পারে?"
+      },
+      "options": [
+        {
+          "en": "Guaranteed positive results",
+          "bn": "ইতিবাচক ফলের নিশ্চয়তা"
+        },
+        {
+          "en": "A planned, careful investigation",
+          "bn": "পরিকল্পিত, যত্নশীল অনুসন্ধান"
+        },
+        {
+          "en": "A fixed accuracy before testing",
+          "bn": "পরীক্ষার আগেই নির্দিষ্ট accuracy"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Research outcomes are uncertain.",
+        "bn": "গবেষণার ফল অনিশ্চিত।"
+      }
+    },
+    {
+      "question": {
+        "en": "What makes a budget line convincing?",
+        "bn": "বাজেট খাত বিশ্বাসযোগ্য হয় কীভাবে?"
+      },
+      "options": [
+        {
+          "en": "Link to a task with a real quotation",
+          "bn": "আসল দরসহ কাজের সাথে সংযোগ"
+        },
+        {
+          "en": "A round number alone",
+          "bn": "শুধু গোল সংখ্যা"
+        },
+        {
+          "en": "No explanation",
+          "bn": "ব্যাখ্যা না দেওয়া"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Reviewers must see the need.",
+        "bn": "রিভিউয়ারকে প্রয়োজন দেখতে হবে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should you read first?",
+        "bn": "প্রথমে কী পড়বেন?"
+      },
+      "options": [
+        {
+          "en": "Only old proposals",
+          "bn": "শুধু পুরোনো proposal"
+        },
+        {
+          "en": "Nothing",
+          "bn": "কিছু না"
+        },
+        {
+          "en": "The call, eligibility and criteria",
+          "bn": "call, যোগ্যতা ও মানদণ্ড"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "The rules shape the whole proposal.",
+        "bn": "নিয়মই পুরো proposal গড়ে।"
+      }
+    }
+  ]
+}

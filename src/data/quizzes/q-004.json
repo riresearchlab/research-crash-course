@@ -1,0 +1,106 @@
+{
+  "id": "q-004",
+  "sectionId": "004-learning-roadmap",
+  "questions": [
+    {
+      "question": {
+        "en": "What should you do before choosing where to start?",
+        "bn": "কোথা থেকে শুরু করবেন তা ঠিক করার আগে কী করা উচিত?"
+      },
+      "options": [
+        {
+          "en": "Read all 146 sections",
+          "bn": "১৪৬টি অংশের সবগুলো পড়া"
+        },
+        {
+          "en": "Describe your current situation and next task",
+          "bn": "নিজের বর্তমান অবস্থা ও পরের কাজ লিখে ফেলা"
+        },
+        {
+          "en": "Choose a journal",
+          "bn": "একটি জার্নাল বাছাই করা"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The best starting point depends on where you are and what you need to do next.",
+        "bn": "আপনি কোথায় আছেন আর পরে কী করতে হবে, তার ওপরই শুরুর জায়গা নির্ভর করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "When should you read the basics of research ethics?",
+        "bn": "গবেষণা নৈতিকতার মূল বিষয়গুলো কখন পড়া উচিত?"
+      },
+      "options": [
+        {
+          "en": "Before collecting any data",
+          "bn": "কোনো ডেটা সংগ্রহের আগে"
+        },
+        {
+          "en": "After the paper is accepted",
+          "bn": "পেপার গৃহীত হওয়ার পর"
+        },
+        {
+          "en": "Only if a reviewer asks",
+          "bn": "শুধু রিভিউয়ার জানতে চাইলে"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Consent and privacy must be planned before data are collected.",
+        "bn": "সম্মতি ও গোপনীয়তার পরিকল্পনা ডেটা সংগ্রহের আগেই করতে হয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which statement about the module order is correct?",
+        "bn": "মডিউলের ক্রম সম্পর্কে কোনটি সঠিক?"
+      },
+      "options": [
+        {
+          "en": "You may never go back to an earlier module",
+          "bn": "আগের মডিউলে ফেরা যাবে না"
+        },
+        {
+          "en": "It is a suggested route, and going back is normal",
+          "bn": "এটি একটি প্রস্তাবিত পথ, আগের ধাপে ফেরা স্বাভাবিক"
+        },
+        {
+          "en": "It does not matter at all",
+          "bn": "ক্রমের কোনো গুরুত্বই নেই"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The order follows a typical first project, but real research moves back and forth.",
+        "bn": "ক্রমটি সাধারণ একটি প্রথম প্রজেক্ট অনুসরণ করে, তবে বাস্তব গবেষণা আগে-পিছে চলে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Where is your progress saved?",
+        "bn": "আপনার অগ্রগতি কোথায় সংরক্ষিত থাকে?"
+      },
+      "options": [
+        {
+          "en": "In an online account",
+          "bn": "একটি অনলাইন অ্যাকাউন্টে"
+        },
+        {
+          "en": "On the lab's server",
+          "bn": "ল্যাবের সার্ভারে"
+        },
+        {
+          "en": "In this browser on this device",
+          "bn": "এই ডিভাইসের এই ব্রাউজারে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "The website has no accounts or server storage.",
+        "bn": "ওয়েবসাইটে কোনো অ্যাকাউন্ট বা সার্ভারে সংরক্ষণ নেই।"
+      }
+    }
+  ]
+}

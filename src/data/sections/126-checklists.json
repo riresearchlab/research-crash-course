@@ -1,0 +1,304 @@
+{
+  "id": "126-checklists",
+  "number": 126,
+  "module": "career-and-resources",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Checklists",
+    "bn": "চেকলিস্ট"
+  },
+  "summary": {
+    "en": "Final-check lists for each main stage of research.",
+    "bn": "গবেষণার প্রতিটি প্রধান ধাপের শেষ যাচাই তালিকা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A checklist is a short memory aid used before moving to the next stage. It does not replace understanding or your venue's rules.",
+        "bn": "চেকলিস্ট পরের ধাপে যাওয়ার আগের ছোট স্মারক। এটি বোঝাপড়া বা venue-র নিয়মের বিকল্প নয়।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Before starting",
+        "bn": "শুরুর আগে"
+      },
+      "headers": [
+        {
+          "en": "Check",
+          "bn": "যাচাই"
+        },
+        {
+          "en": "Lesson",
+          "bn": "পাঠ"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "The question is clear and answerable",
+            "bn": "প্রশ্ন স্পষ্ট ও উত্তরযোগ্য"
+          },
+          {
+            "en": "Research questions",
+            "bn": "Research question"
+          }
+        ],
+        [
+          {
+            "en": "Data and tools are available",
+            "bn": "ডেটা ও tool পাওয়া যায়"
+          },
+          {
+            "en": "Scope and feasibility",
+            "bn": "Scope ও feasibility"
+          }
+        ],
+        [
+          {
+            "en": "Ethics approval needs are known",
+            "bn": "ethics অনুমোদনের প্রয়োজন জানা"
+          },
+          {
+            "en": "Ethics basics",
+            "bn": "Ethics-এর ভিত্তি"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Before submitting",
+        "bn": "জমার আগে"
+      },
+      "headers": [
+        {
+          "en": "Check",
+          "bn": "যাচাই"
+        },
+        {
+          "en": "Lesson",
+          "bn": "পাঠ"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Claims match results",
+            "bn": "দাবি ফলের সাথে মেলে"
+          },
+          {
+            "en": "Writing results",
+            "bn": "ফলাফল লেখা"
+          }
+        ],
+        [
+          {
+            "en": "References verified",
+            "bn": "reference যাচাই"
+          },
+          {
+            "en": "Reference managers",
+            "bn": "Reference manager"
+          }
+        ],
+        [
+          {
+            "en": "Template and anonymity followed",
+            "bn": "template ও anonymity মানা"
+          },
+          {
+            "en": "Submission process",
+            "bn": "জমার প্রক্রিয়া"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Small omissions cause avoidable rejection and ethical problems.",
+        "bn": "ছোট বাদ পড়া থেকে অকারণ বাতিল ও নৈতিক সমস্যা হয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Choose the list for your current stage.",
+          "bn": "চলতি ধাপের তালিকা বাছুন।"
+        },
+        {
+          "en": "Add your supervisor's and venue's requirements.",
+          "bn": "সুপারভাইজার ও venue-র শর্ত যোগ করুন।"
+        },
+        {
+          "en": "Check each item against evidence, not memory.",
+          "bn": "স্মৃতি নয়, প্রমাণ দেখে প্রতিটি যাচাই করুন।"
+        },
+        {
+          "en": "Ask a co-author to check independently.",
+          "bn": "সহলেখককে আলাদাভাবে যাচাই করতে দিন।"
+        }
+      ]
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Abstract checklist",
+        "bn": "Abstract চেকলিস্ট"
+      },
+      "file": "/downloads/abstract-checklist.txt"
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Research ethics checklist",
+        "bn": "গবেষণা নৈতিকতা চেকলিস্ট"
+      },
+      "file": "/downloads/ethics-checklist.txt"
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Submission checklist",
+        "bn": "সাবমিশন চেকলিস্ট"
+      },
+      "file": "/downloads/submission-checklist.txt"
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Camera-ready checklist",
+        "bn": "Camera-ready চেকলিস্ট"
+      },
+      "file": "/downloads/camera-ready-checklist.txt"
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Two pairs of eyes (teaching scenario)",
+        "bn": "দুই জোড়া চোখ (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "The first author ticks \"references verified\". A co-author samples ten entries and finds a wrong year, so the whole list is rechecked.",
+        "bn": "প্রথম লেখক \"reference যাচাই\" টিক দেন। সহলেখক দশটি মিলিয়ে একটি ভুল বছর পান, তাই পুরো তালিকা আবার যাচাই হয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Ticking items without checking.",
+          "bn": "যাচাই ছাড়া টিক।"
+        },
+        {
+          "en": "Using the list only after submission.",
+          "bn": "জমার পরে তালিকা দেখা।"
+        },
+        {
+          "en": "Assuming one list fits every venue.",
+          "bn": "এক তালিকা সব venue-তে চলবে ভাবা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Right list for this stage.",
+          "bn": "ধাপের উপযোগী তালিকা।"
+        },
+        {
+          "en": "Venue rules added.",
+          "bn": "venue-র নিয়ম যুক্ত।"
+        },
+        {
+          "en": "Second person checked.",
+          "bn": "দ্বিতীয় জন যাচাই করেছেন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Downloadable Templates",
+            "bn": "ডাউনলোডযোগ্য টেমপ্লেট"
+          },
+          "url": "/sections/125-downloadable-templates"
+        },
+        {
+          "label": {
+            "en": "Submission Process",
+            "bn": "পেপার জমা দেওয়ার প্রক্রিয়া"
+          },
+          "url": "/sections/108-submission-process"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-126",
+  "related": [
+    "125-downloadable-templates",
+    "093-camera-ready-submission",
+    "072-latex-and-overleaf"
+  ],
+  "updated": "2026-11-28"
+}

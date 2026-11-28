@@ -1,0 +1,81 @@
+{
+  "id": "q-017",
+  "sectionId": "017-hypothesis",
+  "questions": [
+    {
+      "question": {
+        "en": "What does a null hypothesis usually state?",
+        "bn": "Null Hypothesis সাধারণত কী বলে?"
+      },
+      "options": [
+        {
+          "en": "Your method is certainly the best",
+          "bn": "আপনার পদ্ধতিই নিশ্চিতভাবে সেরা"
+        },
+        {
+          "en": "The study is finished",
+          "bn": "গবেষণা শেষ"
+        },
+        {
+          "en": "No difference or relationship",
+          "bn": "কোনো পার্থক্য বা সম্পর্ক নেই"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "It is the reference statement that the test examines.",
+        "bn": "test যে ভিত্তি-বিবৃতি যাচাই করে সেটিই এটি।"
+      }
+    },
+    {
+      "question": {
+        "en": "When should a confirmatory hypothesis be written?",
+        "bn": "যাচাইমূলক hypothesis কখন লেখা উচিত?"
+      },
+      "options": [
+        {
+          "en": "After choosing the result you like",
+          "bn": "পছন্দের ফল বেছে নেওয়ার পর"
+        },
+        {
+          "en": "Before the final results are examined",
+          "bn": "চূড়ান্ত ফল দেখার আগে"
+        },
+        {
+          "en": "Only after publication",
+          "bn": "প্রকাশের পর"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Writing it first keeps the prediction honest.",
+        "bn": "আগে লিখলে অনুমান সৎ থাকে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Does every study need a hypothesis?",
+        "bn": "সব গবেষণায় কি hypothesis লাগে?"
+      },
+      "options": [
+        {
+          "en": "No, exploratory studies may use questions only",
+          "bn": "না, অনুসন্ধানমূলক গবেষণায় শুধু প্রশ্ন থাকতে পারে"
+        },
+        {
+          "en": "Yes, without exception",
+          "bn": "হ্যাঁ, ব্যতিক্রম নেই"
+        },
+        {
+          "en": "Only theses with long titles",
+          "bn": "শুধু বড় শিরোনামের থিসিসে"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "A hypothesis fits when there is a reasoned, testable expectation.",
+        "bn": "যুক্তিসঙ্গত ও যাচাইযোগ্য প্রত্যাশা থাকলে hypothesis মানায়।"
+      }
+    }
+  ]
+}

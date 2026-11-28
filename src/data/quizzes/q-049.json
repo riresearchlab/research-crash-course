@@ -1,0 +1,81 @@
+{
+  "id": "q-049",
+  "sectionId": "049-hypothesis-testing",
+  "questions": [
+    {
+      "question": {
+        "en": "What does a small p-value indicate?",
+        "bn": "ছোট p-value কী বোঝায়?"
+      },
+      "options": [
+        {
+          "en": "H0 has exactly that chance of being true",
+          "bn": "H0 সত্য হওয়ার সম্ভাবনা ঠিক ততটা"
+        },
+        {
+          "en": "The data would be unusual under H0 and its assumptions",
+          "bn": "H0 ও তার শর্তে ডেটাটি অস্বাভাবিক"
+        },
+        {
+          "en": "The effect is certainly large",
+          "bn": "প্রভাব নিশ্চিতভাবে বড়"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The p-value is computed assuming H0.",
+        "bn": "p-value হিসাব হয় H0 ধরে নিয়ে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should accompany a p-value?",
+        "bn": "p-value-র সাথে কী থাকা উচিত?"
+      },
+      "options": [
+        {
+          "en": "Effect size and uncertainty",
+          "bn": "effect size ও অনিশ্চয়তা"
+        },
+        {
+          "en": "Only a star",
+          "bn": "শুধু একটি তারকা"
+        },
+        {
+          "en": "The journal's name",
+          "bn": "জার্নালের নাম"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Readers need to know how large the effect is.",
+        "bn": "প্রভাব কত বড় তা পাঠকের জানা দরকার।"
+      }
+    },
+    {
+      "question": {
+        "en": "Does p > 0.05 prove no effect?",
+        "bn": "p > ০.০৫ কি প্রভাবহীনতা প্রমাণ করে?"
+      },
+      "options": [
+        {
+          "en": "Yes",
+          "bn": "হ্যাঁ"
+        },
+        {
+          "en": "Only in computing",
+          "bn": "শুধু কম্পিউটিংয়ে"
+        },
+        {
+          "en": "No",
+          "bn": "না"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "The study may be too small or imprecise to detect it.",
+        "bn": "গবেষণা ছোট বা অনির্দিষ্ট হলে প্রভাব ধরা নাও পড়তে পারে।"
+      }
+    }
+  ]
+}

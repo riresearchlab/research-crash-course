@@ -1,0 +1,494 @@
+[
+  {
+    "id": "cc-cs-01",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Autoscaling a university result portal during peak traffic",
+      "bn": "ফল প্রকাশের ভিড়ের সময় বিশ্ববিদ্যালয়ের result portal-এর Autoscaling"
+    },
+    "problem": {
+      "en": "A result portal slows or fails when thousands of students open it within minutes.",
+      "bn": "হাজার হাজার শিক্ষার্থী কয়েক মিনিটে ফলাফল পোর্টালে ঢুকলে সেটি ধীর হয় বা বন্ধ হয়ে যায়।"
+    },
+    "context": {
+      "en": "Imagine a university that publishes semester results on a single server on a known date.",
+      "bn": "ধরা যাক, একটি বিশ্ববিদ্যালয় নির্দিষ্ট দিনে একটি মাত্র server-এ সেমিস্টার ফল প্রকাশ করে।"
+    },
+    "researchQuestion": {
+      "en": "How do reactive and scheduled autoscaling differ in response time and cost for a sudden peak?",
+      "bn": "হঠাৎ চাপে reactive ও scheduled autoscaling-এর response time ও খরচে পার্থক্য কী?"
+    },
+    "method": {
+      "en": "Deploy a test copy, generate load with a load-testing tool and compare a fixed server, threshold-based scaling and scheduled scaling.",
+      "bn": "পরীক্ষামূলক কপি চালু করে load-testing টুলে চাপ দিন; স্থির server, threshold-ভিত্তিক ও scheduled scaling তুলনা করুন।"
+    },
+    "data": {
+      "en": "Synthetic student records and a written traffic pattern; no real personal data.",
+      "bn": "কৃত্রিম শিক্ষার্থী রেকর্ড ও লিখিত traffic ধরন; কোনো আসল ব্যক্তিগত ডেটা নয়।"
+    },
+    "metrics": [
+      "95th percentile response time",
+      "Error rate",
+      "Cost per test run"
+    ],
+    "challenges": {
+      "en": "New instances take time to start, the database may be the real bottleneck, and cloud spending needs a limit.",
+      "bn": "নতুন instance চালু হতে সময় লাগে, আসল bottleneck database হতে পারে, আর cloud খরচের সীমা দরকার।"
+    },
+    "extensionIdea": {
+      "en": "Add caching of result pages and measure how much scaling is still needed.",
+      "bn": "ফলাফল পাতায় caching যোগ করে মাপুন এরপর কতটা scaling লাগে।"
+    }
+  },
+  {
+    "id": "cc-cs-02",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Running a student project within free-tier cost limits",
+      "bn": "Free-tier খরচের সীমার মধ্যে শিক্ষার্থী প্রজেক্ট চালানো"
+    },
+    "problem": {
+      "en": "A student team's cloud project can exceed free limits and create unexpected charges.",
+      "bn": "শিক্ষার্থী দলের cloud প্রকল্প বিনামূল্যের সীমা পেরিয়ে অপ্রত্যাশিত বিল আনতে পারে।"
+    },
+    "context": {
+      "en": "Imagine a three-person team building a small web application with a database on a free tier.",
+      "bn": "ধরা যাক, তিন জনের দল free tier-এ database-সহ একটি ছোট web application বানাচ্ছে।"
+    },
+    "researchQuestion": {
+      "en": "Which architecture choices keep a small application within a fixed usage budget without breaking its requirements?",
+      "bn": "কোন architecture সিদ্ধান্তে চাহিদা অটুট রেখে ছোট application নির্দিষ্ট ব্যবহার-বাজেটে থাকে?"
+    },
+    "method": {
+      "en": "Define the workload, estimate usage with the provider's current pricing pages, run two designs and compare measured usage with estimates.",
+      "bn": "workload ঠিক করুন, প্রদানকারীর চলতি pricing পাতা থেকে হিসাব করুন, দুটি design চালিয়ে মাপা ব্যবহার আন্দাজের সাথে মেলান।"
+    },
+    "data": {
+      "en": "Generated requests and usage reports from the team's own account.",
+      "bn": "তৈরি করা request ও দলের নিজস্ব account-এর usage report।"
+    },
+    "metrics": [
+      "Monthly usage by service",
+      "Estimated versus measured cost",
+      "Requests served"
+    ],
+    "challenges": {
+      "en": "Free-tier terms change, some resources are billed while idle, and budget alerts can arrive late.",
+      "bn": "free tier-এর শর্ত বদলায়, কিছু resource অলস থাকলেও বিল হয়, আর budget alert দেরিতে আসতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Write an automatic clean-up script and test whether it removes unused resources safely.",
+      "bn": "অব্যবহৃত resource নিরাপদে সরায় এমন স্বয়ংক্রিয় script লিখে পরীক্ষা করুন।"
+    }
+  },
+  {
+    "id": "cc-cs-03",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Serverless image processing and cold-start delay",
+      "bn": "Serverless ইমেজ প্রসেসিং ও Cold-start বিলম্ব"
+    },
+    "problem": {
+      "en": "Serverless functions can respond slowly after being idle, which hurts interactive image tasks.",
+      "bn": "serverless function অলস থাকার পরে ধীরে সাড়া দিতে পারে, যা ছবি-সংক্রান্ত interactive কাজে বিরক্তি আনে।"
+    },
+    "context": {
+      "en": "Imagine an application that creates thumbnails whenever a user uploads a photo.",
+      "bn": "ধরা যাক, ব্যবহারকারী ছবি upload করলেই একটি application thumbnail বানায়।"
+    },
+    "researchQuestion": {
+      "en": "How do memory setting, package size and language runtime affect cold-start delay?",
+      "bn": "memory, package-এর আকার ও runtime cold-start বিলম্বে কী প্রভাব ফেলে?"
+    },
+    "method": {
+      "en": "Change one factor at a time, trigger functions after controlled idle periods and repeat each setting many times.",
+      "bn": "একবারে একটি factor বদলান, নিয়ন্ত্রিত বিরতির পরে function চালান এবং প্রতিটি setting বহুবার চালান।"
+    },
+    "data": {
+      "en": "A set of openly licensed or self-taken images of several sizes.",
+      "bn": "উন্মুক্ত licence-এর বা নিজের তোলা নানা আকারের ছবি।"
+    },
+    "metrics": [
+      "Cold-start latency",
+      "Warm latency",
+      "Cost per thousand requests"
+    ],
+    "challenges": {
+      "en": "Idle time before a cold start is not guaranteed, and results differ by region and date.",
+      "bn": "cold start-এর আগে কত বিরতি লাগবে তা নিশ্চিত নয়, আর region ও তারিখভেদে ফল বদলায়।"
+    },
+    "extensionIdea": {
+      "en": "Compare keeping instances warm with accepting cold starts, including the extra cost.",
+      "bn": "instance warm রাখা বনাম cold start মেনে নেওয়া, অতিরিক্ত খরচসহ তুলনা করুন।"
+    }
+  },
+  {
+    "id": "cc-cs-04",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Migrating a department website to the cloud",
+      "bn": "বিভাগের ওয়েবসাইট ক্লাউডে স্থানান্তর (Migration)"
+    },
+    "problem": {
+      "en": "An old department website is hard to update, back up and secure.",
+      "bn": "পুরোনো বিভাগীয় ওয়েবসাইট হালনাগাদ, backup ও সুরক্ষা করা কঠিন।"
+    },
+    "context": {
+      "en": "Imagine a department site running on one office computer maintained by one person.",
+      "bn": "ধরা যাক, বিভাগের সাইট অফিসের একটি কম্পিউটারে চলে, দেখেন একজন মানুষ।"
+    },
+    "researchQuestion": {
+      "en": "Which migration option gives acceptable availability and maintenance effort at a manageable cost?",
+      "bn": "কোন migration বিকল্পে সাধ্যের খরচে গ্রহণযোগ্য availability ও রক্ষণাবেক্ষণ শ্রম মেলে?"
+    },
+    "method": {
+      "en": "List requirements, compare static hosting, a managed platform and a virtual machine, migrate a copy and test it.",
+      "bn": "চাহিদা তালিকা করুন, static hosting, managed platform ও virtual machine তুলনা করুন, একটি কপি migrate করে পরীক্ষা করুন।"
+    },
+    "data": {
+      "en": "A copy of public pages and a written log of maintenance tasks, with private data removed.",
+      "bn": "ব্যক্তিগত তথ্য বাদ দিয়ে পাবলিক পাতার কপি ও রক্ষণাবেক্ষণ কাজের লিখিত log।"
+    },
+    "metrics": [
+      "Uptime during trial",
+      "Page load time",
+      "Maintenance hours"
+    ],
+    "challenges": {
+      "en": "Old links may break, staff need training, and the institution may restrict where data are stored.",
+      "bn": "পুরোনো লিংক ভাঙতে পারে, কর্মীদের প্রশিক্ষণ লাগে, ডেটা কোথায় থাকবে তাতে প্রতিষ্ঠানের বিধি থাকতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Plan a rollback procedure and rehearse it.",
+      "bn": "rollback পদ্ধতি পরিকল্পনা করে মহড়া দিন।"
+    }
+  },
+  {
+    "id": "cc-cs-05",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Backup and disaster recovery for academic records",
+      "bn": "একাডেমিক রেকর্ডের Backup ও Disaster Recovery"
+    },
+    "problem": {
+      "en": "Academic records can be lost through failure, mistakes or attacks if backups are untested.",
+      "bn": "পরীক্ষা না করা backup থাকলে ত্রুটি, ভুল বা আক্রমণে একাডেমিক রেকর্ড হারাতে পারে।"
+    },
+    "context": {
+      "en": "Imagine an office that copies its database occasionally but has never restored it.",
+      "bn": "ধরা যাক, একটি অফিস মাঝে মাঝে database কপি করে কিন্তু কখনো restore করেনি।"
+    },
+    "researchQuestion": {
+      "en": "How do different backup schedules affect possible data loss and recovery time?",
+      "bn": "backup সূচি সম্ভাব্য ডেটা-ক্ষতি ও পুনরুদ্ধার সময়ে কী প্রভাব ফেলে?"
+    },
+    "method": {
+      "en": "Set recovery targets, build a test database, apply full and incremental backups, simulate failures and time each restore.",
+      "bn": "পুনরুদ্ধার লক্ষ্য ঠিক করুন, পরীক্ষামূলক database-এ full ও incremental backup দিন, ব্যর্থতা অনুকরণ করে restore-এর সময় মাপুন।"
+    },
+    "data": {
+      "en": "Entirely synthetic student and course records.",
+      "bn": "সম্পূর্ণ কৃত্রিম শিক্ষার্থী ও কোর্স রেকর্ড।"
+    },
+    "metrics": [
+      "Recovery time",
+      "Amount of data lost",
+      "Storage used"
+    ],
+    "challenges": {
+      "en": "A backup in the same account can be deleted by the same attacker, and restores may fail silently.",
+      "bn": "একই account-এর backup একই আক্রমণকারী মুছতে পারে, আর restore নীরবে ব্যর্থ হতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Test an immutable or separate-account copy against accidental deletion.",
+      "bn": "ভুলে মোছার বিরুদ্ধে immutable বা আলাদা account-এর কপি পরীক্ষা করুন।"
+    }
+  },
+  {
+    "id": "cc-cs-06",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Kubernetes orchestration for a lab cluster",
+      "bn": "ল্যাব ক্লাস্টারে Kubernetes Orchestration"
+    },
+    "problem": {
+      "en": "Lab members compete for a few shared machines and set up software differently.",
+      "bn": "ল্যাব সদস্যরা অল্প কিছু যন্ত্র ভাগ করে নেন এবং ভিন্নভাবে সফটওয়্যার বসান।"
+    },
+    "context": {
+      "en": "Imagine a small lab with three computers used for experiments by several students.",
+      "bn": "ধরা যাক, ছোট ল্যাবের তিনটি কম্পিউটারে অনেক শিক্ষার্থী পরীক্ষা চালান।"
+    },
+    "researchQuestion": {
+      "en": "Does container orchestration improve resource use and reproducibility compared with manual setup?",
+      "bn": "হাতে setup-এর তুলনায় container orchestration কি resource ব্যবহার ও reproducibility বাড়ায়?"
+    },
+    "method": {
+      "en": "Run the same set of jobs manually and on a lightweight Kubernetes cluster, and record setup steps, waiting time and failures.",
+      "bn": "একই কাজগুলো হাতে ও হালকা Kubernetes cluster-এ চালান; setup ধাপ, অপেক্ষা ও ব্যর্থতা লিখুন।"
+    },
+    "data": {
+      "en": "Public example workloads and the lab's non-sensitive job logs.",
+      "bn": "পাবলিক উদাহরণ workload ও ল্যাবের সংবেদনশীল নয় এমন job log।"
+    },
+    "metrics": [
+      "CPU and memory utilisation",
+      "Job waiting time",
+      "Successful reruns"
+    ],
+    "challenges": {
+      "en": "Learning effort is high, the cluster itself uses resources, and few machines limit conclusions.",
+      "bn": "শেখার শ্রম বেশি, cluster নিজেও resource খায়, আর অল্প যন্ত্রে সিদ্ধান্ত সীমিত।"
+    },
+    "extensionIdea": {
+      "en": "Add resource quotas and study whether sharing becomes fairer.",
+      "bn": "resource quota যোগ করে দেখুন ভাগাভাগি ন্যায্য হয় কি না।"
+    }
+  },
+  {
+    "id": "cc-cs-07",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Comparing load-balancing strategies",
+      "bn": "Load-balancing কৌশলের তুলনা"
+    },
+    "problem": {
+      "en": "A poor load-balancing rule can overload one server while others wait.",
+      "bn": "ভুল load-balancing নিয়মে এক server চাপে পড়ে অন্যগুলো বসে থাকে।"
+    },
+    "context": {
+      "en": "Imagine a service running on several servers of unequal speed.",
+      "bn": "ধরা যাক, অসম গতির কয়েকটি server-এ একটি service চলছে।"
+    },
+    "researchQuestion": {
+      "en": "Under which workloads does least-connections outperform round-robin?",
+      "bn": "কোন workload-এ least-connections round-robin-কে ছাড়ায়?"
+    },
+    "method": {
+      "en": "Set up a balancer with controlled servers, vary request cost and compare round-robin, weighted round-robin and least-connections.",
+      "bn": "নিয়ন্ত্রিত server দিয়ে balancer বসান, request-এর ভার বদলান, তিনটি কৌশল তুলনা করুন।"
+    },
+    "data": {
+      "en": "Generated request traces with documented distributions.",
+      "bn": "নথিভুক্ত distribution-সহ তৈরি করা request trace।"
+    },
+    "metrics": [
+      "Mean and tail latency",
+      "Throughput",
+      "Load variance across servers"
+    ],
+    "challenges": {
+      "en": "The test client can become the bottleneck, and short runs give unstable tail latency.",
+      "bn": "test client নিজেই bottleneck হতে পারে, ছোট run-এ tail latency অস্থির।"
+    },
+    "extensionIdea": {
+      "en": "Add a server failure during the test and measure recovery.",
+      "bn": "পরীক্ষার মাঝে একটি server বন্ধ করে পুনরুদ্ধার মাপুন।"
+    }
+  },
+  {
+    "id": "cc-cs-08",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Preventing access-control misconfiguration",
+      "bn": "Access-control-এর ভুল কনফিগারেশন প্রতিরোধ"
+    },
+    "problem": {
+      "en": "A single wrong permission can expose stored files to the public.",
+      "bn": "একটি ভুল permission সংরক্ষিত ফাইল সবার সামনে খুলে দিতে পারে।"
+    },
+    "context": {
+      "en": "Imagine a student project that stores user uploads in cloud object storage.",
+      "bn": "ধরা যাক, শিক্ষার্থী প্রকল্পে ব্যবহারকারীর upload cloud object storage-এ থাকে।"
+    },
+    "researchQuestion": {
+      "en": "How many deliberately inserted misconfigurations can automated checks detect, and what do they miss?",
+      "bn": "ইচ্ছাকৃত ভুল configuration-এর কতগুলো স্বয়ংক্রিয় যাচাই ধরে, আর কী বাদ পড়ে?"
+    },
+    "method": {
+      "en": "In your own test account, create known safe and unsafe policies, run checking tools and compare with a manual review.",
+      "bn": "নিজের test account-এ জানা নিরাপদ ও অনিরাপদ policy বানান, tool চালিয়ে হাতে যাচাইয়ের সাথে তুলনা করুন।"
+    },
+    "data": {
+      "en": "Policies you write yourself and empty or synthetic files.",
+      "bn": "নিজের লেখা policy ও ফাঁকা বা কৃত্রিম ফাইল।"
+    },
+    "metrics": [
+      "Detection rate",
+      "False positives",
+      "Time to fix"
+    ],
+    "challenges": {
+      "en": "Test only your own resources, tool rules change, and a clean report does not prove security.",
+      "bn": "কেবল নিজের resource পরীক্ষা করুন; tool-এর নিয়ম বদলায়; পরিষ্কার report নিরাপত্তার প্রমাণ নয়।"
+    },
+    "extensionIdea": {
+      "en": "Add checks to the deployment pipeline so unsafe changes are blocked.",
+      "bn": "deployment pipeline-এ যাচাই যোগ করে অনিরাপদ পরিবর্তন আটকান।"
+    }
+  },
+  {
+    "id": "cc-cs-09",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Reducing latency for users in South Asia",
+      "bn": "দক্ষিণ এশিয়ার ব্যবহারকারীদের জন্য Latency কমানো"
+    },
+    "problem": {
+      "en": "Users far from a server may experience slow loading.",
+      "bn": "server থেকে দূরের ব্যবহারকারী ধীর loading পেতে পারেন।"
+    },
+    "context": {
+      "en": "Imagine a learning site used mainly in Bangladesh but hosted in a distant region.",
+      "bn": "ধরা যাক, মূলত বাংলাদেশে ব্যবহৃত শেখার সাইট দূরের region-এ রাখা।"
+    },
+    "researchQuestion": {
+      "en": "How much do region choice and a content delivery network change latency for users in Bangladesh?",
+      "bn": "region নির্বাচন ও content delivery network বাংলাদেশের ব্যবহারকারীর latency কতটা বদলায়?"
+    },
+    "method": {
+      "en": "Deploy identical test pages in different setups and measure from several local networks at different times.",
+      "bn": "একই পাতা ভিন্ন setup-এ চালু করে দিনের নানা সময়ে কয়েকটি স্থানীয় network থেকে মাপুন।"
+    },
+    "data": {
+      "en": "Timing measurements from consenting volunteers or your own devices.",
+      "bn": "সম্মতিদাতা স্বেচ্ছাসেবী বা নিজের device থেকে সময়ের পরিমাপ।"
+    },
+    "metrics": [
+      "Time to first byte",
+      "Full page load time",
+      "Cache hit ratio"
+    ],
+    "challenges": {
+      "en": "Mobile networks vary strongly, caches distort repeated tests, and volunteers' data need protection.",
+      "bn": "mobile network অনেক ওঠানামা করে, cache বারবার পরীক্ষায় প্রভাব ফেলে, স্বেচ্ছাসেবীর ডেটা রক্ষা দরকার।"
+    },
+    "extensionIdea": {
+      "en": "Study the effect of reducing page size before changing infrastructure.",
+      "bn": "অবকাঠামো বদলানোর আগে পাতার আকার কমানোর প্রভাব দেখুন।"
+    }
+  },
+  {
+    "id": "cc-cs-10",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Edge and cloud offloading for IoT crop monitoring",
+      "bn": "IoT ফসল পর্যবেক্ষণে Edge ও Cloud Offloading"
+    },
+    "problem": {
+      "en": "Farm sensors with weak connectivity cannot always send everything to the cloud.",
+      "bn": "দুর্বল সংযোগে কৃষি sensor সব ডেটা সব সময় cloud-এ পাঠাতে পারে না।"
+    },
+    "context": {
+      "en": "Imagine field sensors and a camera monitoring a crop with an intermittent mobile connection.",
+      "bn": "ধরা যাক, থেমে থেমে চলা mobile সংযোগে ক্ষেতের sensor ও camera ফসল দেখছে।"
+    },
+    "researchQuestion": {
+      "en": "Which tasks should run on an edge device and which in the cloud to meet delay and bandwidth limits?",
+      "bn": "বিলম্ব ও bandwidth সীমায় কোন কাজ edge device-এ আর কোনটি cloud-এ চলবে?"
+    },
+    "method": {
+      "en": "Compare cloud-only, edge-only and split processing in a testbed or simulator under controlled network conditions.",
+      "bn": "নিয়ন্ত্রিত network অবস্থায় testbed বা simulator-এ cloud-only, edge-only ও ভাগ করা প্রক্রিয়া তুলনা করুন।"
+    },
+    "data": {
+      "en": "Public or self-collected sensor readings and images collected with the farmer's permission.",
+      "bn": "পাবলিক বা কৃষকের অনুমতিতে সংগ্রহ করা sensor পাঠ ও ছবি।"
+    },
+    "metrics": [
+      "Decision delay",
+      "Data transferred",
+      "Device energy use"
+    ],
+    "challenges": {
+      "en": "Power is limited, simulations simplify real fields, and connectivity varies by place.",
+      "bn": "বিদ্যুৎ সীমিত, simulation বাস্তব ক্ষেতকে সরল করে, স্থানভেদে সংযোগ ভিন্ন।"
+    },
+    "extensionIdea": {
+      "en": "Change the split automatically when the network weakens and compare with a fixed split.",
+      "bn": "network দুর্বল হলে ভাগাভাগি স্বয়ংক্রিয়ভাবে বদলে স্থির ভাগের সাথে তুলনা করুন।"
+    }
+  },
+  {
+    "id": "cc-cs-11",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Energy-aware virtual machine scheduling in CloudSim",
+      "bn": "CloudSim-এ বিদ্যুৎ-সাশ্রয়ী Virtual Machine Scheduling"
+    },
+    "problem": {
+      "en": "Spreading virtual machines carelessly can waste energy or harm performance.",
+      "bn": "অসতর্কভাবে virtual machine ছড়ালে শক্তি অপচয় বা performance ক্ষতি হতে পারে।"
+    },
+    "context": {
+      "en": "Imagine a simulated data centre with many hosts and changing demand.",
+      "bn": "ধরা যাক, বহু host ও পরিবর্তনশীল চাহিদার একটি অনুকৃত data centre।"
+    },
+    "researchQuestion": {
+      "en": "How do simple placement rules trade energy use against performance violations?",
+      "bn": "সরল placement নিয়মগুলো শক্তি ব্যবহার ও performance লঙ্ঘনের মধ্যে কী আপস করে?"
+    },
+    "method": {
+      "en": "Implement first-fit, best-fit and a threshold-based consolidation rule in CloudSim with the same workloads and seeds.",
+      "bn": "একই workload ও seed-এ CloudSim-এ first-fit, best-fit ও threshold-ভিত্তিক consolidation বাস্তবায়ন করুন।"
+    },
+    "data": {
+      "en": "Documented synthetic workloads or publicly released traces used within their terms.",
+      "bn": "নথিভুক্ত কৃত্রিম workload বা শর্ত মেনে প্রকাশিত trace।"
+    },
+    "metrics": [
+      "Simulated energy use",
+      "Service-level violations",
+      "Number of migrations"
+    ],
+    "challenges": {
+      "en": "Power models are approximations, and parameter choices can decide the winner.",
+      "bn": "power model আনুমানিক, parameter নির্বাচন বিজয়ী ঠিক করে দিতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Run a sensitivity analysis on the thresholds and report when the order changes.",
+      "bn": "threshold-এর sensitivity analysis করে ক্রম কখন বদলায় জানান।"
+    }
+  },
+  {
+    "id": "cc-cs-12",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "CI/CD pipeline for a research web application",
+      "bn": "গবেষণার ওয়েব অ্যাপ্লিকেশনের জন্য CI/CD Pipeline"
+    },
+    "problem": {
+      "en": "Manual deployment causes mistakes and makes it hard to know which version is running.",
+      "bn": "হাতে deploy করলে ভুল হয় এবং কোন version চলছে বোঝা কঠিন।"
+    },
+    "context": {
+      "en": "Imagine a research group updating its web demo by copying files by hand.",
+      "bn": "ধরা যাক, গবেষণা দল ফাইল হাতে কপি করে web demo হালনাগাদ করে।"
+    },
+    "researchQuestion": {
+      "en": "Does an automated test-and-deploy pipeline reduce failed releases and recovery time?",
+      "bn": "স্বয়ংক্রিয় test-and-deploy pipeline কি ব্যর্থ release ও পুনরুদ্ধার সময় কমায়?"
+    },
+    "method": {
+      "en": "Record a baseline with manual releases, introduce a pipeline, inject known faults and compare over a set number of releases.",
+      "bn": "হাতে release-এর baseline নিন, pipeline চালু করুন, জানা ত্রুটি ঢোকান এবং নির্দিষ্ট সংখ্যক release-এ তুলনা করুন।"
+    },
+    "data": {
+      "en": "The project's own version history, build logs and deliberately seeded faults.",
+      "bn": "প্রকল্পের version history, build log ও ইচ্ছাকৃত ত্রুটি।"
+    },
+    "metrics": [
+      "Failed release rate",
+      "Time to deploy",
+      "Time to recover"
+    ],
+    "challenges": {
+      "en": "The team also learns over time, the sample is small, and secrets must stay out of the repository.",
+      "bn": "দল সময়ের সাথেও শেখে, নমুনা ছোট, গোপন key repository-র বাইরে রাখতে হবে।"
+    },
+    "extensionIdea": {
+      "en": "Add automatic rollback based on a health check.",
+      "bn": "health check-ভিত্তিক স্বয়ংক্রিয় rollback যোগ করুন।"
+    }
+  }
+]

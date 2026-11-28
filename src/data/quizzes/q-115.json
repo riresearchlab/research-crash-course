@@ -1,0 +1,81 @@
+{
+  "id": "q-115",
+  "sectionId": "115-google-scholar-profile",
+  "questions": [
+    {
+      "question": {
+        "en": "What should you do with a namesake's paper?",
+        "bn": "একই নামের অন্যের পেপার নিয়ে কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Keep it",
+          "bn": "রাখবেন"
+        },
+        {
+          "en": "Remove it",
+          "bn": "সরিয়ে দেবেন"
+        },
+        {
+          "en": "Claim it",
+          "bn": "নিজের বলবেন"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The profile must list only your work.",
+        "bn": "প্রোফাইলে শুধু আপনার কাজ থাকবে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why do citation counts differ between databases?",
+        "bn": "database ভেদে সাইটেশন সংখ্যা ভিন্ন কেন?"
+      },
+      "options": [
+        {
+          "en": "They cover different sources",
+          "bn": "ভিন্ন উৎস ধরে"
+        },
+        {
+          "en": "Numbers are random",
+          "bn": "সংখ্যা এলোমেলো"
+        },
+        {
+          "en": "Only one counts citations",
+          "bn": "শুধু একটি গোনে"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Coverage determines the count.",
+        "bn": "coverage-ই সংখ্যা ঠিক করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which setting keeps control with you?",
+        "bn": "কোন ব্যবস্থায় নিয়ন্ত্রণ আপনার হাতে?"
+      },
+      "options": [
+        {
+          "en": "Applying everything blindly",
+          "bn": "চোখ বুজে সব প্রয়োগ"
+        },
+        {
+          "en": "Sharing the password",
+          "bn": "password শেয়ার"
+        },
+        {
+          "en": "Reviewing updates before they apply",
+          "bn": "প্রয়োগের আগে হালনাগাদ দেখা"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Review prevents wrong entries.",
+        "bn": "দেখে নিলে ভুল ঢোকে না।"
+      }
+    }
+  ]
+}

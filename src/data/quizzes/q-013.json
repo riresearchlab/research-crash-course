@@ -1,0 +1,81 @@
+{
+  "id": "q-013",
+  "sectionId": "013-identifying-research-gaps",
+  "questions": [
+    {
+      "question": {
+        "en": "What is the best evidence for a gap?",
+        "bn": "গবেষণার ফাঁকের সবচেয়ে ভালো প্রমাণ কী?"
+      },
+      "options": [
+        {
+          "en": "A personal feeling",
+          "bn": "ব্যক্তিগত ধারণা"
+        },
+        {
+          "en": "A comparison of related studies",
+          "bn": "সংশ্লিষ্ট গবেষণার তুলনা"
+        },
+        {
+          "en": "One advertisement",
+          "bn": "একটি বিজ্ঞাপন"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "A gap is shown from what the literature does and does not cover.",
+        "bn": "লিটারেচার কী ধরেছে আর কী ধরেনি তা থেকেই ফাঁক দেখা যায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which wording is most careful?",
+        "bn": "কোন বাক্যটি সবচেয়ে সতর্ক?"
+      },
+      "options": [
+        {
+          "en": "We found no such evaluation in the studies reviewed",
+          "bn": "পর্যালোচিত গবেষণায় এমন মূল্যায়ন পাইনি"
+        },
+        {
+          "en": "Nobody in the world has ever tried this",
+          "bn": "পৃথিবীতে কেউ কখনো এটি চেষ্টা করেনি"
+        },
+        {
+          "en": "This problem is completely solved by us",
+          "bn": "আমরা সমস্যাটি পুরোপুরি সমাধান করেছি"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "It limits the claim to what you actually checked.",
+        "bn": "এতে দাবি যা যাচাই করেছেন তার মধ্যে থাকে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Is every unstudied combination a useful gap?",
+        "bn": "প্রতিটি না-হওয়া সংমিশ্রণ কি কাজের ফাঁক?"
+      },
+      "options": [
+        {
+          "en": "Yes, always",
+          "bn": "হ্যাঁ, সব সময়"
+        },
+        {
+          "en": "Only if the title is long",
+          "bn": "শিরোনাম বড় হলেই"
+        },
+        {
+          "en": "No, filling it should matter to someone",
+          "bn": "না, পূরণ করলে কারও কাজে লাগতে হবে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "A gap needs a reason why the answer is worth knowing.",
+        "bn": "উত্তর জানা কেন দরকার, সেই কারণ থাকতে হয়।"
+      }
+    }
+  ]
+}

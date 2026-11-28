@@ -1,0 +1,81 @@
+{
+  "id": "q-125",
+  "sectionId": "125-downloadable-templates",
+  "questions": [
+    {
+      "question": {
+        "en": "Which format has priority?",
+        "bn": "কোন format অগ্রাধিকার পায়?"
+      },
+      "options": [
+        {
+          "en": "This general template",
+          "bn": "এই সাধারণ টেমপ্লেট"
+        },
+        {
+          "en": "Any from the internet",
+          "bn": "ইন্টারনেটের যেকোনোটি"
+        },
+        {
+          "en": "The one required by your institution or venue",
+          "bn": "প্রতিষ্ঠান বা venue-র নির্ধারিতটি"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Official requirements decide.",
+        "bn": "অফিসিয়াল শর্তই চূড়ান্ত।"
+      }
+    },
+    {
+      "question": {
+        "en": "You lack evidence for one part. What do you do?",
+        "bn": "কোনো অংশের প্রমাণ নেই। কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Invent it",
+          "bn": "বানান"
+        },
+        {
+          "en": "Find it or leave the claim out",
+          "bn": "প্রমাণ খুঁজুন বা দাবি বাদ দিন"
+        },
+        {
+          "en": "Copy another paper's text",
+          "bn": "অন্য পেপার কপি"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Templates never justify unsupported claims.",
+        "bn": "টেমপ্লেট ভিত্তিহীন দাবিকে বৈধ করে না।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should happen to bracketed placeholders?",
+        "bn": "বন্ধনীর অংশগুলোর কী হবে?"
+      },
+      "options": [
+        {
+          "en": "They are replaced or removed",
+          "bn": "পূরণ বা অপসারণ"
+        },
+        {
+          "en": "They stay",
+          "bn": "থেকে যাবে"
+        },
+        {
+          "en": "They are hidden in colour",
+          "bn": "রঙে লুকানো"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Leftover placeholders show unfinished work.",
+        "bn": "থেকে যাওয়া বন্ধনী অসম্পূর্ণতা দেখায়।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "q-106",
+  "sectionId": "106-predatory-journals-and-conferences",
+  "questions": [
+    {
+      "question": {
+        "en": "Which is a strong warning sign?",
+        "bn": "কোনটি জোরালো সতর্কচিহ্ন?"
+      },
+      "options": [
+        {
+          "en": "A published fee waiver policy",
+          "bn": "প্রকাশিত waiver নীতি"
+        },
+        {
+          "en": "Guaranteed acceptance before review",
+          "bn": "রিভিউয়ের আগেই গ্রহণ নিশ্চিত"
+        },
+        {
+          "en": "Named peer review process",
+          "bn": "উল্লেখিত peer review প্রক্রিয়া"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Genuine review cannot promise the outcome.",
+        "bn": "প্রকৃত রিভিউ ফল আগে বলতে পারে না।"
+      }
+    },
+    {
+      "question": {
+        "en": "How should an indexing claim be checked?",
+        "bn": "indexing দাবি কীভাবে যাচাই করবেন?"
+      },
+      "options": [
+        {
+          "en": "Search the database yourself",
+          "bn": "নিজে database-এ খুঁজে"
+        },
+        {
+          "en": "Click the badge",
+          "bn": "badge-এ click করে"
+        },
+        {
+          "en": "Ask the sender",
+          "bn": "প্রেরককে জিজ্ঞেস করে"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The database is the authority.",
+        "bn": "database-ই চূড়ান্ত উৎস।"
+      }
+    },
+    {
+      "question": {
+        "en": "Does charging a fee prove a journal is predatory?",
+        "bn": "ফি নেওয়া কি predatory-র প্রমাণ?"
+      },
+      "options": [
+        {
+          "en": "Yes",
+          "bn": "হ্যাঁ"
+        },
+        {
+          "en": "Only for open access",
+          "bn": "শুধু open access হলে"
+        },
+        {
+          "en": "No",
+          "bn": "না"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Many reputable journals charge fees.",
+        "bn": "বহু সুনামধন্য জার্নাল ফি নেয়।"
+      }
+    }
+  ]
+}

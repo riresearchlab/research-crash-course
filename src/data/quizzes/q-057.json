@@ -1,0 +1,81 @@
+{
+  "id": "q-057",
+  "sectionId": "057-writing-results",
+  "questions": [
+    {
+      "question": {
+        "en": "What should organise a Results section?",
+        "bn": "Results অংশ কী অনুযায়ী সাজানো ভালো?"
+      },
+      "options": [
+        {
+          "en": "The research questions",
+          "bn": "গবেষণা প্রশ্ন"
+        },
+        {
+          "en": "The order files were saved",
+          "bn": "ফাইল সংরক্ষণের ক্রম"
+        },
+        {
+          "en": "Authors' names",
+          "bn": "লেখকের নাম"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "This connects evidence to what was asked.",
+        "bn": "এতে প্রমাণ প্রশ্নের সাথে যুক্ত হয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should you do with an unfavourable result?",
+        "bn": "প্রতিকূল ফল নিয়ে কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Delete it",
+          "bn": "মুছবেন"
+        },
+        {
+          "en": "Change it",
+          "bn": "বদলাবেন"
+        },
+        {
+          "en": "Report it",
+          "bn": "জানাবেন"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Omitting it gives a false picture.",
+        "bn": "বাদ দিলে ভুল চিত্র তৈরি হয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "In a research paper, \"significantly\" should be used when...",
+        "bn": "গবেষণা পেপারে \"significantly\" কখন লিখবেন?"
+      },
+      "options": [
+        {
+          "en": "You feel confident",
+          "bn": "আত্মবিশ্বাস থাকলে"
+        },
+        {
+          "en": "A stated statistical test supports it, or its meaning is made clear",
+          "bn": "ঘোষিত test সমর্থন করলে বা অর্থ স্পষ্ট করলে"
+        },
+        {
+          "en": "The number is large-looking",
+          "bn": "সংখ্যা বড় দেখালে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Readers often take it to mean statistical significance.",
+        "bn": "পাঠক সাধারণত একে পরিসংখ্যানিক তাৎপর্য ভাবেন।"
+      }
+    }
+  ]
+}

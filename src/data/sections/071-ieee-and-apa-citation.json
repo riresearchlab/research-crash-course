@@ -1,0 +1,271 @@
+{
+  "id": "071-ieee-and-apa-citation",
+  "number": 71,
+  "module": "paper-writing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "IEEE and APA Citation",
+    "bn": "IEEE ও APA সাইটেশন"
+  },
+  "summary": {
+    "en": "How IEEE numbered citations and APA author-date citations work.",
+    "bn": "IEEE-এর সংখ্যাভিত্তিক ও APA-র লেখক-সাল সাইটেশন কীভাবে কাজ করে।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A citation in the text points to a full entry in the reference list. IEEE style uses numbers in square brackets. APA style (7th edition) uses author and year. Use the style your venue or department requires.",
+        "bn": "লেখার ভেতরের সাইটেশন রেফারেন্স তালিকার পূর্ণ তথ্যে নির্দেশ করে। IEEE বর্গ বন্ধনীতে সংখ্যা, APA (৭ম সংস্করণ) লেখক ও সাল ব্যবহার করে। venue বা বিভাগ যে style চায় সেটিই নিন।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Side by side",
+        "bn": "পাশাপাশি"
+      },
+      "headers": [
+        {
+          "en": "Feature",
+          "bn": "বৈশিষ্ট্য"
+        },
+        {
+          "en": "IEEE",
+          "bn": "IEEE"
+        },
+        {
+          "en": "APA 7",
+          "bn": "APA 7"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "In text",
+            "bn": "লেখার ভেতর"
+          },
+          {
+            "en": "[1]",
+            "bn": "[1]"
+          },
+          {
+            "en": "(Author, Year)",
+            "bn": "(Author, Year)"
+          }
+        ],
+        [
+          {
+            "en": "List order",
+            "bn": "তালিকার ক্রম"
+          },
+          {
+            "en": "Order of first citation",
+            "bn": "প্রথম উল্লেখের ক্রম"
+          },
+          {
+            "en": "Alphabetical by author",
+            "bn": "লেখকের নামের বর্ণক্রম"
+          }
+        ],
+        [
+          {
+            "en": "Reuse",
+            "bn": "পুনরায় উল্লেখ"
+          },
+          {
+            "en": "Same number",
+            "bn": "একই সংখ্যা"
+          },
+          {
+            "en": "Same author-year",
+            "bn": "একই লেখক-সাল"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Correct citation gives credit, lets readers check claims and avoids plagiarism.",
+        "bn": "সঠিক সাইটেশন কৃতিত্ব দেয়, দাবি যাচাই করতে দেয় এবং plagiarism এড়ায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Find the required style and edition.",
+          "bn": "প্রয়োজনীয় style ও সংস্করণ জানুন।"
+        },
+        {
+          "en": "Cite when you use another's words, ideas, data or figures.",
+          "bn": "অন্যের কথা, ভাবনা, ডেটা বা চিত্র ব্যবহারে সাইট করুন।"
+        },
+        {
+          "en": "Take details from the source itself.",
+          "bn": "তথ্য মূল উৎস থেকে নিন।"
+        },
+        {
+          "en": "Use a reference manager.",
+          "bn": "reference manager ব্যবহার করুন।"
+        },
+        {
+          "en": "Check that every citation has an entry and every entry is cited.",
+          "bn": "প্রতিটি সাইটেশনের entry ও প্রতিটি entry-র সাইটেশন আছে কি না দেখুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Journal article patterns",
+        "bn": "জার্নাল আর্টিকেলের গঠন"
+      },
+      "text": {
+        "en": "These patterns use placeholders. Check the official guide for other source types and for punctuation and italics.",
+        "bn": "স্থানধারকসহ গঠন। অন্য উৎস, যতিচিহ্ন ও italic-এর জন্য অফিশিয়াল নির্দেশিকা দেখুন।"
+      }
+    },
+    {
+      "type": "code",
+      "language": "text",
+      "code": "IEEE\n[1] A. B. Family, \"Title of article,\" Journal Name, vol. X, no. Y,\n    pp. 1-10, Month Year, doi: DOI.\n\nAPA 7\nFamily, A. B. (Year). Title of article. Journal Name, X(Y), 1-10.\n    https://doi.org/DOI",
+      "caption": {
+        "en": "Placeholders, not real references",
+        "bn": "স্থানধারক, আসল রেফারেন্স নয়"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Mixing two styles.",
+          "bn": "দুই style মেশানো।"
+        },
+        {
+          "en": "Listing sources you did not use.",
+          "bn": "ব্যবহার না করা উৎস তালিকায়।"
+        },
+        {
+          "en": "Copying a wrong citation from another paper.",
+          "bn": "অন্য পেপারের ভুল সাইটেশন কপি।"
+        },
+        {
+          "en": "Citing a source you have not seen as if you had.",
+          "bn": "না দেখা উৎস দেখেছেন ভাব করে সাইট।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "One style is used throughout.",
+          "bn": "সর্বত্র এক style।"
+        },
+        {
+          "en": "Text and list match.",
+          "bn": "লেখা ও তালিকা মেলে।"
+        },
+        {
+          "en": "DOIs are checked where available.",
+          "bn": "DOI যাচাই করা।"
+        },
+        {
+          "en": "Quotations have page numbers where required.",
+          "bn": "প্রয়োজনে উদ্ধৃতিতে পৃষ্ঠা নম্বর।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "IEEE Author Center",
+            "bn": "IEEE Author Center"
+          },
+          "url": "https://journals.ieeeauthorcenter.ieee.org",
+          "note": {
+            "en": "Look for the IEEE reference guide",
+            "bn": "IEEE reference guide খুঁজুন"
+          }
+        },
+        {
+          "label": {
+            "en": "APA Style official site",
+            "bn": "APA Style অফিশিয়াল সাইট"
+          },
+          "url": "https://apastyle.apa.org"
+        },
+        {
+          "label": {
+            "en": "Reference Managers",
+            "bn": "রেফারেন্স ম্যানেজার"
+          },
+          "url": "/sections/032-reference-managers"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-071",
+  "related": [
+    "032-reference-managers",
+    "076-plagiarism",
+    "072-latex-and-overleaf"
+  ],
+  "updated": "2026-11-28"
+}

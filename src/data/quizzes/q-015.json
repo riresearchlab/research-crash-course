@@ -1,0 +1,81 @@
+{
+  "id": "q-015",
+  "sectionId": "015-research-questions",
+  "questions": [
+    {
+      "question": {
+        "en": "Which question is clearest?",
+        "bn": "কোন প্রশ্নটি সবচেয়ে স্পষ্ট?"
+      },
+      "options": [
+        {
+          "en": "How do A and B compare in response time on the same phone?",
+          "bn": "একই ফোনে A ও B-র সাড়া দেওয়ার সময় কেমন?"
+        },
+        {
+          "en": "Are apps nice?",
+          "bn": "অ্যাপ কি সুন্দর?"
+        },
+        {
+          "en": "What about technology?",
+          "bn": "প্রযুক্তি নিয়ে কী বলা যায়?"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "It states the comparison, measure and condition.",
+        "bn": "এতে তুলনা, মেট্রিক ও শর্ত আছে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why replace the word \"better\"?",
+        "bn": "\"ভালো\" শব্দটি বদলাবেন কেন?"
+      },
+      "options": [
+        {
+          "en": "It is grammatically wrong",
+          "bn": "ব্যাকরণগতভাবে ভুল"
+        },
+        {
+          "en": "Journals ban all adjectives",
+          "bn": "জার্নালে সব বিশেষণ নিষিদ্ধ"
+        },
+        {
+          "en": "It does not say what is measured",
+          "bn": "কী মাপা হবে তা বোঝায় না"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Better could mean faster, more accurate, cheaper or easier.",
+        "bn": "ভালো মানে দ্রুত, নির্ভুল, সস্তা বা সহজ, যেকোনোটি হতে পারে।"
+      }
+    },
+    {
+      "question": {
+        "en": "\"Why is our excellent system the best?\" What is wrong?",
+        "bn": "\"আমাদের চমৎকার সিস্টেমটি কেন সেরা?\" সমস্যা কোথায়?"
+      },
+      "options": [
+        {
+          "en": "It is too short",
+          "bn": "খুব ছোট"
+        },
+        {
+          "en": "It assumes the answer",
+          "bn": "উত্তর আগেই ধরে নিয়েছে"
+        },
+        {
+          "en": "It mentions a system",
+          "bn": "সিস্টেমের কথা বলেছে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "A research question must allow the evidence to disagree.",
+        "bn": "প্রমাণ যেন বিপরীত কথাও বলতে পারে, প্রশ্নে সেই সুযোগ থাকতে হয়।"
+      }
+    }
+  ]
+}

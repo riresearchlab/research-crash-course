@@ -1,0 +1,193 @@
+{
+  "id": "031-writing-related-work",
+  "number": 31,
+  "module": "literature-review",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Writing Related Work",
+    "bn": "Related Work অংশ লেখা"
+  },
+  "summary": {
+    "en": "Organising and writing the Related Work section of a paper.",
+    "bn": "পেপারের Related Work অংশ সাজানো ও লেখা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Related Work places your study among the closest published studies. It groups them, compares them and makes your difference clear in limited space.",
+        "bn": "Related Work অংশ আপনার গবেষণাকে সবচেয়ে কাছের প্রকাশিত কাজের মাঝে স্থাপন করে। অল্প জায়গায় সেগুলো দলে ভাগ করে, তুলনা করে এবং আপনার পার্থক্য স্পষ্ট করে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Reviewers check whether you know the field and whether your contribution is really different.",
+        "bn": "রিভিউয়ার দেখেন আপনি ক্ষেত্রটি জানেন কি না এবং অবদান সত্যিই আলাদা কি না।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Choose two to four themes from your literature matrix.",
+          "bn": "literature matrix থেকে দুই থেকে চারটি থিম নিন।"
+        },
+        {
+          "en": "Open each theme with its shared idea.",
+          "bn": "প্রতিটি থিম শুরু করুন সাধারণ ভাবনা দিয়ে।"
+        },
+        {
+          "en": "Describe the important studies briefly and accurately in your own words.",
+          "bn": "গুরুত্বপূর্ণ গবেষণা সংক্ষেপে, সঠিকভাবে, নিজের ভাষায় লিখুন।"
+        },
+        {
+          "en": "State what the group leaves open.",
+          "bn": "দলটি কী অমীমাংসিত রাখে বলুন।"
+        },
+        {
+          "en": "Say how your work relates to or differs from it.",
+          "bn": "আপনার কাজের সম্পর্ক বা পার্থক্য লিখুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Paragraph shape (teaching scenario)",
+        "bn": "অনুচ্ছেদের গঠন (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "\"Rule-based systems detect compile errors with hand-written patterns [1, 2]. They are easy to inspect but cover only anticipated errors. Learning-based systems [3, 4] cover more forms, yet the cited evaluations use English explanations. Our study examines Bangla explanations.\" The numbers are placeholders, not real references.",
+        "bn": "\"Rule-based সিস্টেম হাতে লেখা pattern দিয়ে compile error ধরে [1, 2]। এগুলো যাচাই করা সহজ, কিন্তু কেবল আগাম ভাবা error ধরে। Learning-based সিস্টেম [3, 4] বেশি রূপ সামলায়, তবে উল্লেখিত মূল্যায়নে ব্যাখ্যা ইংরেজিতে। আমাদের গবেষণা বাংলা ব্যাখ্যা পরীক্ষা করে।\" সংখ্যাগুলো স্থানধারক, আসল রেফারেন্স নয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "One paragraph per paper with no links between them.",
+          "bn": "সংযোগ ছাড়া প্রতি পেপারে এক অনুচ্ছেদ।"
+        },
+        {
+          "en": "Citing from another paper's summary without opening the source.",
+          "bn": "মূল উৎস না খুলে অন্য পেপারের সারাংশ থেকে সাইট।"
+        },
+        {
+          "en": "Belittling earlier work to make yours look larger.",
+          "bn": "নিজেরটা বড় দেখাতে আগের কাজ ছোট করা।"
+        },
+        {
+          "en": "Copying sentences with a few words changed.",
+          "bn": "কয়েকটি শব্দ বদলে বাক্য কপি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "The section is organised by themes.",
+          "bn": "থিম অনুযায়ী সাজানো।"
+        },
+        {
+          "en": "Every citation was checked at the source.",
+          "bn": "প্রতিটি সাইটেশন মূল উৎসে যাচাই করা।"
+        },
+        {
+          "en": "My difference is explicit.",
+          "bn": "আমার পার্থক্য স্পষ্ট।"
+        },
+        {
+          "en": "Recent and foundational work are both present.",
+          "bn": "সাম্প্রতিক ও ভিত্তিমূলক দুই ধরনের কাজ আছে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Plagiarism",
+            "bn": "চৌর্যবৃত্তি (Plagiarism)"
+          },
+          "url": "/sections/076-plagiarism"
+        },
+        {
+          "label": {
+            "en": "Paraphrasing",
+            "bn": "নিজের ভাষায় পুনর্লিখন (Paraphrasing)"
+          },
+          "url": "/sections/077-paraphrasing"
+        },
+        {
+          "label": {
+            "en": "IEEE and APA Citation",
+            "bn": "IEEE ও APA সাইটেশন"
+          },
+          "url": "/sections/071-ieee-and-apa-citation"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-031",
+  "related": [
+    "030-critical-analysis-and-synthesis",
+    "029-literature-matrix",
+    "063-introduction"
+  ],
+  "updated": "2026-11-28"
+}

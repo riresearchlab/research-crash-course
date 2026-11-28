@@ -1,0 +1,81 @@
+{
+  "id": "q-096",
+  "sectionId": "096-q-and-a-and-networking",
+  "questions": [
+    {
+      "question": {
+        "en": "What if you cannot answer a question?",
+        "bn": "উত্তর না জানলে কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Say so honestly and offer to follow up",
+          "bn": "সৎভাবে বলে পরে জানানোর প্রস্তাব"
+        },
+        {
+          "en": "Invent a result",
+          "bn": "ফল বানানো"
+        },
+        {
+          "en": "Leave the room",
+          "bn": "কক্ষ ছেড়ে যাওয়া"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Honesty keeps trust.",
+        "bn": "সততা আস্থা রাখে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What is a good first step when asked a question?",
+        "bn": "প্রশ্ন এলে ভালো প্রথম ধাপ কী?"
+      },
+      "options": [
+        {
+          "en": "Interrupt",
+          "bn": "মাঝপথে থামানো"
+        },
+        {
+          "en": "Change the topic",
+          "bn": "প্রসঙ্গ বদলানো"
+        },
+        {
+          "en": "Listen fully and confirm you understood",
+          "bn": "পুরোটা শুনে বোঝা নিশ্চিত করা"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "A clear question leads to a useful answer.",
+        "bn": "পরিষ্কার প্রশ্ন থেকেই কাজের উত্তর।"
+      }
+    },
+    {
+      "question": {
+        "en": "What makes a follow-up useful?",
+        "bn": "follow-up কাজের হয় কীভাবে?"
+      },
+      "options": [
+        {
+          "en": "It is sent to everyone unchanged",
+          "bn": "সবাইকে একই বার্তা"
+        },
+        {
+          "en": "It is short and specific to your conversation",
+          "bn": "ছোট ও আলাপ-নির্দিষ্ট হলে"
+        },
+        {
+          "en": "It has many attachments",
+          "bn": "অনেক attachment"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Context helps the person remember you.",
+        "bn": "প্রেক্ষাপট আপনাকে মনে করিয়ে দেয়।"
+      }
+    }
+  ]
+}

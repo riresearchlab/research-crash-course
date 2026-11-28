@@ -1,0 +1,81 @@
+{
+  "id": "q-029",
+  "sectionId": "029-literature-matrix",
+  "questions": [
+    {
+      "question": {
+        "en": "What does one row usually represent?",
+        "bn": "একটি সারি সাধারণত কী বোঝায়?"
+      },
+      "options": [
+        {
+          "en": "One letter",
+          "bn": "একটি অক্ষর"
+        },
+        {
+          "en": "One font",
+          "bn": "একটি ফন্ট"
+        },
+        {
+          "en": "One paper or study",
+          "bn": "একটি পেপার বা গবেষণা"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Columns then compare the same facts across studies.",
+        "bn": "কলামে গবেষণাগুলোর একই তথ্য তুলনা হয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should you write when a value is absent?",
+        "bn": "কোনো মান না থাকলে কী লিখবেন?"
+      },
+      "options": [
+        {
+          "en": "A likely guess",
+          "bn": "সম্ভাব্য অনুমান"
+        },
+        {
+          "en": "Not reported",
+          "bn": "উল্লেখ নেই"
+        },
+        {
+          "en": "Zero",
+          "bn": "শূন্য"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Guessing would create false data.",
+        "bn": "অনুমান করলে মিথ্যা তথ্য তৈরি হয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why compare scores from different datasets carefully?",
+        "bn": "ভিন্ন ডেটাসেটের স্কোর সাবধানে তুলনা করবেন কেন?"
+      },
+      "options": [
+        {
+          "en": "The conditions differ, so numbers may not be comparable",
+          "bn": "শর্ত ভিন্ন, তাই সংখ্যা তুলনাযোগ্য নাও হতে পারে"
+        },
+        {
+          "en": "Numbers are not allowed in tables",
+          "bn": "টেবিলে সংখ্যা নিষিদ্ধ"
+        },
+        {
+          "en": "All scores are always equal",
+          "bn": "সব স্কোর সব সময় সমান"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Data and procedure affect results.",
+        "bn": "ডেটা ও প্রক্রিয়া ফলকে প্রভাবিত করে।"
+      }
+    }
+  ]
+}

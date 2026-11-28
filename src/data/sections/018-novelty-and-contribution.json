@@ -1,0 +1,254 @@
+{
+  "id": "018-novelty-and-contribution",
+  "number": 18,
+  "module": "topic-and-problem",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Novelty and Contribution",
+    "bn": "নতুনত্ব (Novelty) ও অবদান (Contribution)"
+  },
+  "summary": {
+    "en": "What counts as novelty, the kinds of contribution a paper can make and how to state them honestly.",
+    "bn": "নতুনত্ব কী, পেপারে কী ধরনের অবদান থাকতে পারে এবং সৎভাবে কীভাবে লিখবেন।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Novelty is what is new compared with published work. Contribution is the useful knowledge or resource that readers gain. A contribution does not have to be a new algorithm.",
+        "bn": "নতুনত্ব (Novelty) হলো প্রকাশিত কাজের তুলনায় যা নতুন। অবদান (Contribution) হলো পাঠক যে কাজের জ্ঞান বা উপকরণ পান। অবদান মানেই নতুন অ্যালগরিদম নয়।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Possible contributions",
+        "bn": "সম্ভাব্য অবদান"
+      },
+      "headers": [
+        {
+          "en": "Contribution",
+          "bn": "অবদান"
+        },
+        {
+          "en": "Evidence needed",
+          "bn": "যে প্রমাণ লাগে"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "New or improved method",
+            "bn": "নতুন বা উন্নত পদ্ধতি"
+          },
+          {
+            "en": "Fair comparison with suitable baselines",
+            "bn": "উপযুক্ত baseline-এর সাথে ন্যায্য তুলনা"
+          }
+        ],
+        [
+          {
+            "en": "New dataset",
+            "bn": "নতুন ডেটাসেট"
+          },
+          {
+            "en": "Collection rules, quality checks and permission",
+            "bn": "সংগ্রহের নিয়ম, মান যাচাই ও অনুমতি"
+          }
+        ],
+        [
+          {
+            "en": "Empirical study",
+            "bn": "পরীক্ষালব্ধ অনুসন্ধান"
+          },
+          {
+            "en": "Sound design and careful analysis",
+            "bn": "ভালো নকশা ও সতর্ক বিশ্লেষণ"
+          }
+        ],
+        [
+          {
+            "en": "Replication",
+            "bn": "পুনরাবৃত্তি-গবেষণা"
+          },
+          {
+            "en": "Clear account of what matched and what differed",
+            "bn": "কী মিলল ও কী মিলল না তার স্পষ্ট বিবরণ"
+          }
+        ],
+        [
+          {
+            "en": "Systematic review",
+            "bn": "সিস্টেমেটিক রিভিউ"
+          },
+          {
+            "en": "Stated search, selection and synthesis",
+            "bn": "ঘোষিত অনুসন্ধান, বাছাই ও সংশ্লেষণ"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Reviewers judge whether the work adds something and whether the evidence supports that claim.",
+        "bn": "রিভিউয়ার দেখেন কাজটি কিছু যোগ করে কি না এবং প্রমাণ সেই দাবি সমর্থন করে কি না।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "List the closest published studies.",
+          "bn": "সবচেয়ে কাছাকাছি প্রকাশিত গবেষণাগুলো লিখুন।"
+        },
+        {
+          "en": "Write the specific difference between your work and each of them.",
+          "bn": "প্রতিটির সাথে আপনার কাজের নির্দিষ্ট পার্থক্য লিখুন।"
+        },
+        {
+          "en": "Explain why the difference is useful.",
+          "bn": "পার্থক্যটি কেন কাজে লাগে বলুন।"
+        },
+        {
+          "en": "Plan evidence for every claim of contribution.",
+          "bn": "প্রতিটি অবদানের দাবির প্রমাণ পরিকল্পনা করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "An honest contribution (teaching scenario)",
+        "bn": "সৎ অবদান-বিবৃতি (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "\"We provide a labelled set of field photos collected under a described protocol, compare three existing models on it, and report errors by lighting condition.\" No new model is claimed, yet a reader gains data, a comparison and knowledge about failures, provided each is actually delivered.",
+        "bn": "\"বর্ণিত নিয়মে সংগ্রহ করা মাঠের ছবির একটি লেবেলযুক্ত সেট দিই, তাতে তিনটি বিদ্যমান মডেল তুলনা করি এবং আলোর অবস্থা অনুযায়ী ভুল জানাই।\" এখানে নতুন মডেলের দাবি নেই, তবু পাঠক ডেটা, তুলনা ও ব্যর্থতার জ্ঞান পান, যদি সত্যিই সেগুলো দেওয়া হয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Calling a small settings change a novel method.",
+          "bn": "সামান্য setting বদলকে নতুন পদ্ধতি বলা।"
+        },
+        {
+          "en": "Claiming to be the first without a thorough search.",
+          "bn": "ভালোভাবে না খুঁজে \"প্রথম\" দাবি করা।"
+        },
+        {
+          "en": "Listing contributions that the results do not show.",
+          "bn": "ফলাফলে নেই এমন অবদান লেখা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "I can name the closest prior work.",
+          "bn": "সবচেয়ে কাছের আগের কাজের নাম বলতে পারি।"
+        },
+        {
+          "en": "The difference fits in one or two sentences.",
+          "bn": "পার্থক্যটি এক-দুই বাক্যে বলা যায়।"
+        },
+        {
+          "en": "Every claim has planned evidence.",
+          "bn": "প্রতিটি দাবির প্রমাণ পরিকল্পিত।"
+        },
+        {
+          "en": "I avoid \"first\" unless I can defend it.",
+          "bn": "প্রমাণ দিতে না পারলে \"প্রথম\" লিখি না।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Richard Hamming, \"You and Your Research\" (1986 talk)",
+            "bn": "Richard Hamming, \"You and Your Research\" (১৯৮৬ সালের বক্তৃতা)"
+          },
+          "url": "https://www.cs.virginia.edu/~robins/YouAndYourResearch.html"
+        },
+        {
+          "label": {
+            "en": "Contribution Statements",
+            "bn": "অবদানের বিবৃতি (Contribution Statements)"
+          },
+          "url": "/sections/064-contribution-statements"
+        },
+        {
+          "label": {
+            "en": "Baselines and Ablation Studies",
+            "bn": "Baseline ও Ablation Study"
+          },
+          "url": "/sections/045-baselines-and-ablation-studies"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-018",
+  "related": [
+    "013-identifying-research-gaps",
+    "064-contribution-statements",
+    "045-baselines-and-ablation-studies"
+  ],
+  "updated": "2026-11-28"
+}

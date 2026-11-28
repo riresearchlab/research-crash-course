@@ -1,0 +1,12 @@
+RESEARCH ETHICS CHECKLIST / গবেষণা নৈতিকতা চেকলিস্ট
+
+[ ] I know my institution's rules
+[ ] Approval need checked before data collection
+[ ] Consent planned and recorded
+[ ] Personal data minimised and protected
+[ ] Data and code licences allow my use
+[ ] All results, including failures, are recorded honestly
+[ ] Borrowed words, ideas, figures and code are credited
+[ ] Authorship discussed early
+[ ] Conflicts of interest and funding noted
+[ ] AI tool use checked against policy and disclosed

@@ -1,0 +1,17 @@
+RESEARCH PROPOSAL TEMPLATE
+(বিশ্ববিদ্যালয় বা অর্থদাতার নির্ধারিত format থাকলে সেটিই অনুসরণ করুন।)
+
+Title:
+Researcher(s) and supervisor:
+
+1. Summary (about 150 words)
+2. Background and problem
+3. Related work and gap (with citations)
+4. Research questions and objectives
+5. Method: design, data, procedure, analysis
+6. Ethics, consent and data protection
+7. Expected contribution (no promised results)
+8. Timeline: task, start, end, output
+9. Resources and budget: item, amount, source of the figure
+10. Risks and fallback plan
+11. References

@@ -1,0 +1,262 @@
+{
+  "id": "013-identifying-research-gaps",
+  "number": 13,
+  "module": "topic-and-problem",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Identifying Research Gaps",
+    "bn": "গবেষণার ফাঁক (Research Gap) চিহ্নিত করা"
+  },
+  "summary": {
+    "en": "What a research gap is, common kinds of gaps and how to show that a gap really exists.",
+    "bn": "গবেষণার ফাঁক (Research Gap) কী, এর প্রচলিত ধরন এবং ফাঁকটি যে সত্যিই আছে তা কীভাবে দেখাবেন।"
+  },
+  "level": "beginner",
+  "readingMinutes": 7,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A research gap is something that published work has not yet answered well enough. It is found by comparing studies, not by guessing.",
+        "bn": "গবেষণার ফাঁক হলো এমন বিষয় যার যথেষ্ট ভালো উত্তর প্রকাশিত কাজে এখনো নেই। অনুমান করে নয়, গবেষণাগুলো তুলনা করে এটি খুঁজতে হয়।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Common kinds of gaps",
+        "bn": "গবেষণার ফাঁকের প্রচলিত ধরন"
+      },
+      "headers": [
+        {
+          "en": "Kind",
+          "bn": "ধরন"
+        },
+        {
+          "en": "Question to ask",
+          "bn": "যে প্রশ্ন করবেন"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Population or setting",
+            "bn": "জনগোষ্ঠী বা পরিবেশ"
+          },
+          {
+            "en": "Was it tested for these users or conditions?",
+            "bn": "এই ব্যবহারকারী বা অবস্থায় পরীক্ষা হয়েছে কি?"
+          }
+        ],
+        [
+          {
+            "en": "Data",
+            "bn": "ডেটা"
+          },
+          {
+            "en": "Is suitable data missing, for example in Bangla?",
+            "bn": "উপযুক্ত ডেটা কি নেই, যেমন বাংলায়?"
+          }
+        ],
+        [
+          {
+            "en": "Method",
+            "bn": "পদ্ধতি"
+          },
+          {
+            "en": "Has an important method or baseline not been compared?",
+            "bn": "গুরুত্বপূর্ণ কোনো পদ্ধতি বা baseline তুলনা হয়নি কি?"
+          }
+        ],
+        [
+          {
+            "en": "Evaluation",
+            "bn": "মূল্যায়ন"
+          },
+          {
+            "en": "Are cost, fairness or errors left unmeasured?",
+            "bn": "খরচ, ন্যায্যতা বা ত্রুটি কি মাপা হয়নি?"
+          }
+        ],
+        [
+          {
+            "en": "Conflicting results",
+            "bn": "পরস্পরবিরোধী ফল"
+          },
+          {
+            "en": "Do studies disagree without a clear reason?",
+            "bn": "স্পষ্ট কারণ ছাড়া গবেষণাগুলো কি ভিন্ন কথা বলে?"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The gap is the reason your study is needed. Without it, reviewers may ask what is new.",
+        "bn": "ফাঁকটিই আপনার গবেষণার প্রয়োজনের কারণ। এটি না থাকলে রিভিউয়ার জানতে চাইবেন নতুন কী।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Collect 15 to 30 closely related papers.",
+          "bn": "ঘনিষ্ঠভাবে সম্পর্কিত ১৫ থেকে ৩০টি পেপার সংগ্রহ করুন।"
+        },
+        {
+          "en": "Record each paper's data, method, measures and limits in one table.",
+          "bn": "প্রতিটি পেপারের ডেটা, পদ্ধতি, মেট্রিক ও সীমাবদ্ধতা একটি টেবিলে লিখুন।"
+        },
+        {
+          "en": "Look for empty cells, repeated limitations and disagreements.",
+          "bn": "ফাঁকা ঘর, বারবার আসা সীমাবদ্ধতা ও মতভেদ খুঁজুন।"
+        },
+        {
+          "en": "Search again specifically for work that may already fill the gap.",
+          "bn": "ফাঁকটি কেউ পূরণ করেছে কি না আলাদা করে আবার খুঁজুন।"
+        },
+        {
+          "en": "Explain why filling it would matter.",
+          "bn": "ফাঁকটি পূরণ করা কেন গুরুত্বপূর্ণ তা ব্যাখ্যা করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A gap from a comparison table (teaching scenario)",
+        "bn": "তুলনা টেবিল থেকে ফাঁক (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "In an imagined set of 20 papers on spam detection, 18 use English text and none reports results on mixed Bangla and English messages. A careful statement is: \"In the studies we reviewed, we found no evaluation on code-mixed Bangla-English messages.\" It states the search limit instead of claiming that no one has ever done it.",
+        "bn": "কাল্পনিক ২০টি spam detection পেপারের ১৮টি ইংরেজি লেখা ব্যবহার করে, আর বাংলা-ইংরেজি মেশানো বার্তায় কোনোটিরই ফল নেই। সতর্কভাবে লেখা যায়: \"আমাদের পর্যালোচিত গবেষণাগুলোতে code-mixed বাংলা-ইংরেজি বার্তায় কোনো মূল্যায়ন পাইনি।\" এতে \"কেউ কখনো করেনি\" দাবি না করে অনুসন্ধানের সীমা বলা হয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Saying \"no one has studied this\" after a short search.",
+          "bn": "অল্প খুঁজেই \"কেউ এটি নিয়ে কাজ করেনি\" বলা।"
+        },
+        {
+          "en": "Treating a missing combination as important without a reason.",
+          "bn": "কারণ ছাড়া যেকোনো না-হওয়া সংমিশ্রণকে গুরুত্বপূর্ণ ধরা।"
+        },
+        {
+          "en": "Copying a future work sentence without checking whether it was done later.",
+          "bn": "পরে কেউ করেছে কি না যাচাই না করে Future Work-এর বাক্য তুলে নেওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "My gap is supported by specific papers.",
+          "bn": "আমার ফাঁকের পক্ষে নির্দিষ্ট পেপার আছে।"
+        },
+        {
+          "en": "I searched for work that closes it.",
+          "bn": "এটি পূরণ করা কাজ খুঁজে দেখেছি।"
+        },
+        {
+          "en": "I can say why it matters.",
+          "bn": "কেন গুরুত্বপূর্ণ তা বলতে পারি।"
+        },
+        {
+          "en": "My wording matches the extent of my search.",
+          "bn": "আমার ভাষা অনুসন্ধানের পরিধির সাথে মানানসই।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "S. Keshav, \"How to Read a Paper\"",
+            "bn": "S. Keshav, \"How to Read a Paper\""
+          },
+          "url": "https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf",
+          "note": {
+            "en": "A three-pass reading method",
+            "bn": "তিন ধাপে পেপার পড়ার পদ্ধতি"
+          }
+        },
+        {
+          "label": {
+            "en": "Literature Matrix",
+            "bn": "Literature Matrix তৈরি"
+          },
+          "url": "/sections/029-literature-matrix"
+        },
+        {
+          "label": {
+            "en": "Novelty and Contribution",
+            "bn": "নতুনত্ব (Novelty) ও অবদান (Contribution)"
+          },
+          "url": "/sections/018-novelty-and-contribution"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-013",
+  "related": [
+    "012-finding-a-topic",
+    "018-novelty-and-contribution",
+    "029-literature-matrix"
+  ],
+  "updated": "2026-11-28"
+}

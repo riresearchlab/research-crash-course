@@ -1,0 +1,303 @@
+{
+  "id": "103-top-ai-and-data-science-journals",
+  "number": 103,
+  "module": "journals-and-publishing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Top AI and Data Science Journals",
+    "bn": "শীর্ষ AI ও ডেটা সায়েন্স জার্নাল"
+  },
+  "summary": {
+    "en": "Established AI, language and data science journals, including options for Asian language work.",
+    "bn": "প্রতিষ্ঠিত AI, ভাষা ও ডেটা সায়েন্স জার্নাল, এশীয় ভাষার কাজের সুযোগসহ।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "These are examples of established journals in artificial intelligence, machine learning, language and data science. The list gives no ranks; check quartiles and metrics from the database for the current year.",
+        "bn": "নিচে AI, machine learning, ভাষা ও ডেটা সায়েন্সের প্রতিষ্ঠিত জার্নালের উদাহরণ। এখানে র‍্যাঙ্ক দেওয়া নেই; চলতি বছরের quartile ও metric database থেকে যাচাই করুন।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Examples",
+        "bn": "উদাহরণ"
+      },
+      "headers": [
+        {
+          "en": "Journal",
+          "bn": "জার্নাল"
+        },
+        {
+          "en": "Focus",
+          "bn": "কেন্দ্র"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Journal of Machine Learning Research",
+            "bn": "Journal of Machine Learning Research"
+          },
+          {
+            "en": "Machine learning, free to read",
+            "bn": "machine learning, বিনামূল্যে পাঠযোগ্য"
+          }
+        ],
+        [
+          {
+            "en": "Machine Learning",
+            "bn": "Machine Learning"
+          },
+          {
+            "en": "Machine learning methods",
+            "bn": "machine learning পদ্ধতি"
+          }
+        ],
+        [
+          {
+            "en": "Artificial Intelligence",
+            "bn": "Artificial Intelligence"
+          },
+          {
+            "en": "Broad AI research",
+            "bn": "বিস্তৃত AI গবেষণা"
+          }
+        ],
+        [
+          {
+            "en": "Journal of Artificial Intelligence Research",
+            "bn": "Journal of Artificial Intelligence Research"
+          },
+          {
+            "en": "AI, free to read",
+            "bn": "AI, বিনামূল্যে পাঠযোগ্য"
+          }
+        ],
+        [
+          {
+            "en": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+            "bn": "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+          },
+          {
+            "en": "Vision and pattern analysis",
+            "bn": "vision ও pattern analysis"
+          }
+        ],
+        [
+          {
+            "en": "IEEE Transactions on Knowledge and Data Engineering",
+            "bn": "IEEE Transactions on Knowledge and Data Engineering"
+          },
+          {
+            "en": "Data and knowledge engineering",
+            "bn": "ডেটা ও knowledge engineering"
+          }
+        ],
+        [
+          {
+            "en": "Computational Linguistics",
+            "bn": "Computational Linguistics"
+          },
+          {
+            "en": "Language research",
+            "bn": "ভাষা গবেষণা"
+          }
+        ],
+        [
+          {
+            "en": "ACM Transactions on Asian and Low-Resource Language Information Processing",
+            "bn": "ACM Transactions on Asian and Low-Resource Language Information Processing"
+          },
+          {
+            "en": "Asian and low-resource languages",
+            "bn": "এশীয় ও low-resource ভাষা"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Choosing a journal whose readers care about your problem improves the chance of useful review.",
+        "bn": "যে জার্নালের পাঠক আপনার সমস্যা নিয়ে আগ্রহী, সেখানে কাজের রিভিউ পাওয়ার সম্ভাবনা বেশি।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Check where your closest references were published.",
+          "bn": "ঘনিষ্ঠ reference-গুলো কোথায় ছেপেছে দেখুন।"
+        },
+        {
+          "en": "Compare scope with your contribution.",
+          "bn": "অবদানের সাথে scope তুলনা করুন।"
+        },
+        {
+          "en": "Look for expected baselines and datasets in recent articles.",
+          "bn": "সাম্প্রতিক article-এ প্রত্যাশিত baseline ও dataset দেখুন।"
+        },
+        {
+          "en": "Check indexing, fees and data-sharing rules.",
+          "bn": "indexing, ফি ও data-sharing নিয়ম দেখুন।"
+        },
+        {
+          "en": "Discuss the shortlist with your supervisor.",
+          "bn": "সুপারভাইজারের সাথে shortlist আলোচনা করুন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": {
+        "en": "Bangla language work",
+        "bn": "বাংলা ভাষার কাজ"
+      },
+      "text": {
+        "en": "Journals on Asian and low-resource languages are one option. Explain your data and why the findings matter beyond one dataset.",
+        "bn": "এশীয় ও low-resource ভাষার জার্নাল একটি সুযোগ। আপনার ডেটা এবং ফলাফল একটি dataset-এর বাইরে কেন গুরুত্বপূর্ণ তা ব্যাখ্যা করুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Building a shortlist (teaching scenario)",
+        "bn": "shortlist তৈরি (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Ten key references are listed by venue. Two journals appear repeatedly. The student reads their scope pages and adds one language-focused option before comparing all three.",
+        "bn": "দশটি প্রধান reference venue অনুযায়ী সাজানো হলো। দুটি জার্নাল বারবার আসে। শিক্ষার্থী সেগুলোর scope পড়েন এবং তুলনার আগে ভাষাভিত্তিক একটি বিকল্প যোগ করেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Submitting an application with no new insight to a methods journal.",
+          "bn": "নতুন অন্তর্দৃষ্টি ছাড়া application methods জার্নালে পাঠানো।"
+        },
+        {
+          "en": "Quoting metrics from the journal's advertisement.",
+          "bn": "জার্নালের বিজ্ঞাপন থেকে metric নেওয়া।"
+        },
+        {
+          "en": "Ignoring data-sharing rules.",
+          "bn": "data-sharing নিয়ম উপেক্ষা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Three candidates compared.",
+          "bn": "তিনটি প্রার্থী তুলনা।"
+        },
+        {
+          "en": "Metrics checked at the source.",
+          "bn": "উৎসে metric যাচাই।"
+        },
+        {
+          "en": "Supervisor agrees.",
+          "bn": "সুপারভাইজার সম্মত।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Journal of Machine Learning Research",
+            "bn": "Journal of Machine Learning Research"
+          },
+          "url": "https://www.jmlr.org"
+        },
+        {
+          "label": {
+            "en": "Journal of Artificial Intelligence Research",
+            "bn": "Journal of Artificial Intelligence Research"
+          },
+          "url": "https://www.jair.org"
+        },
+        {
+          "label": {
+            "en": "ACM TALLIP",
+            "bn": "ACM TALLIP"
+          },
+          "url": "https://dl.acm.org/journal/tallip"
+        },
+        {
+          "label": {
+            "en": "SCImago Journal & Country Rank",
+            "bn": "SCImago Journal & Country Rank"
+          },
+          "url": "https://www.scimagojr.com"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-103",
+  "related": [
+    "102-top-computer-science-journals",
+    "105-choosing-the-right-journal",
+    "086-top-ai-and-ml-conferences"
+  ],
+  "updated": "2026-11-28"
+}

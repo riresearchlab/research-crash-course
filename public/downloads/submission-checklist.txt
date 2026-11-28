@@ -1,0 +1,14 @@
+SUBMISSION CHECKLIST / জমা দেওয়ার আগের চেকলিস্ট
+
+[ ] Venue verified (official site, indexing, fees)
+[ ] Scope matches
+[ ] Current template and page limit followed
+[ ] Anonymity rules followed
+[ ] Claims match the results
+[ ] Every reference checked against its source
+[ ] Figures readable; permissions obtained
+[ ] Authors, order and affiliations agreed
+[ ] Ethics, funding, conflict and AI-use statements added as required
+[ ] Not under review elsewhere
+[ ] Uploaded PDF downloaded and checked
+[ ] Confirmation saved

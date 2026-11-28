@@ -1,0 +1,264 @@
+{
+  "id": "043-data-preprocessing",
+  "number": 43,
+  "module": "methodology-and-data",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Data Preprocessing",
+    "bn": "ডেটা প্রিপ্রসেসিং"
+  },
+  "summary": {
+    "en": "Cleaning and transforming data without hiding problems or leaking test information.",
+    "bn": "সমস্যা না লুকিয়ে এবং test-এর তথ্য ফাঁস না করে ডেটা পরিষ্কার ও রূপান্তর।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Preprocessing turns raw data into a form that analysis can use: handling missing values, removing duplicates, converting formats, scaling and encoding. Every choice can change results.",
+        "bn": "Preprocessing মূল ডেটাকে বিশ্লেষণযোগ্য করে: missing value সামলানো, duplicate সরানো, format বদল, scaling ও encoding। প্রতিটি সিদ্ধান্ত ফল বদলাতে পারে।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Typical steps and cautions",
+        "bn": "সাধারণ ধাপ ও সতর্কতা"
+      },
+      "headers": [
+        {
+          "en": "Step",
+          "bn": "ধাপ"
+        },
+        {
+          "en": "Caution",
+          "bn": "সতর্কতা"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Missing values",
+            "bn": "Missing value"
+          },
+          {
+            "en": "Ask why they are missing before filling or removing",
+            "bn": "পূরণ বা বাদের আগে কেন নেই জানুন"
+          }
+        ],
+        [
+          {
+            "en": "Duplicates",
+            "bn": "Duplicate"
+          },
+          {
+            "en": "Check near-copies too",
+            "bn": "প্রায়-কপিও দেখুন"
+          }
+        ],
+        [
+          {
+            "en": "Outliers",
+            "bn": "Outlier"
+          },
+          {
+            "en": "An unusual value may be real",
+            "bn": "অস্বাভাবিক মানও সত্য হতে পারে"
+          }
+        ],
+        [
+          {
+            "en": "Text cleaning",
+            "bn": "Text পরিষ্কার"
+          },
+          {
+            "en": "Emoji, digits or punctuation may carry meaning",
+            "bn": "emoji, সংখ্যা বা যতিচিহ্ন অর্থ বহন করতে পারে"
+          }
+        ],
+        [
+          {
+            "en": "Scaling",
+            "bn": "Scaling"
+          },
+          {
+            "en": "Learn parameters from training data only",
+            "bn": "শুধু training data থেকে parameter শিখুন"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Information from the test set that slips into preparation makes performance look better than it is. This is data leakage.",
+        "bn": "প্রস্তুতিতে test set-এর তথ্য ঢুকলে কর্মক্ষমতা বাস্তবের চেয়ে ভালো দেখায়। এটাই data leakage।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Explore the data and list problems.",
+          "bn": "ডেটা দেখে সমস্যার তালিকা করুন।"
+        },
+        {
+          "en": "Write each rule as code, not manual edits.",
+          "bn": "হাতে বদল নয়, প্রতিটি নিয়ম কোডে লিখুন।"
+        },
+        {
+          "en": "Split into training, validation and test sets before learning any transformation.",
+          "bn": "কোনো রূপান্তর শেখার আগে train, validation ও test ভাগ করুন।"
+        },
+        {
+          "en": "Fit on training data, then apply to the others.",
+          "bn": "training-এ fit করে অন্যগুলোতে প্রয়োগ করুন।"
+        },
+        {
+          "en": "Report how many records each step changed or removed.",
+          "bn": "প্রতিটি ধাপে কত রেকর্ড বদলাল বা বাদ গেল জানান।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Scaling without leakage",
+        "bn": "leakage ছাড়া scaling"
+      },
+      "text": {
+        "en": "This Python example uses scikit-learn. The scaler learns the mean and spread from the training part only.",
+        "bn": "Python-এর এই উদাহরণে scikit-learn ব্যবহার হয়েছে। scaler গড় ও বিস্তার শেখে শুধু training অংশ থেকে।"
+      }
+    },
+    {
+      "type": "code",
+      "language": "python",
+      "code": "from sklearn.model_selection import train_test_split\nfrom sklearn.preprocessing import StandardScaler\n\nX_train, X_test, y_train, y_test = train_test_split(\n    X, y, test_size=0.2, random_state=42, stratify=y)\n\nscaler = StandardScaler().fit(X_train)\nX_train = scaler.transform(X_train)\nX_test = scaler.transform(X_test)",
+      "caption": {
+        "en": "Split first, then fit on training data only",
+        "bn": "আগে ভাগ, তারপর শুধু training data-তে fit"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Fitting a scaler or selecting features on all data.",
+          "bn": "সব ডেটায় scaler fit বা feature বাছাই।"
+        },
+        {
+          "en": "Removing hard examples to raise scores.",
+          "bn": "স্কোর বাড়াতে কঠিন উদাহরণ বাদ।"
+        },
+        {
+          "en": "Not recording the order of steps.",
+          "bn": "ধাপের ক্রম না লেখা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Raw data are preserved.",
+          "bn": "মূল ডেটা অক্ষত।"
+        },
+        {
+          "en": "Rules are scripted.",
+          "bn": "নিয়ম script-এ।"
+        },
+        {
+          "en": "No test information is used in fitting.",
+          "bn": "fit-এ test-এর তথ্য নেই।"
+        },
+        {
+          "en": "Removed counts are reported.",
+          "bn": "বাদ দেওয়ার সংখ্যা জানানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Common pitfalls (scikit-learn)",
+            "bn": "প্রচলিত ভুল (scikit-learn)"
+          },
+          "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+          "note": {
+            "en": "Includes data leakage",
+            "bn": "data leakage-সহ"
+          }
+        },
+        {
+          "label": {
+            "en": "Data Splits and Cross-Validation",
+            "bn": "ডেটা বিভাজন ও Cross-Validation"
+          },
+          "url": "/sections/052-data-splits-and-cross-validation"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-043",
+  "related": [
+    "040-data-collection",
+    "052-data-splits-and-cross-validation",
+    "046-reproducibility"
+  ],
+  "updated": "2026-11-28"
+}

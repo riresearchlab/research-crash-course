@@ -1,0 +1,81 @@
+{
+  "id": "q-117",
+  "sectionId": "117-citations-and-h-index",
+  "questions": [
+    {
+      "question": {
+        "en": "Citations are 10, 6, 2, 1. What is the h-index?",
+        "bn": "সাইটেশন ১০, ৬, ২, ১ হলে h-index?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "bn": "২"
+        },
+        {
+          "en": "4",
+          "bn": "৪"
+        },
+        {
+          "en": "10",
+          "bn": "১০"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Two works have at least 2 citations; the third has only 2, which is below 3.",
+        "bn": "দুটি কাজের অন্তত ২টি সাইটেশন; তৃতীয়টির ২, যা ৩-এর কম।"
+      }
+    },
+    {
+      "question": {
+        "en": "Does a high count prove a paper is correct?",
+        "bn": "বেশি সাইটেশন কি সঠিকতার প্রমাণ?"
+      },
+      "options": [
+        {
+          "en": "Yes",
+          "bn": "হ্যাঁ"
+        },
+        {
+          "en": "Only after a year",
+          "bn": "এক বছর পরে"
+        },
+        {
+          "en": "No",
+          "bn": "না"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Citations show attention, not verification.",
+        "bn": "সাইটেশন মনোযোগ দেখায়, যাচাই নয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which practice is unethical?",
+        "bn": "কোনটি অনৈতিক?"
+      },
+      "options": [
+        {
+          "en": "Citing relevant work",
+          "bn": "প্রাসঙ্গিক কাজ cite"
+        },
+        {
+          "en": "Agreeing to cite each other needlessly",
+          "bn": "অকারণে পরস্পরকে cite করার চুক্তি"
+        },
+        {
+          "en": "Stating the database used",
+          "bn": "ব্যবহৃত database বলা"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Citation manipulation distorts the record.",
+        "bn": "সাইটেশন কারচুপি রেকর্ড বিকৃত করে।"
+      }
+    }
+  ]
+}

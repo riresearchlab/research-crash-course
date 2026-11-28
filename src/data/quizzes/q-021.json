@@ -1,0 +1,81 @@
+{
+  "id": "q-021",
+  "sectionId": "021-literature-review-basics",
+  "questions": [
+    {
+      "question": {
+        "en": "What is the main purpose of a literature review?",
+        "bn": "Literature Review-এর মূল উদ্দেশ্য কী?"
+      },
+      "options": [
+        {
+          "en": "To analyse what is known and missing on a question",
+          "bn": "প্রশ্নটিতে কী জানা ও অজানা তা বিশ্লেষণ করা"
+        },
+        {
+          "en": "To make the thesis longer",
+          "bn": "থিসিস লম্বা করা"
+        },
+        {
+          "en": "To copy abstracts",
+          "bn": "abstract কপি করা"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "It builds understanding and shows the need for the study.",
+        "bn": "এটি বোঝাপড়া তৈরি করে ও গবেষণার প্রয়োজন দেখায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which is synthesis?",
+        "bn": "কোনটি সংশ্লেষণ?"
+      },
+      "options": [
+        {
+          "en": "Copying one abstract after another",
+          "bn": "একটির পর একটি abstract বসানো"
+        },
+        {
+          "en": "Listing only titles",
+          "bn": "শুধু শিরোনাম লেখা"
+        },
+        {
+          "en": "Comparing groups of methods and their limits",
+          "bn": "পদ্ধতির দল ও সীমাবদ্ধতা তুলনা করা"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Synthesis connects findings across studies.",
+        "bn": "সংশ্লেষণ বিভিন্ন গবেষণার ফলকে যুক্ত করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What about studies that disagree with your view?",
+        "bn": "আপনার মতের বিপরীত গবেষণা নিয়ে কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Delete them",
+          "bn": "মুছে ফেলবেন"
+        },
+        {
+          "en": "Include and discuss them fairly",
+          "bn": "রেখে ন্যায্যভাবে আলোচনা করবেন"
+        },
+        {
+          "en": "Change their results",
+          "bn": "তাদের ফল বদলাবেন"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "A fair review shows the whole picture.",
+        "bn": "ন্যায্য রিভিউ পুরো চিত্র দেখায়।"
+      }
+    }
+  ]
+}

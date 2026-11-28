@@ -1,0 +1,198 @@
+{
+  "id": "050-correlation-and-regression",
+  "number": 50,
+  "module": "analysis-and-results",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Correlation and Regression",
+    "bn": "সহসম্পর্ক (Correlation) ও রিগ্রেশন (Regression)"
+  },
+  "summary": {
+    "en": "Measuring how two variables move together and fitting a simple regression model, with care about cause.",
+    "bn": "দুই চলকের একসাথে পরিবর্তন মাপা ও সরল regression, কারণ-সম্পর্ক নিয়ে সতর্কতাসহ।"
+  },
+  "level": "beginner",
+  "readingMinutes": 7,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Correlation measures the strength and direction of an association. Pearson's r describes linear association; Spearman's coefficient uses ranks and suits monotonic relationships. Regression models an outcome from one or more predictors.",
+        "bn": "Correlation সম্পর্কের জোর ও দিক মাপে। Pearson's r রৈখিক সম্পর্ক বোঝায়; Spearman ক্রম (rank) ব্যবহার করে একমুখী সম্পর্কে মানায়। Regression এক বা একাধিক predictor থেকে ফলকে মডেল করে।"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Both coefficients lie between −1 and +1. A value near zero can still hide a strong curved relationship.",
+        "bn": "দুটি সহগই −১ থেকে +১-এর মধ্যে। শূন্যের কাছের মানেও শক্ত বাঁকা সম্পর্ক লুকিয়ে থাকতে পারে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "These tools describe relationships and make predictions, but by themselves they do not show that one variable causes another.",
+        "bn": "এগুলো সম্পর্ক বর্ণনা ও পূর্বাভাস দেয়, কিন্তু একা প্রমাণ করে না একটি অন্যটির কারণ।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Draw a scatter plot first.",
+          "bn": "আগে scatter plot আঁকুন।"
+        },
+        {
+          "en": "Choose a coefficient that fits the pattern and scale.",
+          "bn": "ধারা ও স্কেল অনুযায়ী সহগ বাছুন।"
+        },
+        {
+          "en": "For regression, fit the model and examine residuals.",
+          "bn": "regression হলে মডেল fit করে residual দেখুন।"
+        },
+        {
+          "en": "Report the coefficient, uncertainty and sample size.",
+          "bn": "সহগ, অনিশ্চয়তা ও নমুনার আকার জানান।"
+        },
+        {
+          "en": "Think about third variables before explaining.",
+          "bn": "ব্যাখ্যার আগে তৃতীয় চলকের কথা ভাবুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A third variable (teaching scenario)",
+        "bn": "তৃতীয় চলক (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "In invented data, students who open the forum more often score higher. Interest in the course could raise both forum visits and scores. The correlation alone cannot show that visiting the forum improves marks.",
+        "bn": "কাল্পনিক ডেটায় যারা forum বেশি খোলে তাদের নম্বর বেশি। কোর্সে আগ্রহ দুটোই বাড়াতে পারে। শুধু correlation দেখায় না যে forum-এ যাওয়া নম্বর বাড়ায়।"
+      }
+    },
+    {
+      "type": "code",
+      "language": "python",
+      "code": "from scipy import stats\nx = [1, 2, 3, 4, 5]\ny = [2.1, 3.9, 6.2, 7.8, 10.1]\nprint(stats.pearsonr(x, y))\nfit = stats.linregress(x, y)\nprint(fit.slope, fit.intercept, fit.rvalue ** 2)",
+      "caption": {
+        "en": "Correlation and a line",
+        "bn": "correlation ও সরলরেখা"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Calculating r without looking at the plot.",
+          "bn": "plot না দেখে r হিসাব।"
+        },
+        {
+          "en": "Reading correlation as causation.",
+          "bn": "correlation-কে causation ভাবা।"
+        },
+        {
+          "en": "Predicting far outside the observed range.",
+          "bn": "দেখা পরিসরের অনেক বাইরে পূর্বাভাস।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "The scatter plot was inspected.",
+          "bn": "scatter plot দেখেছি।"
+        },
+        {
+          "en": "The method suits the data.",
+          "bn": "পদ্ধতি ডেটার উপযোগী।"
+        },
+        {
+          "en": "Residuals were checked.",
+          "bn": "residual যাচাই করেছি।"
+        },
+        {
+          "en": "Wording avoids unsupported cause.",
+          "bn": "প্রমাণহীন কারণ-দাবি নেই।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Descriptive Statistics",
+            "bn": "বর্ণনামূলক পরিসংখ্যান"
+          },
+          "url": "/sections/048-descriptive-statistics"
+        },
+        {
+          "label": {
+            "en": "Figures and Visualization",
+            "bn": "চিত্র ও ভিজ্যুয়ালাইজেশন"
+          },
+          "url": "/sections/056-figures-and-visualization"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-050",
+  "related": [
+    "048-descriptive-statistics",
+    "049-hypothesis-testing",
+    "056-figures-and-visualization"
+  ],
+  "updated": "2026-11-28"
+}

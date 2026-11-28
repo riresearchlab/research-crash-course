@@ -1,0 +1,81 @@
+{
+  "id": "q-045",
+  "sectionId": "045-baselines-and-ablation-studies",
+  "questions": [
+    {
+      "question": {
+        "en": "What does an ablation study examine?",
+        "bn": "Ablation study কী পরীক্ষা করে?"
+      },
+      "options": [
+        {
+          "en": "The effect of individual components",
+          "bn": "আলাদা অংশের প্রভাব"
+        },
+        {
+          "en": "The spelling of the title",
+          "bn": "শিরোনামের বানান"
+        },
+        {
+          "en": "Conference fees",
+          "bn": "কনফারেন্স ফি"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Removing parts shows what they contribute.",
+        "bn": "অংশ সরালে অবদান বোঝা যায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why include a simple baseline?",
+        "bn": "সরল baseline রাখবেন কেন?"
+      },
+      "options": [
+        {
+          "en": "To fill space",
+          "bn": "জায়গা ভরতে"
+        },
+        {
+          "en": "To lower your own score",
+          "bn": "নিজের স্কোর কমাতে"
+        },
+        {
+          "en": "To show how much complex methods add",
+          "bn": "জটিল পদ্ধতি কতটা বাড়তি দেয় দেখাতে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "A simple method may already do well.",
+        "bn": "সরল পদ্ধতিও ভালো করতে পারে।"
+      }
+    },
+    {
+      "question": {
+        "en": "When is copying a published score risky?",
+        "bn": "প্রকাশিত স্কোর তুলে আনা কখন ঝুঁকিপূর্ণ?"
+      },
+      "options": [
+        {
+          "en": "When it has decimals",
+          "bn": "দশমিক থাকলে"
+        },
+        {
+          "en": "When data splits or procedure differ",
+          "bn": "split বা প্রক্রিয়া ভিন্ন হলে"
+        },
+        {
+          "en": "When it is in a table",
+          "bn": "টেবিলে থাকলে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Different conditions make numbers incomparable.",
+        "bn": "ভিন্ন শর্তে সংখ্যা তুলনাযোগ্য থাকে না।"
+      }
+    }
+  ]
+}

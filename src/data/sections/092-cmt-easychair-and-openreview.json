@@ -1,0 +1,254 @@
+{
+  "id": "092-cmt-easychair-and-openreview",
+  "number": 92,
+  "module": "conferences",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "CMT, EasyChair and OpenReview",
+    "bn": "CMT, EasyChair ও OpenReview"
+  },
+  "summary": {
+    "en": "The three submission systems you are likely to meet and how to use them safely.",
+    "bn": "যে তিনটি submission system বেশি দেখবেন এবং নিরাপদে ব্যবহারের উপায়।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Conferences use online systems to collect papers, assign reviewers and send decisions. Common ones are Microsoft CMT, EasyChair and OpenReview. You do not choose the system; the call for papers links to it.",
+        "bn": "কনফারেন্স পেপার সংগ্রহ, রিভিউয়ার নির্ধারণ ও সিদ্ধান্ত পাঠাতে অনলাইন সিস্টেম ব্যবহার করে। প্রচলিত হলো Microsoft CMT, EasyChair ও OpenReview। সিস্টেম আপনি বাছেন না; Call for Papers-এই লিংক থাকে।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "At a glance",
+        "bn": "এক নজরে"
+      },
+      "headers": [
+        {
+          "en": "System",
+          "bn": "সিস্টেম"
+        },
+        {
+          "en": "Note",
+          "bn": "মন্তব্য"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Microsoft CMT",
+            "bn": "Microsoft CMT"
+          },
+          {
+            "en": "Set conflicts of interest and subject areas when asked",
+            "bn": "চাইলে conflict of interest ও subject area দিন"
+          }
+        ],
+        [
+          {
+            "en": "EasyChair",
+            "bn": "EasyChair"
+          },
+          {
+            "en": "One account serves many conferences",
+            "bn": "এক account-এ বহু কনফারেন্স"
+          }
+        ],
+        [
+          {
+            "en": "OpenReview",
+            "bn": "OpenReview"
+          },
+          {
+            "en": "Profile-based; some venues make reviews or discussions public",
+            "bn": "profile-ভিত্তিক; কিছু venue রিভিউ বা আলোচনা প্রকাশ করে"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Small errors in the submission form, such as a missing author or wrong file, can be hard to fix after the deadline.",
+        "bn": "ফর্মের ছোট ভুল, যেমন লেখক বাদ পড়া বা ভুল ফাইল, ডেডলাইনের পরে ঠিক করা কঠিন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Create accounts early; some profiles need time to be activated.",
+          "bn": "আগে account খুলুন; কিছু profile সক্রিয় হতে সময় লাগে।"
+        },
+        {
+          "en": "Use the same name spelling and a lasting email.",
+          "bn": "একই নামের বানান ও স্থায়ী ইমেইল ব্যবহার করুন।"
+        },
+        {
+          "en": "Add every author in the agreed order.",
+          "bn": "সম্মত ক্রমে সব লেখক যোগ করুন।"
+        },
+        {
+          "en": "Enter conflicts and topics honestly.",
+          "bn": "conflict ও topic সৎভাবে দিন।"
+        },
+        {
+          "en": "Upload, then download your own file and check it.",
+          "bn": "upload করে নিজেই download করে পরীক্ষা করুন।"
+        },
+        {
+          "en": "Save the confirmation and paper ID.",
+          "bn": "confirmation ও paper ID সংরক্ষণ করুন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": {
+        "en": "Check the address",
+        "bn": "ঠিকানা মিলিয়ে নিন"
+      },
+      "text": {
+        "en": "Open the system from the official conference page. Never enter your password on a link from an unexpected message.",
+        "bn": "অফিসিয়াল কনফারেন্স পাতা থেকে সিস্টেম খুলুন। অপ্রত্যাশিত বার্তার লিংকে password দেবেন না।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Last check before submitting",
+        "bn": "জমার আগে শেষ যাচাই"
+      },
+      "text": {
+        "en": "The corresponding author downloads the uploaded PDF, confirms it is the final anonymous version, checks the author list against the agreed order and stores the confirmation email in the project folder.",
+        "bn": "corresponding author upload করা PDF download করে দেখেন সেটি চূড়ান্ত anonymous সংস্করণ কি না, লেখক ক্রম মেলান এবং confirmation ইমেইল প্রকল্প folder-এ রাখেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Creating the account minutes before the deadline.",
+          "bn": "ডেডলাইনের কয়েক মিনিট আগে account খোলা।"
+        },
+        {
+          "en": "Leaving names in a file meant to be anonymous.",
+          "bn": "anonymous ফাইলে নাম রেখে দেওয়া।"
+        },
+        {
+          "en": "Sharing one password among authors.",
+          "bn": "সবাই মিলে এক password ব্যবহার।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Account works.",
+          "bn": "account সচল।"
+        },
+        {
+          "en": "Authors, order and conflicts are correct.",
+          "bn": "লেখক, ক্রম ও conflict সঠিক।"
+        },
+        {
+          "en": "Uploaded file was verified.",
+          "bn": "upload করা ফাইল যাচাই।"
+        },
+        {
+          "en": "Confirmation is saved.",
+          "bn": "confirmation সংরক্ষিত।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Microsoft CMT",
+            "bn": "Microsoft CMT"
+          },
+          "url": "https://cmt3.research.microsoft.com"
+        },
+        {
+          "label": {
+            "en": "EasyChair",
+            "bn": "EasyChair"
+          },
+          "url": "https://easychair.org"
+        },
+        {
+          "label": {
+            "en": "OpenReview",
+            "bn": "OpenReview"
+          },
+          "url": "https://openreview.net"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-092",
+  "related": [
+    "091-calls-for-papers-and-deadlines",
+    "093-camera-ready-submission",
+    "108-submission-process"
+  ],
+  "updated": "2026-11-28"
+}

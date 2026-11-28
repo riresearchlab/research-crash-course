@@ -1,0 +1,190 @@
+{
+  "id": "111-handling-rejection",
+  "number": 111,
+  "module": "journals-and-publishing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Handling Rejection",
+    "bn": "প্রত্যাখ্যান সামলানো"
+  },
+  "summary": {
+    "en": "Learning from rejection and deciding the next step.",
+    "bn": "প্রত্যাখ্যান থেকে শেখা এবং পরের পদক্ষেপ ঠিক করা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Rejection is a normal part of research. A desk rejection comes before external review, often for scope, format or clear weaknesses. A rejection after review usually brings comments you can use.",
+        "bn": "প্রত্যাখ্যান গবেষণার স্বাভাবিক অংশ। desk rejection বাইরের রিভিউয়ের আগেই হয়, প্রায়ই scope, format বা স্পষ্ট দুর্বলতার জন্য। রিভিউয়ের পরে বাতিল হলে সাধারণত কাজে লাগানোর মতো মন্তব্য থাকে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "How you respond decides whether the effort leads to a stronger paper.",
+        "bn": "আপনি কীভাবে সাড়া দেন তার ওপর নির্ভর করে পরিশ্রম থেকে আরও ভালো পেপার হবে কি না।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Allow yourself a short break before replying or editing.",
+          "bn": "উত্তর বা সম্পাদনার আগে একটু বিরতি নিন।"
+        },
+        {
+          "en": "Sort comments: valid weakness, misunderstanding, outside scope.",
+          "bn": "মন্তব্য ভাগ করুন: প্রকৃত দুর্বলতা, ভুল বোঝা, scope-বহির্ভূত।"
+        },
+        {
+          "en": "Treat a misunderstanding as a sign the text can be clearer.",
+          "bn": "ভুল বোঝাকে লেখা আরও স্পষ্ট করার সংকেত ধরুন।"
+        },
+        {
+          "en": "Revise, then choose the next venue from your shortlist.",
+          "bn": "সংশোধন করে shortlist থেকে পরের venue বাছুন।"
+        },
+        {
+          "en": "Reformat fully and submit only after the previous process has ended.",
+          "bn": "পুরো পুনঃ-format করুন, আগের প্রক্রিয়া শেষ হলেই জমা দিন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": {
+        "en": "Appeals",
+        "bn": "আপিল"
+      },
+      "text": {
+        "en": "Appeal only when there is a clear factual or procedural error, follow the journal's process and keep to evidence.",
+        "bn": "কেবল স্পষ্ট তথ্যগত বা পদ্ধতিগত ভুলে আপিল করুন, জার্নালের নিয়ম মানুন ও প্রমাণে থাকুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A rejection plan (teaching scenario)",
+        "bn": "প্রত্যাখ্যানের পর পরিকল্পনা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Reviews mention a small dataset and unclear method. The team rewrites the method, adds data they can legitimately collect, states remaining limits and submits to a better-fitting venue six weeks later.",
+        "bn": "রিভিউয়ে ছোট dataset ও অস্পষ্ট পদ্ধতির কথা। দল পদ্ধতি নতুন করে লেখে, বৈধভাবে সংগ্রহযোগ্য ডেটা যোগ করে, বাকি সীমা জানায় এবং ছয় সপ্তাহ পরে উপযুক্ত venue-তে জমা দেয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Resubmitting the same file immediately.",
+          "bn": "একই ফাইল সাথে সাথে আবার জমা।"
+        },
+        {
+          "en": "Sending an angry email.",
+          "bn": "রাগী ইমেইল পাঠানো।"
+        },
+        {
+          "en": "Abandoning the work after one decision.",
+          "bn": "একটি সিদ্ধান্তেই কাজ ছেড়ে দেওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Comments analysed.",
+          "bn": "মন্তব্য বিশ্লেষিত।"
+        },
+        {
+          "en": "Improvements made.",
+          "bn": "উন্নতি করা হয়েছে।"
+        },
+        {
+          "en": "Next venue agreed.",
+          "bn": "পরের venue ঠিক।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Choosing the Right Journal",
+            "bn": "সঠিক জার্নাল বাছাই"
+          },
+          "url": "/sections/105-choosing-the-right-journal"
+        },
+        {
+          "label": {
+            "en": "Acknowledgements and Funding",
+            "bn": "কৃতজ্ঞতা স্বীকার ও অর্থায়ন"
+          },
+          "url": "/sections/069-acknowledgements-and-funding"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-111",
+  "related": [
+    "109-peer-review",
+    "110-responding-to-reviewers",
+    "105-choosing-the-right-journal"
+  ],
+  "updated": "2026-11-28"
+}

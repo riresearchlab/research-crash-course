@@ -1,0 +1,484 @@
+[
+  {
+    "id": "cc-r-01",
+    "title": "Above the Clouds: A Berkeley View of Cloud Computing",
+    "authors": [
+      "Michael Armbrust",
+      "Armando Fox",
+      "Rean Griffith",
+      "Anthony D. Joseph",
+      "Randy H. Katz",
+      "Andrew Konwinski",
+      "Gunho Lee",
+      "David A. Patterson",
+      "Ariel Rabkin",
+      "Ion Stoica",
+      "Matei Zaharia"
+    ],
+    "year": 2009,
+    "venue": "UC Berkeley Technical Report UCB/EECS-2009-28",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2009/EECS-2009-28.html",
+    "doi": "",
+    "problem": {
+      "en": "What cloud computing could offer, and what stands in the way of using it.",
+      "bn": "cloud computing কী দিতে পারে এবং ব্যবহারের পথে কী কী বাধা আছে।"
+    },
+    "method": {
+      "en": "A position report that sets out the potential of cloud computing and the obstacles to it.",
+      "bn": "cloud computing-এর সম্ভাবনা ও বাধাগুলো তুলে ধরা একটি অবস্থানপত্র ধরনের report।"
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "Study idea (not a confirmed gap; search for existing work first): pick one obstacle from the report and measure how it appears in a service you can access today.",
+      "bn": "গবেষণার ধারণা (নিশ্চিত gap নয়; আগে বিদ্যমান কাজ খুঁজে দেখুন): report-এর একটি বাধা বেছে নিয়ে আজ ব্যবহারযোগ্য কোনো service-এ তা কীভাবে দেখা যায় মাপুন।"
+    },
+    "verified": true,
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "cc-r-02",
+    "title": "The NIST Definition of Cloud Computing",
+    "authors": [
+      "Peter Mell",
+      "Timothy Grance"
+    ],
+    "year": 2011,
+    "venue": "NIST Special Publication 800-145",
+    "url": "https://csrc.nist.gov/pubs/sp/800/145/final",
+    "doi": "10.6028/NIST.SP.800-145",
+    "problem": {
+      "en": "The term cloud computing needed a clear shared definition.",
+      "bn": "cloud computing শব্দটির একটি স্পষ্ট ও সর্বজনীন সংজ্ঞা দরকার ছিল।"
+    },
+    "method": {
+      "en": "A standards definition with five essential characteristics, three service models and four deployment models. It is a definition document, not an experiment.",
+      "bn": "পাঁচটি অপরিহার্য বৈশিষ্ট্য, তিনটি service model ও চারটি deployment model-সহ একটি মানক সংজ্ঞা। এটি সংজ্ঞা-দলিল, কোনো পরীক্ষণ নয়।"
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": true,
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "cc-r-03",
+    "title": "MapReduce: Simplified Data Processing on Large Clusters",
+    "authors": [
+      "Jeffrey Dean",
+      "Sanjay Ghemawat"
+    ],
+    "year": 2004,
+    "venue": "OSDI '04",
+    "url": "https://www.usenix.org/conference/osdi-04/mapreduce-simplified-data-processing-large-clusters",
+    "doi": "",
+    "problem": {
+      "en": "Processing very large data on many machines requires programmers to handle parallel execution details.",
+      "bn": "অনেক machine-এ বিশাল ডেটা প্রক্রিয়া করতে programmer-কে parallel execution-এর খুঁটিনাটি সামলাতে হয়।"
+    },
+    "method": {
+      "en": "A programming model with map and reduce functions, where the runtime system handles splitting the data and scheduling work across machines.",
+      "bn": "map ও reduce function-ভিত্তিক programming model; ডেটা ভাগ করা ও machine-গুলোতে কাজ schedule করার দায়িত্ব runtime system-এর।"
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "Study idea (not a confirmed gap; search for existing work first): measure how the number of reduce tasks affects run time on a small cluster.",
+      "bn": "গবেষণার ধারণা (নিশ্চিত gap নয়; আগে বিদ্যমান কাজ খুঁজে দেখুন): ছোট cluster-এ reduce task-এর সংখ্যা run time-এ কী প্রভাব ফেলে মাপুন।"
+    },
+    "verified": true,
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "cc-r-04",
+    "title": "The Google File System",
+    "authors": [
+      "Sanjay Ghemawat",
+      "Howard Gobioff",
+      "Shun-Tak Leung"
+    ],
+    "year": 2003,
+    "venue": "SOSP '03",
+    "url": "https://dl.acm.org/doi/10.1145/945445.945450",
+    "doi": "10.1145/945445.945450",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": true,
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "cc-r-05",
+    "title": "Dynamo: Amazon's Highly Available Key-value Store",
+    "authors": [
+      "Giuseppe DeCandia",
+      "Deniz Hastorun",
+      "Madan Jampani",
+      "Gunavardhan Kakulapati",
+      "Avinash Lakshman",
+      "Alex Pilchin",
+      "Swaminathan Sivasubramanian",
+      "Peter Vosshall",
+      "Werner Vogels"
+    ],
+    "year": 2007,
+    "venue": "SOSP '07",
+    "url": "https://dl.acm.org/doi/10.1145/1294261.1294281",
+    "doi": "10.1145/1294261.1294281",
+    "problem": {
+      "en": "Some Amazon services need a data store that stays available even when parts of the system fail.",
+      "bn": "Amazon-এর কিছু service-এর এমন data store দরকার, যা system-এর অংশ অচল হলেও সচল থাকে।"
+    },
+    "method": {
+      "en": "A highly available key-value store that gives up consistency in certain failure cases.",
+      "bn": "একটি highly available key-value store, যা নির্দিষ্ট কিছু ব্যর্থতার অবস্থায় consistency ছাড় দেয়।"
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "Study idea (not a confirmed gap; search for existing work first): simulate node failures in an open-source key-value store and measure the effect of consistency settings.",
+      "bn": "গবেষণার ধারণা (নিশ্চিত gap নয়; আগে বিদ্যমান কাজ খুঁজে দেখুন): কোনো open-source key-value store-এ node failure অনুকরণ করে consistency setting-এর প্রভাব মাপুন।"
+    },
+    "verified": true,
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "cc-r-06",
+    "title": "Bigtable: A Distributed Storage System for Structured Data",
+    "authors": [
+      "Fay Chang",
+      "Jeffrey Dean",
+      "Sanjay Ghemawat",
+      "Wilson C. Hsieh",
+      "Deborah A. Wallach",
+      "Mike Burrows",
+      "Tushar Chandra",
+      "Andrew Fikes",
+      "Robert E. Gruber"
+    ],
+    "year": 2006,
+    "venue": "OSDI '06",
+    "url": "https://www.usenix.org/conference/osdi-06/bigtable-distributed-storage-system-structured-data",
+    "doi": "",
+    "problem": {
+      "en": "Structured data must be stored at very large scale for applications with very different data sizes and latency needs.",
+      "bn": "ভিন্ন ভিন্ন ডেটার আকার ও latency চাহিদার application-এর জন্য বিশাল পরিসরে structured data রাখতে হয়।"
+    },
+    "method": {
+      "en": "Describes the design of a distributed storage system for structured data.",
+      "bn": "structured data-র জন্য একটি distributed storage system-এর নকশা বর্ণনা করা হয়।"
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": true,
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "cc-r-07",
+    "title": "Large-scale Cluster Management at Google with Borg",
+    "authors": [
+      "Abhishek Verma",
+      "Luis Pedrosa",
+      "Madhukar Korupolu",
+      "David Oppenheimer",
+      "Eric Tune",
+      "John Wilkes"
+    ],
+    "year": 2015,
+    "venue": "EuroSys '15",
+    "url": "https://dl.acm.org/doi/10.1145/2741948.2741964",
+    "doi": "10.1145/2741948.2741964",
+    "problem": {
+      "en": "Very many jobs have to share large clusters of machines efficiently and safely.",
+      "bn": "বিপুল সংখ্যক job-কে বড় machine cluster দক্ষ ও নিরাপদভাবে ভাগ করে ব্যবহার করতে হয়।"
+    },
+    "method": {
+      "en": "Describes a cluster manager that combines admission control, task packing, over-commitment and machine sharing with isolation.",
+      "bn": "admission control, task packing, over-commitment এবং isolation-সহ machine sharing একত্র করা একটি cluster manager বর্ণনা করা হয়।"
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "Study idea (not a confirmed gap; search for existing work first): compare two task-placement rules in a simulator and report resource use.",
+      "bn": "গবেষণার ধারণা (নিশ্চিত gap নয়; আগে বিদ্যমান কাজ খুঁজে দেখুন): simulator-এ দুটি task-placement নিয়ম তুলনা করে resource ব্যবহার জানান।"
+    },
+    "verified": true,
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "cc-r-08",
+    "title": "Resilient Distributed Datasets: A Fault-Tolerant Abstraction for In-Memory Cluster Computing",
+    "authors": [
+      "Matei Zaharia",
+      "Mosharaf Chowdhury",
+      "Tathagata Das",
+      "Ankur Dave",
+      "Justin Ma",
+      "Murphy McCauley",
+      "Michael J. Franklin",
+      "Scott Shenker",
+      "Ion Stoica"
+    ],
+    "year": 2012,
+    "venue": "NSDI '12",
+    "url": "https://www.usenix.org/conference/nsdi12/technical-sessions/presentation/zaharia",
+    "doi": "",
+    "problem": {
+      "en": "Iterative algorithms and interactive data mining reuse data, which needs efficient in-memory processing that can survive failures.",
+      "bn": "iterative algorithm ও interactive data mining একই ডেটা বারবার ব্যবহার করে, তাই ব্যর্থতা সামলাতে পারে এমন দক্ষ in-memory processing দরকার।"
+    },
+    "method": {
+      "en": "Proposes resilient distributed datasets, a fault-tolerant abstraction for computing in memory on a cluster.",
+      "bn": "resilient distributed dataset প্রস্তাব করা হয়, যা cluster-এ in-memory computing-এর একটি fault-tolerant abstraction।"
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "Study idea (not a confirmed gap; search for existing work first): measure the effect of caching on an iterative job in Apache Spark.",
+      "bn": "গবেষণার ধারণা (নিশ্চিত gap নয়; আগে বিদ্যমান কাজ খুঁজে দেখুন): Apache Spark-এ একটি iterative job-এ caching-এর প্রভাব মাপুন।"
+    },
+    "verified": true,
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "cc-r-09",
+    "title": "Spanner: Google's Globally-Distributed Database",
+    "authors": [
+      "J. C. Corbett",
+      "J. Dean",
+      "M. Epstein",
+      "A. Fikes",
+      "C. Frost",
+      "J. J. Furman",
+      "S. Ghemawat",
+      "A. Gubarev",
+      "C. Heiser",
+      "P. Hochschild",
+      "W. Hsieh",
+      "S. Kanthak",
+      "E. Kogan",
+      "H. Li",
+      "A. Lloyd",
+      "S. Melnik",
+      "D. Mwaura",
+      "D. Nagle",
+      "S. Quinlan",
+      "R. Rao",
+      "L. Rolig",
+      "Y. Saito",
+      "M. Szymaniak",
+      "C. Taylor",
+      "R. Wang",
+      "D. Woodford"
+    ],
+    "year": 2012,
+    "venue": "OSDI '12",
+    "url": "https://www.usenix.org/conference/osdi12/technical-sessions/presentation/corbett",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": true,
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "cc-r-10",
+    "title": "Amazon Aurora: Design Considerations for High Throughput Cloud-Native Relational Databases",
+    "authors": [],
+    "year": 2017,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "cc-r-11",
+    "title": "Cloud Programming Simplified: A Berkeley View on Serverless Computing",
+    "authors": [
+      "Eric Jonas",
+      "Johann Schleier-Smith",
+      "Vikram Sreekanti",
+      "Chia-Che Tsai",
+      "Anurag Khandelwal",
+      "Qifan Pu",
+      "Vaishaal Shankar",
+      "Joao Menezes Carreira",
+      "Karl Krauth",
+      "Neeraja Yadwadkar",
+      "Joseph Gonzalez",
+      "Raluca Ada Popa",
+      "Ion Stoica",
+      "David A. Patterson"
+    ],
+    "year": 2019,
+    "venue": "UC Berkeley Technical Report UCB/EECS-2019-3",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-3.html",
+    "doi": "",
+    "problem": {
+      "en": "Using the cloud still leaves programmers with much system administration work.",
+      "bn": "cloud ব্যবহারেও programmer-দের অনেক system administration-এর কাজ থেকে যায়।"
+    },
+    "method": {
+      "en": "A position report on serverless computing, which removes most of that administration, covering its history and the authors' view of it.",
+      "bn": "সেই administration-এর বেশিরভাগ সরিয়ে দেয় এমন serverless computing নিয়ে অবস্থানপত্র; এতে এর ইতিহাস ও লেখকদের দৃষ্টিভঙ্গি আছে।"
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "Study idea (not a confirmed gap; search for existing work first): measure cold-start delay for the same function in two language runtimes.",
+      "bn": "গবেষণার ধারণা (নিশ্চিত gap নয়; আগে বিদ্যমান কাজ খুঁজে দেখুন): দুটি language runtime-এ একই function-এর cold-start বিলম্ব মাপুন।"
+    },
+    "verified": true,
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "cc-r-12",
+    "title": "Firecracker: Lightweight Virtualization for Serverless Applications",
+    "authors": [
+      "Alexandru Agache",
+      "Marc Brooker",
+      "Andreea Florescu",
+      "Alexandra Iordache",
+      "Anthony Liguori",
+      "Rolf Neugebauer",
+      "Phil Piwonka",
+      "Diana-Maria Popa"
+    ],
+    "year": 2020,
+    "venue": "NSDI '20",
+    "url": "https://www.usenix.org/conference/nsdi20/presentation/agache",
+    "doi": "",
+    "problem": {
+      "en": "Serverless platforms must isolate customers' workloads without adding large overhead.",
+      "bn": "serverless platform-কে বড় overhead ছাড়াই গ্রাহকদের workload আলাদা রাখতে হয়।"
+    },
+    "method": {
+      "en": "Presents a lightweight virtual machine monitor designed for serverless computing.",
+      "bn": "serverless computing-এর জন্য নকশা করা একটি lightweight virtual machine monitor উপস্থাপন করা হয়।"
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "Study idea (not a confirmed gap; search for existing work first): compare start-up time of a container and a lightweight virtual machine on the same hardware.",
+      "bn": "গবেষণার ধারণা (নিশ্চিত gap নয়; আগে বিদ্যমান কাজ খুঁজে দেখুন): একই hardware-এ container ও lightweight virtual machine-এর start-up সময় তুলনা করুন।"
+    },
+    "verified": true,
+    "lastChecked": "2026-11-28"
+  }
+]

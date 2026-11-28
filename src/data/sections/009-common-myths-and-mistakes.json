@@ -1,0 +1,286 @@
+{
+  "id": "009-common-myths-and-mistakes",
+  "number": 9,
+  "module": "start-here",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Common Myths and Mistakes",
+    "bn": "প্রচলিত ভুল ধারণা ও সাধারণ ভুল"
+  },
+  "summary": {
+    "en": "Popular beliefs that mislead new researchers, what is more accurate and the habits that prevent common mistakes.",
+    "bn": "নতুন গবেষকদের বিভ্রান্ত করে এমন প্রচলিত ধারণা, প্রকৃত চিত্র এবং সাধারণ ভুল এড়ানোর অভ্যাস।"
+  },
+  "level": "beginner",
+  "readingMinutes": 7,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A myth is a belief that sounds reasonable but misleads you. Checking these early saves time and protects the honesty of your work.",
+        "bn": "ভুল ধারণা (Myth) এমন বিশ্বাস যা শুনতে যুক্তিসঙ্গত লাগে, কিন্তু ভুল পথে নেয়। শুরুতেই এগুলো যাচাই করলে সময় বাঁচে এবং কাজের সততা রক্ষা হয়।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Myths and a more accurate view",
+        "bn": "ভুল ধারণা ও সঠিক দৃষ্টিভঙ্গি"
+      },
+      "headers": [
+        {
+          "en": "Myth",
+          "bn": "ভুল ধারণা"
+        },
+        {
+          "en": "A more accurate view",
+          "bn": "সঠিক দৃষ্টিভঙ্গি"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Only geniuses can do research",
+            "bn": "গবেষণা শুধু অতি মেধাবীরাই করতে পারেন"
+          },
+          {
+            "en": "Research uses skills that improve with practice and feedback",
+            "bn": "গবেষণার দক্ষতা অনুশীলন ও মতামত থেকে বাড়ে"
+          }
+        ],
+        [
+          {
+            "en": "I need a completely new idea that nobody has thought about",
+            "bn": "এমন একেবারে নতুন ভাবনা লাগবে যা কেউ ভাবেনি"
+          },
+          {
+            "en": "Many good studies make a small, clear step beyond earlier work",
+            "bn": "অনেক ভালো গবেষণা আগের কাজ থেকে ছোট কিন্তু স্পষ্ট এক ধাপ এগোয়"
+          }
+        ],
+        [
+          {
+            "en": "Higher accuracy is always a contribution",
+            "bn": "বেশি accuracy মানেই অবদান"
+          },
+          {
+            "en": "A fair comparison, a suitable metric and an explanation are also needed",
+            "bn": "ন্যায্য তুলনা, উপযুক্ত মেট্রিক ও ব্যাখ্যাও লাগে"
+          }
+        ],
+        [
+          {
+            "en": "Negative results are failures",
+            "bn": "নেতিবাচক ফলাফল মানে ব্যর্থতা"
+          },
+          {
+            "en": "A careful negative result can still inform others",
+            "bn": "যত্নসহ পাওয়া নেতিবাচক ফলাফলও অন্যদের জানায়"
+          }
+        ],
+        [
+          {
+            "en": "A low similarity score proves there is no plagiarism",
+            "bn": "similarity score কম মানেই চৌর্যবৃত্তি নেই"
+          },
+          {
+            "en": "A score only shows matching text; copied ideas can be missed",
+            "bn": "স্কোর শুধু মিলে যাওয়া লেখা দেখায়; চুরি করা ধারণা ধরা না-ও পড়তে পারে"
+          }
+        ],
+        [
+          {
+            "en": "Any journal that accepts quickly is a good choice",
+            "bn": "দ্রুত গ্রহণ করে এমন যেকোনো জার্নালই ভালো"
+          },
+          {
+            "en": "Check the venue's review process, indexing claims and fees yourself",
+            "bn": "রিভিউ প্রক্রিয়া, indexing-এর দাবি ও ফি নিজে যাচাই করুন"
+          }
+        ],
+        [
+          {
+            "en": "An AI tool's answer can be cited without checking",
+            "bn": "AI টুলের উত্তর যাচাই ছাড়াই ব্যবহার করা যায়"
+          },
+          {
+            "en": "Check every claim and reference against the original source",
+            "bn": "প্রতিটি দাবি ও রেফারেন্স মূল উৎসের সাথে মিলিয়ে দেখুন"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Some mistakes only waste time. Others damage trust. Under the US Office of Research Integrity's definition, research misconduct means fabrication, falsification or plagiarism, and honest error or a difference of opinion is not misconduct. Your university and venue have their own rules, so read them.",
+        "bn": "কিছু ভুলে শুধু সময় নষ্ট হয়, কিছু ভুল আস্থা নষ্ট করে। US Office of Research Integrity-র সংজ্ঞায় গবেষণায় অসদাচরণ মানে তথ্য বানানো (Fabrication), বিকৃতি (Falsification) বা চৌর্যবৃত্তি (Plagiarism); সৎ ভুল বা মতের অমিল অসদাচরণ নয়। আপনার বিশ্ববিদ্যালয় ও venue-র (প্রকাশের জায়গা) নিজস্ব নিয়ম আছে, সেগুলো পড়ুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "When you hear a rule about research, ask who says so and where it is written.",
+          "bn": "গবেষণার কোনো নিয়ম শুনলে জিজ্ঞেস করুন, কে বলেছে এবং কোথায় লেখা আছে।"
+        },
+        {
+          "en": "Check the official instructions of your university, supervisor or venue.",
+          "bn": "বিশ্ববিদ্যালয়, সুপারভাইজার বা venue-র আনুষ্ঠানিক নির্দেশনা দেখুন।"
+        },
+        {
+          "en": "Record sources, settings and results as you work.",
+          "bn": "কাজের সাথে সাথে উৎস, সেটিং ও ফলাফল লিখে রাখুন।"
+        },
+        {
+          "en": "Ask early when you are unsure, especially about data, authorship and reuse of text.",
+          "bn": "সন্দেহ হলে আগেভাগেই জিজ্ঞেস করুন, বিশেষ করে ডেটা, লেখকস্বত্ব ও লেখা পুনর্ব্যবহার নিয়ে।"
+        },
+        {
+          "en": "If you find a mistake in your work, tell your co-authors and correct it.",
+          "bn": "নিজের কাজে ভুল পেলে সহ-লেখকদের জানান এবং সংশোধন করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A tempting shortcut (teaching scenario)",
+        "bn": "লোভনীয় এক শর্টকাট (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A student's model does well on four test runs and badly on a fifth. A friend suggests reporting only the best four. Instead, the student checks the fifth run for a technical fault, finds none, reports all five with their variation and discusses the possible reason. The result looks less impressive but readers can trust it.",
+        "bn": "একজন শিক্ষার্থীর মডেল চারটি test run-এ ভালো, পঞ্চমটিতে খারাপ ফল দিল। এক বন্ধু বলল শুধু ভালো চারটি দেখাতে। তা না করে শিক্ষার্থী পঞ্চম run-এ কারিগরি ত্রুটি খুঁজলেন, পেলেন না, তাই পাঁচটিই ওঠানামাসহ জানালেন এবং সম্ভাব্য কারণ আলোচনা করলেন। ফলাফল কম চমকপ্রদ দেখালেও পাঠক এতে আস্থা রাখতে পারেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Starting to write code before checking what others have done.",
+          "bn": "অন্যরা কী করেছেন তা না দেখেই কোড লেখা শুরু করা।"
+        },
+        {
+          "en": "Comparing a carefully tuned new method with an untuned baseline.",
+          "bn": "যত্ন করে টিউন করা নতুন পদ্ধতির সাথে টিউন না করা baseline-এর তুলনা করা।"
+        },
+        {
+          "en": "Using test data to choose settings.",
+          "bn": "test ডেটা দেখে সেটিং ঠিক করা।"
+        },
+        {
+          "en": "Citing a paper you have not read, based on another paper's description.",
+          "bn": "না পড়ে, অন্য পেপারের বর্ণনা থেকে কোনো পেপার সাইট করা।"
+        },
+        {
+          "en": "Adding or removing author names without agreement and a real contribution.",
+          "bn": "সম্মতি ও প্রকৃত অবদান ছাড়া লেখকের নাম যোগ বা বাদ দেওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "I report all relevant results, not only the best ones.",
+          "bn": "শুধু সেরা নয়, প্রাসঙ্গিক সব ফলাফল জানাই।"
+        },
+        {
+          "en": "I check claims against original sources.",
+          "bn": "দাবিগুলো মূল উৎসে যাচাই করি।"
+        },
+        {
+          "en": "I know my university's rules on plagiarism and AI use.",
+          "bn": "চৌর্যবৃত্তি ও AI ব্যবহার নিয়ে বিশ্ববিদ্যালয়ের নিয়ম জানি।"
+        },
+        {
+          "en": "I know whom to ask when I am unsure.",
+          "bn": "সন্দেহ হলে কাকে জিজ্ঞেস করব জানি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Definition of research misconduct (US Office of Research Integrity)",
+            "bn": "গবেষণায় অসদাচরণের সংজ্ঞা (US Office of Research Integrity)"
+          },
+          "url": "https://ori.hhs.gov/definition-research-misconduct"
+        },
+        {
+          "label": {
+            "en": "Richard Hamming, \"You and Your Research\" (1986 talk)",
+            "bn": "Richard Hamming, \"You and Your Research\" (১৯৮৬ সালের বক্তৃতা)"
+          },
+          "url": "https://www.cs.virginia.edu/~robins/YouAndYourResearch.html"
+        },
+        {
+          "label": {
+            "en": "Research Ethics Basics",
+            "bn": "গবেষণা নৈতিকতার মূল কথা"
+          },
+          "url": "/sections/075-ethics-basics"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-009",
+  "related": [
+    "005-what-is-research",
+    "075-ethics-basics",
+    "106-predatory-journals-and-conferences"
+  ],
+  "updated": "2026-11-28"
+}

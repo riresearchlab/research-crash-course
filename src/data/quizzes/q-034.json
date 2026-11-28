@@ -1,0 +1,81 @@
+{
+  "id": "q-034",
+  "sectionId": "034-qualitative-methods",
+  "questions": [
+    {
+      "question": {
+        "en": "Which question is open and neutral?",
+        "bn": "কোন প্রশ্ন উন্মুক্ত ও নিরপেক্ষ?"
+      },
+      "options": [
+        {
+          "en": "Our tool is helpful, is it not?",
+          "bn": "আমাদের টুলটি সহায়ক, তাই না?"
+        },
+        {
+          "en": "Can you describe the last time you saw an error?",
+          "bn": "সর্বশেষ error দেখার অভিজ্ঞতা বলবেন?"
+        },
+        {
+          "en": "You hate the compiler, right?",
+          "bn": "compiler আপনার অপছন্দ, ঠিক?"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "It invites the participant's own account without suggesting an answer.",
+        "bn": "উত্তর না চাপিয়ে নিজের কথা বলার সুযোগ দেয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "What is coding in qualitative analysis?",
+        "bn": "গুণগত বিশ্লেষণে coding কী?"
+      },
+      "options": [
+        {
+          "en": "Labelling passages with ideas they express",
+          "bn": "অংশগুলোতে প্রকাশিত ভাবনার লেবেল দেওয়া"
+        },
+        {
+          "en": "Writing a compiler",
+          "bn": "compiler লেখা"
+        },
+        {
+          "en": "Encrypting the paper",
+          "bn": "পেপার encrypt করা"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Codes help organise data into themes.",
+        "bn": "code ডেটাকে theme-এ সাজাতে সাহায্য করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should happen before recording an interview?",
+        "bn": "সাক্ষাৎকার রেকর্ডের আগে কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Publish the name",
+          "bn": "নাম প্রকাশ করবেন"
+        },
+        {
+          "en": "Nothing",
+          "bn": "কিছুই না"
+        },
+        {
+          "en": "Obtain consent",
+          "bn": "সম্মতি নেবেন"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Participants must know and agree.",
+        "bn": "অংশগ্রহণকারীকে জানতে ও রাজি হতে হবে।"
+      }
+    }
+  ]
+}

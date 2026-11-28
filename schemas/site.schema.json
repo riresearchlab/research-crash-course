@@ -1,0 +1,69 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "site.schema.json",
+  "type": "object",
+  "properties": {
+    "labName": {
+      "$ref": "common.schema.json#/definitions/text"
+    },
+    "courseName": {
+      "$ref": "common.schema.json#/definitions/text"
+    },
+    "tagline": {
+      "$ref": "common.schema.json#/definitions/text"
+    },
+    "description": {
+      "$ref": "common.schema.json#/definitions/text"
+    },
+    "audience": {
+      "$ref": "common.schema.json#/definitions/text"
+    },
+    "about": {
+      "$ref": "common.schema.json#/definitions/text"
+    },
+    "join": {
+      "$ref": "common.schema.json#/definitions/text"
+    },
+    "email": {
+      "type": "string",
+      "pattern": "^([^\\s@]+@[^\\s@]+\\.[^\\s@]+)?$"
+    },
+    "siteUrl": {
+      "type": "string",
+      "pattern": "^(https://[^\\s/]+(/[^\\s]*[^\\s/])?)?$"
+    },
+    "links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": {
+            "$ref": "common.schema.json#/definitions/text"
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https?://\\S+$"
+          }
+        },
+        "required": [
+          "label",
+          "url"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "labName",
+    "courseName",
+    "tagline",
+    "description",
+    "audience",
+    "about",
+    "join",
+    "email",
+    "siteUrl",
+    "links"
+  ],
+  "additionalProperties": false
+}

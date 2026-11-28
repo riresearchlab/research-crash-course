@@ -1,0 +1,210 @@
+[
+  {
+    "id": "abstract-template",
+    "title": {
+      "en": "Abstract template",
+      "bn": "Abstract টেমপ্লেট"
+    },
+    "description": {
+      "en": "A fill-in structure with the five parts.",
+      "bn": "পাঁচটি অংশসহ পূরণযোগ্য কাঠামো।"
+    },
+    "file": "/downloads/abstract-template.txt",
+    "section": "061-abstract"
+  },
+  {
+    "id": "abstract-checklist",
+    "title": {
+      "en": "Abstract checklist",
+      "bn": "Abstract চেকলিস্ট"
+    },
+    "description": {
+      "en": "Checks to make before submitting.",
+      "bn": "জমা দেওয়ার আগে যা যাচাই করবেন।"
+    },
+    "file": "/downloads/abstract-checklist.txt",
+    "section": "061-abstract"
+  },
+  {
+    "id": "problem-statement-template",
+    "title": {
+      "en": "Problem statement template",
+      "bn": "Problem statement টেমপ্লেট"
+    },
+    "description": {
+      "en": "Six prompts from context to scope.",
+      "bn": "প্রেক্ষাপট থেকে scope পর্যন্ত ছয়টি ধাপ।"
+    },
+    "file": "/downloads/problem-statement-template.txt",
+    "section": "014-problem-statement"
+  },
+  {
+    "id": "paper-reading-notes",
+    "title": {
+      "en": "Paper reading notes",
+      "bn": "পেপার পড়ার নোট"
+    },
+    "description": {
+      "en": "A note sheet for each paper you read.",
+      "bn": "প্রতিটি পেপারের জন্য নোট শিট।"
+    },
+    "file": "/downloads/paper-reading-notes.txt",
+    "section": "026-how-to-read-a-paper"
+  },
+  {
+    "id": "literature-review-matrix",
+    "title": {
+      "en": "Literature review matrix (CSV)",
+      "bn": "Literature review ম্যাট্রিক্স (CSV)"
+    },
+    "description": {
+      "en": "Opens in any spreadsheet program.",
+      "bn": "যেকোনো spreadsheet প্রোগ্রামে খোলে।"
+    },
+    "file": "/downloads/literature-review-matrix.csv",
+    "section": "029-literature-matrix"
+  },
+  {
+    "id": "research-proposal-template",
+    "title": {
+      "en": "Research proposal template",
+      "bn": "Research proposal টেমপ্লেট"
+    },
+    "description": {
+      "en": "A general structure; follow your institution's format first.",
+      "bn": "সাধারণ কাঠামো; আগে প্রতিষ্ঠানের format মানুন।"
+    },
+    "file": "/downloads/research-proposal-template.txt",
+    "section": "019-scope-and-feasibility"
+  },
+  {
+    "id": "experiment-log",
+    "title": {
+      "en": "Experiment log (CSV)",
+      "bn": "Experiment log (CSV)"
+    },
+    "description": {
+      "en": "Record every run, including failures.",
+      "bn": "ব্যর্থতাসহ প্রতিটি run লিখুন।"
+    },
+    "file": "/downloads/experiment-log.csv",
+    "section": "046-reproducibility"
+  },
+  {
+    "id": "supervisor-meeting-notes",
+    "title": {
+      "en": "Supervisor meeting notes",
+      "bn": "সুপারভাইজার মিটিং নোট"
+    },
+    "description": {
+      "en": "Plan questions and record actions.",
+      "bn": "প্রশ্ন সাজান ও কাজ লিখে রাখুন।"
+    },
+    "file": "/downloads/supervisor-meeting-notes.txt",
+    "section": "020-working-with-a-supervisor"
+  },
+  {
+    "id": "submission-checklist",
+    "title": {
+      "en": "Submission checklist",
+      "bn": "সাবমিশন চেকলিস্ট"
+    },
+    "description": {
+      "en": "Final checks before any submission.",
+      "bn": "যেকোনো জমার আগের শেষ যাচাই।"
+    },
+    "file": "/downloads/submission-checklist.txt",
+    "section": "108-submission-process"
+  },
+  {
+    "id": "ethics-checklist",
+    "title": {
+      "en": "Research ethics checklist",
+      "bn": "গবেষণা নৈতিকতা চেকলিস্ট"
+    },
+    "description": {
+      "en": "Questions to settle early.",
+      "bn": "শুরুতেই মীমাংসার প্রশ্ন।"
+    },
+    "file": "/downloads/ethics-checklist.txt",
+    "section": "075-ethics-basics"
+  },
+  {
+    "id": "camera-ready-checklist",
+    "title": {
+      "en": "Camera-ready checklist",
+      "bn": "Camera-ready চেকলিস্ট"
+    },
+    "description": {
+      "en": "Steps after acceptance.",
+      "bn": "গ্রহণের পরের ধাপ।"
+    },
+    "file": "/downloads/camera-ready-checklist.txt",
+    "section": "093-camera-ready-submission"
+  },
+  {
+    "id": "cover-letter-template",
+    "title": {
+      "en": "Cover letter template",
+      "bn": "Cover letter টেমপ্লেট"
+    },
+    "description": {
+      "en": "A short journal cover letter.",
+      "bn": "ছোট জার্নাল cover letter।"
+    },
+    "file": "/downloads/cover-letter-template.txt",
+    "section": "107-cover-letter"
+  },
+  {
+    "id": "response-to-reviewers-template",
+    "title": {
+      "en": "Response to reviewers template",
+      "bn": "রিভিউয়ার জবাব টেমপ্লেট"
+    },
+    "description": {
+      "en": "Point-by-point reply layout.",
+      "bn": "বিন্দু ধরে জবাবের বিন্যাস।"
+    },
+    "file": "/downloads/response-to-reviewers-template.txt",
+    "section": "110-responding-to-reviewers"
+  },
+  {
+    "id": "research-cv-template",
+    "title": {
+      "en": "Research CV template",
+      "bn": "Research CV টেমপ্লেট"
+    },
+    "description": {
+      "en": "Sections in a sensible order.",
+      "bn": "যুক্তিসঙ্গত ক্রমে অংশসমূহ।"
+    },
+    "file": "/downloads/research-cv-template.txt",
+    "section": "120-research-cv"
+  },
+  {
+    "id": "sop-outline",
+    "title": {
+      "en": "Statement of Purpose outline",
+      "bn": "SoP আউটলাইন"
+    },
+    "description": {
+      "en": "Six parts to plan your own statement.",
+      "bn": "নিজের SoP পরিকল্পনার ছয় অংশ।"
+    },
+    "file": "/downloads/sop-outline.txt",
+    "section": "121-statement-of-purpose"
+  },
+  {
+    "id": "professor-email-template",
+    "title": {
+      "en": "Email to a professor",
+      "bn": "অধ্যাপককে ইমেইল"
+    },
+    "description": {
+      "en": "A short, specific first email.",
+      "bn": "ছোট ও নির্দিষ্ট প্রথম ইমেইল।"
+    },
+    "file": "/downloads/professor-email-template.txt",
+    "section": "122-emailing-professors"
+  }
+]

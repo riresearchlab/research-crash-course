@@ -1,0 +1,81 @@
+{
+  "id": "q-075",
+  "sectionId": "075-ethics-basics",
+  "questions": [
+    {
+      "question": {
+        "en": "When should ethics be considered?",
+        "bn": "নৈতিকতা কখন ভাববেন?"
+      },
+      "options": [
+        {
+          "en": "Throughout the research, starting early",
+          "bn": "শুরু থেকে পুরো গবেষণায়"
+        },
+        {
+          "en": "Only at submission",
+          "bn": "শুধু জমার সময়"
+        },
+        {
+          "en": "Only after a complaint",
+          "bn": "অভিযোগের পরে"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Many ethical choices are made before data exist.",
+        "bn": "ডেটা আসার আগেই বহু নৈতিক সিদ্ধান্ত হয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which action is honest?",
+        "bn": "কোনটি সৎ কাজ?"
+      },
+      "options": [
+        {
+          "en": "Editing numbers to look better",
+          "bn": "সংখ্যা সুন্দর করতে বদলানো"
+        },
+        {
+          "en": "Adding an author who did nothing",
+          "bn": "কিছু না করা কাউকে লেখক করা"
+        },
+        {
+          "en": "Reporting a failed experiment",
+          "bn": "ব্যর্থ পরীক্ষা জানানো"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Truthful reporting is basic to research.",
+        "bn": "সত্য রিপোর্ট গবেষণার ভিত্তি।"
+      }
+    },
+    {
+      "question": {
+        "en": "Unsure whether approval is needed. What do you do?",
+        "bn": "অনুমোদন লাগবে কি না জানেন না। কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Collect data and hope",
+          "bn": "ডেটা নিয়ে আশা করা"
+        },
+        {
+          "en": "Ask the supervisor or ethics committee first",
+          "bn": "আগে সুপারভাইজার বা ethics committee-কে জিজ্ঞেস"
+        },
+        {
+          "en": "Hide the method",
+          "bn": "পদ্ধতি লুকানো"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Asking early protects participants and you.",
+        "bn": "আগে জিজ্ঞেস অংশগ্রহণকারী ও আপনাকে সুরক্ষা দেয়।"
+      }
+    }
+  ]
+}

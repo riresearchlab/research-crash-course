@@ -1,0 +1,195 @@
+{
+  "id": "110-responding-to-reviewers",
+  "number": 110,
+  "module": "journals-and-publishing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Responding to Reviewers",
+    "bn": "রিভিউয়ারদের জবাব দেওয়া"
+  },
+  "summary": {
+    "en": "Writing a clear point-by-point response and revising the paper to match.",
+    "bn": "বিন্দু ধরে স্পষ্ট জবাব লেখা এবং সে অনুযায়ী পেপার সংশোধন।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A response letter answers every reviewer comment. For each one it quotes or summarises the comment, replies politely and says exactly what changed and where. The revised manuscript must match the letter.",
+        "bn": "response letter প্রতিটি রিভিউয়ার মন্তব্যের জবাব দেয়। প্রতিটির জন্য মন্তব্য উদ্ধৃত বা সংক্ষেপ করে, ভদ্রভাবে উত্তর দেয় এবং কোথায় কী বদলেছে তা জানায়। সংশোধিত পাণ্ডুলিপি চিঠির সাথে মিলতে হবে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Reviewers and editors need to verify changes quickly. A well-organised response shows that concerns were taken seriously.",
+        "bn": "রিভিউয়ার ও সম্পাদকের দ্রুত পরিবর্তন যাচাই করতে হয়। গোছানো জবাব দেখায় উদ্বেগগুলো গুরুত্ব পেয়েছে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Number every comment.",
+          "bn": "প্রতিটি মন্তব্যে নম্বর দিন।"
+        },
+        {
+          "en": "Make a table with owner, action and status.",
+          "bn": "দায়িত্বপ্রাপ্ত, কাজ ও অবস্থাসহ সারণি করুন।"
+        },
+        {
+          "en": "Do the needed analysis and edits first.",
+          "bn": "আগে প্রয়োজনীয় বিশ্লেষণ ও সম্পাদনা করুন।"
+        },
+        {
+          "en": "Reply to each point and give the location of the change.",
+          "bn": "প্রতিটি বিন্দুর উত্তর ও পরিবর্তনের স্থান দিন।"
+        },
+        {
+          "en": "When you disagree, give evidence respectfully.",
+          "bn": "দ্বিমত হলে সম্মানের সাথে প্রমাণ দিন।"
+        },
+        {
+          "en": "Mark changes if asked and meet the deadline, or request more time early.",
+          "bn": "চাইলে পরিবর্তন চিহ্নিত করুন; সময়সীমা মানুন বা আগে সময় চান।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Response format",
+        "bn": "জবাবের ধরন"
+      },
+      "text": {
+        "en": "Agreeing and disagreeing can both be courteous.",
+        "bn": "একমত ও দ্বিমত দুটিই সৌজন্যের সাথে করা যায়।"
+      }
+    },
+    {
+      "type": "code",
+      "language": "text",
+      "code": "Reviewer 1, Comment 2: \"A simple baseline is missing.\"\nResponse: Thank you. We added a majority-class baseline.\nChange: Section 4.2 and Table 3.\n\nReviewer 2, Comment 1: \"Please add a user study.\"\nResponse: We agree this would be valuable. It is outside the present\nscope because the study evaluates offline classification only. We now\nstate this limitation clearly.\nChange: Section 6 (Limitations).",
+      "caption": {
+        "en": "Illustrative response entries",
+        "bn": "উদাহরণ জবাব"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Skipping a difficult comment.",
+          "bn": "কঠিন মন্তব্য এড়িয়ে যাওয়া।"
+        },
+        {
+          "en": "Saying \"fixed\" without saying how.",
+          "bn": "কীভাবে না বলে শুধু \"ঠিক করা হয়েছে\" লেখা।"
+        },
+        {
+          "en": "Promising changes that are not in the paper.",
+          "bn": "পেপারে নেই এমন পরিবর্তনের কথা বলা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Every comment has a reply.",
+          "bn": "প্রতিটি মন্তব্যের উত্তর আছে।"
+        },
+        {
+          "en": "Locations are correct.",
+          "bn": "স্থান সঠিক।"
+        },
+        {
+          "en": "Tone is respectful.",
+          "bn": "সুর সম্মানজনক।"
+        },
+        {
+          "en": "All authors approved.",
+          "bn": "সব লেখক অনুমোদন করেছেন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Peer Review",
+            "bn": "পিয়ার রিভিউ (Peer Review)"
+          },
+          "url": "/sections/109-peer-review"
+        },
+        {
+          "label": {
+            "en": "Acknowledgements and Funding",
+            "bn": "কৃতজ্ঞতা স্বীকার ও অর্থায়ন"
+          },
+          "url": "/sections/069-acknowledgements-and-funding"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-110",
+  "related": [
+    "109-peer-review",
+    "111-handling-rejection",
+    "107-cover-letter"
+  ],
+  "updated": "2026-11-28"
+}

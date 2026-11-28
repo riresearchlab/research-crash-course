@@ -1,0 +1,22 @@
+{
+  "id": "134-blog-and-news",
+  "number": 134,
+  "module": "lab",
+  "kind": "page",
+  "status": "ready",
+  "title": {
+    "en": "Blog and News",
+    "bn": "ব্লগ ও খবর"
+  },
+  "summary": {
+    "en": "",
+    "bn": ""
+  },
+  "level": "beginner",
+  "readingMinutes": 0,
+  "blocks": [],
+  "quizId": "",
+  "related": [],
+  "updated": "",
+  "page": "blog"
+}

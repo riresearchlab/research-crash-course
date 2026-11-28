@@ -1,0 +1,81 @@
+{
+  "id": "q-109",
+  "sectionId": "109-peer-review",
+  "questions": [
+    {
+      "question": {
+        "en": "In double-anonymous review, who is hidden?",
+        "bn": "double-anonymous রিভিউতে কার পরিচয় গোপন?"
+      },
+      "options": [
+        {
+          "en": "Only the editor",
+          "bn": "শুধু সম্পাদক"
+        },
+        {
+          "en": "Authors and reviewers from each other",
+          "bn": "লেখক ও রিভিউয়ার পরস্পরের কাছে"
+        },
+        {
+          "en": "Nobody",
+          "bn": "কেউ না"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Both identities are concealed.",
+        "bn": "দুই পক্ষই গোপন।"
+      }
+    },
+    {
+      "question": {
+        "en": "What does major revision usually mean?",
+        "bn": "major revision সাধারণত কী বোঝায়?"
+      },
+      "options": [
+        {
+          "en": "Substantial changes may lead to reconsideration",
+          "bn": "বড় পরিবর্তনের পর পুনর্বিবেচনা হতে পারে"
+        },
+        {
+          "en": "The paper is published",
+          "bn": "পেপার প্রকাশিত"
+        },
+        {
+          "en": "No reply is needed",
+          "bn": "উত্তর দরকার নেই"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "It is an invitation to improve, without a guarantee.",
+        "bn": "উন্নতির আহ্বান, নিশ্চয়তা নয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "As a reviewer, may you share the manuscript freely?",
+        "bn": "রিভিউয়ার হিসেবে পাণ্ডুলিপি ইচ্ছামতো শেয়ার করা যায়?"
+      },
+      "options": [
+        {
+          "en": "Yes",
+          "bn": "হ্যাঁ"
+        },
+        {
+          "en": "Only on social media",
+          "bn": "শুধু সোশ্যাল মিডিয়ায়"
+        },
+        {
+          "en": "No, it is confidential",
+          "bn": "না, গোপনীয়"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Reviewers must protect unpublished work.",
+        "bn": "অপ্রকাশিত কাজ রক্ষা রিভিউয়ারের দায়।"
+      }
+    }
+  ]
+}

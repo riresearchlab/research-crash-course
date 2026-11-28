@@ -1,0 +1,265 @@
+{
+  "id": "053-error-analysis",
+  "number": 53,
+  "module": "analysis-and-results",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Error Analysis",
+    "bn": "ত্রুটি বিশ্লেষণ (Error Analysis)"
+  },
+  "summary": {
+    "en": "Looking at mistakes systematically to learn when and why a method fails.",
+    "bn": "পদ্ধতি কখন ও কেন ব্যর্থ হয় জানতে ভুলগুলো পদ্ধতিগতভাবে দেখা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Error analysis examines individual failures and groups them. It goes beyond a single score and asks which cases fail, how often and what they share.",
+        "bn": "Error analysis আলাদা আলাদা ব্যর্থতা দেখে দলে ভাগ করে। একটি স্কোরের বাইরে গিয়ে জানে কোন ক্ষেত্রে, কত ঘনঘন ভুল হয় এবং সেগুলোর মিল কী।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "It shows weaknesses that averages hide, suggests improvements and gives readers an honest idea of when to trust the system.",
+        "bn": "গড়ে লুকানো দুর্বলতা দেখায়, উন্নতির পথ বলে এবং সিস্টেমে কখন ভরসা করা যায় তার সৎ ধারণা দেয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Compute results for meaningful subgroups.",
+          "bn": "অর্থপূর্ণ উপদল অনুযায়ী ফল বের করুন।"
+        },
+        {
+          "en": "Take a sample of errors by a stated rule, such as random selection per class.",
+          "bn": "ঘোষিত নিয়মে ভুলের নমুনা নিন, যেমন প্রতি class থেকে দৈবভাবে।"
+        },
+        {
+          "en": "Read or view each one and write a short cause label.",
+          "bn": "প্রতিটি দেখে সম্ভাব্য কারণের ছোট লেবেল দিন।"
+        },
+        {
+          "en": "Count the categories, ideally with a second reviewer.",
+          "bn": "ধরনগুলো গুনুন, সম্ভব হলে দ্বিতীয় যাচাইকারীসহ।"
+        },
+        {
+          "en": "Check whether data labels are themselves wrong.",
+          "bn": "ডেটার লেবেলই ভুল কি না দেখুন।"
+        },
+        {
+          "en": "Report patterns and test improvements on validation data.",
+          "bn": "ধারা জানান এবং উন্নতি validation data-তে পরীক্ষা করুন।"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Error categories (invented counts)",
+        "bn": "ভুলের ধরন (কাল্পনিক সংখ্যা)"
+      },
+      "headers": [
+        {
+          "en": "Category",
+          "bn": "ধরন"
+        },
+        {
+          "en": "Count of 50",
+          "bn": "৫০টির মধ্যে"
+        },
+        {
+          "en": "Possible next step",
+          "bn": "সম্ভাব্য পরের ধাপ"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Sarcasm",
+            "bn": "ব্যঙ্গ"
+          },
+          {
+            "en": "18",
+            "bn": "১৮"
+          },
+          {
+            "en": "Add clearer labelled examples",
+            "bn": "স্পষ্ট লেবেলযুক্ত উদাহরণ যোগ"
+          }
+        ],
+        [
+          {
+            "en": "Mixed languages",
+            "bn": "মেশানো ভাষা"
+          },
+          {
+            "en": "17",
+            "bn": "১৭"
+          },
+          {
+            "en": "Examine tokenisation",
+            "bn": "tokenisation পরীক্ষা"
+          }
+        ],
+        [
+          {
+            "en": "Wrong label in data",
+            "bn": "ডেটার ভুল লেবেল"
+          },
+          {
+            "en": "9",
+            "bn": "৯"
+          },
+          {
+            "en": "Review the labelling guide",
+            "bn": "লেবেল-নির্দেশিকা পর্যালোচনা"
+          }
+        ],
+        [
+          {
+            "en": "Unclear",
+            "bn": "অস্পষ্ট"
+          },
+          {
+            "en": "6",
+            "bn": "৬"
+          },
+          {
+            "en": "Report as ambiguous",
+            "bn": "দ্ব্যর্থক হিসেবে জানানো"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Looking beyond the average (teaching scenario)",
+        "bn": "গড়ের বাইরে দেখা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Overall accuracy is acceptable in an imagined test, but accuracy on night-time images is far lower. The paper reports both and does not claim reliability in all lighting.",
+        "bn": "কাল্পনিক পরীক্ষায় সামগ্রিক accuracy সন্তোষজনক, কিন্তু রাতের ছবিতে অনেক কম। পেপারে দুটোই জানানো হয় এবং সব আলোতে নির্ভরযোগ্য বলে দাবি করা হয় না।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Showing only a few chosen examples.",
+          "bn": "বেছে নেওয়া কয়েকটি উদাহরণই দেখানো।"
+        },
+        {
+          "en": "Guessing causes and presenting them as proven.",
+          "bn": "অনুমান করা কারণকে প্রমাণিত বলা।"
+        },
+        {
+          "en": "Repeatedly fixing errors seen in the test set and reporting the same test score.",
+          "bn": "test set-এর ভুল ঠিক করে করে সেই test স্কোর জানানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Sampling of errors is described.",
+          "bn": "ভুলের নমুনায়ন বর্ণিত।"
+        },
+        {
+          "en": "Categories and counts are given.",
+          "bn": "ধরন ও সংখ্যা দেওয়া।"
+        },
+        {
+          "en": "Subgroups are examined.",
+          "bn": "উপদল পরীক্ষিত।"
+        },
+        {
+          "en": "Private data are removed from examples.",
+          "bn": "উদাহরণ থেকে ব্যক্তিগত তথ্য সরানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Evaluation Metrics",
+            "bn": "মূল্যায়ন মেট্রিক (Evaluation Metrics)"
+          },
+          "url": "/sections/051-evaluation-metrics"
+        },
+        {
+          "label": {
+            "en": "Writing the Discussion",
+            "bn": "Discussion অংশ লেখা"
+          },
+          "url": "/sections/058-writing-the-discussion"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-053",
+  "related": [
+    "051-evaluation-metrics",
+    "058-writing-the-discussion",
+    "045-baselines-and-ablation-studies"
+  ],
+  "updated": "2026-11-28"
+}

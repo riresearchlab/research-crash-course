@@ -1,0 +1,254 @@
+{
+  "id": "124-grant-proposals",
+  "number": 124,
+  "module": "career-and-resources",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Grant Proposals",
+    "bn": "গ্রান্ট প্রস্তাবনা (Grant Proposal)"
+  },
+  "summary": {
+    "en": "Writing a focused grant proposal that a reviewer can assess.",
+    "bn": "রিভিউয়ার মূল্যায়ন করতে পারেন এমন কেন্দ্রীভূত grant proposal লেখা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A grant proposal asks a funder to support planned research. It explains the problem, aims, method, team, timeline, budget and expected value, in the funder's required format. It promises careful work, not particular results.",
+        "bn": "grant proposal পরিকল্পিত গবেষণার জন্য অর্থদাতার সহায়তা চায়। এতে অর্থদাতার নির্ধারিত format-এ সমস্যা, লক্ষ্য, পদ্ধতি, দল, সময়রেখা, বাজেট ও প্রত্যাশিত মূল্য থাকে। এটি যত্নশীল কাজের প্রতিশ্রুতি দেয়, নির্দিষ্ট ফলের নয়।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "What reviewers look for",
+        "bn": "রিভিউয়ার যা খোঁজেন"
+      },
+      "headers": [
+        {
+          "en": "Question",
+          "bn": "প্রশ্ন"
+        },
+        {
+          "en": "Where to answer",
+          "bn": "কোথায় উত্তর"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Why this problem?",
+            "bn": "এই সমস্যা কেন?"
+          },
+          {
+            "en": "Background and need",
+            "bn": "পটভূমি ও প্রয়োজন"
+          }
+        ],
+        [
+          {
+            "en": "Can it be done?",
+            "bn": "করা সম্ভব?"
+          },
+          {
+            "en": "Method, timeline, team",
+            "bn": "পদ্ধতি, সময়রেখা, দল"
+          }
+        ],
+        [
+          {
+            "en": "Is the money justified?",
+            "bn": "অর্থ যুক্তিসঙ্গত?"
+          },
+          {
+            "en": "Itemised budget",
+            "bn": "খাতওয়ারি বাজেট"
+          }
+        ],
+        [
+          {
+            "en": "What if it fails?",
+            "bn": "ব্যর্থ হলে?"
+          },
+          {
+            "en": "Risks and fallback",
+            "bn": "ঝুঁকি ও বিকল্প"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Even a small university or society grant teaches planning and accountability.",
+        "bn": "ছোট বিশ্ববিদ্যালয় বা সংগঠনের grant-ও পরিকল্পনা ও জবাবদিহি শেখায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Read the call, eligibility and scoring rules.",
+          "bn": "call, যোগ্যতা ও স্কোরিং নিয়ম পড়ুন।"
+        },
+        {
+          "en": "Speak to your research office and supervisor.",
+          "bn": "research office ও সুপারভাইজারের সাথে কথা বলুন।"
+        },
+        {
+          "en": "State two or three measurable objectives.",
+          "bn": "দুই-তিনটি পরিমাপযোগ্য উদ্দেশ্য লিখুন।"
+        },
+        {
+          "en": "Link each task to time and cost.",
+          "bn": "প্রতিটি কাজকে সময় ও খরচের সাথে যুক্ত করুন।"
+        },
+        {
+          "en": "Address ethics, data and risks.",
+          "bn": "ethics, ডেটা ও ঝুঁকি আলোচনা করুন।"
+        },
+        {
+          "en": "Ask someone to score a draft against the criteria.",
+          "bn": "মানদণ্ড অনুযায়ী কাউকে খসড়া স্কোর করতে দিন।"
+        }
+      ]
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Download the proposal template",
+        "bn": "Proposal টেমপ্লেট ডাউনলোড"
+      },
+      "file": "/downloads/research-proposal-template.txt"
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Justifying a cost (teaching scenario)",
+        "bn": "খরচের যুক্তি (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Instead of \"computer: lump sum\", the proposal names the task, the computing need, a dated quotation and why a free or shared option is not enough.",
+        "bn": "\"কম্পিউটার: থোক অঙ্ক\" না লিখে proposal-এ কাজ, computing চাহিদা, তারিখসহ দর এবং বিনামূল্যে বা ভাগাভাগি বিকল্প কেন যথেষ্ট নয় তা লেখা হয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Ignoring the required format or limit.",
+          "bn": "নির্ধারিত format বা সীমা উপেক্ষা।"
+        },
+        {
+          "en": "Promising results before research.",
+          "bn": "গবেষণার আগেই ফলের প্রতিশ্রুতি।"
+        },
+        {
+          "en": "Unexplained budget lines.",
+          "bn": "ব্যাখ্যাহীন বাজেট খাত।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Eligibility confirmed.",
+          "bn": "যোগ্যতা নিশ্চিত।"
+        },
+        {
+          "en": "Objectives, tasks and budget agree.",
+          "bn": "উদ্দেশ্য, কাজ ও বাজেট সামঞ্জস্যপূর্ণ।"
+        },
+        {
+          "en": "Risks stated.",
+          "bn": "ঝুঁকি উল্লেখ।"
+        },
+        {
+          "en": "Institutional approval obtained.",
+          "bn": "প্রাতিষ্ঠানিক অনুমোদন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Scope and Feasibility",
+            "bn": "গবেষণার পরিসর ও বাস্তবায়নযোগ্যতা"
+          },
+          "url": "/sections/019-scope-and-feasibility"
+        },
+        {
+          "label": {
+            "en": "Similarity Checking",
+            "bn": "সাদৃশ্য যাচাই (Similarity Checking)"
+          },
+          "url": "/sections/078-similarity-checking"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-124",
+  "related": [
+    "019-scope-and-feasibility",
+    "097-travel-grants",
+    "078-similarity-checking",
+    "148-research-grants-and-how-to-apply"
+  ],
+  "updated": "2026-11-28"
+}

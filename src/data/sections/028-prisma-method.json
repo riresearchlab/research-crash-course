@@ -1,0 +1,235 @@
+{
+  "id": "028-prisma-method",
+  "number": 28,
+  "module": "literature-review",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "PRISMA Method",
+    "bn": "PRISMA পদ্ধতি"
+  },
+  "summary": {
+    "en": "What PRISMA 2020 is, what its flow diagram records and how to use it honestly.",
+    "bn": "PRISMA 2020 কী, এর flow diagram কী নথিভুক্ত করে এবং সৎভাবে কীভাবে ব্যবহার করবেন।"
+  },
+  "level": "beginner",
+  "readingMinutes": 7,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "PRISMA stands for Preferred Reporting Items for Systematic reviews and Meta-Analyses. PRISMA 2020 is a reporting guideline with a 27-item checklist and a flow diagram. It tells you what to report; it does not replace a sound review method.",
+        "bn": "PRISMA-র পূর্ণরূপ Preferred Reporting Items for Systematic reviews and Meta-Analyses। PRISMA 2020 হলো ২৭ আইটেমের checklist ও flow diagram-সহ রিপোর্টিং নির্দেশিকা। এটি বলে কী রিপোর্ট করতে হবে; ভালো রিভিউ-পদ্ধতির বিকল্প নয়।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "What the flow diagram counts",
+        "bn": "flow diagram যা গোনে"
+      },
+      "headers": [
+        {
+          "en": "Stage",
+          "bn": "ধাপ"
+        },
+        {
+          "en": "Numbers to record",
+          "bn": "যে সংখ্যা লিখবেন"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Identification",
+            "bn": "Identification (শনাক্তকরণ)"
+          },
+          {
+            "en": "Records found per source and duplicates removed",
+            "bn": "উৎসভিত্তিক রেকর্ড ও সরানো duplicate"
+          }
+        ],
+        [
+          {
+            "en": "Screening",
+            "bn": "Screening (বাছাই)"
+          },
+          {
+            "en": "Records screened and excluded; reports sought, not retrieved and assessed",
+            "bn": "দেখা ও বাদ দেওয়া রেকর্ড; চাওয়া, না পাওয়া ও যাচাই করা রিপোর্ট"
+          }
+        ],
+        [
+          {
+            "en": "Included",
+            "bn": "Included (অন্তর্ভুক্ত)"
+          },
+          {
+            "en": "Studies and reports finally included",
+            "bn": "চূড়ান্তভাবে নেওয়া গবেষণা ও রিপোর্ট"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Readers can follow how the evidence was narrowed and judge whether something may have been missed.",
+        "bn": "প্রমাণ কীভাবে ছাঁকা হলো পাঠক অনুসরণ করতে পারেন এবং কিছু বাদ পড়েছে কি না বিচার করতে পারেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Download the current checklist and flow diagram from the official site.",
+          "bn": "অফিশিয়াল সাইট থেকে বর্তমান checklist ও flow diagram নিন।"
+        },
+        {
+          "en": "Write the protocol before searching in full.",
+          "bn": "পূর্ণ অনুসন্ধানের আগে protocol লিখুন।"
+        },
+        {
+          "en": "Count records at every step as you work, not afterwards from memory.",
+          "bn": "কাজের সময়ই প্রতিটি ধাপের সংখ্যা গুনুন, পরে স্মৃতি থেকে নয়।"
+        },
+        {
+          "en": "Report full search strings for each source.",
+          "bn": "প্রতিটি উৎসের পূর্ণ search string জানান।"
+        },
+        {
+          "en": "Check the checklist item by item and note where each is reported.",
+          "bn": "checklist মিলিয়ে কোনটি কোথায় লেখা তা চিহ্নিত করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Counts that add up (teaching scenario)",
+        "bn": "মিলে যাওয়া হিসাব (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Invented counts: 240 records found, 40 duplicates removed, 200 screened, 150 excluded, 50 reports sought, 4 not retrieved, 46 assessed, 31 excluded with reasons, 15 included. Each number follows from the one before.",
+        "bn": "কাল্পনিক সংখ্যা: ২৪০ রেকর্ড, ৪০টি duplicate বাদ, ২০০টি দেখা, ১৫০টি বাদ, ৫০টি রিপোর্ট চাওয়া, ৪টি পাওয়া যায়নি, ৪৬টি যাচাই, কারণসহ ৩১টি বাদ, ১৫টি অন্তর্ভুক্ত। প্রতিটি সংখ্যা আগেরটি থেকে মেলে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Drawing the diagram after the review with guessed numbers.",
+          "bn": "রিভিউ শেষে অনুমানের সংখ্যা দিয়ে diagram আঁকা।"
+        },
+        {
+          "en": "Saying the review \"used PRISMA\" while reporting few items.",
+          "bn": "অল্প আইটেম রিপোর্ট করেই \"PRISMA ব্যবহার করেছি\" বলা।"
+        },
+        {
+          "en": "Using it unchanged for a scoping review, which has its own extension, PRISMA-ScR.",
+          "bn": "Scoping review-এ হুবহু ব্যবহার, অথচ এর নিজস্ব সম্প্রসারণ PRISMA-ScR আছে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "I use the current version.",
+          "bn": "বর্তমান সংস্করণ ব্যবহার করছি।"
+        },
+        {
+          "en": "All counts add up.",
+          "bn": "সব সংখ্যা মেলে।"
+        },
+        {
+          "en": "Exclusion reasons are listed.",
+          "bn": "বাদ দেওয়ার কারণ আছে।"
+        },
+        {
+          "en": "Searches are reproducible.",
+          "bn": "অনুসন্ধান পুনরায় করা যায়।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "PRISMA statement (official site)",
+            "bn": "PRISMA statement (অফিশিয়াল সাইট)"
+          },
+          "url": "https://www.prisma-statement.org",
+          "note": {
+            "en": "Checklist and flow diagram templates",
+            "bn": "checklist ও flow diagram টেমপ্লেট"
+          }
+        },
+        {
+          "label": {
+            "en": "Inclusion and Exclusion Criteria",
+            "bn": "অন্তর্ভুক্তি ও বর্জনের মানদণ্ড"
+          },
+          "url": "/sections/027-inclusion-and-exclusion-criteria"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-028",
+  "related": [
+    "022-narrative-scoping-and-systematic-reviews",
+    "027-inclusion-and-exclusion-criteria",
+    "029-literature-matrix"
+  ],
+  "updated": "2026-11-28"
+}

@@ -1,0 +1,241 @@
+{
+  "id": "084-what-is-a-conference",
+  "number": 84,
+  "module": "conferences",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "What Is a Conference?",
+    "bn": "কনফারেন্স কী?"
+  },
+  "summary": {
+    "en": "What happens at a research conference, from submission to proceedings.",
+    "bn": "গবেষণা কনফারেন্সে জমা দেওয়া থেকে proceedings পর্যন্ত কী ঘটে।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A research conference is a scheduled event where researchers submit papers, experts review them, and accepted work is presented and discussed. The accepted papers are usually collected in the proceedings. In many areas of computer science, strong conferences are major publication venues, not just meetings.",
+        "bn": "গবেষণা কনফারেন্স এমন একটি নির্ধারিত আয়োজন যেখানে গবেষকেরা পেপার জমা দেন, বিশেষজ্ঞরা রিভিউ করেন এবং গৃহীত কাজ উপস্থাপন ও আলোচনা হয়। গৃহীত পেপার সাধারণত proceedings-এ সংকলিত হয়। কম্পিউটার সায়েন্সের অনেক ক্ষেত্রে ভালো কনফারেন্স শুধু সভা নয়, প্রধান প্রকাশনার জায়গা।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Parts of a conference",
+        "bn": "কনফারেন্সের অংশ"
+      },
+      "headers": [
+        {
+          "en": "Part",
+          "bn": "অংশ"
+        },
+        {
+          "en": "What it is for",
+          "bn": "কাজ"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Main track",
+            "bn": "Main track"
+          },
+          {
+            "en": "Full research papers with the highest review bar",
+            "bn": "পূর্ণ গবেষণা পেপার, সবচেয়ে কঠিন রিভিউ"
+          }
+        ],
+        [
+          {
+            "en": "Workshop",
+            "bn": "Workshop"
+          },
+          {
+            "en": "Focused or early-stage work on one theme",
+            "bn": "একটি বিষয়ে কেন্দ্রীভূত বা প্রাথমিক কাজ"
+          }
+        ],
+        [
+          {
+            "en": "Poster or demo",
+            "bn": "Poster বা Demo"
+          },
+          {
+            "en": "Compact presentation and direct discussion",
+            "bn": "সংক্ষিপ্ত উপস্থাপন ও সরাসরি আলোচনা"
+          }
+        ],
+        [
+          {
+            "en": "Doctoral or student track",
+            "bn": "Doctoral বা Student track"
+          },
+          {
+            "en": "Feedback for students on their research plans",
+            "bn": "শিক্ষার্থীদের গবেষণা পরিকল্পনায় মতামত"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A conference gives you reviews, a deadline that moves work forward, feedback in person and contact with people in your area.",
+        "bn": "কনফারেন্স থেকে পাওয়া যায় রিভিউ, কাজ এগিয়ে নেওয়ার সময়সীমা, সামনাসামনি মতামত ও নিজ ক্ষেত্রের মানুষের সাথে পরিচয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Find venues that publish papers like yours.",
+          "bn": "আপনার মতো পেপার ছাপে এমন venue খুঁজুন।"
+        },
+        {
+          "en": "Read the call for papers and recent proceedings.",
+          "bn": "Call for Papers ও সাম্প্রতিক proceedings পড়ুন।"
+        },
+        {
+          "en": "Submit through the stated system by the deadline.",
+          "bn": "নির্ধারিত সিস্টেমে সময়ের আগে জমা দিন।"
+        },
+        {
+          "en": "Wait for reviews; answer them if there is a rebuttal stage.",
+          "bn": "রিভিউয়ের অপেক্ষা করুন; rebuttal ধাপ থাকলে উত্তর দিন।"
+        },
+        {
+          "en": "If accepted, prepare the camera-ready copy, register and present.",
+          "bn": "গৃহীত হলে camera-ready কপি তৈরি, নিবন্ধন ও উপস্থাপন করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "One paper's journey (teaching scenario)",
+        "bn": "একটি পেপারের যাত্রা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A student submits to a workshop, receives two reviews asking for a stronger baseline, adds it, presents a poster and later extends the work for a main-track submission, following both venues' rules on reuse.",
+        "bn": "এক শিক্ষার্থী workshop-এ জমা দেন, দুটি রিভিউ আরও শক্ত baseline চায়, তিনি যোগ করেন, poster উপস্থাপন করেন এবং পরে দুই venue-র পুনর্ব্যবহার নীতি মেনে main track-এর জন্য কাজটি বিস্তৃত করেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Choosing a conference only because it accepts quickly.",
+          "bn": "দ্রুত গ্রহণ করে বলে কনফারেন্স বাছা।"
+        },
+        {
+          "en": "Forgetting registration, travel and visa needs.",
+          "bn": "নিবন্ধন, যাতায়াত ও ভিসার কথা ভুলে যাওয়া।"
+        },
+        {
+          "en": "Submitting the same paper to two venues at once.",
+          "bn": "একই পেপার একসাথে দুই venue-তে জমা দেওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "I know the track I am submitting to.",
+          "bn": "কোন track-এ জমা দিচ্ছি জানি।"
+        },
+        {
+          "en": "I have read recent papers from the venue.",
+          "bn": "venue-টির সাম্প্রতিক পেপার পড়েছি।"
+        },
+        {
+          "en": "Dates and costs are noted.",
+          "bn": "তারিখ ও খরচ টুকে রেখেছি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "DBLP computer science bibliography",
+            "bn": "DBLP কম্পিউটার সায়েন্স বিবলিওগ্রাফি"
+          },
+          "url": "https://dblp.org",
+          "note": {
+            "en": "Browse past proceedings of venues",
+            "bn": "venue-র আগের proceedings দেখুন"
+          }
+        },
+        {
+          "label": {
+            "en": "Calls for Papers and Deadlines",
+            "bn": "Call for Papers ও ডেডলাইন"
+          },
+          "url": "/sections/091-calls-for-papers-and-deadlines"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-084",
+  "related": [
+    "085-conference-rankings-core",
+    "091-calls-for-papers-and-deadlines",
+    "098-journal-vs-conference"
+  ],
+  "updated": "2026-11-28"
+}

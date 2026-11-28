@@ -1,0 +1,238 @@
+{
+  "id": "083-conflicts-of-interest-and-retractions",
+  "number": 83,
+  "module": "research-ethics",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Conflicts of Interest and Retractions",
+    "bn": "স্বার্থের সংঘাত ও পেপার প্রত্যাহার (Retraction)"
+  },
+  "summary": {
+    "en": "Declaring competing interests, and what corrections and retractions mean for readers.",
+    "bn": "প্রতিযোগী স্বার্থ ঘোষণা এবং পাঠকের জন্য correction ও retraction-এর অর্থ।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A conflict of interest is a financial, personal or professional tie that could influence, or appear to influence, judgement. A correction fixes errors in a published work. A retraction signals that a work or its findings should no longer be relied on.",
+        "bn": "Conflict of interest হলো আর্থিক, ব্যক্তিগত বা পেশাগত সম্পর্ক যা বিচারকে প্রভাবিত করতে পারে বা করছে বলে মনে হতে পারে। Correction প্রকাশিত কাজের ভুল ঠিক করে। Retraction জানায় কাজ বা ফলের ওপর আর ভরসা করা উচিত নয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Disclosure lets others weigh possible influence. Citing retracted work without notice can spread unreliable claims.",
+        "bn": "ঘোষণা থাকলে অন্যরা সম্ভাব্য প্রভাব বিচার করতে পারেন। না জানিয়ে retracted কাজ সাইট করলে অনির্ভরযোগ্য দাবি ছড়ায়।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Examples to consider",
+        "bn": "ভাবার মতো উদাহরণ"
+      },
+      "headers": [
+        {
+          "en": "Situation",
+          "bn": "পরিস্থিতি"
+        },
+        {
+          "en": "Action",
+          "bn": "করণীয়"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "A company funds the study of its own product",
+            "bn": "কোম্পানি নিজের পণ্যের গবেষণায় অর্থ দেয়"
+          },
+          {
+            "en": "Declare funding and role",
+            "bn": "অর্থায়ন ও ভূমিকা জানান"
+          }
+        ],
+        [
+          {
+            "en": "You are asked to review a close colleague's paper",
+            "bn": "ঘনিষ্ঠ সহকর্মীর পেপার রিভিউ করতে বলা হলো"
+          },
+          {
+            "en": "Tell the editor and usually decline",
+            "bn": "editor-কে জানিয়ে সাধারণত অসম্মতি"
+          }
+        ],
+        [
+          {
+            "en": "You own shares in a related firm",
+            "bn": "সংশ্লিষ্ট প্রতিষ্ঠানে শেয়ার আছে"
+          },
+          {
+            "en": "Declare it",
+            "bn": "ঘোষণা করুন"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "List relevant ties before submitting or reviewing.",
+          "bn": "জমা বা রিভিউয়ের আগে প্রাসঙ্গিক সম্পর্ক লিখুন।"
+        },
+        {
+          "en": "Declare them in the form the venue requires.",
+          "bn": "venue-র চাওয়া ফর্মে জানান।"
+        },
+        {
+          "en": "Check key references for correction or retraction notices.",
+          "bn": "মূল রেফারেন্সে correction বা retraction notice আছে কি না দেখুন।"
+        },
+        {
+          "en": "If you find a serious error in your work, tell co-authors and the publisher.",
+          "bn": "নিজের কাজে গুরুতর ভুল পেলে সহলেখক ও প্রকাশককে জানান।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Checking before citing (teaching scenario)",
+        "bn": "সাইটের আগে যাচাই (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Before submitting, a student opens each key paper on the publisher's page. One shows a retraction notice, so it is removed as evidence; if it must be discussed, its retracted status is stated.",
+        "bn": "জমার আগে শিক্ষার্থী প্রকাশকের পেজে প্রতিটি মূল পেপার খোলেন। একটিতে retraction notice, তাই প্রমাণ থেকে বাদ; আলোচনা করতেই হলে retracted অবস্থা উল্লেখ করা হয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Deciding privately that a tie does not matter.",
+          "bn": "নিজে নিজে ঠিক করা সম্পর্কটি গুরুত্বহীন।"
+        },
+        {
+          "en": "Assuming every retraction means misconduct; some follow honest error.",
+          "bn": "প্রতিটি retraction-কে অসদাচরণ ভাবা; কিছু সৎ ভুল থেকেও হয়।"
+        },
+        {
+          "en": "Using an old saved PDF that lacks the notice.",
+          "bn": "notice-বিহীন পুরোনো PDF-এ ভরসা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Interests are declared.",
+          "bn": "স্বার্থ ঘোষিত।"
+        },
+        {
+          "en": "Reviewing conflicts are avoided.",
+          "bn": "রিভিউয়ে সংঘাত এড়ানো।"
+        },
+        {
+          "en": "Key sources were checked for notices.",
+          "bn": "মূল উৎসে notice যাচাই।"
+        },
+        {
+          "en": "I know how to report errors.",
+          "bn": "ভুল জানানোর পথ জানি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Committee on Publication Ethics (COPE)",
+            "bn": "Committee on Publication Ethics (COPE)"
+          },
+          "url": "https://publicationethics.org",
+          "note": {
+            "en": "Guidance on retractions and conflicts",
+            "bn": "retraction ও conflict বিষয়ে নির্দেশনা"
+          }
+        },
+        {
+          "label": {
+            "en": "Retraction Watch",
+            "bn": "Retraction Watch"
+          },
+          "url": "https://retractionwatch.com"
+        },
+        {
+          "label": {
+            "en": "Fabrication and Falsification",
+            "bn": "তথ্য বানানো (Fabrication) ও বিকৃতি (Falsification)"
+          },
+          "url": "/sections/079-fabrication-and-falsification"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-083",
+  "related": [
+    "069-acknowledgements-and-funding",
+    "079-fabrication-and-falsification",
+    "106-predatory-journals-and-conferences"
+  ],
+  "updated": "2026-11-28"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "q-105",
+  "sectionId": "105-choosing-the-right-journal",
+  "questions": [
+    {
+      "question": {
+        "en": "What should come first in choosing a journal?",
+        "bn": "জার্নাল বাছাইয়ে প্রথম কী?"
+      },
+      "options": [
+        {
+          "en": "Fit between your work and its scope",
+          "bn": "কাজ ও scope-এর মিল"
+        },
+        {
+          "en": "The brightest website",
+          "bn": "সবচেয়ে ঝকঝকে সাইট"
+        },
+        {
+          "en": "The fastest promise",
+          "bn": "দ্রুততম প্রতিশ্রুতি"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Fit determines whether review is meaningful.",
+        "bn": "মিলের ওপরই রিভিউয়ের অর্থপূর্ণতা।"
+      }
+    },
+    {
+      "question": {
+        "en": "What limits a publisher's journal finder?",
+        "bn": "প্রকাশকের journal finder-এর সীমা কী?"
+      },
+      "options": [
+        {
+          "en": "It writes the paper",
+          "bn": "পেপার লিখে দেয়"
+        },
+        {
+          "en": "It guarantees acceptance",
+          "bn": "গ্রহণ নিশ্চিত করে"
+        },
+        {
+          "en": "It mainly suggests that publisher's titles",
+          "bn": "প্রধানত নিজেদের জার্নাল দেখায়"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Compare other options too.",
+        "bn": "অন্য বিকল্পও তুলনা করুন।"
+      }
+    },
+    {
+      "question": {
+        "en": "How many journals receive one manuscript at a time?",
+        "bn": "একটি পাণ্ডুলিপি একবারে কতটি জার্নালে?"
+      },
+      "options": [
+        {
+          "en": "Three",
+          "bn": "তিনটি"
+        },
+        {
+          "en": "One",
+          "bn": "একটি"
+        },
+        {
+          "en": "As many as possible",
+          "bn": "যত বেশি সম্ভব"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Simultaneous submission is not allowed.",
+        "bn": "একযোগে জমা নিষিদ্ধ।"
+      }
+    }
+  ]
+}

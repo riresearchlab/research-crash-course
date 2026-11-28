@@ -1,0 +1,186 @@
+{
+  "id": "057-writing-results",
+  "number": 57,
+  "module": "analysis-and-results",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Writing Results",
+    "bn": "ফলাফল (Results) লেখা"
+  },
+  "summary": {
+    "en": "Reporting what you found clearly, completely and without overstating.",
+    "bn": "যা পেয়েছেন তা স্পষ্ট, পূর্ণ ও অতিরঞ্জন ছাড়া রিপোর্ট করা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The Results section reports evidence for each research question. It states findings and points to tables and figures. Explanation of their meaning mostly belongs in the Discussion, although some venues combine them.",
+        "bn": "Results অংশ প্রতিটি গবেষণা প্রশ্নের প্রমাণ জানায়, ফল বলে এবং টেবিল-চিত্র দেখায়। অর্থের ব্যাখ্যা মূলত Discussion-এ থাকে, যদিও কিছু venue দুটো একসাথে রাখে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Readers must be able to see what happened before judging your interpretation.",
+        "bn": "আপনার ব্যাখ্যা বিচারের আগে পাঠককে দেখতে পারতে হবে আসলে কী ঘটেছে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Order results by research question.",
+          "bn": "গবেষণা প্রশ্নের ক্রমে সাজান।"
+        },
+        {
+          "en": "Begin each part with the main finding in one sentence.",
+          "bn": "প্রতি অংশ শুরু করুন মূল ফল এক বাক্যে।"
+        },
+        {
+          "en": "Give numbers, units, sample size and uncertainty.",
+          "bn": "সংখ্যা, একক, নমুনার আকার ও অনিশ্চয়তা দিন।"
+        },
+        {
+          "en": "Refer to the table or figure and highlight what to notice.",
+          "bn": "টেবিল-চিত্র উল্লেখ করে কী লক্ষণীয় বলুন।"
+        },
+        {
+          "en": "Include unexpected and unfavourable results.",
+          "bn": "অপ্রত্যাশিত ও প্রতিকূল ফলও রাখুন।"
+        },
+        {
+          "en": "Check every number against the output files.",
+          "bn": "প্রতিটি সংখ্যা output ফাইলের সাথে মেলান।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Reporting sentence (teaching scenario)",
+        "bn": "রিপোর্টিং বাক্য (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "\"The proposed method had a higher macro F1-score than the baseline (0.76 and 0.71, mean of five runs), but took about twice as long per item (15 ms and 8 ms).\" The sentence gives both the gain and its cost, using invented numbers.",
+        "bn": "\"প্রস্তাবিত পদ্ধতির macro F1 baseline-এর চেয়ে বেশি (০.৭৬ বনাম ০.৭১, পাঁচ run-এর গড়), তবে প্রতি আইটেমে সময় প্রায় দ্বিগুণ (১৫ ms বনাম ৮ ms)।\" কাল্পনিক সংখ্যার বাক্যটি লাভ ও খরচ দুটোই বলে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Writing \"significantly better\" with no statistical analysis.",
+          "bn": "পরিসংখ্যান ছাড়া \"significantly better\" লেখা।"
+        },
+        {
+          "en": "Hiding runs or datasets that performed poorly.",
+          "bn": "খারাপ ফলের run বা ডেটাসেট লুকানো।"
+        },
+        {
+          "en": "Presenting a table with no explanation.",
+          "bn": "ব্যাখ্যা ছাড়া টেবিল।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Every question has a result.",
+          "bn": "প্রতিটি প্রশ্নের ফল আছে।"
+        },
+        {
+          "en": "Numbers are consistent everywhere.",
+          "bn": "সব জায়গায় সংখ্যা এক।"
+        },
+        {
+          "en": "Negative results are included.",
+          "bn": "নেতিবাচক ফল অন্তর্ভুক্ত।"
+        },
+        {
+          "en": "Claims stay within the evidence.",
+          "bn": "দাবি প্রমাণের ভেতরে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Writing the Discussion",
+            "bn": "Discussion অংশ লেখা"
+          },
+          "url": "/sections/058-writing-the-discussion"
+        },
+        {
+          "label": {
+            "en": "Designing Tables",
+            "bn": "টেবিল সাজানো"
+          },
+          "url": "/sections/055-designing-tables"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-057",
+  "related": [
+    "055-designing-tables",
+    "058-writing-the-discussion",
+    "016-research-objectives"
+  ],
+  "updated": "2026-11-28"
+}

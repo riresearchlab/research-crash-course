@@ -1,0 +1,106 @@
+{
+  "id": "q-009",
+  "sectionId": "009-common-myths-and-mistakes",
+  "questions": [
+    {
+      "question": {
+        "en": "Which statement is accurate?",
+        "bn": "কোনটি সঠিক?"
+      },
+      "options": [
+        {
+          "en": "A low similarity score proves that work is honest",
+          "bn": "similarity score কম হলে কাজটি যে সৎ তা প্রমাণ হয়"
+        },
+        {
+          "en": "A similarity score shows matching text and cannot find every copied idea",
+          "bn": "স্কোর মিলে যাওয়া লেখা দেখায়, সব চুরি করা ধারণা ধরতে পারে না"
+        },
+        {
+          "en": "Similarity tools judge research quality",
+          "bn": "এই টুলগুলো গবেষণার মান বিচার করে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Matching text is only one sign. A person must judge it.",
+        "bn": "মিলে যাওয়া লেখা একটি ইঙ্গিত মাত্র; বিচার মানুষকেই করতে হয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Under the ORI definition, which is NOT research misconduct?",
+        "bn": "ORI-র সংজ্ঞায় কোনটি গবেষণায় অসদাচরণ নয়?"
+      },
+      "options": [
+        {
+          "en": "Inventing results",
+          "bn": "ফলাফল বানানো"
+        },
+        {
+          "en": "Taking another person's words without credit",
+          "bn": "কৃতিত্ব না দিয়ে অন্যের লেখা নেওয়া"
+        },
+        {
+          "en": "An honest error",
+          "bn": "সৎ ভুল"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Honest error is excluded, but it should still be corrected.",
+        "bn": "সৎ ভুল এর বাইরে, তবে সেটিও সংশোধন করা উচিত।"
+      }
+    },
+    {
+      "question": {
+        "en": "One of five runs is poor and you find no technical fault. What should you report?",
+        "bn": "পাঁচটির একটি run খারাপ, কারিগরি ত্রুটিও নেই। কী জানাবেন?"
+      },
+      "options": [
+        {
+          "en": "All five runs and their variation",
+          "bn": "পাঁচটি run-ই, ওঠানামাসহ"
+        },
+        {
+          "en": "Only the best run",
+          "bn": "শুধু সেরা run"
+        },
+        {
+          "en": "The best four runs",
+          "bn": "সেরা চারটি run"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Leaving out data without a justified, stated reason misleads readers.",
+        "bn": "যৌক্তিক ও ঘোষিত কারণ ছাড়া ডেটা বাদ দিলে পাঠক বিভ্রান্ত হন।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should you do with a reference suggested by an AI tool?",
+        "bn": "AI টুলের দেওয়া রেফারেন্স নিয়ে কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Copy it directly",
+          "bn": "সরাসরি কপি করবেন"
+        },
+        {
+          "en": "Find the original, read it and confirm the claim",
+          "bn": "মূল লেখাটি খুঁজে পড়ে দাবিটি নিশ্চিত করবেন"
+        },
+        {
+          "en": "Add it only to the reference list",
+          "bn": "শুধু রেফারেন্স তালিকায় যোগ করবেন"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "A suggested reference may be wrong or may not exist.",
+        "bn": "প্রস্তাবিত রেফারেন্স ভুল হতে পারে, এমনকি অস্তিত্বহীনও হতে পারে।"
+      }
+    }
+  ]
+}

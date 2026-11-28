@@ -1,0 +1,251 @@
+{
+  "id": "063-introduction",
+  "number": 63,
+  "module": "paper-writing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Introduction",
+    "bn": "ভূমিকা (Introduction)"
+  },
+  "summary": {
+    "en": "Writing an Introduction that leads from context to problem, gap, approach and contribution.",
+    "bn": "প্রেক্ষাপট থেকে সমস্যা, ফাঁক, পদ্ধতি ও অবদানে নিয়ে যাওয়া Introduction লেখা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The Introduction explains why the work exists. It usually moves from a broad setting to a specific gap, then says what the paper does.",
+        "bn": "Introduction বোঝায় কাজটি কেন করা। সাধারণত বড় প্রেক্ষাপট থেকে নির্দিষ্ট ফাঁকে নামে, তারপর পেপার কী করে বলে।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "A common paragraph plan",
+        "bn": "অনুচ্ছেদের প্রচলিত পরিকল্পনা"
+      },
+      "headers": [
+        {
+          "en": "Paragraph",
+          "bn": "অনুচ্ছেদ"
+        },
+        {
+          "en": "Content",
+          "bn": "বিষয়"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "1",
+            "bn": "১"
+          },
+          {
+            "en": "Context and importance, with sources",
+            "bn": "প্রেক্ষাপট ও গুরুত্ব, উৎসসহ"
+          }
+        ],
+        [
+          {
+            "en": "2",
+            "bn": "২"
+          },
+          {
+            "en": "What has been done and what remains difficult",
+            "bn": "কী হয়েছে, কী এখনো কঠিন"
+          }
+        ],
+        [
+          {
+            "en": "3",
+            "bn": "৩"
+          },
+          {
+            "en": "The specific gap and research question",
+            "bn": "নির্দিষ্ট ফাঁক ও গবেষণা প্রশ্ন"
+          }
+        ],
+        [
+          {
+            "en": "4",
+            "bn": "৪"
+          },
+          {
+            "en": "Approach and main finding in brief",
+            "bn": "পদ্ধতি ও মূল ফল সংক্ষেপে"
+          }
+        ],
+        [
+          {
+            "en": "5",
+            "bn": "৫"
+          },
+          {
+            "en": "Contributions and, if useful, paper outline",
+            "bn": "অবদান ও দরকারে পেপারের রূপরেখা"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Reviewers form an early opinion here about importance, clarity and novelty.",
+        "bn": "গুরুত্ব, স্পষ্টতা ও নতুনত্ব নিয়ে রিভিউয়ারের প্রাথমিক ধারণা এখানেই হয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Write the problem and contribution in two sentences first.",
+          "bn": "আগে দুই বাক্যে সমস্যা ও অবদান লিখুন।"
+        },
+        {
+          "en": "Build only the background needed to understand them.",
+          "bn": "বোঝার জন্য যতটুকু দরকার ততটুকু background।"
+        },
+        {
+          "en": "Support factual claims with citations.",
+          "bn": "তথ্যমূলক দাবিতে সাইটেশন।"
+        },
+        {
+          "en": "State the gap precisely.",
+          "bn": "ফাঁক সুনির্দিষ্ট করুন।"
+        },
+        {
+          "en": "Revisit it after Results so that promises match.",
+          "bn": "Results-এর পর ফিরে দেখুন প্রতিশ্রুতি মেলে কি না।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Opening moves (teaching scenario)",
+        "bn": "শুরুর ধাপ (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "\"Novice programmers rely on compiler messages [citation]. Studies report that such messages can be hard to understand [citation]. However, little of the work we reviewed examines explanations in Bangla. We therefore ask whether...\" Bracketed words stand for real sources you must supply.",
+        "bn": "\"নতুন programmer-রা compiler message-এর ওপর নির্ভর করে [citation]। গবেষণায় এসব message বোঝা কঠিন বলে জানা যায় [citation]। তবে আমাদের পর্যালোচিত কাজের অল্পই বাংলা ব্যাখ্যা দেখেছে। তাই আমরা জানতে চাই...\" বন্ধনীর জায়গায় আপনাকে আসল উৎস দিতে হবে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Opening with very general claims about technology.",
+          "bn": "প্রযুক্তি নিয়ে অতি সাধারণ কথা দিয়ে শুরু।"
+        },
+        {
+          "en": "Reviewing every paper here and again in Related Work.",
+          "bn": "সব পেপার এখানে ও Related Work-এ দুবার।"
+        },
+        {
+          "en": "Hiding the contribution until the end.",
+          "bn": "অবদান শেষ পর্যন্ত লুকানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "The problem appears early.",
+          "bn": "সমস্যা শুরুতেই আছে।"
+        },
+        {
+          "en": "The gap is supported.",
+          "bn": "ফাঁকের সমর্থন আছে।"
+        },
+        {
+          "en": "Contributions are explicit.",
+          "bn": "অবদান স্পষ্ট।"
+        },
+        {
+          "en": "Length suits the venue.",
+          "bn": "দৈর্ঘ্য venue-উপযোগী।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Problem Statement",
+            "bn": "সমস্যার বিবৃতি (Problem Statement)"
+          },
+          "url": "/sections/014-problem-statement"
+        },
+        {
+          "label": {
+            "en": "Contribution Statements",
+            "bn": "অবদানের বিবৃতি (Contribution Statements)"
+          },
+          "url": "/sections/064-contribution-statements"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-063",
+  "related": [
+    "014-problem-statement",
+    "064-contribution-statements",
+    "031-writing-related-work"
+  ],
+  "updated": "2026-11-28"
+}

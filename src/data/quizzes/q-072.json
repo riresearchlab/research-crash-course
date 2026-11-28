@@ -1,0 +1,81 @@
+{
+  "id": "q-072",
+  "sectionId": "072-latex-and-overleaf",
+  "questions": [
+    {
+      "question": {
+        "en": "Which command refers to a labelled section?",
+        "bn": "label দেওয়া section-কে কোন command উল্লেখ করে?"
+      },
+      "options": [
+        {
+          "en": "\\ref",
+          "bn": "\\ref"
+        },
+        {
+          "en": "\\title",
+          "bn": "\\title"
+        },
+        {
+          "en": "\\author",
+          "bn": "\\author"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "\\ref prints the number linked to a label.",
+        "bn": "\\ref label-এর নম্বর ছাপে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Where are BibTeX references usually kept?",
+        "bn": "BibTeX রেফারেন্স সাধারণত কোথায়?"
+      },
+      "options": [
+        {
+          "en": "In an image",
+          "bn": "ছবিতে"
+        },
+        {
+          "en": "In the title",
+          "bn": "শিরোনামে"
+        },
+        {
+          "en": "In a .bib file",
+          "bn": ".bib ফাইলে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "The bibliography tool reads that file.",
+        "bn": "bibliography টুল ফাইলটি পড়ে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should you do with a venue template?",
+        "bn": "venue-র template নিয়ে কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Shrink margins to gain space",
+          "bn": "জায়গা পেতে margin কমাবেন"
+        },
+        {
+          "en": "Keep its layout settings",
+          "bn": "বিন্যাস অপরিবর্তিত রাখবেন"
+        },
+        {
+          "en": "Replace it with your own",
+          "bn": "নিজেরটা বসাবেন"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Altered formatting can cause rejection.",
+        "bn": "format বদলালে পেপার ফেরত যেতে পারে।"
+      }
+    }
+  ]
+}

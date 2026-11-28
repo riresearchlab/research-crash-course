@@ -1,0 +1,205 @@
+{
+  "id": "040-data-collection",
+  "number": 40,
+  "module": "methodology-and-data",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Data Collection",
+    "bn": "ডেটা সংগ্রহ"
+  },
+  "summary": {
+    "en": "Collecting data in a planned, lawful and well-documented way.",
+    "bn": "পরিকল্পিত, বৈধ ও ভালোভাবে নথিবদ্ধ উপায়ে ডেটা সংগ্রহ।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Data may come from experiments, surveys, sensors, logs, public datasets or web sources. For each source, know what it represents, whether you may use it and how it was produced.",
+        "bn": "ডেটা আসতে পারে পরীক্ষণ, survey, sensor, log, public dataset বা ওয়েব থেকে। প্রতিটি উৎসের ক্ষেত্রে জানুন এটি কী বোঝায়, ব্যবহারের অনুমতি আছে কি না এবং কীভাবে তৈরি।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Problems in collection carry into every result, and data used without permission may block publication.",
+        "bn": "সংগ্রহের সমস্যা প্রতিটি ফলে ছড়ায়, আর অনুমতিহীন ডেটা প্রকাশ আটকে দিতে পারে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Write a data management plan: what, where stored, who can access and for how long.",
+          "bn": "data management plan লিখুন: কী ডেটা, কোথায়, কে দেখবে, কতদিন থাকবে।"
+        },
+        {
+          "en": "Check licences, terms of use, consent and ethics approval.",
+          "bn": "licence, ব্যবহার-শর্ত, সম্মতি ও নৈতিক অনুমোদন যাচাই করুন।"
+        },
+        {
+          "en": "Test the collection tool on a small sample.",
+          "bn": "অল্প নমুনায় সংগ্রহ-টুল পরীক্ষা করুন।"
+        },
+        {
+          "en": "Keep raw data unchanged and process copies.",
+          "bn": "মূল ডেটা অপরিবর্তিত রেখে কপিতে কাজ করুন।"
+        },
+        {
+          "en": "Record date, source, method and version.",
+          "bn": "তারিখ, উৎস, পদ্ধতি ও version লিখুন।"
+        },
+        {
+          "en": "Protect personal data and back up securely.",
+          "bn": "ব্যক্তিগত ডেটা সুরক্ষিত রাখুন ও নিরাপদ backup নিন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A data record (teaching scenario)",
+        "bn": "ডেটা-নথি (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Folders named raw, processed and docs hold the data. A short README says who collected each file, when, under which permission and what each column means.",
+        "bn": "raw, processed ও docs ফোল্ডারে ডেটা থাকে। ছোট README-তে লেখা কে, কবে, কোন অনুমতিতে ফাইল সংগ্রহ করেছে এবং প্রতিটি কলামের অর্থ।"
+      }
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": {
+        "en": "Public is not the same as free to use",
+        "bn": "প্রকাশ্য মানেই ব্যবহারযোগ্য নয়"
+      },
+      "text": {
+        "en": "Data visible on a website may still carry privacy duties and terms that limit collection or sharing.",
+        "bn": "ওয়েবে দেখা গেলেও ডেটার গোপনীয়তার দায় এবং সংগ্রহ বা শেয়ারের শর্ত থাকতে পারে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Overwriting the only raw file.",
+          "bn": "একমাত্র মূল ফাইল বদলে ফেলা।"
+        },
+        {
+          "en": "Scraping a site without reading its terms.",
+          "bn": "শর্ত না পড়ে সাইট scrape করা।"
+        },
+        {
+          "en": "Storing names beside sensitive answers without need.",
+          "bn": "অকারণে সংবেদনশীল উত্তরের পাশে নাম রাখা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Permission is documented.",
+          "bn": "অনুমতি নথিবদ্ধ।"
+        },
+        {
+          "en": "Raw data are preserved.",
+          "bn": "মূল ডেটা সংরক্ষিত।"
+        },
+        {
+          "en": "Sources and dates are recorded.",
+          "bn": "উৎস ও তারিখ লেখা।"
+        },
+        {
+          "en": "Access is controlled and backed up.",
+          "bn": "প্রবেশ নিয়ন্ত্রিত ও backup আছে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Research data lifecycle (UK Data Service)",
+            "bn": "গবেষণা ডেটার জীবনচক্র (UK Data Service)"
+          },
+          "url": "https://ukdataservice.ac.uk/learning-hub/data-producer-support/foundations-of-research-data-management/data-lifecycle/"
+        },
+        {
+          "label": {
+            "en": "Consent and Data Privacy",
+            "bn": "সম্মতি ও ডেটার গোপনীয়তা"
+          },
+          "url": "/sections/081-consent-and-data-privacy"
+        },
+        {
+          "label": {
+            "en": "Dataset Creation and Annotation",
+            "bn": "ডেটাসেট তৈরি ও Annotation"
+          },
+          "url": "/sections/041-dataset-creation-and-annotation"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-040",
+  "related": [
+    "041-dataset-creation-and-annotation",
+    "043-data-preprocessing",
+    "081-consent-and-data-privacy"
+  ],
+  "updated": "2026-11-28"
+}

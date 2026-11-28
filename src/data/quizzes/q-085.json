@@ -1,0 +1,81 @@
+{
+  "id": "q-085",
+  "sectionId": "085-conference-rankings-core",
+  "questions": [
+    {
+      "question": {
+        "en": "Where should you check a CORE rank?",
+        "bn": "CORE র‍্যাঙ্ক কোথায় যাচাই করবেন?"
+      },
+      "options": [
+        {
+          "en": "In an email invitation",
+          "bn": "আমন্ত্রণ ইমেইলে"
+        },
+        {
+          "en": "On the official ICORE portal",
+          "bn": "অফিসিয়াল ICORE portal-এ"
+        },
+        {
+          "en": "On a social media post",
+          "bn": "সোশ্যাল মিডিয়া পোস্টে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The official portal is the source of the ranks.",
+        "bn": "র‍্যাঙ্কের উৎস অফিসিয়াল portal।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should be recorded with a rank?",
+        "bn": "র‍্যাঙ্কের সাথে কী লিখে রাখবেন?"
+      },
+      "options": [
+        {
+          "en": "Edition, source and date checked",
+          "bn": "সংস্করণ, উৎস ও যাচাইয়ের তারিখ"
+        },
+        {
+          "en": "Only the acronym",
+          "bn": "শুধু acronym"
+        },
+        {
+          "en": "The registration fee only",
+          "bn": "শুধু নিবন্ধন ফি"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Ranks change between editions.",
+        "bn": "সংস্করণভেদে র‍্যাঙ্ক বদলায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Does an unlisted conference always lack quality?",
+        "bn": "তালিকায় না থাকা মানেই কি মানহীন?"
+      },
+      "options": [
+        {
+          "en": "Yes, always",
+          "bn": "হ্যাঁ, সব সময়"
+        },
+        {
+          "en": "Yes, if it is local",
+          "bn": "হ্যাঁ, স্থানীয় হলে"
+        },
+        {
+          "en": "No; check its review process and proceedings too",
+          "bn": "না; রিভিউ প্রক্রিয়া ও proceedings-ও দেখুন"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Ranking lists do not cover every venue.",
+        "bn": "র‍্যাঙ্কিং তালিকায় সব venue থাকে না।"
+      }
+    }
+  ]
+}

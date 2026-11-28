@@ -1,0 +1,261 @@
+{
+  "id": "027-inclusion-and-exclusion-criteria",
+  "number": 27,
+  "module": "literature-review",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Inclusion and Exclusion Criteria",
+    "bn": "অন্তর্ভুক্তি ও বর্জনের মানদণ্ড"
+  },
+  "summary": {
+    "en": "Writing clear rules that decide which studies enter a review.",
+    "bn": "কোন গবেষণা রিভিউয়ে থাকবে তা ঠিক করার স্পষ্ট নিয়ম লেখা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Inclusion criteria describe what a study must have. Exclusion criteria name reasons for removing a study that otherwise seemed eligible. Both come from the review question.",
+        "bn": "Inclusion criteria বলে একটি গবেষণায় কী থাকতে হবে। Exclusion criteria বলে আপাত যোগ্য গবেষণা কোন কারণে বাদ যাবে। দুটোই রিভিউ প্রশ্ন থেকে আসে।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Example criteria (teaching scenario)",
+        "bn": "উদাহরণ মানদণ্ড (শিক্ষামূলক)"
+      },
+      "headers": [
+        {
+          "en": "Aspect",
+          "bn": "দিক"
+        },
+        {
+          "en": "Include",
+          "bn": "রাখুন"
+        },
+        {
+          "en": "Exclude",
+          "bn": "বাদ দিন"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Topic",
+            "bn": "বিষয়"
+          },
+          {
+            "en": "Evaluates automated feedback on programming",
+            "bn": "প্রোগ্রামিংয়ে স্বয়ংক্রিয় ফিডব্যাক মূল্যায়ন"
+          },
+          {
+            "en": "Only mentions it",
+            "bn": "শুধু উল্লেখ আছে"
+          }
+        ],
+        [
+          {
+            "en": "Participants",
+            "bn": "অংশগ্রহণকারী"
+          },
+          {
+            "en": "University beginners",
+            "bn": "বিশ্ববিদ্যালয়ের নতুন শিক্ষার্থী"
+          },
+          {
+            "en": "Professional developers only",
+            "bn": "শুধু পেশাদার developer"
+          }
+        ],
+        [
+          {
+            "en": "Publication",
+            "bn": "প্রকাশনা"
+          },
+          {
+            "en": "Peer-reviewed journal or conference",
+            "bn": "peer-reviewed জার্নাল বা কনফারেন্স"
+          },
+          {
+            "en": "Editorials and posters without results",
+            "bn": "ফলবিহীন সম্পাদকীয় ও পোস্টার"
+          }
+        ],
+        [
+          {
+            "en": "Language",
+            "bn": "ভাষা"
+          },
+          {
+            "en": "English or Bangla, which the team can read",
+            "bn": "দল পড়তে পারে এমন ইংরেজি বা বাংলা"
+          },
+          {
+            "en": "Other languages, reported as a limitation",
+            "bn": "অন্য ভাষা, যা সীমাবদ্ধতা হিসেবে জানানো হবে"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Written rules make selection consistent and let readers see what your conclusions cover.",
+        "bn": "লিখিত নিয়মে বাছাই সুসংগত হয় এবং আপনার সিদ্ধান্ত কোন পরিধির তা পাঠক বোঝেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Draw criteria from the question: people, intervention, outcome, study type.",
+          "bn": "প্রশ্ন থেকে মানদণ্ড নিন: অংশগ্রহণকারী, হস্তক্ষেপ, ফল, গবেষণার ধরন।"
+        },
+        {
+          "en": "Justify limits on years and language.",
+          "bn": "সাল ও ভাষার সীমার যুক্তি দিন।"
+        },
+        {
+          "en": "Test the rules on a sample of results.",
+          "bn": "কিছু ফলের ওপর নিয়ম পরীক্ষা করুন।"
+        },
+        {
+          "en": "Where possible, let two people screen and resolve differences.",
+          "bn": "সম্ভব হলে দুজন বাছাই করে মতভেদ মেটান।"
+        },
+        {
+          "en": "Record the reason for each full-text exclusion.",
+          "bn": "পূর্ণ লেখা পড়ে বাদ দেওয়া প্রতিটির কারণ লিখুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A boundary case (teaching scenario)",
+        "bn": "সীমান্তবর্তী ক্ষেত্র (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A study mixes school and university students. The reviewers decide to include it only if university results are reported separately, add that wording to the criteria and apply it to all papers.",
+        "bn": "একটি গবেষণায় স্কুল ও বিশ্ববিদ্যালয় দুই স্তরের শিক্ষার্থী। রিভিউকারীরা ঠিক করেন, বিশ্ববিদ্যালয়ের ফল আলাদা থাকলেই রাখবেন, নিয়মে কথাটি যোগ করেন এবং সব পেপারে প্রয়োগ করেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Using vague rules such as \"good papers\".",
+          "bn": "\"ভালো পেপার\"-এর মতো অস্পষ্ট নিয়ম।"
+        },
+        {
+          "en": "Excluding results because they disagree with expectations.",
+          "bn": "প্রত্যাশার বিপরীত বলে বাদ দেওয়া।"
+        },
+        {
+          "en": "Changing rules without recording it.",
+          "bn": "না লিখে নিয়ম বদলানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Each rule can be applied by another person.",
+          "bn": "অন্য কেউ নিয়ম প্রয়োগ করতে পারবেন।"
+        },
+        {
+          "en": "Limits are justified.",
+          "bn": "সীমাগুলোর যুক্তি আছে।"
+        },
+        {
+          "en": "Changes are dated and explained.",
+          "bn": "পরিবর্তন তারিখ ও কারণসহ লেখা।"
+        },
+        {
+          "en": "Exclusion reasons are counted.",
+          "bn": "বাদ দেওয়ার কারণ গোনা আছে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "PRISMA statement",
+            "bn": "PRISMA statement"
+          },
+          "url": "https://www.prisma-statement.org"
+        },
+        {
+          "label": {
+            "en": "PRISMA Method",
+            "bn": "PRISMA পদ্ধতি"
+          },
+          "url": "/sections/028-prisma-method"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-027",
+  "related": [
+    "022-narrative-scoping-and-systematic-reviews",
+    "028-prisma-method",
+    "024-keywords-and-boolean-search"
+  ],
+  "updated": "2026-11-28"
+}

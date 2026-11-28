@@ -1,0 +1,298 @@
+{
+  "id": "005-what-is-research",
+  "number": 5,
+  "module": "start-here",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "What Is Research?",
+    "bn": "গবেষণা কী?"
+  },
+  "summary": {
+    "en": "Research is planned, careful work that adds to what is known. Learn how it differs from studying or building a routine application.",
+    "bn": "গবেষণা হলো পরিকল্পিত ও সতর্ক কাজ, যা জানা জ্ঞানের সাথে নতুন কিছু যোগ করে। পড়াশোনা বা সাধারণ অ্যাপ্লিকেশন বানানোর সাথে এর পার্থক্য জানুন।"
+  },
+  "level": "beginner",
+  "readingMinutes": 8,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Research is creative and systematic work that increases knowledge, or finds new ways to use existing knowledge. This follows the definition used internationally in the OECD's Frascati Manual. In simple words: you ask a question whose answer is not already known, you investigate it in a planned way, and you share what you found so that others can check it.",
+        "bn": "গবেষণা (Research) হলো সৃজনশীল ও নিয়মতান্ত্রিক কাজ, যা জ্ঞান বাড়ায় অথবা জানা জ্ঞান ব্যবহারের নতুন উপায় খুঁজে বের করে। OECD-এর Frascati Manual-এ ব্যবহৃত আন্তর্জাতিক সংজ্ঞাটি এমনই। সহজ কথায়: এমন একটি প্রশ্ন করেন যার উত্তর আগে থেকে জানা নেই, পরিকল্পনা করে অনুসন্ধান করেন, এবং যা পেলেন তা এমনভাবে জানান যাতে অন্যরা যাচাই করতে পারে।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Five features of research and development (Frascati Manual)",
+        "bn": "গবেষণা ও উন্নয়নের পাঁচটি বৈশিষ্ট্য (Frascati Manual)"
+      },
+      "headers": [
+        {
+          "en": "Feature",
+          "bn": "বৈশিষ্ট্য"
+        },
+        {
+          "en": "In plain words",
+          "bn": "সহজ ভাষায়"
+        },
+        {
+          "en": "Ask yourself",
+          "bn": "নিজেকে জিজ্ঞেস করুন"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Novel",
+            "bn": "নতুন (Novel)"
+          },
+          {
+            "en": "It aims at something new",
+            "bn": "নতুন কিছু পাওয়ার লক্ষ্য থাকে"
+          },
+          {
+            "en": "Has someone already answered this?",
+            "bn": "কেউ কি আগেই এর উত্তর দিয়েছেন?"
+          }
+        ],
+        [
+          {
+            "en": "Creative",
+            "bn": "সৃজনশীল (Creative)"
+          },
+          {
+            "en": "It rests on an original idea or question",
+            "bn": "মৌলিক কোনো ধারণা বা প্রশ্নের ওপর দাঁড়িয়ে থাকে"
+          },
+          {
+            "en": "What is my own idea here?",
+            "bn": "এখানে আমার নিজের ভাবনা কোনটি?"
+          }
+        ],
+        [
+          {
+            "en": "Uncertain",
+            "bn": "অনিশ্চিত (Uncertain)"
+          },
+          {
+            "en": "The result is not known in advance",
+            "bn": "ফলাফল আগে থেকে জানা থাকে না"
+          },
+          {
+            "en": "Could the answer surprise me?",
+            "bn": "উত্তর কি আমাকে অবাক করতে পারে?"
+          }
+        ],
+        [
+          {
+            "en": "Systematic",
+            "bn": "নিয়মতান্ত্রিক (Systematic)"
+          },
+          {
+            "en": "It is planned and recorded",
+            "bn": "পরিকল্পিত এবং লিখে রাখা হয়"
+          },
+          {
+            "en": "Can I describe each step?",
+            "bn": "আমি কি প্রতিটি ধাপ বর্ণনা করতে পারি?"
+          }
+        ],
+        [
+          {
+            "en": "Transferable or reproducible",
+            "bn": "অন্যের কাজে লাগে বা পুনরায় করা যায়"
+          },
+          {
+            "en": "Others can use or check it",
+            "bn": "অন্যরা ব্যবহার বা যাচাই করতে পারে"
+          },
+          {
+            "en": "Could another person repeat this?",
+            "bn": "অন্য কেউ কি এটি আবার করতে পারবে?"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Knowing what counts as research helps you choose a suitable project. A useful website or app can be good engineering, but it becomes research only when it investigates an open question and produces evidence that others can examine.",
+        "bn": "কোনটি গবেষণা তা জানা থাকলে উপযুক্ত প্রজেক্ট বাছাই সহজ হয়। একটি কাজের ওয়েবসাইট বা অ্যাপ ভালো প্রকৌশল হতে পারে, কিন্তু সেটি গবেষণা হয় তখনই, যখন তা একটি অমীমাংসিত প্রশ্ন অনুসন্ধান করে এবং যাচাইযোগ্য প্রমাণ দেয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Pick an area you can read about, such as text classification or network security.",
+          "bn": "পড়তে পারবেন এমন একটি ক্ষেত্র বাছুন, যেমন text classification বা network security।"
+        },
+        {
+          "en": "Read recent work and note what is already known.",
+          "bn": "সাম্প্রতিক কাজগুলো পড়ুন এবং কী কী জানা আছে লিখে রাখুন।"
+        },
+        {
+          "en": "Write a question that the work you read does not clearly answer.",
+          "bn": "এমন একটি প্রশ্ন লিখুন যার স্পষ্ট উত্তর আপনার পড়া কাজগুলোতে নেই।"
+        },
+        {
+          "en": "Decide what evidence would answer it: an experiment, a survey, a proof or an analysis.",
+          "bn": "কোন প্রমাণে উত্তর মিলবে ঠিক করুন: পরীক্ষণ, জরিপ, গাণিতিক প্রমাণ নাকি বিশ্লেষণ।"
+        },
+        {
+          "en": "Plan the steps so that another person could follow them.",
+          "bn": "ধাপগুলো এমনভাবে সাজান যাতে অন্য কেউ অনুসরণ করতে পারে।"
+        },
+        {
+          "en": "Report what you found, including results you did not expect and limits of your study.",
+          "bn": "অপ্রত্যাশিত ফলাফল ও গবেষণার সীমাবদ্ধতাসহ যা পেলেন তা জানান।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "From a project idea to a research question (teaching scenario)",
+        "bn": "প্রজেক্ট ভাবনা থেকে গবেষণা প্রশ্ন (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Project idea: \"I will build a spam filter for Bangla SMS.\" This names a product. A research version is: \"How does the performance of two existing text classification methods on Bangla SMS change when the messages mix Bangla and English words?\" The second version has an open question, a comparison and evidence that can be measured. You would still need to read first, because someone may already have studied it.",
+        "bn": "প্রজেক্ট ভাবনা: \"বাংলা SMS-এর জন্য একটি স্প্যাম ফিল্টার বানাব।\" এটি একটি পণ্যের নাম মাত্র। গবেষণার রূপ হতে পারে: \"বার্তায় বাংলা ও ইংরেজি শব্দ মেশানো থাকলে বাংলা SMS-এ প্রচলিত দুটি text classification পদ্ধতির কর্মক্ষমতা কীভাবে বদলায়?\" দ্বিতীয়টিতে একটি খোলা প্রশ্ন, একটি তুলনা এবং পরিমাপযোগ্য প্রমাণ আছে। তবু আগে পড়তে হবে, কারণ কেউ হয়তো এটি আগেই করেছেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Calling a summary of other people's work original research. A review is research only when it follows a clear method and adds an analysis.",
+          "bn": "অন্যের কাজের সারাংশকে মৌলিক গবেষণা বলা। রিভিউ তখনই গবেষণা, যখন তা স্পষ্ট পদ্ধতি মেনে নিজস্ব বিশ্লেষণ যোগ করে।"
+        },
+        {
+          "en": "Deciding the answer first and collecting only evidence that supports it.",
+          "bn": "আগেই উত্তর ঠিক করে কেবল পক্ষের প্রমাণ জোগাড় করা।"
+        },
+        {
+          "en": "Thinking a result is useless because it is negative. A careful negative result can still teach something.",
+          "bn": "ফলাফল নেতিবাচক বলে একে অর্থহীন ভাবা। যত্নসহকারে পাওয়া নেতিবাচক ফলাফলও কিছু শেখায়।"
+        },
+        {
+          "en": "Choosing a question too large for your time, data and computer.",
+          "bn": "নিজের সময়, ডেটা ও কম্পিউটারের তুলনায় অনেক বড় প্রশ্ন বেছে নেওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "I can explain research in my own words.",
+          "bn": "নিজের ভাষায় গবেষণা কী তা বলতে পারি।"
+        },
+        {
+          "en": "My idea is written as a question.",
+          "bn": "আমার ভাবনাটি প্রশ্ন আকারে লিখেছি।"
+        },
+        {
+          "en": "I know what evidence could answer it.",
+          "bn": "কোন প্রমাণে উত্তর মিলতে পারে তা জানি।"
+        },
+        {
+          "en": "I know how I will check whether it has been answered before.",
+          "bn": "আগে কেউ উত্তর দিয়েছেন কি না তা কীভাবে যাচাই করব জানি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Research and experimental development (UNESCO Institute for Statistics)",
+            "bn": "গবেষণা ও পরীক্ষামূলক উন্নয়ন (UNESCO Institute for Statistics)"
+          },
+          "url": "https://uis.unesco.org/node/3079703",
+          "note": {
+            "en": "A short official definition",
+            "bn": "সংক্ষিপ্ত আনুষ্ঠানিক সংজ্ঞা"
+          }
+        },
+        {
+          "label": {
+            "en": "Definitions of research and development (US National Science Foundation)",
+            "bn": "গবেষণা ও উন্নয়নের সংজ্ঞা (US National Science Foundation)"
+          },
+          "url": "https://ncses.nsf.gov/pubs/ncses22209",
+          "note": {
+            "en": "Quotes the OECD Frascati Manual definitions",
+            "bn": "OECD-এর Frascati Manual-এর সংজ্ঞা উদ্ধৃত করা আছে"
+          }
+        },
+        {
+          "label": {
+            "en": "Richard Hamming, \"You and Your Research\" (1986 talk)",
+            "bn": "Richard Hamming, \"You and Your Research\" (১৯৮৬ সালের বক্তৃতা)"
+          },
+          "url": "https://www.cs.virginia.edu/~robins/YouAndYourResearch.html"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-005",
+  "related": [
+    "006-types-of-research",
+    "007-research-life-cycle",
+    "015-research-questions"
+  ],
+  "updated": "2026-11-28"
+}

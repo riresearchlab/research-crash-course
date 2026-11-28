@@ -1,0 +1,257 @@
+{
+  "id": "098-journal-vs-conference",
+  "number": 98,
+  "module": "journals-and-publishing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Journal vs Conference",
+    "bn": "জার্নাল বনাম কনফারেন্স"
+  },
+  "summary": {
+    "en": "How journals and conferences differ and how to choose between them.",
+    "bn": "জার্নাল ও কনফারেন্সের পার্থক্য এবং কোনটি বেছে নেবেন।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A journal publishes articles in volumes or continuously and usually accepts submissions throughout the year. A conference accepts papers for a particular event with a fixed deadline. Both can be peer-reviewed and both can be strong or weak.",
+        "bn": "জার্নাল volume আকারে বা ধারাবাহিকভাবে article প্রকাশ করে এবং সাধারণত সারা বছর জমা নেয়। কনফারেন্স নির্দিষ্ট আয়োজনের জন্য নির্দিষ্ট ডেডলাইনে পেপার নেয়। দুটিই peer-reviewed হতে পারে এবং দুটিই ভালো বা দুর্বল হতে পারে।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Typical differences (individual venues vary)",
+        "bn": "সাধারণ পার্থক্য (venue ভেদে ভিন্ন)"
+      },
+      "headers": [
+        {
+          "en": "Aspect",
+          "bn": "দিক"
+        },
+        {
+          "en": "Journal",
+          "bn": "জার্নাল"
+        },
+        {
+          "en": "Conference",
+          "bn": "কনফারেন্স"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Deadline",
+            "bn": "ডেডলাইন"
+          },
+          {
+            "en": "Often none",
+            "bn": "প্রায়ই নেই"
+          },
+          {
+            "en": "Fixed",
+            "bn": "নির্দিষ্ট"
+          }
+        ],
+        [
+          {
+            "en": "Review",
+            "bn": "রিভিউ"
+          },
+          {
+            "en": "Revision rounds are common",
+            "bn": "কয়েক দফা সংশোধন প্রচলিত"
+          },
+          {
+            "en": "Usually one round, sometimes with rebuttal",
+            "bn": "সাধারণত এক দফা, কখনো rebuttal"
+          }
+        ],
+        [
+          {
+            "en": "Length",
+            "bn": "দৈর্ঘ্য"
+          },
+          {
+            "en": "Often longer",
+            "bn": "প্রায়ই দীর্ঘ"
+          },
+          {
+            "en": "Strict page limit",
+            "bn": "কড়া পৃষ্ঠাসীমা"
+          }
+        ],
+        [
+          {
+            "en": "Presentation",
+            "bn": "উপস্থাপন"
+          },
+          {
+            "en": "Not required",
+            "bn": "দরকার হয় না"
+          },
+          {
+            "en": "Usually required",
+            "bn": "সাধারণত বাধ্যতামূলক"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The choice affects timing, depth, feedback, cost and how your department counts the publication.",
+        "bn": "পছন্দটি সময়, গভীরতা, মতামত, খরচ এবং বিভাগ প্রকাশনাটি কীভাবে গণ্য করবে তার ওপর প্রভাব ফেলে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Ask what your degree or scholarship requires.",
+          "bn": "ডিগ্রি বা scholarship-এর শর্ত জানুন।"
+        },
+        {
+          "en": "Judge how complete the work is.",
+          "bn": "কাজ কতটা সম্পূর্ণ বিচার করুন।"
+        },
+        {
+          "en": "Check where closely related papers appeared.",
+          "bn": "ঘনিষ্ঠ পেপারগুলো কোথায় ছেপেছে দেখুন।"
+        },
+        {
+          "en": "Compare timelines and costs.",
+          "bn": "সময় ও খরচ তুলনা করুন।"
+        },
+        {
+          "en": "If extending a conference paper, follow the journal's rules, cite the earlier paper and describe what is new.",
+          "bn": "কনফারেন্স পেপার বিস্তৃত করলে জার্নালের নিয়ম মানুন, আগেরটি cite করুন ও নতুন কী তা জানান।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Two stages (teaching scenario)",
+        "bn": "দুই ধাপ (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A student presents an early study at a conference. Later the work gains a second dataset, a deeper error analysis and new discussion. The journal submission cites the conference paper and lists these additions.",
+        "bn": "শিক্ষার্থী প্রাথমিক গবেষণা কনফারেন্সে উপস্থাপন করেন। পরে দ্বিতীয় dataset, গভীর error analysis ও নতুন আলোচনা যুক্ত হয়। জার্নাল সাবমিশনে কনফারেন্স পেপার cite করে সংযোজনগুলো তালিকা করা হয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Assuming journals are always better than conferences.",
+          "bn": "জার্নাল সব সময় কনফারেন্সের চেয়ে ভালো ভাবা।"
+        },
+        {
+          "en": "Republishing a conference paper with a new title.",
+          "bn": "নতুন শিরোনামে কনফারেন্স পেপার আবার ছাপানো।"
+        },
+        {
+          "en": "Ignoring departmental requirements.",
+          "bn": "বিভাগের শর্ত উপেক্ষা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Requirements are confirmed.",
+          "bn": "শর্ত নিশ্চিত।"
+        },
+        {
+          "en": "Timeline and cost are compared.",
+          "bn": "সময় ও খরচ তুলনা করেছি।"
+        },
+        {
+          "en": "Earlier versions are disclosed.",
+          "bn": "আগের সংস্করণ জানানো হয়েছে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Choosing the Right Journal",
+            "bn": "সঠিক জার্নাল বাছাই"
+          },
+          "url": "/sections/105-choosing-the-right-journal"
+        },
+        {
+          "label": {
+            "en": "What Is a Conference?",
+            "bn": "কনফারেন্স কী?"
+          },
+          "url": "/sections/084-what-is-a-conference"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-098",
+  "related": [
+    "084-what-is-a-conference",
+    "105-choosing-the-right-journal",
+    "109-peer-review"
+  ],
+  "updated": "2026-11-28"
+}

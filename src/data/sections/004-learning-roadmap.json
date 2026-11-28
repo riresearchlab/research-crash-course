@@ -1,0 +1,310 @@
+{
+  "id": "004-learning-roadmap",
+  "number": 4,
+  "module": "start-here",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Learning Roadmap",
+    "bn": "শেখার রোডম্যাপ"
+  },
+  "summary": {
+    "en": "How to use the roadmap: the order of the modules, where to begin and how to plan your own path.",
+    "bn": "রোডম্যাপ কীভাবে ব্যবহার করবেন: মডিউলগুলোর ক্রম, কোথা থেকে শুরু করবেন এবং নিজের পথ কীভাবে সাজাবেন।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The Learning Roadmap is a page that lists every module and section in the order we suggest. This lesson shows you how to turn that long list into a short plan that fits where you are now.",
+        "bn": "শেখার রোডম্যাপ (Learning Roadmap) এমন একটি পেজ, যেখানে প্রস্তাবিত ক্রমে সব মডিউল ও অংশ সাজানো আছে। এই পাঠে দেখবেন, দীর্ঘ সেই তালিকা থেকে নিজের বর্তমান অবস্থার উপযোগী একটি ছোট পরিকল্পনা কীভাবে বানাবেন।"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Open the Learning Roadmap",
+            "bn": "শেখার রোডম্যাপ খুলুন"
+          },
+          "url": "/roadmap"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "You do not need to read all 148 sections before you begin research. A beginner who knows the route can study what is needed for the next step, apply it, and come back later for the rest.",
+        "bn": "গবেষণা শুরু করার আগে ১৪৮টি অংশের সবগুলো পড়ে ফেলার দরকার নেই। পুরো পথটি জানা থাকলে একজন নতুন গবেষক পরের ধাপের জন্য যতটুকু দরকার ততটুকু পড়ে, কাজে লাগিয়ে, বাকিটা পরে পড়তে পারেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Write one sentence about your situation, for example \"I have a topic but have read very little\".",
+          "bn": "নিজের অবস্থা নিয়ে এক লাইন লিখুন, যেমন \"আমার বিষয় আছে, কিন্তু পড়াশোনা খুব কম হয়েছে\"।"
+        },
+        {
+          "en": "Open the roadmap and find the module that matches your next task.",
+          "bn": "রোডম্যাপ খুলে আপনার পরের কাজের সাথে মেলে এমন মডিউলটি খুঁজুন।"
+        },
+        {
+          "en": "Skim the section titles of the earlier modules and note any idea you do not understand.",
+          "bn": "আগের মডিউলগুলোর অংশের শিরোনামে চোখ বুলিয়ে অচেনা ধারণাগুলো লিখে রাখুন।"
+        },
+        {
+          "en": "Bookmark the sections you will need soon.",
+          "bn": "শিগগিরই দরকার হবে এমন অংশগুলো বুকমার্ক করুন।"
+        },
+        {
+          "en": "Mark each section complete after you have tried its checklist, and check your progress every week.",
+          "bn": "কোনো অংশের চেকলিস্ট কাজে লাগানোর পর সেটিকে সম্পন্ন হিসেবে চিহ্নিত করুন, আর প্রতি সপ্তাহে অগ্রগতি দেখুন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": {
+        "en": "Ethics belongs to every stage",
+        "bn": "নৈতিকতা প্রতিটি ধাপের অংশ"
+      },
+      "text": {
+        "en": "The Research Ethics module appears after Paper Writing in the list, but read its basics before you collect any data.",
+        "bn": "তালিকায় গবেষণা নৈতিকতা (Research Ethics) মডিউলটি পেপার লেখার পরে আছে, তবে কোনো ডেটা সংগ্রহের আগেই এর মূল বিষয়গুলো পড়ে নিন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The table shows where different students might begin. Find the closest row and adjust it with your supervisor.",
+        "bn": "নিচের টেবিলে দেখানো হয়েছে ভিন্ন ভিন্ন অবস্থার শিক্ষার্থী কোথা থেকে শুরু করতে পারেন। সবচেয়ে কাছাকাছি সারিটি বেছে সুপারভাইজারের সাথে আলোচনা করে মানিয়ে নিন।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Where to begin",
+        "bn": "কোথা থেকে শুরু করবেন"
+      },
+      "headers": [
+        {
+          "en": "Your situation",
+          "bn": "আপনার অবস্থা"
+        },
+        {
+          "en": "Begin with",
+          "bn": "শুরু করুন"
+        },
+        {
+          "en": "First thing to produce",
+          "bn": "প্রথমে যা তৈরি করবেন"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "I am new to research",
+            "bn": "গবেষণায় একেবারে নতুন"
+          },
+          {
+            "en": "Start Here",
+            "bn": "শুরু করুন মডিউল"
+          },
+          {
+            "en": "A short self-assessment",
+            "bn": "নিজের দক্ষতার সংক্ষিপ্ত মূল্যায়ন"
+          }
+        ],
+        [
+          {
+            "en": "I have no topic yet",
+            "bn": "এখনো বিষয় ঠিক হয়নি"
+          },
+          {
+            "en": "Topic and Problem",
+            "bn": "বিষয় ও সমস্যা"
+          },
+          {
+            "en": "Three possible topics",
+            "bn": "সম্ভাব্য তিনটি বিষয়"
+          }
+        ],
+        [
+          {
+            "en": "I have a topic but little reading",
+            "bn": "বিষয় আছে, পড়াশোনা কম"
+          },
+          {
+            "en": "Literature Review",
+            "bn": "লিটারেচার রিভিউ"
+          },
+          {
+            "en": "A table comparing related papers",
+            "bn": "সংশ্লিষ্ট পেপারগুলোর তুলনামূলক টেবিল"
+          }
+        ],
+        [
+          {
+            "en": "I have results but no draft",
+            "bn": "ফলাফল আছে, খসড়া নেই"
+          },
+          {
+            "en": "Analysis and Results, then Paper Writing",
+            "bn": "বিশ্লেষণ ও ফলাফল, তারপর পেপার লেখা"
+          },
+          {
+            "en": "Results tables and an outline",
+            "bn": "ফলাফলের টেবিল ও রূপরেখা"
+          }
+        ],
+        [
+          {
+            "en": "My draft is ready",
+            "bn": "খসড়া তৈরি"
+          },
+          {
+            "en": "Research Ethics, then Conferences or Journals",
+            "bn": "গবেষণা নৈতিকতা, তারপর কনফারেন্স বা জার্নাল"
+          },
+          {
+            "en": "A shortlist of venues",
+            "bn": "venue-র (প্রকাশের জায়গা) সংক্ষিপ্ত তালিকা"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Treating the order as fixed. Research often returns to an earlier step.",
+          "bn": "ক্রমটিকে অপরিবর্তনীয় ভাবা। গবেষণায় প্রায়ই আগের ধাপে ফিরতে হয়।"
+        },
+        {
+          "en": "Planning many modules at once and finishing none.",
+          "bn": "একসাথে অনেক মডিউলের পরিকল্পনা করে কোনোটিই শেষ না করা।"
+        },
+        {
+          "en": "Marking a section complete after only reading it, without trying anything.",
+          "bn": "কিছু প্রয়োগ না করে শুধু পড়েই অংশটিকে সম্পন্ন ধরে নেওয়া।"
+        },
+        {
+          "en": "Assuming a bookmark or progress mark will appear on another device. It stays in this browser.",
+          "bn": "বুকমার্ক বা অগ্রগতি অন্য ডিভাইসেও দেখা যাবে ভাবা। এগুলো শুধু এই ব্রাউজারেই থাকে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "I have written one sentence about my current situation.",
+          "bn": "নিজের বর্তমান অবস্থা নিয়ে এক লাইন লিখেছি।"
+        },
+        {
+          "en": "I have chosen the module I will study first.",
+          "bn": "প্রথমে কোন মডিউল পড়ব তা ঠিক করেছি।"
+        },
+        {
+          "en": "I have decided what I will produce from it.",
+          "bn": "সেটি পড়ে কী তৈরি করব তা ঠিক করেছি।"
+        },
+        {
+          "en": "I have set a day each week to review my progress.",
+          "bn": "প্রতি সপ্তাহে অগ্রগতি দেখার একটি দিন ঠিক করেছি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Your progress",
+            "bn": "আপনার অগ্রগতি"
+          },
+          "url": "/progress"
+        },
+        {
+          "label": {
+            "en": "Research Life Cycle",
+            "bn": "গবেষণার ধাপচক্র"
+          },
+          "url": "/sections/007-research-life-cycle"
+        },
+        {
+          "label": {
+            "en": "S. Keshav, \"How to Read a Paper\"",
+            "bn": "S. Keshav, \"How to Read a Paper\""
+          },
+          "url": "https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf",
+          "note": {
+            "en": "A three-pass reading method",
+            "bn": "তিন ধাপে পেপার পড়ার পদ্ধতি"
+          }
+        }
+      ]
+    }
+  ],
+  "quizId": "q-004",
+  "related": [
+    "003-course-overview",
+    "007-research-life-cycle",
+    "008-skills-self-assessment"
+  ],
+  "updated": "2026-11-28"
+}

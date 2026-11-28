@@ -1,0 +1,79 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "research.schema.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1
+      },
+      "authors": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "year": {
+        "type": "integer",
+        "minimum": 1900,
+        "maximum": 2100
+      },
+      "venue": {
+        "type": "string"
+      },
+      "url": {
+        "type": "string",
+        "pattern": "^(https?://\\S+)?$"
+      },
+      "doi": {
+        "type": "string"
+      },
+      "problem": {
+        "$ref": "common.schema.json#/definitions/text"
+      },
+      "method": {
+        "$ref": "common.schema.json#/definitions/text"
+      },
+      "findings": {
+        "$ref": "common.schema.json#/definitions/text"
+      },
+      "limitations": {
+        "$ref": "common.schema.json#/definitions/text"
+      },
+      "researchGap": {
+        "$ref": "common.schema.json#/definitions/text"
+      },
+      "verified": {
+        "type": "boolean"
+      },
+      "lastChecked": {
+        "type": "string",
+        "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+      }
+    },
+    "required": [
+      "id",
+      "title",
+      "authors",
+      "year",
+      "venue",
+      "url",
+      "doi",
+      "problem",
+      "method",
+      "findings",
+      "limitations",
+      "researchGap",
+      "verified",
+      "lastChecked"
+    ],
+    "additionalProperties": false
+  }
+}

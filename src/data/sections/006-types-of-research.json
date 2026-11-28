@@ -1,0 +1,334 @@
+{
+  "id": "006-types-of-research",
+  "number": 6,
+  "module": "start-here",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Types of Research",
+    "bn": "গবেষণার ধরন"
+  },
+  "summary": {
+    "en": "Common ways to describe research: by its purpose, by the kind of data, and by the approach used in computer science.",
+    "bn": "গবেষণাকে বর্ণনা করার প্রচলিত উপায়: উদ্দেশ্য অনুযায়ী, ডেটার ধরন অনুযায়ী এবং কম্পিউটার সায়েন্সে ব্যবহৃত কৌশল অনুযায়ী।"
+  },
+  "level": "beginner",
+  "readingMinutes": 8,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The same study can be described in more than one way. It helps to ask three separate questions: Why is it done? What kind of evidence does it use? How is the evidence produced?",
+        "bn": "একই গবেষণাকে একাধিকভাবে বর্ণনা করা যায়। তিনটি আলাদা প্রশ্ন করলে সুবিধা হয়: কেন করা হচ্ছে? কী ধরনের প্রমাণ ব্যবহার করা হচ্ছে? প্রমাণ কীভাবে তৈরি হচ্ছে?"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "By purpose (Frascati Manual)",
+        "bn": "উদ্দেশ্য অনুযায়ী (Frascati Manual)"
+      },
+      "headers": [
+        {
+          "en": "Type",
+          "bn": "ধরন"
+        },
+        {
+          "en": "Aim",
+          "bn": "লক্ষ্য"
+        },
+        {
+          "en": "Computer science illustration",
+          "bn": "কম্পিউটার সায়েন্সের উদাহরণ"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Basic research",
+            "bn": "মৌলিক গবেষণা (Basic research)"
+          },
+          {
+            "en": "New knowledge about foundations, without a particular use in view",
+            "bn": "নির্দিষ্ট ব্যবহারের কথা না ভেবে ভিত্তিমূলক নতুন জ্ঞান"
+          },
+          {
+            "en": "Studying the theoretical limits of an algorithm",
+            "bn": "কোনো অ্যালগরিদমের তাত্ত্বিক সীমা নিয়ে অনুসন্ধান"
+          }
+        ],
+        [
+          {
+            "en": "Applied research",
+            "bn": "ফলিত গবেষণা (Applied research)"
+          },
+          {
+            "en": "New knowledge directed at a practical aim",
+            "bn": "বাস্তব কোনো লক্ষ্যকে সামনে রেখে নতুন জ্ঞান"
+          },
+          {
+            "en": "Finding how to detect disease from low-quality leaf photos",
+            "bn": "কম মানের পাতার ছবি থেকে রোগ শনাক্তের উপায় খোঁজা"
+          }
+        ],
+        [
+          {
+            "en": "Experimental development",
+            "bn": "পরীক্ষামূলক উন্নয়ন (Experimental development)"
+          },
+          {
+            "en": "Using existing knowledge to create or improve a product or process",
+            "bn": "জানা জ্ঞান কাজে লাগিয়ে পণ্য বা প্রক্রিয়া তৈরি বা উন্নত করা"
+          },
+          {
+            "en": "Building and testing a new offline version of such a detector",
+            "bn": "এমন শনাক্তকারীর নতুন অফলাইন সংস্করণ তৈরি ও পরীক্ষা"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "By kind of evidence",
+        "bn": "প্রমাণের ধরন অনুযায়ী"
+      },
+      "headers": [
+        {
+          "en": "Approach",
+          "bn": "পদ্ধতি"
+        },
+        {
+          "en": "Evidence",
+          "bn": "প্রমাণ"
+        },
+        {
+          "en": "Example question",
+          "bn": "উদাহরণ প্রশ্ন"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Quantitative",
+            "bn": "পরিমাণগত (Quantitative)"
+          },
+          {
+            "en": "Numbers and measurements",
+            "bn": "সংখ্যা ও পরিমাপ"
+          },
+          {
+            "en": "How much faster is method A than method B?",
+            "bn": "B-র চেয়ে A পদ্ধতি কতটা দ্রুত?"
+          }
+        ],
+        [
+          {
+            "en": "Qualitative",
+            "bn": "গুণগত (Qualitative)"
+          },
+          {
+            "en": "Words, observations and interviews",
+            "bn": "কথা, পর্যবেক্ষণ ও সাক্ষাৎকার"
+          },
+          {
+            "en": "Why do students stop using a learning tool?",
+            "bn": "শিক্ষার্থীরা কেন একটি শেখার টুল ব্যবহার বন্ধ করে?"
+          }
+        ],
+        [
+          {
+            "en": "Mixed methods",
+            "bn": "মিশ্র পদ্ধতি (Mixed methods)"
+          },
+          {
+            "en": "Both, combined on purpose",
+            "bn": "দুটোই, পরিকল্পিতভাবে একসাথে"
+          },
+          {
+            "en": "How often do they stop, and why?",
+            "bn": "কত ঘনঘন বন্ধ করে, এবং কেন?"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Computer science papers are also often described by their main approach: experimental (comparing methods on data), design and build (proposing a system and evaluating it), theoretical (definitions and proofs), survey or systematic review (analysing published work by a stated method), and user study or case study (examining people or a real setting). One paper may combine several.",
+        "bn": "কম্পিউটার সায়েন্সের পেপারকে অনেক সময় মূল কৌশল দিয়েও চেনা হয়: পরীক্ষণভিত্তিক (ডেটার ওপর পদ্ধতির তুলনা), নকশা ও নির্মাণ (সিস্টেম প্রস্তাব করে মূল্যায়ন), তাত্ত্বিক (সংজ্ঞা ও প্রমাণ), সার্ভে বা সিস্টেমেটিক রিভিউ (ঘোষিত পদ্ধতিতে প্রকাশিত কাজ বিশ্লেষণ), এবং ব্যবহারকারী সমীক্ষা বা কেস স্টাডি (মানুষ বা বাস্তব পরিবেশ পর্যবেক্ষণ)। একটি পেপারে একাধিক কৌশল থাকতে পারে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The type of study affects your question, data, time, ethics approval and the way reviewers judge the work. Naming it early prevents a mismatch, such as asking why people behave in some way and collecting only speed measurements.",
+        "bn": "গবেষণার ধরনের ওপর প্রশ্ন, ডেটা, সময়, নৈতিক অনুমোদন এবং রিভিউয়ারের বিচারের মানদণ্ড নির্ভর করে। শুরুতেই ধরন ঠিক করলে অমিল এড়ানো যায়, যেমন মানুষ কেন কোনো আচরণ করে তা জানতে চেয়ে শুধু গতির পরিমাপ নেওয়া।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Write your research question.",
+          "bn": "আপনার গবেষণা প্রশ্নটি লিখুন।"
+        },
+        {
+          "en": "Decide its purpose: basic, applied or experimental development.",
+          "bn": "উদ্দেশ্য ঠিক করুন: মৌলিক, ফলিত নাকি পরীক্ষামূলক উন্নয়ন।"
+        },
+        {
+          "en": "Underline the words that show what evidence is needed, such as \"how much\", \"why\" or \"is it always true\".",
+          "bn": "কী প্রমাণ লাগবে তা বোঝায় এমন শব্দের নিচে দাগ দিন, যেমন \"কতটা\", \"কেন\" বা \"সব সময় সত্য কি\"।"
+        },
+        {
+          "en": "Choose the main approach and check that you can carry it out with your time and resources.",
+          "bn": "মূল কৌশল বাছুন এবং সময় ও সামর্থ্যে তা সম্ভব কি না যাচাই করুন।"
+        },
+        {
+          "en": "Read two or three papers that use the same approach to see what they report.",
+          "bn": "একই কৌশলের দুই-তিনটি পেপার পড়ে দেখুন তারা কী কী উল্লেখ করেছে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "One topic, three studies (teaching scenario)",
+        "bn": "এক বিষয়, তিন গবেষণা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Topic: code review by students. A quantitative study could compare the number of defects found with and without a checklist. A qualitative study could interview students about what they find difficult. A systematic review could collect and analyse published studies on teaching code review using stated search terms and selection rules.",
+        "bn": "বিষয়: শিক্ষার্থীদের code review। পরিমাণগত গবেষণায় চেকলিস্টসহ ও চেকলিস্ট ছাড়া কতগুলো ত্রুটি ধরা পড়ে তা তুলনা করা যায়। গুণগত গবেষণায় সাক্ষাৎকার নিয়ে জানা যায় কোথায় তাদের কষ্ট হয়। সিস্টেমেটিক রিভিউয়ে ঘোষিত সার্চ-শব্দ ও বাছাই-নিয়ম মেনে code review শেখানো নিয়ে প্রকাশিত গবেষণা সংগ্রহ ও বিশ্লেষণ করা যায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Choosing a method because it is popular, then searching for a question.",
+          "bn": "জনপ্রিয় বলে আগে পদ্ধতি বেছে পরে প্রশ্ন খোঁজা।"
+        },
+        {
+          "en": "Calling any list of paper summaries a systematic review.",
+          "bn": "পেপারের সারাংশের যেকোনো তালিকাকে সিস্টেমেটিক রিভিউ বলা।"
+        },
+        {
+          "en": "Thinking applied research is less serious than basic research.",
+          "bn": "ফলিত গবেষণাকে মৌলিক গবেষণার চেয়ে কম গুরুত্বপূর্ণ ভাবা।"
+        },
+        {
+          "en": "Assuming one study can only have one label.",
+          "bn": "একটি গবেষণার কেবল একটিই পরিচয় থাকতে পারে ভাবা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "I have named the purpose of my study.",
+          "bn": "গবেষণার উদ্দেশ্য ঠিক করেছি।"
+        },
+        {
+          "en": "I know what kind of evidence I need.",
+          "bn": "কী ধরনের প্রমাণ দরকার তা জানি।"
+        },
+        {
+          "en": "My approach matches my question.",
+          "bn": "আমার কৌশল প্রশ্নের সাথে মানানসই।"
+        },
+        {
+          "en": "I have checked whether human participants are involved.",
+          "bn": "মানুষ অংশগ্রহণকারী আছে কি না যাচাই করেছি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Definitions of research and development (US National Science Foundation)",
+            "bn": "গবেষণা ও উন্নয়নের সংজ্ঞা (US National Science Foundation)"
+          },
+          "url": "https://ncses.nsf.gov/pubs/ncses22209",
+          "note": {
+            "en": "Quotes the OECD Frascati Manual definitions",
+            "bn": "OECD-এর Frascati Manual-এর সংজ্ঞা উদ্ধৃত করা আছে"
+          }
+        },
+        {
+          "label": {
+            "en": "Research Design",
+            "bn": "গবেষণা নকশা"
+          },
+          "url": "/sections/033-research-design"
+        },
+        {
+          "label": {
+            "en": "Mixed Methods",
+            "bn": "মিশ্র পদ্ধতি"
+          },
+          "url": "/sections/036-mixed-methods"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-006",
+  "related": [
+    "005-what-is-research",
+    "033-research-design",
+    "022-narrative-scoping-and-systematic-reviews"
+  ],
+  "updated": "2026-11-28"
+}

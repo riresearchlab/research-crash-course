@@ -1,0 +1,81 @@
+{
+  "id": "q-114",
+  "sectionId": "114-orcid",
+  "questions": [
+    {
+      "question": {
+        "en": "What is an ORCID iD for?",
+        "bn": "ORCID iD কী কাজে?"
+      },
+      "options": [
+        {
+          "en": "Identifying a researcher persistently",
+          "bn": "গবেষককে স্থায়ীভাবে চিহ্নিত করা"
+        },
+        {
+          "en": "Ranking journals",
+          "bn": "জার্নাল র‍্যাঙ্ক"
+        },
+        {
+          "en": "Detecting plagiarism",
+          "bn": "plagiarism ধরা"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "It identifies people, not quality.",
+        "bn": "এটি ব্যক্তি চেনায়, মান নয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which email setup is safer?",
+        "bn": "কোন ইমেইল ব্যবস্থা নিরাপদ?"
+      },
+      "options": [
+        {
+          "en": "Only a temporary one",
+          "bn": "শুধু অস্থায়ী"
+        },
+        {
+          "en": "A friend's email",
+          "bn": "বন্ধুর ইমেইল"
+        },
+        {
+          "en": "A lasting personal email plus the institutional one",
+          "bn": "স্থায়ী ব্যক্তিগত ও প্রাতিষ্ঠানিক দুটোই"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "You keep access after changing institutions.",
+        "bn": "প্রতিষ্ঠান বদলালেও প্রবেশ থাকে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Before adding a paper, what should you confirm?",
+        "bn": "পেপার যোগের আগে কী নিশ্চিত করবেন?"
+      },
+      "options": [
+        {
+          "en": "That it is popular",
+          "bn": "সেটি জনপ্রিয়"
+        },
+        {
+          "en": "That it is really yours",
+          "bn": "সেটি সত্যিই আপনার"
+        },
+        {
+          "en": "That it is short",
+          "bn": "সেটি ছোট"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Wrong attribution misleads readers.",
+        "bn": "ভুল স্বীকৃতি পাঠককে বিভ্রান্ত করে।"
+      }
+    }
+  ]
+}

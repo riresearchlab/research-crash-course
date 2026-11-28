@@ -1,0 +1,81 @@
+{
+  "id": "q-089",
+  "sectionId": "089-top-software-hci-and-database-conferences",
+  "questions": [
+    {
+      "question": {
+        "en": "What does HCI mainly study?",
+        "bn": "HCI মূলত কী নিয়ে?"
+      },
+      "options": [
+        {
+          "en": "Only chip design",
+          "bn": "শুধু chip design"
+        },
+        {
+          "en": "Only number theory",
+          "bn": "শুধু সংখ্যাতত্ত্ব"
+        },
+        {
+          "en": "People and their use of technology",
+          "bn": "মানুষ ও তাদের প্রযুক্তি ব্যবহার"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "The human side is central.",
+        "bn": "মানবিক দিকটিই কেন্দ্রে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What is essential before a user study?",
+        "bn": "user study-র আগে অপরিহার্য কী?"
+      },
+      "options": [
+        {
+          "en": "A conference badge",
+          "bn": "কনফারেন্স ব্যাজ"
+        },
+        {
+          "en": "Consent and any required approval",
+          "bn": "সম্মতি ও প্রয়োজনীয় অনুমোদন"
+        },
+        {
+          "en": "A paid advertisement",
+          "bn": "টাকার বিজ্ঞাপন"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Participants must be protected.",
+        "bn": "অংশগ্রহণকারীর সুরক্ষা চাই।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should a repository mining paper document?",
+        "bn": "repository mining পেপারে কী নথিভুক্ত করবেন?"
+      },
+      "options": [
+        {
+          "en": "How projects were selected and filtered",
+          "bn": "প্রকল্প বাছাই ও filter-এর নিয়ম"
+        },
+        {
+          "en": "The author's favourite colour",
+          "bn": "লেখকের প্রিয় রং"
+        },
+        {
+          "en": "Nothing about data",
+          "bn": "ডেটা নিয়ে কিছু না"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Selection rules affect what the results mean.",
+        "bn": "বাছাই নিয়ম ফলের অর্থ বদলে দেয়।"
+      }
+    }
+  ]
+}

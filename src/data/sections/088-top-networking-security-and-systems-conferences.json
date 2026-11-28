@@ -1,0 +1,202 @@
+{
+  "id": "088-top-networking-security-and-systems-conferences",
+  "number": 88,
+  "module": "conferences",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Top Networking, Security and Systems Conferences",
+    "bn": "শীর্ষ Networking, Security ও Systems কনফারেন্স"
+  },
+  "summary": {
+    "en": "Selected conferences in networking, security and systems, and what their reviewers tend to expect.",
+    "bn": "networking, security ও systems-এর বাছাই করা কনফারেন্স এবং রিভিউয়ারদের প্রত্যাশা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Networking research studies communication between systems, security research studies protection against misuse, and systems research builds and evaluates software platforms. The selection below shows the ICORE rank, source and check date.",
+        "bn": "Networking গবেষণা সিস্টেমের যোগাযোগ, security অপব্যবহার থেকে সুরক্ষা এবং systems সফটওয়্যার প্ল্যাটফর্ম নির্মাণ ও মূল্যায়ন নিয়ে। নিচের বাছাইয়ে ICORE র‍্যাঙ্ক, উৎস ও যাচাই-তারিখ আছে।"
+      }
+    },
+    {
+      "type": "venues",
+      "list": "conferences",
+      "field": "Networking, Security and Systems"
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "These areas often expect a working prototype, careful measurement and, in security, responsible handling of vulnerabilities.",
+        "bn": "এসব ক্ষেত্রে প্রায়ই কার্যকর prototype, সতর্ক পরিমাপ এবং security-তে দায়িত্বশীল vulnerability ব্যবস্থাপনা প্রত্যাশিত।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Match your contribution: measurement, system, attack, defence or analysis.",
+          "bn": "অবদানের ধরন মেলান: measurement, system, attack, defence বা analysis।"
+        },
+        {
+          "en": "Read how recent papers describe the testbed and threats.",
+          "bn": "সাম্প্রতিক পেপারে testbed ও threat কীভাবে লেখা হয়েছে পড়ুন।"
+        },
+        {
+          "en": "Plan ethics and disclosure before testing real systems.",
+          "bn": "আসল সিস্টেম পরীক্ষার আগে ethics ও disclosure পরিকল্পনা করুন।"
+        },
+        {
+          "en": "Check whether artifact evaluation is offered.",
+          "bn": "artifact evaluation আছে কি না দেখুন।"
+        },
+        {
+          "en": "Look for co-located workshops for smaller studies.",
+          "bn": "ছোট গবেষণার জন্য সংযুক্ত workshop খুঁজুন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": {
+        "en": "Test only with permission",
+        "bn": "অনুমতি ছাড়া পরীক্ষা নয়"
+      },
+      "text": {
+        "en": "Never scan or attack systems you are not authorised to test. Use your own lab setup and follow responsible disclosure.",
+        "bn": "অনুমতি নেই এমন সিস্টেম scan বা আক্রমণ করবেন না। নিজের lab setup ব্যবহার করুন ও responsible disclosure মানুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A contained experiment (teaching scenario)",
+        "bn": "নিয়ন্ত্রিত পরীক্ষা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "To study a detection method, a student builds virtual machines on an isolated network, records the configuration and states in the paper that no outside system was touched.",
+        "bn": "একটি detection পদ্ধতি পরীক্ষায় শিক্ষার্থী বিচ্ছিন্ন network-এ virtual machine বানান, configuration লিখে রাখেন এবং পেপারে জানান বাইরের কোনো সিস্টেম স্পর্শ করা হয়নি।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Evaluating only in an unrealistically easy setup.",
+          "bn": "অবাস্তব সহজ setup-এ শুধু মূল্যায়ন।"
+        },
+        {
+          "en": "Omitting the threat model.",
+          "bn": "threat model বাদ দেওয়া।"
+        },
+        {
+          "en": "Disclosing a vulnerability publicly before the owner can respond.",
+          "bn": "মালিক সাড়া দেওয়ার আগেই vulnerability প্রকাশ।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Setup and assumptions are described.",
+          "bn": "setup ও অনুমান বর্ণিত।"
+        },
+        {
+          "en": "Permission and ethics are settled.",
+          "bn": "অনুমতি ও ethics নিশ্চিত।"
+        },
+        {
+          "en": "Venue scope fits the contribution.",
+          "bn": "venue-র scope অবদানের সাথে মেলে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "USENIX Security Symposium record on DBLP",
+            "bn": "DBLP-তে USENIX Security Symposium"
+          },
+          "url": "https://dblp.org/db/conf/uss/"
+        },
+        {
+          "label": {
+            "en": "ICORE conference rankings portal",
+            "bn": "ICORE কনফারেন্স র‍্যাঙ্কিং portal"
+          },
+          "url": "https://portal.core.edu.au/conf-ranks/"
+        },
+        {
+          "label": {
+            "en": "Authorship and Author Order",
+            "bn": "লেখকস্বত্ব (Authorship) ও লেখকের ক্রম"
+          },
+          "url": "/sections/080-authorship-and-author-order"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-088",
+  "related": [
+    "087-top-nlp-and-computer-vision-conferences",
+    "089-top-software-hci-and-database-conferences",
+    "085-conference-rankings-core"
+  ],
+  "updated": "2026-11-28"
+}

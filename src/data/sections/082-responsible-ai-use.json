@@ -1,0 +1,209 @@
+{
+  "id": "082-responsible-ai-use",
+  "number": 82,
+  "module": "research-ethics",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Responsible AI Use",
+    "bn": "দায়িত্বশীলভাবে AI ব্যবহার"
+  },
+  "summary": {
+    "en": "Using AI tools in research honestly: disclosure, checking, privacy and responsibility.",
+    "bn": "গবেষণায় AI টুলের সৎ ব্যবহার: ঘোষণা, যাচাই, গোপনীয়তা ও দায়িত্ব।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "AI tools can help with language, code and ideas, but they can also produce false statements and invented references. The human authors remain responsible for everything submitted.",
+        "bn": "AI টুল ভাষা, কোড ও ভাবনায় সাহায্য করতে পারে, আবার মিথ্যা তথ্য ও ভুয়া রেফারেন্সও বানাতে পারে। জমা দেওয়া সবকিছুর দায় মানুষ-লেখকের।"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "COPE states that AI tools cannot be authors and that their use must be disclosed. IEEE requires AI-generated content in a submitted article to be disclosed in the acknowledgments, identifying the system, the sections and the level of use. Rules differ and change, so read the current policy.",
+        "bn": "COPE-এর মতে AI টুল লেখক হতে পারে না এবং ব্যবহার জানাতে হবে। IEEE চায় জমা দেওয়া আর্টিকেলে AI-তৈরি বিষয় acknowledgments-এ জানাতে হবে, কোন সিস্টেম, কোন অংশ ও কতটা ব্যবহার সহ। নিয়ম ভিন্ন ও পরিবর্তনশীল, তাই বর্তমান নীতি পড়ুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Undisclosed or unchecked use can introduce errors, expose confidential data and breach policy.",
+        "bn": "গোপন বা অযাচাইকৃত ব্যবহার ভুল ঢোকাতে, গোপন ডেটা ফাঁস ও নীতিভঙ্গ করতে পারে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Read the rules of your university, course and venue.",
+          "bn": "বিশ্ববিদ্যালয়, কোর্স ও venue-র নিয়ম পড়ুন।"
+        },
+        {
+          "en": "Decide what the tool may do and what you will do yourself.",
+          "bn": "টুল কী করবে আর আপনি কী করবেন ঠিক করুন।"
+        },
+        {
+          "en": "Do not upload private data or manuscripts you are reviewing.",
+          "bn": "ব্যক্তিগত ডেটা বা রিভিউয়ে থাকা পাণ্ডুলিপি upload করবেন না।"
+        },
+        {
+          "en": "Verify facts, code and every reference at the source.",
+          "bn": "তথ্য, কোড ও প্রতিটি রেফারেন্স মূল উৎসে যাচাই করুন।"
+        },
+        {
+          "en": "Record the tool, version, date and purpose.",
+          "bn": "টুল, version, তারিখ ও উদ্দেশ্য লিখে রাখুন।"
+        },
+        {
+          "en": "Disclose as required.",
+          "bn": "নিয়ম অনুযায়ী ঘোষণা করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Disclosure with placeholders",
+        "bn": "স্থানধারকসহ ঘোষণা"
+      },
+      "text": {
+        "en": "Follow the exact wording and location your venue asks for.",
+        "bn": "venue যে ভাষা ও জায়গা চায় সেটিই মানুন।"
+      }
+    },
+    {
+      "type": "code",
+      "language": "text",
+      "code": "We used [tool name, version] to [task] in [sections].\nThe authors checked and edited the output and take\nfull responsibility for the content.",
+      "caption": {
+        "en": "Adapt to the venue's policy",
+        "bn": "venue-র নীতি অনুযায়ী বদলান"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Citing references suggested by a chatbot without opening them.",
+          "bn": "না খুলেই chatbot-এর দেওয়া রেফারেন্স সাইট।"
+        },
+        {
+          "en": "Presenting generated data as measured.",
+          "bn": "তৈরি করা ডেটা মাপা বলে দেখানো।"
+        },
+        {
+          "en": "Pasting a manuscript under review into a public AI service.",
+          "bn": "রিভিউয়ের পাণ্ডুলিপি পাবলিক AI সেবায় দেওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Policy was checked.",
+          "bn": "নীতি যাচাই করেছি।"
+        },
+        {
+          "en": "Outputs were verified.",
+          "bn": "ফলাফল যাচাই করেছি।"
+        },
+        {
+          "en": "No confidential data were shared.",
+          "bn": "গোপন ডেটা দিইনি।"
+        },
+        {
+          "en": "Use is disclosed.",
+          "bn": "ব্যবহার জানিয়েছি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "COPE position on authorship and AI tools",
+            "bn": "authorship ও AI টুল বিষয়ে COPE-এর অবস্থান"
+          },
+          "url": "https://publicationethics.org/node/56046"
+        },
+        {
+          "label": {
+            "en": "IEEE author guidelines on AI-generated text",
+            "bn": "AI-তৈরি লেখা নিয়ে IEEE-র নির্দেশিকা"
+          },
+          "url": "https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/"
+        },
+        {
+          "label": {
+            "en": "AI Tools for Research",
+            "bn": "গবেষণার জন্য AI টুল"
+          },
+          "url": "/sections/127-ai-tools-for-research"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-082",
+  "related": [
+    "127-ai-tools-for-research",
+    "080-authorship-and-author-order",
+    "076-plagiarism"
+  ],
+  "updated": "2026-11-28"
+}

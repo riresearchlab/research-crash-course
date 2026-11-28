@@ -1,0 +1,81 @@
+{
+  "id": "q-055",
+  "sectionId": "055-designing-tables",
+  "questions": [
+    {
+      "question": {
+        "en": "When is a table especially useful?",
+        "bn": "টেবিল বিশেষভাবে কখন কাজে লাগে?"
+      },
+      "options": [
+        {
+          "en": "To show a photograph",
+          "bn": "ছবি দেখাতে"
+        },
+        {
+          "en": "When readers need exact values",
+          "bn": "পাঠকের সুনির্দিষ্ট মান দরকার হলে"
+        },
+        {
+          "en": "To tell a long story",
+          "bn": "লম্বা গল্প বলতে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Tables present precise comparable values.",
+        "bn": "টেবিল সুনির্দিষ্ট তুলনাযোগ্য মান দেয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Where should units normally appear?",
+        "bn": "একক সাধারণত কোথায়?"
+      },
+      "options": [
+        {
+          "en": "In the headings",
+          "bn": "শিরোনামে"
+        },
+        {
+          "en": "Nowhere",
+          "bn": "কোথাও না"
+        },
+        {
+          "en": "Only in the reference list",
+          "bn": "শুধু রেফারেন্স তালিকায়"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Readers need them beside the values.",
+        "bn": "মানের সাথেই একক দরকার।"
+      }
+    },
+    {
+      "question": {
+        "en": "What does \"± SD\" help show?",
+        "bn": "\"± SD\" কী দেখায়?"
+      },
+      "options": [
+        {
+          "en": "The page number",
+          "bn": "পৃষ্ঠা নম্বর"
+        },
+        {
+          "en": "The licence",
+          "bn": "licence"
+        },
+        {
+          "en": "Variation across runs or observations",
+          "bn": "run বা পর্যবেক্ষণভেদে ভিন্নতা"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "SD means standard deviation, which must be defined.",
+        "bn": "SD মানে standard deviation, যা সংজ্ঞায়িত করতে হয়।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "q-092",
+  "sectionId": "092-cmt-easychair-and-openreview",
+  "questions": [
+    {
+      "question": {
+        "en": "Who decides which submission system is used?",
+        "bn": "কোন submission system হবে কে ঠিক করে?"
+      },
+      "options": [
+        {
+          "en": "Each author",
+          "bn": "প্রত্যেক লেখক"
+        },
+        {
+          "en": "The library",
+          "bn": "লাইব্রেরি"
+        },
+        {
+          "en": "The conference",
+          "bn": "কনফারেন্স"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Follow the link in the call.",
+        "bn": "call-এর লিংক অনুসরণ করুন।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should you do right after uploading?",
+        "bn": "upload-এর পরেই কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Delete your local copy",
+          "bn": "নিজের কপি মুছে ফেলা"
+        },
+        {
+          "en": "Download the file and verify it",
+          "bn": "ফাইল download করে যাচাই"
+        },
+        {
+          "en": "Submit it elsewhere too",
+          "bn": "অন্যত্রও জমা"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "This catches wrong or broken uploads.",
+        "bn": "এতে ভুল বা নষ্ট ফাইল ধরা পড়ে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why create an OpenReview profile early?",
+        "bn": "OpenReview profile আগে কেন?"
+      },
+      "options": [
+        {
+          "en": "Activation can take time",
+          "bn": "সক্রিয় হতে সময় লাগতে পারে"
+        },
+        {
+          "en": "It raises your score",
+          "bn": "নম্বর বাড়ে"
+        },
+        {
+          "en": "It removes review",
+          "bn": "রিভিউ লাগে না"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Waiting until the deadline is risky.",
+        "bn": "শেষ মুহূর্তের অপেক্ষা ঝুঁকিপূর্ণ।"
+      }
+    }
+  ]
+}

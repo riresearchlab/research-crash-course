@@ -1,0 +1,205 @@
+{
+  "id": "032-reference-managers",
+  "number": 32,
+  "module": "literature-review",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Reference Managers",
+    "bn": "রেফারেন্স ম্যানেজার"
+  },
+  "summary": {
+    "en": "Using a reference manager to collect papers, keep correct details and create citations.",
+    "bn": "reference manager দিয়ে পেপার সংগ্রহ, সঠিক তথ্য রাখা ও সাইটেশন তৈরি।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A reference manager stores bibliographic details and files, organises them and inserts citations and reference lists into documents. Zotero, Mendeley and JabRef are examples; check current features and terms before choosing.",
+        "bn": "reference manager bibliography তথ্য ও ফাইল রাখে, সাজায় এবং নথিতে সাইটেশন ও রেফারেন্স তালিকা বসায়। Zotero, Mendeley ও JabRef এর উদাহরণ; বেছে নেওয়ার আগে বর্তমান সুবিধা ও শর্ত দেখুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "It saves retyping and reduces missing or inconsistent references. Imported details can still be wrong.",
+        "bn": "বারবার টাইপ বাঁচে এবং বাদ পড়া বা অসংগত রেফারেন্স কমে। তবে import করা তথ্যেও ভুল থাকতে পারে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Choose one tool that works with your writing software.",
+          "bn": "লেখার সফটওয়্যারের সাথে চলে এমন একটি টুল বাছুন।"
+        },
+        {
+          "en": "Create a folder for the project and a few tags.",
+          "bn": "প্রজেক্টের একটি ফোল্ডার ও কয়েকটি tag বানান।"
+        },
+        {
+          "en": "Import from DOI or database export instead of typing.",
+          "bn": "টাইপ না করে DOI বা ডেটাবেজ export থেকে আনুন।"
+        },
+        {
+          "en": "Check authors, title, venue, year, pages and DOI against the publisher.",
+          "bn": "লেখক, শিরোনাম, venue, সাল, পৃষ্ঠা ও DOI প্রকাশকের সাথে মেলান।"
+        },
+        {
+          "en": "Merge duplicates, back up the library and cite through the tool.",
+          "bn": "duplicate মেলান, backup রাখুন এবং টুল দিয়েই সাইট করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A BibTeX entry (placeholder values)",
+        "bn": "BibTeX entry (স্থানধারক মান)"
+      },
+      "text": {
+        "en": "LaTeX users often keep references in a .bib file. Replace every placeholder with checked details.",
+        "bn": "LaTeX ব্যবহারকারীরা সাধারণত .bib ফাইলে রেফারেন্স রাখেন। প্রতিটি স্থানধারক যাচাই করা তথ্য দিয়ে বদলান।"
+      }
+    },
+    {
+      "type": "code",
+      "language": "bibtex",
+      "code": "@inproceedings{shortkey,\n  author    = {FamilyName, GivenName and FamilyName, GivenName},\n  title     = {Title of the Paper},\n  booktitle = {Name of the Conference},\n  year      = {YEAR},\n  doi       = {DOI-from-publisher}\n}",
+      "caption": {
+        "en": "Placeholder entry, not a real paper",
+        "bn": "স্থানধারক entry, আসল পেপার নয়"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Trusting automatic metadata without checking.",
+          "bn": "না দেখে স্বয়ংক্রিয় তথ্য বিশ্বাস।"
+        },
+        {
+          "en": "Editing the reference list by hand after generating it.",
+          "bn": "তৈরি হওয়ার পর হাতে তালিকা বদলানো, পরে মুছে যায়।"
+        },
+        {
+          "en": "Keeping the only copy on one device.",
+          "bn": "একমাত্র কপি এক ডিভাইসে রাখা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Every entry has been checked.",
+          "bn": "প্রতিটি entry যাচাই করা।"
+        },
+        {
+          "en": "Duplicates are merged.",
+          "bn": "duplicate মেলানো।"
+        },
+        {
+          "en": "The citation style matches the venue.",
+          "bn": "citation style venue-র সাথে মেলে।"
+        },
+        {
+          "en": "A backup exists.",
+          "bn": "backup আছে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Zotero",
+            "bn": "Zotero"
+          },
+          "url": "https://www.zotero.org"
+        },
+        {
+          "label": {
+            "en": "Mendeley",
+            "bn": "Mendeley"
+          },
+          "url": "https://www.mendeley.com"
+        },
+        {
+          "label": {
+            "en": "JabRef",
+            "bn": "JabRef"
+          },
+          "url": "https://www.jabref.org"
+        },
+        {
+          "label": {
+            "en": "IEEE and APA Citation",
+            "bn": "IEEE ও APA সাইটেশন"
+          },
+          "url": "/sections/071-ieee-and-apa-citation"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-032",
+  "related": [
+    "031-writing-related-work",
+    "071-ieee-and-apa-citation",
+    "072-latex-and-overleaf"
+  ],
+  "updated": "2026-11-28"
+}

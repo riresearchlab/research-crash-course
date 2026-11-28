@@ -1,0 +1,182 @@
+{
+  "id": "068-conclusion-and-future-work",
+  "number": 68,
+  "module": "paper-writing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Conclusion and Future Work",
+    "bn": "উপসংহার ও ভবিষ্যৎ কাজ"
+  },
+  "summary": {
+    "en": "Ending a paper with the answer, its meaning and realistic next steps.",
+    "bn": "উত্তর, তার অর্থ ও বাস্তবসম্মত পরবর্তী ধাপ দিয়ে পেপার শেষ করা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The Conclusion tells readers what was learned. It returns to the question, states the main findings and limits briefly and suggests specific future work.",
+        "bn": "Conclusion বলে কী শেখা গেল। প্রশ্নে ফিরে মূল ফল ও সীমা সংক্ষেপে জানায় এবং নির্দিষ্ট ভবিষ্যৎ কাজের প্রস্তাব দেয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Some readers look at the abstract and conclusion only, so this part must be accurate on its own.",
+        "bn": "কেউ কেউ শুধু abstract ও conclusion পড়েন, তাই অংশটি নিজেই সঠিক হতে হবে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Restate the problem in one sentence.",
+          "bn": "এক বাক্যে সমস্যা মনে করান।"
+        },
+        {
+          "en": "Answer the research questions using the main evidence.",
+          "bn": "মূল প্রমাণে প্রশ্নের উত্তর দিন।"
+        },
+        {
+          "en": "Say what it means for the intended reader.",
+          "bn": "উদ্দিষ্ট পাঠকের জন্য অর্থ বলুন।"
+        },
+        {
+          "en": "Mention the most important limit.",
+          "bn": "সবচেয়ে বড় সীমা উল্লেখ করুন।"
+        },
+        {
+          "en": "Give one to three concrete next steps.",
+          "bn": "এক থেকে তিনটি নির্দিষ্ট পরবর্তী ধাপ দিন।"
+        },
+        {
+          "en": "Check that nothing new appears.",
+          "bn": "নতুন কিছু ঢোকেনি তা দেখুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Future work (teaching scenario)",
+        "bn": "ভবিষ্যৎ কাজ (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Vague: \"We will improve accuracy using AI.\" Concrete: \"A next study could collect night-time images from at least two further districts and test whether the lighting module still helps.\"",
+        "bn": "অস্পষ্ট: \"AI দিয়ে accuracy বাড়াব।\" নির্দিষ্ট: \"পরের গবেষণায় আরও অন্তত দুটি জেলার রাতের ছবি নিয়ে দেখা যেতে পারে lighting module তখনও কাজে দেয় কি না।\""
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Copying the abstract.",
+          "bn": "abstract কপি করা।"
+        },
+        {
+          "en": "Adding new results or citations as evidence.",
+          "bn": "নতুন ফল বা প্রমাণ যোগ।"
+        },
+        {
+          "en": "Claiming broader success than was tested.",
+          "bn": "পরীক্ষার চেয়ে বড় সাফল্য দাবি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "The question is answered.",
+          "bn": "প্রশ্নের উত্তর আছে।"
+        },
+        {
+          "en": "No new results appear.",
+          "bn": "নতুন ফল নেই।"
+        },
+        {
+          "en": "Future work is specific.",
+          "bn": "ভবিষ্যৎ কাজ নির্দিষ্ট।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Limitations",
+            "bn": "সীমাবদ্ধতা (Limitations)"
+          },
+          "url": "/sections/067-limitations"
+        },
+        {
+          "label": {
+            "en": "Abstract",
+            "bn": "সারসংক্ষেপ (Abstract)"
+          },
+          "url": "/sections/061-abstract"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-068",
+  "related": [
+    "058-writing-the-discussion",
+    "064-contribution-statements",
+    "067-limitations"
+  ],
+  "updated": "2026-11-28"
+}

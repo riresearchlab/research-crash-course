@@ -1,0 +1,81 @@
+{
+  "id": "q-081",
+  "sectionId": "081-consent-and-data-privacy",
+  "questions": [
+    {
+      "question": {
+        "en": "Which is needed for informed consent?",
+        "bn": "informed consent-এ কী দরকার?"
+      },
+      "options": [
+        {
+          "en": "Understanding and free agreement",
+          "bn": "বোঝা ও স্বাধীন সম্মতি"
+        },
+        {
+          "en": "A reward for saying yes only",
+          "bn": "শুধু হ্যাঁ বললে পুরস্কারের চাপ"
+        },
+        {
+          "en": "A hidden form",
+          "bn": "গোপন ফর্ম"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "People must know what they agree to.",
+        "bn": "কীসে রাজি হচ্ছেন তা জানতে হবে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Data with names replaced and a linking key kept are...",
+        "bn": "নাম বদলে key রাখা ডেটা..."
+      },
+      "options": [
+        {
+          "en": "Completely anonymous",
+          "bn": "পুরোপুরি বেনামি"
+        },
+        {
+          "en": "Not data",
+          "bn": "ডেটা নয়"
+        },
+        {
+          "en": "Pseudonymised",
+          "bn": "Pseudonymised"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Re-identification remains possible through the key.",
+        "bn": "key দিয়ে পরিচয় ফেরানো যায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why take care when recruiting your own students?",
+        "bn": "নিজের শিক্ষার্থী নিলে সতর্কতা কেন?"
+      },
+      "options": [
+        {
+          "en": "They cannot read",
+          "bn": "তারা পড়তে পারেন না"
+        },
+        {
+          "en": "They may feel unable to refuse",
+          "bn": "তারা না বলতে সংকোচ বোধ করতে পারেন"
+        },
+        {
+          "en": "It changes the font",
+          "bn": "ফন্ট বদলায়"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Power differences can pressure consent.",
+        "bn": "ক্ষমতার ফারাক সম্মতিতে চাপ তৈরি করে।"
+      }
+    }
+  ]
+}

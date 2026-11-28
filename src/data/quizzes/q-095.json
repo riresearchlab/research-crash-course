@@ -1,0 +1,81 @@
+{
+  "id": "q-095",
+  "sectionId": "095-poster-design",
+  "questions": [
+    {
+      "question": {
+        "en": "What should be most visible on a poster?",
+        "bn": "poster-এ সবচেয়ে চোখে পড়বে কী?"
+      },
+      "options": [
+        {
+          "en": "The reference list",
+          "bn": "reference তালিকা"
+        },
+        {
+          "en": "The printing receipt",
+          "bn": "print-এর রসিদ"
+        },
+        {
+          "en": "The title and main finding",
+          "bn": "শিরোনাম ও প্রধান ফল"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Passers-by decide quickly.",
+        "bn": "পথচারী দর্শক দ্রুত সিদ্ধান্ত নেন।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should you check before designing?",
+        "bn": "ডিজাইনের আগে কী দেখবেন?"
+      },
+      "options": [
+        {
+          "en": "Other posters' prices",
+          "bn": "অন্য poster-এর দাম"
+        },
+        {
+          "en": "Required size and orientation",
+          "bn": "নির্ধারিত আকার ও orientation"
+        },
+        {
+          "en": "Nothing",
+          "bn": "কিছু না"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Each venue sets its own format.",
+        "bn": "প্রতিটি venue নিজস্ব format দেয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why avoid colour-only distinctions?",
+        "bn": "শুধু রঙে পার্থক্য কেন নয়?"
+      },
+      "options": [
+        {
+          "en": "Some readers cannot tell colours apart",
+          "bn": "কেউ কেউ রং আলাদা করতে পারেন না"
+        },
+        {
+          "en": "Colour is forbidden",
+          "bn": "রং নিষিদ্ধ"
+        },
+        {
+          "en": "It saves no ink",
+          "bn": "কালি বাঁচে না"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Labels or patterns help everyone.",
+        "bn": "label বা pattern সবার কাজে লাগে।"
+      }
+    }
+  ]
+}

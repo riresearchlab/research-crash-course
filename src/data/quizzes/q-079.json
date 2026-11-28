@@ -1,0 +1,81 @@
+{
+  "id": "q-079",
+  "sectionId": "079-fabrication-and-falsification",
+  "questions": [
+    {
+      "question": {
+        "en": "What is fabrication?",
+        "bn": "Fabrication কী?"
+      },
+      "options": [
+        {
+          "en": "Correcting a typo",
+          "bn": "বানান ঠিক করা"
+        },
+        {
+          "en": "Making up data or results",
+          "bn": "ডেটা বা ফল বানানো"
+        },
+        {
+          "en": "Citing a source",
+          "bn": "উৎস সাইট করা"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Fabricated results never occurred.",
+        "bn": "বানানো ফল কখনো ঘটেনি।"
+      }
+    },
+    {
+      "question": {
+        "en": "Is honest error research misconduct under the ORI definition?",
+        "bn": "ORI-র সংজ্ঞায় সৎ ভুল কি অসদাচরণ?"
+      },
+      "options": [
+        {
+          "en": "No",
+          "bn": "না"
+        },
+        {
+          "en": "Yes",
+          "bn": "হ্যাঁ"
+        },
+        {
+          "en": "Only for students",
+          "bn": "শুধু শিক্ষার্থীদের"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The definition excludes honest error and differences of opinion.",
+        "bn": "সংজ্ঞাটি সৎ ভুল ও মতভেদ বাদ দেয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "How may synthetic data be used honestly?",
+        "bn": "কৃত্রিম ডেটা সৎভাবে কীভাবে ব্যবহার করা যায়?"
+      },
+      "options": [
+        {
+          "en": "Call it survey data",
+          "bn": "survey ডেটা বলা"
+        },
+        {
+          "en": "Mix it silently with real data",
+          "bn": "চুপচাপ আসলের সাথে মেশানো"
+        },
+        {
+          "en": "Label it and describe how it was generated",
+          "bn": "চিহ্নিত করে তৈরির পদ্ধতি বলা"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Readers must know what the data are.",
+        "bn": "ডেটা কী তা পাঠকের জানা চাই।"
+      }
+    }
+  ]
+}

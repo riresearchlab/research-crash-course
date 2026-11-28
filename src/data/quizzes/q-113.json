@@ -1,0 +1,81 @@
+{
+  "id": "q-113",
+  "sectionId": "113-preprints-and-arxiv",
+  "questions": [
+    {
+      "question": {
+        "en": "Is arXiv moderation the same as peer review?",
+        "bn": "arXiv moderation কি peer review?"
+      },
+      "options": [
+        {
+          "en": "Yes",
+          "bn": "হ্যাঁ"
+        },
+        {
+          "en": "Only for computer science",
+          "bn": "শুধু কম্পিউটার সায়েন্সে"
+        },
+        {
+          "en": "No",
+          "bn": "না"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Moderation does not certify correctness.",
+        "bn": "moderation সঠিকতা প্রত্যয়ন করে না।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should you check before posting?",
+        "bn": "পোস্টের আগে কী দেখবেন?"
+      },
+      "options": [
+        {
+          "en": "Only the font",
+          "bn": "শুধু font"
+        },
+        {
+          "en": "The venue's preprint and anonymity policy",
+          "bn": "venue-র preprint ও anonymity নীতি"
+        },
+        {
+          "en": "Nothing",
+          "bn": "কিছু না"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Some venues restrict timing or publicity.",
+        "bn": "কিছু venue সময় বা প্রচারে সীমা দেয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "How should you cite a preprint?",
+        "bn": "preprint কীভাবে cite করবেন?"
+      },
+      "options": [
+        {
+          "en": "Identify it as a preprint",
+          "bn": "preprint হিসেবে চিহ্নিত করে"
+        },
+        {
+          "en": "Present it as a journal article",
+          "bn": "জার্নাল article বলে"
+        },
+        {
+          "en": "Omit the source",
+          "bn": "উৎস বাদ দিয়ে"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Readers should know its review status.",
+        "bn": "পাঠকের রিভিউ-অবস্থা জানা চাই।"
+      }
+    }
+  ]
+}

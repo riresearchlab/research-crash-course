@@ -1,0 +1,81 @@
+{
+  "id": "q-012",
+  "sectionId": "012-finding-a-topic",
+  "questions": [
+    {
+      "question": {
+        "en": "Which topic is the most focused?",
+        "bn": "কোন টপিকটি সবচেয়ে নির্দিষ্ট?"
+      },
+      "options": [
+        {
+          "en": "Bangla hints for C compile errors for first-year students",
+          "bn": "প্রথম বর্ষের জন্য C compile error-এর বাংলা ইঙ্গিত"
+        },
+        {
+          "en": "Computers in education",
+          "bn": "শিক্ষায় কম্পিউটার"
+        },
+        {
+          "en": "Artificial intelligence",
+          "bn": "কৃত্রিম বুদ্ধিমত্তা"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "It states the task, language and users.",
+        "bn": "এতে কাজ, ভাষা ও ব্যবহারকারী স্পষ্ট।"
+      }
+    },
+    {
+      "question": {
+        "en": "Where do papers often suggest open problems?",
+        "bn": "পেপারে অমীমাংসিত সমস্যার ইঙ্গিত সাধারণত কোথায় থাকে?"
+      },
+      "options": [
+        {
+          "en": "Acknowledgements",
+          "bn": "কৃতজ্ঞতা স্বীকার অংশে"
+        },
+        {
+          "en": "The page numbers",
+          "bn": "পৃষ্ঠা নম্বরে"
+        },
+        {
+          "en": "Limitations and future work",
+          "bn": "Limitations ও Future Work অংশে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Authors often say there what is unfinished.",
+        "bn": "লেখকেরা সেখানে অসম্পূর্ণ কাজের কথা বলেন।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why keep a backup topic?",
+        "bn": "বিকল্প টপিক রাখবেন কেন?"
+      },
+      "options": [
+        {
+          "en": "To write two theses at once",
+          "bn": "একসাথে দুটি থিসিস লিখতে"
+        },
+        {
+          "en": "The first may turn out to be infeasible or already solved",
+          "bn": "প্রথমটি অসম্ভব বা আগেই সমাধান করা হতে পারে"
+        },
+        {
+          "en": "It removes the need to search",
+          "bn": "তাহলে আর খুঁজতে হয় না"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Problems with data or novelty can appear after reading more.",
+        "bn": "বেশি পড়ার পর ডেটা বা নতুনত্বের সমস্যা ধরা পড়তে পারে।"
+      }
+    }
+  ]
+}

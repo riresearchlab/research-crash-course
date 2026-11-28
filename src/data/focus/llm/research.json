@@ -1,0 +1,404 @@
+[
+  {
+    "id": "llm-r-01",
+    "title": "Attention Is All You Need",
+    "authors": [
+      "Ashish Vaswani",
+      "Noam Shazeer",
+      "Niki Parmar",
+      "Jakob Uszkoreit",
+      "Llion Jones",
+      "Aidan N. Gomez",
+      "Łukasz Kaiser",
+      "Illia Polosukhin"
+    ],
+    "year": 2017,
+    "venue": "NeurIPS 2017",
+    "url": "https://proceedings.neurips.cc/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html",
+    "doi": "",
+    "problem": {
+      "en": "The leading sequence-to-sequence models of the time relied on complex recurrent or convolutional networks.",
+      "bn": "সে সময়ের প্রধান sequence-to-sequence model-গুলো জটিল recurrent বা convolutional network-এর ওপর নির্ভর করত।"
+    },
+    "method": {
+      "en": "Proposes the Transformer, an architecture built on attention mechanisms without recurrence or convolution, and tests it on machine translation.",
+      "bn": "recurrence ও convolution ছাড়া শুধু attention mechanism-ভিত্তিক Transformer architecture প্রস্তাব করে machine translation-এ পরীক্ষা করা হয়।"
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "Study idea (not a confirmed gap; search for existing work first): remove or change one attention setting in a small model and measure the effect on a task you can afford to train.",
+      "bn": "গবেষণার ধারণা (নিশ্চিত gap নয়; আগে বিদ্যমান কাজ খুঁজে দেখুন): ছোট model-এ attention-এর একটি setting বদলে বা বাদ দিয়ে, নিজের সামর্থ্যে train করা যায় এমন task-এ প্রভাব মাপুন।"
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "llm-r-02",
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "authors": [
+      "Jacob Devlin",
+      "Ming-Wei Chang",
+      "Kenton Lee",
+      "Kristina Toutanova"
+    ],
+    "year": 2019,
+    "venue": "NAACL 2019",
+    "url": "https://aclanthology.org/N19-1423/",
+    "doi": "",
+    "problem": {
+      "en": "How to pre-train a language representation that later language-understanding tasks can build on.",
+      "bn": "এমন language representation কীভাবে pre-train করা যায়, যার ওপর পরের language-understanding task দাঁড়াতে পারে।"
+    },
+    "method": {
+      "en": "Pre-trains deep bidirectional Transformers, so that a word is represented using both its left and right context.",
+      "bn": "deep bidirectional Transformer pre-train করা হয়, যাতে একটি শব্দ তার বাম ও ডান দুই পাশের context দিয়ে উপস্থাপিত হয়।"
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "Study idea (not a confirmed gap; search for existing work first): fine-tune a Bangla BERT-style model on a small labelled task and study its errors.",
+      "bn": "গবেষণার ধারণা (নিশ্চিত gap নয়; আগে বিদ্যমান কাজ খুঁজে দেখুন): ছোট labelled task-এ বাংলা BERT-ধরনের model fine-tune করে ভুলগুলো বিশ্লেষণ করুন।"
+    },
+    "verified": true,
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "llm-r-03",
+    "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+    "authors": [],
+    "year": 2019,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "llm-r-04",
+    "title": "Scaling Laws for Neural Language Models",
+    "authors": [],
+    "year": 2020,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "llm-r-05",
+    "title": "Language Models are Few-Shot Learners",
+    "authors": [],
+    "year": 2020,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "llm-r-06",
+    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "authors": [
+      "Edward Hu",
+      "Yelong Shen",
+      "Phillip Wallis",
+      "Zeyuan Allen-Zhu",
+      "Yuanzhi Li",
+      "Shean Wang",
+      "Lu Wang",
+      "Weizhu Chen"
+    ],
+    "year": 2022,
+    "venue": "ICLR 2022",
+    "url": "https://openreview.net/pdf?id=nZeVKeeFYf9",
+    "doi": "",
+    "problem": {
+      "en": "Keeping a separately fine-tuned copy of a very large model for every task is extremely expensive.",
+      "bn": "প্রতিটি task-এর জন্য খুব বড় model-এর আলাদা fine-tuned কপি রাখা অত্যন্ত ব্যয়বহুল।"
+    },
+    "method": {
+      "en": "Freezes the pre-trained weights and adds small trainable low-rank matrices to the Transformer layers, so far fewer parameters are trained.",
+      "bn": "pre-trained weight স্থির রেখে Transformer layer-এ ছোট trainable low-rank matrix যোগ করা হয়, ফলে অনেক কম parameter train করতে হয়।"
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "Study idea (not a confirmed gap; search for existing work first): compare different ranks on one Bangla task and report quality together with GPU memory use.",
+      "bn": "গবেষণার ধারণা (নিশ্চিত gap নয়; আগে বিদ্যমান কাজ খুঁজে দেখুন): একটি বাংলা task-এ বিভিন্ন rank তুলনা করে মানের সাথে GPU memory ব্যবহারও জানান।"
+    },
+    "verified": true,
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "llm-r-07",
+    "title": "Training Compute-Optimal Large Language Models",
+    "authors": [],
+    "year": 2022,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "llm-r-08",
+    "title": "PaLM: Scaling Language Modeling with Pathways",
+    "authors": [],
+    "year": 2022,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "llm-r-09",
+    "title": "Training Language Models to Follow Instructions with Human Feedback",
+    "authors": [],
+    "year": 2022,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "llm-r-10",
+    "title": "LLaMA: Open and Efficient Foundation Language Models",
+    "authors": [],
+    "year": 2023,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "llm-r-11",
+    "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+    "authors": [
+      "Rafael Rafailov",
+      "Archit Sharma",
+      "Eric Mitchell",
+      "Stefano Ermon",
+      "Christopher D. Manning",
+      "Chelsea Finn"
+    ],
+    "year": 2023,
+    "venue": "NeurIPS 2023",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/a85b405ed65c6477a4fe8302b5e06ce7-Paper-Conference.pdf",
+    "doi": "",
+    "problem": {
+      "en": "Reinforcement learning from human feedback needs a separate reward model followed by reinforcement learning, which is complex and can be unstable.",
+      "bn": "human feedback থেকে reinforcement learning-এ আলাদা reward model ও তারপর reinforcement learning লাগে, যা জটিল এবং অস্থিতিশীল হতে পারে।"
+    },
+    "method": {
+      "en": "Direct Preference Optimization trains the policy straight from preference data, turning the problem into a classification-style objective.",
+      "bn": "Direct Preference Optimization সরাসরি preference ডেটা থেকে policy train করে এবং সমস্যাটিকে classification-ধরনের objective-এ রূপ দেয়।"
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": true,
+    "lastChecked": "2026-11-28"
+  },
+  {
+    "id": "llm-r-12",
+    "title": "A Survey of Large Language Models",
+    "authors": [],
+    "year": 2023,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  }
+]

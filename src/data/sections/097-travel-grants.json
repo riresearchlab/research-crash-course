@@ -1,0 +1,242 @@
+{
+  "id": "097-travel-grants",
+  "number": 97,
+  "module": "conferences",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Travel Grants",
+    "bn": "ট্রাভেল গ্রান্ট"
+  },
+  "summary": {
+    "en": "Where student travel support can come from and how to apply carefully.",
+    "bn": "শিক্ষার্থীর যাতায়াত সহায়তা কোথা থেকে আসতে পারে এবং যত্ন করে আবেদন।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A travel grant is support that covers some costs of attending a conference, such as registration, travel or accommodation. Sources can include the conference, a professional society or special interest group, your university, a government programme or a project grant. Availability, eligibility and amounts differ and change.",
+        "bn": "travel grant হলো কনফারেন্সে অংশ নেওয়ার কিছু খরচের সহায়তা, যেমন নিবন্ধন, যাতায়াত বা থাকা। উৎস হতে পারে কনফারেন্স, পেশাজীবী সংগঠন বা special interest group, বিশ্ববিদ্যালয়, সরকারি কর্মসূচি বা project grant। সুযোগ, যোগ্যতা ও পরিমাণ ভিন্ন এবং পরিবর্তনশীল।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Many students cannot attend without support, and applications often close well before the conference.",
+        "bn": "সহায়তা ছাড়া অনেক শিক্ষার্থী যেতে পারেন না, আর আবেদন প্রায়ই কনফারেন্সের অনেক আগে বন্ধ হয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Check the conference pages for student, volunteer and diversity support.",
+          "bn": "কনফারেন্স পাতায় student, volunteer ও diversity সহায়তা দেখুন।"
+        },
+        {
+          "en": "Look at the sponsoring society; for example, ACM-W offers scholarships for women students to attend research conferences.",
+          "bn": "আয়োজক সংগঠন দেখুন; যেমন ACM-W নারী শিক্ষার্থীদের গবেষণা কনফারেন্সে যেতে scholarship দেয়।"
+        },
+        {
+          "en": "Ask your department or research office early.",
+          "bn": "বিভাগ বা research office-কে আগে জিজ্ঞেস করুন।"
+        },
+        {
+          "en": "Prepare a budget, acceptance proof and a short statement.",
+          "bn": "budget, acceptance-এর প্রমাণ ও ছোট বিবৃতি তৈরি করুন।"
+        },
+        {
+          "en": "Ask whether costs are paid in advance or reimbursed.",
+          "bn": "অগ্রিম না পরে ফেরত, জেনে নিন।"
+        },
+        {
+          "en": "Check passport, visa and insurance timelines.",
+          "bn": "passport, ভিসা ও বীমার সময় যাচাই করুন।"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Budget sketch (fill in real quotes)",
+        "bn": "budget খসড়া (আসল দর বসান)"
+      },
+      "headers": [
+        {
+          "en": "Item",
+          "bn": "খাত"
+        },
+        {
+          "en": "Where to get the figure",
+          "bn": "অঙ্কের উৎস"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Registration",
+            "bn": "নিবন্ধন"
+          },
+          {
+            "en": "Official fee page",
+            "bn": "অফিসিয়াল ফি পাতা"
+          }
+        ],
+        [
+          {
+            "en": "Travel",
+            "bn": "যাতায়াত"
+          },
+          {
+            "en": "Dated fare quotation",
+            "bn": "তারিখসহ ভাড়ার দর"
+          }
+        ],
+        [
+          {
+            "en": "Accommodation",
+            "bn": "থাকা"
+          },
+          {
+            "en": "Dated hotel or hostel quotation",
+            "bn": "তারিখসহ হোটেল বা hostel দর"
+          }
+        ],
+        [
+          {
+            "en": "Visa and insurance",
+            "bn": "ভিসা ও বীমা"
+          },
+          {
+            "en": "Official embassy and insurer information",
+            "bn": "দূতাবাস ও বীমা প্রতিষ্ঠানের তথ্য"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A short statement (illustrative)",
+        "bn": "ছোট বিবৃতি (উদাহরণ)"
+      },
+      "text": {
+        "en": "\"I am the presenting author of an accepted paper. Attending would let me present it and get feedback for my thesis. I have attached the acceptance email and a budget, and listed the other support I requested.\"",
+        "bn": "\"আমি গৃহীত পেপারের উপস্থাপক লেখক। অংশ নিলে এটি উপস্থাপন ও থিসিসের জন্য মতামত নিতে পারব। acceptance ইমেইল ও budget সংযুক্ত করলাম, অন্য যেসব সহায়তা চেয়েছি তাও জানালাম।\""
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Applying after the grant deadline.",
+          "bn": "grant-এর সময়সীমার পরে আবেদন।"
+        },
+        {
+          "en": "Hiding other funding for the same cost.",
+          "bn": "একই খরচের অন্য অর্থায়ন গোপন করা।"
+        },
+        {
+          "en": "Booking non-refundable travel before approval.",
+          "bn": "অনুমোদনের আগে ফেরত-অযোগ্য টিকিট কাটা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Eligibility and deadline confirmed.",
+          "bn": "যোগ্যতা ও সময়সীমা নিশ্চিত।"
+        },
+        {
+          "en": "Budget uses real quotations.",
+          "bn": "budget-এ আসল দর।"
+        },
+        {
+          "en": "Documents attached and receipts to be kept.",
+          "bn": "কাগজ সংযুক্ত, রসিদ রাখার ব্যবস্থা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Grant Proposals",
+            "bn": "গ্রান্ট প্রস্তাবনা (Grant Proposal)"
+          },
+          "url": "/sections/124-grant-proposals"
+        },
+        {
+          "label": {
+            "en": "Calls for Papers and Deadlines",
+            "bn": "Call for Papers ও ডেডলাইন"
+          },
+          "url": "/sections/091-calls-for-papers-and-deadlines"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-097",
+  "related": [
+    "091-calls-for-papers-and-deadlines",
+    "124-grant-proposals",
+    "122-emailing-professors",
+    "148-research-grants-and-how-to-apply"
+  ],
+  "updated": "2026-11-28"
+}

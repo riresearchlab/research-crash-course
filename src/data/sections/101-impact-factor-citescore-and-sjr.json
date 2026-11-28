@@ -1,0 +1,254 @@
+{
+  "id": "101-impact-factor-citescore-and-sjr",
+  "number": 101,
+  "module": "journals-and-publishing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Impact Factor, CiteScore and SJR",
+    "bn": "Impact Factor, CiteScore ও SJR"
+  },
+  "summary": {
+    "en": "How three common journal metrics are calculated and why none measures one paper's quality.",
+    "bn": "তিনটি প্রচলিত জার্নাল metric-এর হিসাব এবং কোনোটিই একটি পেপারের মান মাপে না কেন।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Journal metrics summarise citations to a journal. The Journal Impact Factor (Clarivate) uses citations in one year to items from the previous two years. CiteScore (Elsevier) uses a four-year window. SCImago Journal Rank (SJR) uses a three-year window and gives more weight to citations from prestigious journals.",
+        "bn": "জার্নাল metric জার্নালের সাইটেশনের সারাংশ। Clarivate-এর Journal Impact Factor আগের দুই বছরের লেখায় এক বছরে পাওয়া সাইটেশন ধরে। Elsevier-এর CiteScore চার বছরের window ব্যবহার করে। SCImago Journal Rank (SJR) তিন বছরের window নেয় এবং মর্যাদাপূর্ণ জার্নালের সাইটেশনে বেশি ওজন দেয়।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Comparing the three",
+        "bn": "তিনটির তুলনা"
+      },
+      "headers": [
+        {
+          "en": "Metric",
+          "bn": "Metric"
+        },
+        {
+          "en": "Window",
+          "bn": "Window"
+        },
+        {
+          "en": "Idea",
+          "bn": "ধারণা"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Journal Impact Factor",
+            "bn": "Journal Impact Factor"
+          },
+          {
+            "en": "2 years",
+            "bn": "২ বছর"
+          },
+          {
+            "en": "Average-style citation rate",
+            "bn": "গড়ধর্মী সাইটেশন হার"
+          }
+        ],
+        [
+          {
+            "en": "CiteScore",
+            "bn": "CiteScore"
+          },
+          {
+            "en": "4 years",
+            "bn": "৪ বছর"
+          },
+          {
+            "en": "Citations per document over the window",
+            "bn": "window জুড়ে প্রতি document-এ সাইটেশন"
+          }
+        ],
+        [
+          {
+            "en": "SJR",
+            "bn": "SJR"
+          },
+          {
+            "en": "3 years",
+            "bn": "৩ বছর"
+          },
+          {
+            "en": "Citations weighted by source prestige",
+            "bn": "উৎসের মর্যাদা অনুযায়ী ওজনযুক্ত"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "These numbers differ strongly between fields, and a few highly cited articles can raise a journal's figure while most articles receive far fewer citations.",
+        "bn": "ক্ষেত্রভেদে সংখ্যাগুলো অনেক ভিন্ন, আর অল্প কয়েকটি বহু-উদ্ধৃত article জার্নালের অঙ্ক বাড়াতে পারে যখন বেশির ভাগ article অনেক কম সাইটেশন পায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Get the value from its official source.",
+          "bn": "অফিসিয়াল উৎস থেকে মান নিন।"
+        },
+        {
+          "en": "State the metric name and year.",
+          "bn": "metric-এর নাম ও বছর উল্লেখ করুন।"
+        },
+        {
+          "en": "Compare only within the same field.",
+          "bn": "একই ক্ষেত্রের মধ্যে তুলনা করুন।"
+        },
+        {
+          "en": "Read the articles themselves to judge quality.",
+          "bn": "মান বিচার করতে article পড়ুন।"
+        },
+        {
+          "en": "Beware of invented \"impact factors\" from unknown services.",
+          "bn": "অচেনা সংস্থার বানানো \"impact factor\" থেকে সাবধান।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Two-year arithmetic (made-up numbers)",
+        "bn": "দুই বছরের হিসাব (কাল্পনিক সংখ্যা)"
+      },
+      "text": {
+        "en": "Suppose a journal's 2023 and 2024 articles number 100 and receive 300 citations during 2025. The two-year ratio is 300 ÷ 100 = 3.0. It does not mean each article received three citations.",
+        "bn": "ধরুন একটি জার্নালের ২০২৩ ও ২০২৪ সালের article ১০০টি এবং ২০২৫ সালে সেগুলো ৩০০ সাইটেশন পেল। দুই বছরের অনুপাত 300 ÷ 100 = 3.0। এর মানে এই নয় যে প্রতিটি article তিনটি করে পেয়েছে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Comparing numbers across unrelated fields.",
+          "bn": "ভিন্ন ক্ষেত্রের সংখ্যা তুলনা।"
+        },
+        {
+          "en": "Calling CiteScore an impact factor.",
+          "bn": "CiteScore-কে impact factor বলা।"
+        },
+        {
+          "en": "Judging a researcher from journal metrics alone.",
+          "bn": "শুধু জার্নাল metric দিয়ে গবেষক বিচার।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Official source used.",
+          "bn": "অফিসিয়াল উৎস।"
+        },
+        {
+          "en": "Metric and year named.",
+          "bn": "metric ও বছর উল্লেখ।"
+        },
+        {
+          "en": "Comparison stays within a field.",
+          "bn": "তুলনা একই ক্ষেত্রে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "San Francisco Declaration on Research Assessment (DORA)",
+            "bn": "San Francisco Declaration on Research Assessment (DORA)"
+          },
+          "url": "https://sfdora.org",
+          "note": {
+            "en": "Advises against using journal metrics to judge individual work",
+            "bn": "একক কাজ বিচারে জার্নাল metric ব্যবহার না করার পরামর্শ"
+          }
+        },
+        {
+          "label": {
+            "en": "SCImago Journal & Country Rank",
+            "bn": "SCImago Journal & Country Rank"
+          },
+          "url": "https://www.scimagojr.com"
+        },
+        {
+          "label": {
+            "en": "Scopus source list (CiteScore)",
+            "bn": "Scopus source তালিকা (CiteScore)"
+          },
+          "url": "https://www.scopus.com/sources"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-101",
+  "related": [
+    "100-journal-quartiles-q1-q4",
+    "117-citations-and-h-index",
+    "099-scopus-and-web-of-science"
+  ],
+  "updated": "2026-11-28"
+}

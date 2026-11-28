@@ -1,0 +1,81 @@
+{
+  "id": "q-118",
+  "sectionId": "118-promoting-your-research",
+  "questions": [
+    {
+      "question": {
+        "en": "What should a plain summary include?",
+        "bn": "সরল সারাংশে কী থাকবে?"
+      },
+      "options": [
+        {
+          "en": "Only praise",
+          "bn": "শুধু প্রশংসা"
+        },
+        {
+          "en": "Question, method, finding and limit",
+          "bn": "প্রশ্ন, পদ্ধতি, ফল ও সীমা"
+        },
+        {
+          "en": "Private data",
+          "bn": "ব্যক্তিগত ডেটা"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Limits keep the message truthful.",
+        "bn": "সীমা বার্তাকে সত্য রাখে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which claim is responsible?",
+        "bn": "কোন দাবি দায়িত্বশীল?"
+      },
+      "options": [
+        {
+          "en": "\"It did better on this test set\"",
+          "bn": "\"এই test set-এ ভালো করেছে\""
+        },
+        {
+          "en": "\"It always works\"",
+          "bn": "\"সব সময় কাজ করে\""
+        },
+        {
+          "en": "\"It solves everything\"",
+          "bn": "\"সব সমাধান করে\""
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Claims should match what was tested.",
+        "bn": "দাবি পরীক্ষিত পরিধিতে থাকবে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should you check before sharing?",
+        "bn": "শেয়ারের আগে কী দেখবেন?"
+      },
+      "options": [
+        {
+          "en": "Follower count",
+          "bn": "follower সংখ্যা"
+        },
+        {
+          "en": "Nothing",
+          "bn": "কিছু না"
+        },
+        {
+          "en": "Venue sharing and anonymity rules",
+          "bn": "venue-র sharing ও anonymity নিয়ম"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Breaking rules can affect publication.",
+        "bn": "নিয়ম ভাঙলে প্রকাশনা ক্ষতিগ্রস্ত হতে পারে।"
+      }
+    }
+  ]
+}

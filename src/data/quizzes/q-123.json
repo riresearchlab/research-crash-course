@@ -1,0 +1,81 @@
+{
+  "id": "q-123",
+  "sectionId": "123-scholarships-and-higher-study",
+  "questions": [
+    {
+      "question": {
+        "en": "Which source is authoritative for eligibility?",
+        "bn": "যোগ্যতার চূড়ান্ত উৎস কোনটি?"
+      },
+      "options": [
+        {
+          "en": "The official programme page",
+          "bn": "কর্মসূচির অফিসিয়াল পাতা"
+        },
+        {
+          "en": "A forwarded message",
+          "bn": "ফরোয়ার্ড বার্তা"
+        },
+        {
+          "en": "A comment thread",
+          "bn": "comment আলোচনা"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Rules change and copies lag behind.",
+        "bn": "নিয়ম বদলায়, কপি পিছিয়ে থাকে।"
+      }
+    },
+    {
+      "question": {
+        "en": "When should referees be asked?",
+        "bn": "referee-দের কখন জানাবেন?"
+      },
+      "options": [
+        {
+          "en": "On the final night",
+          "bn": "শেষ রাতে"
+        },
+        {
+          "en": "After the deadline",
+          "bn": "সময়সীমার পরে"
+        },
+        {
+          "en": "Early, with the details they need",
+          "bn": "আগে, প্রয়োজনীয় তথ্যসহ"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Good letters take time.",
+        "bn": "ভালো চিঠিতে সময় লাগে।"
+      }
+    },
+    {
+      "question": {
+        "en": "An agent promises a scholarship for a fee. What do you do?",
+        "bn": "agent ফি নিয়ে scholarship-এর প্রতিশ্রুতি দিলে?"
+      },
+      "options": [
+        {
+          "en": "Pay immediately",
+          "bn": "সাথে সাথে অর্থ দেওয়া"
+        },
+        {
+          "en": "Verify officially and be very cautious",
+          "bn": "অফিসিয়ালি যাচাই ও খুব সতর্কতা"
+        },
+        {
+          "en": "Send your passport",
+          "bn": "passport পাঠানো"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Such promises are a common warning sign.",
+        "bn": "এমন প্রতিশ্রুতি প্রচলিত সতর্কচিহ্ন।"
+      }
+    }
+  ]
+}

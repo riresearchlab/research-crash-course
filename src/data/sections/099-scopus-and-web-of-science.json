@@ -1,0 +1,197 @@
+{
+  "id": "099-scopus-and-web-of-science",
+  "number": 99,
+  "module": "journals-and-publishing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Scopus and Web of Science",
+    "bn": "Scopus ও Web of Science"
+  },
+  "summary": {
+    "en": "What Scopus and Web of Science index and how to check a journal in them.",
+    "bn": "Scopus ও Web of Science কী index করে এবং জার্নাল যাচাইয়ের উপায়।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Scopus, run by Elsevier, and Web of Science, run by Clarivate, are large citation databases. They select the publications they cover. Web of Science's Core Collection has several indexes, including the Science Citation Index Expanded (SCIE) and the Emerging Sources Citation Index (ESCI). Access to full search usually needs a subscription, but source lists can be checked publicly.",
+        "bn": "Elsevier-এর Scopus ও Clarivate-এর Web of Science বড় citation database। তারা বাছাই করে প্রকাশনা অন্তর্ভুক্ত করে। Web of Science Core Collection-এ কয়েকটি index আছে, যেমন Science Citation Index Expanded (SCIE) ও Emerging Sources Citation Index (ESCI)। পূর্ণ search-এ সাধারণত subscription লাগে, তবে source তালিকা প্রকাশ্যে যাচাই করা যায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Departments and scholarship bodies often require indexed venues, and some websites claim indexing falsely.",
+        "bn": "বিভাগ ও scholarship সংস্থা প্রায়ই indexed venue চায়, আর কিছু ওয়েবসাইট মিথ্যা indexing দাবি করে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Copy the journal's exact title and ISSN.",
+          "bn": "জার্নালের হুবহু নাম ও ISSN নিন।"
+        },
+        {
+          "en": "Search the Scopus source list and check whether coverage is current or discontinued.",
+          "bn": "Scopus source তালিকায় খুঁজে coverage চলমান না বন্ধ দেখুন।"
+        },
+        {
+          "en": "Search the Web of Science Master Journal List and note which index.",
+          "bn": "Web of Science Master Journal List-এ খুঁজে কোন index তা টুকুন।"
+        },
+        {
+          "en": "Match the publisher and website address with the record.",
+          "bn": "প্রকাশক ও ওয়েবসাইট ঠিকানা রেকর্ডের সাথে মেলান।"
+        },
+        {
+          "en": "Record the check date.",
+          "bn": "যাচাইয়ের তারিখ লিখুন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": {
+        "en": "Claims on websites are not proof",
+        "bn": "ওয়েবসাইটের দাবি প্রমাণ নয়"
+      },
+      "text": {
+        "en": "A badge or logo proves nothing. Coverage can also end, so check the database itself near submission time.",
+        "bn": "badge বা লোগো কিছু প্রমাণ করে না। coverage বন্ধও হতে পারে, তাই জমার সময় database-এই যাচাই করুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A mismatch (teaching scenario)",
+        "bn": "গরমিল (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A website shows a title found in a database, but the ISSN and web address differ from the official record. The student suspects a copied site and does not submit.",
+        "bn": "ওয়েবসাইটের নাম database-এ আছে, কিন্তু ISSN ও ঠিকানা অফিসিয়াল রেকর্ডের সাথে মেলে না। শিক্ষার্থী নকল সাইট সন্দেহ করে জমা দেন না।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Searching by a similar title only.",
+          "bn": "শুধু কাছাকাছি নাম দিয়ে খোঁজা।"
+        },
+        {
+          "en": "Treating all Web of Science indexes as the same.",
+          "bn": "Web of Science-এর সব index এক ভাবা।"
+        },
+        {
+          "en": "Using an old list.",
+          "bn": "পুরোনো তালিকা ব্যবহার।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Title and ISSN match.",
+          "bn": "নাম ও ISSN মিলেছে।"
+        },
+        {
+          "en": "Coverage is current.",
+          "bn": "coverage চলমান।"
+        },
+        {
+          "en": "Index name and date recorded.",
+          "bn": "index-এর নাম ও তারিখ লেখা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Scopus source list",
+            "bn": "Scopus source তালিকা"
+          },
+          "url": "https://www.scopus.com/sources"
+        },
+        {
+          "label": {
+            "en": "Web of Science Master Journal List",
+            "bn": "Web of Science Master Journal List"
+          },
+          "url": "https://mjl.clarivate.com"
+        },
+        {
+          "label": {
+            "en": "Predatory Journals and Conferences",
+            "bn": "প্রতারণামূলক (Predatory) জার্নাল ও কনফারেন্স"
+          },
+          "url": "/sections/106-predatory-journals-and-conferences"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-099",
+  "related": [
+    "100-journal-quartiles-q1-q4",
+    "101-impact-factor-citescore-and-sjr",
+    "106-predatory-journals-and-conferences"
+  ],
+  "updated": "2026-11-28"
+}

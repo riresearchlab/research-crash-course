@@ -1,0 +1,81 @@
+{
+  "id": "q-068",
+  "sectionId": "068-conclusion-and-future-work",
+  "questions": [
+    {
+      "question": {
+        "en": "What should not appear first in the Conclusion?",
+        "bn": "Conclusion-এ প্রথমবার কী আসা উচিত নয়?"
+      },
+      "options": [
+        {
+          "en": "The main answer",
+          "bn": "মূল উত্তর"
+        },
+        {
+          "en": "A limit",
+          "bn": "একটি সীমা"
+        },
+        {
+          "en": "New results",
+          "bn": "নতুন ফল"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Evidence belongs earlier.",
+        "bn": "প্রমাণ আগের অংশে থাকবে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which future work is best?",
+        "bn": "কোন ভবিষ্যৎ কাজ সবচেয়ে ভালো?"
+      },
+      "options": [
+        {
+          "en": "Do more things",
+          "bn": "আরও কিছু করা"
+        },
+        {
+          "en": "A named next test with data and aim",
+          "bn": "ডেটা ও লক্ষ্যসহ নির্দিষ্ট পরীক্ষা"
+        },
+        {
+          "en": "Become famous",
+          "bn": "বিখ্যাত হওয়া"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Specific plans are useful to readers.",
+        "bn": "নির্দিষ্ট পরিকল্পনা পাঠকের কাজে লাগে।"
+      }
+    },
+    {
+      "question": {
+        "en": "How does it differ from the abstract?",
+        "bn": "abstract থেকে পার্থক্য?"
+      },
+      "options": [
+        {
+          "en": "It stresses what was learned and what follows",
+          "bn": "কী শেখা গেল ও এরপর কী, তাতে জোর"
+        },
+        {
+          "en": "It is always longer than the paper",
+          "bn": "পেপারের চেয়ে বড়"
+        },
+        {
+          "en": "It lists references only",
+          "bn": "শুধু রেফারেন্স"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "It speaks to someone who has read the work.",
+        "bn": "এটি কাজটি পড়া পাঠকের উদ্দেশে।"
+      }
+    }
+  ]
+}

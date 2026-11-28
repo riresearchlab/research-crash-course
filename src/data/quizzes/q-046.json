@@ -1,0 +1,81 @@
+{
+  "id": "q-046",
+  "sectionId": "046-reproducibility",
+  "questions": [
+    {
+      "question": {
+        "en": "In ACM's terms, who performs reproducibility and with what setup?",
+        "bn": "ACM-এর ভাষায় reproducibility কে, কোন setup-এ করে?"
+      },
+      "options": [
+        {
+          "en": "The same team with the same setup",
+          "bn": "একই দল, একই setup"
+        },
+        {
+          "en": "A different team with the same setup",
+          "bn": "ভিন্ন দল, একই setup"
+        },
+        {
+          "en": "A different team with a different setup",
+          "bn": "ভিন্ন দল, ভিন্ন setup"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The other two options are repeatability and replicability.",
+        "bn": "বাকি দুটি হলো repeatability ও replicability।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should never be placed in a public repository?",
+        "bn": "public repository-তে কী কখনো রাখবেন না?"
+      },
+      "options": [
+        {
+          "en": "Passwords and private data",
+          "bn": "password ও ব্যক্তিগত ডেটা"
+        },
+        {
+          "en": "A README",
+          "bn": "README"
+        },
+        {
+          "en": "Version numbers",
+          "bn": "version নম্বর"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "They create security and privacy harm.",
+        "bn": "এতে নিরাপত্তা ও গোপনীয়তার ক্ষতি হয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "How can you test your instructions?",
+        "bn": "নির্দেশনা কীভাবে পরীক্ষা করবেন?"
+      },
+      "options": [
+        {
+          "en": "Read only the title",
+          "bn": "শুধু শিরোনাম পড়ে"
+        },
+        {
+          "en": "Assume they work",
+          "bn": "চলবে ধরে নিয়ে"
+        },
+        {
+          "en": "Have them followed on a clean setup",
+          "bn": "পরিষ্কার setup-এ অনুসরণ করিয়ে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "A fresh setup reveals missing steps.",
+        "bn": "নতুন পরিবেশে বাদ পড়া ধাপ ধরা পড়ে।"
+      }
+    }
+  ]
+}

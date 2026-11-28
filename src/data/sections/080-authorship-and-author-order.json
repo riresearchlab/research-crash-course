@@ -1,0 +1,253 @@
+{
+  "id": "080-authorship-and-author-order",
+  "number": 80,
+  "module": "research-ethics",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Authorship and Author Order",
+    "bn": "লেখকস্বত্ব (Authorship) ও লেখকের ক্রম"
+  },
+  "summary": {
+    "en": "Who qualifies as an author, how order is decided and practices to avoid.",
+    "bn": "কে লেখক হওয়ার যোগ্য, ক্রম কীভাবে ঠিক হয় এবং কী এড়াতে হবে।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Authorship gives credit and responsibility. Criteria vary by publisher, but they generally require a significant intellectual contribution, involvement in writing or revising, approval of the final version and accountability.",
+        "bn": "Authorship কৃতিত্ব ও দায়িত্ব দুটোই দেয়। প্রকাশকভেদে শর্ত ভিন্ন, তবে সাধারণত লাগে উল্লেখযোগ্য বুদ্ধিবৃত্তিক অবদান, লেখা বা সংশোধনে অংশ, চূড়ান্ত সংস্করণে অনুমোদন ও জবাবদিহি।"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Order conventions differ. In many computing areas the first author led the work, while some groups use alphabetical order. State and agree the rule.",
+        "bn": "ক্রমের রীতি ভিন্ন। computing-এর অনেক ক্ষেত্রে প্রথম লেখক কাজের নেতৃত্ব দেন, কিছু দল বর্ণক্রম মানে। নিয়মটি বলে সবাই একমত হোন।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Problem practices",
+        "bn": "সমস্যাজনক চর্চা"
+      },
+      "headers": [
+        {
+          "en": "Practice",
+          "bn": "চর্চা"
+        },
+        {
+          "en": "Meaning",
+          "bn": "অর্থ"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Gift authorship",
+            "bn": "Gift authorship"
+          },
+          {
+            "en": "Listing someone who did not qualify",
+            "bn": "অযোগ্য কাউকে তালিকায় রাখা"
+          }
+        ],
+        [
+          {
+            "en": "Ghost authorship",
+            "bn": "Ghost authorship"
+          },
+          {
+            "en": "Leaving out someone who did",
+            "bn": "যোগ্য কাউকে বাদ দেওয়া"
+          }
+        ],
+        [
+          {
+            "en": "Coercive authorship",
+            "bn": "Coercive authorship"
+          },
+          {
+            "en": "Using power to demand a place",
+            "bn": "ক্ষমতা খাটিয়ে নাম দাবি"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Authors answer for the work, and unclear credit causes lasting disputes.",
+        "bn": "লেখকেরা কাজের জবাবদিহি করেন, আর অস্পষ্ট কৃতিত্ব দীর্ঘ বিরোধ তৈরি করে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Read the venue's authorship policy.",
+          "bn": "venue-র authorship নীতি পড়ুন।"
+        },
+        {
+          "en": "Discuss expected roles and order at the start.",
+          "bn": "শুরুতেই ভূমিকা ও ক্রম আলোচনা করুন।"
+        },
+        {
+          "en": "Record contributions, for example with CRediT roles.",
+          "bn": "অবদান লিখে রাখুন, যেমন CRediT role দিয়ে।"
+        },
+        {
+          "en": "Revisit the agreement when work changes.",
+          "bn": "কাজ বদলালে সমঝোতা পুনর্বিবেচনা করুন।"
+        },
+        {
+          "en": "Get every author's approval before submission.",
+          "bn": "জমার আগে সবার অনুমোদন নিন।"
+        },
+        {
+          "en": "Do not list an AI tool as an author.",
+          "bn": "AI টুলকে লেখক করবেন না।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A changed role (teaching scenario)",
+        "bn": "বদলে যাওয়া ভূমিকা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A teammate planned to analyse data but left early, and another did most of it. The team reviews the contribution record, discusses order with the supervisor and writes down the outcome.",
+        "bn": "একজনের ডেটা বিশ্লেষণের কথা ছিল, কিন্তু আগেই সরে যান, অন্যজন বেশিরভাগ করেন। দল অবদান-নথি দেখে সুপারভাইজারসহ ক্রম আলোচনা করে সিদ্ধান্ত লিখে রাখে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Adding a senior name only to help acceptance.",
+          "bn": "গ্রহণের আশায় শুধু বড় নাম যোগ।"
+        },
+        {
+          "en": "Treating funding or lab access alone as authorship.",
+          "bn": "শুধু অর্থ বা ল্যাব সুবিধাকে authorship ধরা।"
+        },
+        {
+          "en": "Changing authors after submission without following the venue's process.",
+          "bn": "venue-র নিয়ম না মেনে জমার পর লেখক বদল।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Everyone listed meets the criteria.",
+          "bn": "তালিকার সবাই শর্ত পূরণ করেন।"
+        },
+        {
+          "en": "Nobody qualified is missing.",
+          "bn": "যোগ্য কেউ বাদ নেই।"
+        },
+        {
+          "en": "Order is agreed.",
+          "bn": "ক্রমে সবাই একমত।"
+        },
+        {
+          "en": "All approved the submission.",
+          "bn": "সবাই জমায় সম্মত।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "COPE position on authorship and AI tools",
+            "bn": "authorship ও AI টুল বিষয়ে COPE-এর অবস্থান"
+          },
+          "url": "https://publicationethics.org/node/56046"
+        },
+        {
+          "label": {
+            "en": "CRediT contributor roles",
+            "bn": "CRediT অবদান-ভূমিকা"
+          },
+          "url": "https://credit.niso.org"
+        },
+        {
+          "label": {
+            "en": "ICMJE Recommendations",
+            "bn": "ICMJE Recommendations"
+          },
+          "url": "https://www.icmje.org/recommendations/",
+          "note": {
+            "en": "Widely cited criteria from medical publishing",
+            "bn": "চিকিৎসা-প্রকাশনার বহুল উদ্ধৃত শর্ত"
+          }
+        }
+      ]
+    }
+  ],
+  "quizId": "q-080",
+  "related": [
+    "069-acknowledgements-and-funding",
+    "020-working-with-a-supervisor",
+    "075-ethics-basics"
+  ],
+  "updated": "2026-11-28"
+}

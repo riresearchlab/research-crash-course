@@ -1,0 +1,257 @@
+{
+  "id": "052-data-splits-and-cross-validation",
+  "number": 52,
+  "module": "analysis-and-results",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Data Splits and Cross-Validation",
+    "bn": "ডেটা বিভাজন ও Cross-Validation"
+  },
+  "summary": {
+    "en": "Dividing data into training, validation and test sets and using cross-validation correctly.",
+    "bn": "ডেটাকে train, validation ও test-এ ভাগ করা এবং সঠিকভাবে cross-validation।"
+  },
+  "level": "beginner",
+  "readingMinutes": 7,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A model is fitted on training data, choices are made using validation data and final performance is estimated on test data that played no part in those choices.",
+        "bn": "মডেল শেখে training data থেকে, সিদ্ধান্ত নেওয়া হয় validation data দেখে, আর চূড়ান্ত কর্মক্ষমতা মাপা হয় সেই সিদ্ধান্তে অংশ না নেওয়া test data-তে।"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "In k-fold cross-validation the data are divided into k parts. Each part is used once for validation while the others train the model, and the results are summarised.",
+        "bn": "k-fold cross-validation-এ ডেটা k ভাগে বিভক্ত হয়। প্রতিটি ভাগ একবার validation, বাকিগুলো training; শেষে ফলের সারাংশ।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Choosing a split",
+        "bn": "split বাছাই"
+      },
+      "headers": [
+        {
+          "en": "Situation",
+          "bn": "পরিস্থিতি"
+        },
+        {
+          "en": "Approach",
+          "bn": "পদ্ধতি"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Unequal class sizes",
+            "bn": "অসম class"
+          },
+          {
+            "en": "Stratified split",
+            "bn": "Stratified split"
+          }
+        ],
+        [
+          {
+            "en": "Many records per person or document",
+            "bn": "প্রতি ব্যক্তি বা নথিতে অনেক রেকর্ড"
+          },
+          {
+            "en": "Group split, keeping each group together",
+            "bn": "Group split, দল একসাথে"
+          }
+        ],
+        [
+          {
+            "en": "Time-ordered data",
+            "bn": "সময়ক্রমিক ডেটা"
+          },
+          {
+            "en": "Train on the past, test on later data",
+            "bn": "অতীতে train, পরের ডেটায় test"
+          }
+        ],
+        [
+          {
+            "en": "Tuning on a small dataset",
+            "bn": "ছোট ডেটাসেটে tuning"
+          },
+          {
+            "en": "Nested cross-validation",
+            "bn": "Nested cross-validation"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Repeatedly choosing settings by test score fits your decisions to the test set and gives an optimistic result.",
+        "bn": "test স্কোর দেখে বারবার setting বাছলে সিদ্ধান্ত test set-এ মানিয়ে যায় এবং ফল বাড়িয়ে দেখায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Decide what \"new data\" will mean in real use.",
+          "bn": "বাস্তব ব্যবহারে \"নতুন ডেটা\" কী তা ঠিক করুন।"
+        },
+        {
+          "en": "Remove duplicates and choose a split that respects groups or time.",
+          "bn": "duplicate সরিয়ে দল বা সময় মেনে split বাছুন।"
+        },
+        {
+          "en": "Set the test set aside early.",
+          "bn": "শুরুতেই test set আলাদা রাখুন।"
+        },
+        {
+          "en": "Tune with validation data or cross-validation inside the training part.",
+          "bn": "training অংশের ভেতরে validation বা cross-validation দিয়ে tune করুন।"
+        },
+        {
+          "en": "Evaluate once on the test set and save the split identifiers.",
+          "bn": "test set-এ একবার মূল্যায়ন করে split-এর ID সংরক্ষণ করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Leakage through people (teaching scenario)",
+        "bn": "ব্যক্তির মাধ্যমে leakage (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Each of 20 people records 50 gestures. A random split puts the same person's recordings in training and testing. To estimate performance on new people, keep all recordings of some people only in the test set.",
+        "bn": "২০ জনের প্রত্যেকে ৫০টি gesture রেকর্ড করেন। দৈব split-এ একই ব্যক্তির রেকর্ড train ও test দুটোতে যায়। নতুন ব্যক্তির ওপর ফল জানতে কয়েকজনের সব রেকর্ড শুধু test-এ রাখুন।"
+      }
+    },
+    {
+      "type": "code",
+      "language": "python",
+      "code": "from sklearn.model_selection import GroupKFold\nfor train_i, val_i in GroupKFold(n_splits=5).split(X, y, groups=person_id):\n    pass  # fit on train_i, evaluate on val_i",
+      "caption": {
+        "en": "Group-aware cross-validation",
+        "bn": "দল মেনে cross-validation"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Tuning on the test set.",
+          "bn": "test set-এ tune করা।"
+        },
+        {
+          "en": "Splitting augmented copies across sets.",
+          "bn": "augmented কপি দুই সেটে ছড়ানো।"
+        },
+        {
+          "en": "Shuffling time series so the future trains the model.",
+          "bn": "time series মিশিয়ে ভবিষ্যতের ডেটায় train।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "The split matches real use.",
+          "bn": "split বাস্তব ব্যবহারের সাথে মেলে।"
+        },
+        {
+          "en": "Groups and duplicates do not cross sets.",
+          "bn": "দল ও duplicate সেট পার হয় না।"
+        },
+        {
+          "en": "The test set stayed untouched.",
+          "bn": "test set অস্পৃষ্ট ছিল।"
+        },
+        {
+          "en": "Split details are reported.",
+          "bn": "split-এর বিবরণ জানানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Cross-validation (scikit-learn)",
+            "bn": "Cross-validation (scikit-learn)"
+          },
+          "url": "https://scikit-learn.org/stable/modules/cross_validation.html"
+        },
+        {
+          "label": {
+            "en": "Data Preprocessing",
+            "bn": "ডেটা প্রিপ্রসেসিং"
+          },
+          "url": "/sections/043-data-preprocessing"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-052",
+  "related": [
+    "043-data-preprocessing",
+    "051-evaluation-metrics",
+    "046-reproducibility"
+  ],
+  "updated": "2026-11-28"
+}

@@ -1,0 +1,202 @@
+{
+  "id": "089-top-software-hci-and-database-conferences",
+  "number": 89,
+  "module": "conferences",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Top Software, HCI and Database Conferences",
+    "bn": "শীর্ষ Software, HCI ও Database কনফারেন্স"
+  },
+  "summary": {
+    "en": "Selected conferences in software engineering, human-computer interaction and databases or data mining.",
+    "bn": "software engineering, human-computer interaction এবং database ও data mining-এর বাছাই করা কনফারেন্স।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Software engineering studies how software is built and maintained, human-computer interaction (HCI) studies people using technology, and database and data mining research studies storing, querying and finding patterns in data. The selection shows ICORE rank, source and check date.",
+        "bn": "Software engineering সফটওয়্যার নির্মাণ ও রক্ষণাবেক্ষণ, human-computer interaction (HCI) প্রযুক্তি ব্যবহারকারী মানুষ, আর database ও data mining ডেটা সংরক্ষণ, query ও pattern খোঁজা নিয়ে গবেষণা। নিচের বাছাইয়ে ICORE র‍্যাঙ্ক, উৎস ও যাচাই-তারিখ আছে।"
+      }
+    },
+    {
+      "type": "venues",
+      "list": "conferences",
+      "field": "Software, HCI and Databases"
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Each community values different evidence: tool and repository studies, studies with participants, or experiments on data systems.",
+        "bn": "প্রতিটি সম্প্রদায় ভিন্ন প্রমাণ গুরুত্ব দেয়: tool ও repository গবেষণা, অংশগ্রহণকারী নিয়ে গবেষণা, বা data system-এর পরীক্ষা।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Identify which community asks your question.",
+          "bn": "আপনার প্রশ্ন কোন সম্প্রদায়ের তা চিনুন।"
+        },
+        {
+          "en": "Read the accepted contribution types in the call.",
+          "bn": "call-এ গ্রহণযোগ্য অবদানের ধরন পড়ুন।"
+        },
+        {
+          "en": "For human studies, plan consent and approval first.",
+          "bn": "মানুষ নিয়ে গবেষণায় আগে সম্মতি ও অনুমোদন পরিকল্পনা করুন।"
+        },
+        {
+          "en": "For repository or data studies, document the sample and filters.",
+          "bn": "repository বা ডেটা গবেষণায় নমুনা ও filter নথিভুক্ত করুন।"
+        },
+        {
+          "en": "Consider short paper, tool demo or student competition tracks.",
+          "bn": "short paper, tool demo বা student competition track বিবেচনা করুন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": {
+        "en": "Student-friendly tracks",
+        "bn": "শিক্ষার্থীবান্ধব track"
+      },
+      "text": {
+        "en": "Many conferences offer short papers, demos or student research competitions. Availability changes, so check the current call.",
+        "bn": "অনেক কনফারেন্সে short paper, demo বা student research competition থাকে। সুযোগ বদলায়, তাই চলতি call দেখুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Matching the evidence (teaching scenario)",
+        "bn": "প্রমাণের ধরন মেলানো (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A student who built a study planner chooses between a software tool demo and an HCI track. Because the main evidence is interviews about how students plan, HCI fits better.",
+        "bn": "study planner বানানো শিক্ষার্থী software tool demo ও HCI track-এর মধ্যে বাছেন। মূল প্রমাণ শিক্ষার্থীদের পরিকল্পনা নিয়ে সাক্ষাৎকার হওয়ায় HCI বেশি মানায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Presenting an app without a research question.",
+          "bn": "গবেষণা প্রশ্ন ছাড়া শুধু app দেখানো।"
+        },
+        {
+          "en": "Running a user study with no consent.",
+          "bn": "সম্মতি ছাড়া user study।"
+        },
+        {
+          "en": "Mining repositories without stating selection rules.",
+          "bn": "বাছাইয়ের নিয়ম না জানিয়ে repository mining।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Contribution type is clear.",
+          "bn": "অবদানের ধরন স্পষ্ট।"
+        },
+        {
+          "en": "Evidence matches community expectations.",
+          "bn": "প্রমাণ সম্প্রদায়ের প্রত্যাশার সাথে মেলে।"
+        },
+        {
+          "en": "Ethics and data documentation are ready.",
+          "bn": "ethics ও ডেটার নথি প্রস্তুত।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "ACM Digital Library",
+            "bn": "ACM Digital Library"
+          },
+          "url": "https://dl.acm.org"
+        },
+        {
+          "label": {
+            "en": "ICORE conference rankings portal",
+            "bn": "ICORE কনফারেন্স র‍্যাঙ্কিং portal"
+          },
+          "url": "https://portal.core.edu.au/conf-ranks/"
+        },
+        {
+          "label": {
+            "en": "Responsible AI Use",
+            "bn": "দায়িত্বশীলভাবে AI ব্যবহার"
+          },
+          "url": "/sections/082-responsible-ai-use"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-089",
+  "related": [
+    "086-top-ai-and-ml-conferences",
+    "088-top-networking-security-and-systems-conferences",
+    "090-conferences-in-bangladesh"
+  ],
+  "updated": "2026-11-28"
+}

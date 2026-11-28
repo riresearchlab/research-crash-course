@@ -1,0 +1,81 @@
+{
+  "id": "q-042",
+  "sectionId": "042-inter-annotator-agreement",
+  "questions": [
+    {
+      "question": {
+        "en": "What does kappa account for that percentage agreement does not?",
+        "bn": "শতকরা মিল যা ধরে না, kappa তা কী ধরে?"
+      },
+      "options": [
+        {
+          "en": "Agreement expected by chance",
+          "bn": "দৈবভাবে প্রত্যাশিত মিল"
+        },
+        {
+          "en": "File size",
+          "bn": "ফাইলের আকার"
+        },
+        {
+          "en": "Annotators' age",
+          "bn": "annotator-দের বয়স"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "It compares observed agreement with chance agreement.",
+        "bn": "এটি পাওয়া মিলকে দৈব মিলের সাথে তুলনা করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "po = 0.80 and pe = 0.50. What is kappa?",
+        "bn": "po = ০.৮০ ও pe = ০.৫০ হলে kappa কত?"
+      },
+      "options": [
+        {
+          "en": "0.30",
+          "bn": "০.৩০"
+        },
+        {
+          "en": "1.60",
+          "bn": "১.৬০"
+        },
+        {
+          "en": "0.60",
+          "bn": "০.৬০"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "(0.80 − 0.50) / (1 − 0.50) = 0.60.",
+        "bn": "(০.৮০ − ০.৫০) / (১ − ০.৫০) = ০.৬০।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which suits three annotators with category labels?",
+        "bn": "তিন annotator ও শ্রেণি-লেবেলে কোনটি মানায়?"
+      },
+      "options": [
+        {
+          "en": "Cohen's kappa between all three at once",
+          "bn": "তিনজনের ওপর একবারে Cohen's kappa"
+        },
+        {
+          "en": "Fleiss' kappa",
+          "bn": "Fleiss' kappa"
+        },
+        {
+          "en": "Standard deviation of names",
+          "bn": "নামের standard deviation"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Cohen's kappa is defined for two raters.",
+        "bn": "Cohen's kappa দুই rater-এর জন্য সংজ্ঞায়িত।"
+      }
+    }
+  ]
+}

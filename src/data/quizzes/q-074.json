@@ -1,0 +1,81 @@
+{
+  "id": "q-074",
+  "sectionId": "074-proofreading-checklist",
+  "questions": [
+    {
+      "question": {
+        "en": "What should be revised first?",
+        "bn": "আগে কী সংশোধন করবেন?"
+      },
+      "options": [
+        {
+          "en": "Comma spacing",
+          "bn": "কমার ফাঁক"
+        },
+        {
+          "en": "File icon",
+          "bn": "ফাইল icon"
+        },
+        {
+          "en": "The argument and content",
+          "bn": "যুক্তি ও বিষয়"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Large changes would undo fine corrections.",
+        "bn": "বড় বদলে সূক্ষ্ম সংশোধন নষ্ট হয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Who should approve the final version?",
+        "bn": "চূড়ান্ত সংস্করণ কে অনুমোদন করবেন?"
+      },
+      "options": [
+        {
+          "en": "Only the youngest",
+          "bn": "শুধু সবচেয়ে ছোটজন"
+        },
+        {
+          "en": "All authors",
+          "bn": "সব লেখক"
+        },
+        {
+          "en": "No one",
+          "bn": "কেউ না"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Every author is responsible for the submission.",
+        "bn": "প্রতিটি লেখক জমার জন্য দায়ী।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should be done after uploading?",
+        "bn": "upload-এর পর কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Open and check the uploaded file",
+          "bn": "ফাইলটি খুলে যাচাই"
+        },
+        {
+          "en": "Delete your copy",
+          "bn": "নিজের কপি মোছা"
+        },
+        {
+          "en": "Submit a second random file",
+          "bn": "আরেকটি যেকোনো ফাইল জমা"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "This catches wrong or broken files.",
+        "bn": "ভুল বা নষ্ট ফাইল ধরা পড়ে।"
+      }
+    }
+  ]
+}

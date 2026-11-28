@@ -1,0 +1,41 @@
+{
+  "labName": {
+    "en": "RI Research Lab",
+    "bn": "RI Research Lab"
+  },
+  "courseName": {
+    "en": "Research Crash Course",
+    "bn": "রিসার্চ ক্র্যাশ কোর্স"
+  },
+  "tagline": {
+    "en": "From choosing a topic to publishing a paper.",
+    "bn": "বিষয় বাছাই থেকে পেপার প্রকাশ পর্যন্ত।"
+  },
+  "description": {
+    "en": "A bilingual research course for beginner undergraduate and master's students in computer science.",
+    "bn": "কম্পিউটার সায়েন্সের নতুন স্নাতক ও মাস্টার্স শিক্ষার্থীদের জন্য একটি দ্বিভাষিক গবেষণা কোর্স।"
+  },
+  "audience": {
+    "en": "Beginner undergraduate and master's students in computer science, mainly in Bangladesh.",
+    "bn": "মূলত বাংলাদেশের কম্পিউটার সায়েন্সের নতুন স্নাতক ও মাস্টার্স শিক্ষার্থী।"
+  },
+  "about": {
+    "en": "RI Research Lab: Research Crash Course is a learning website that guides a student from choosing a research topic to publishing a paper, in English and Bangla.",
+    "bn": "RI Research Lab: Research Crash Course একটি শেখার ওয়েবসাইট, যা ইংরেজি ও বাংলায় শিক্ষার্থীকে গবেষণার বিষয় বাছাই থেকে পেপার প্রকাশ পর্যন্ত পথ দেখায়।"
+  },
+  "join": {
+    "en": "To ask about joining the lab, write to us by email.\n\nIt helps to include: your name, institution and level of study; the topic you want to work on; what you have already read or built; and how many hours a week you can give.",
+    "bn": "Lab-এ যুক্ত হওয়া বিষয়ে জানতে আমাদের ইমেইল করুন।\n\nইমেইলে এগুলো লিখলে সুবিধা হয়: আপনার নাম, প্রতিষ্ঠান ও পড়াশোনার স্তর; যে বিষয়ে কাজ করতে চান; এ পর্যন্ত কী পড়েছেন বা বানিয়েছেন; এবং সপ্তাহে কত ঘণ্টা সময় দিতে পারবেন।"
+  },
+  "email": "researchlabri@gmail.com",
+  "siteUrl": "",
+  "links": [
+    {
+      "label": {
+        "en": "Lab website",
+        "bn": "ল্যাবের ওয়েবসাইট"
+      },
+      "url": "https://riresearchlab.github.io"
+    }
+  ]
+}

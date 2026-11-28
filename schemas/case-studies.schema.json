@@ -1,0 +1,62 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "case-studies.schema.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "label": {
+        "const": "teaching-scenario"
+      },
+      "title": {
+        "$ref": "common.schema.json#/definitions/text"
+      },
+      "problem": {
+        "$ref": "common.schema.json#/definitions/text"
+      },
+      "context": {
+        "$ref": "common.schema.json#/definitions/text"
+      },
+      "researchQuestion": {
+        "$ref": "common.schema.json#/definitions/text"
+      },
+      "method": {
+        "$ref": "common.schema.json#/definitions/text"
+      },
+      "data": {
+        "$ref": "common.schema.json#/definitions/text"
+      },
+      "metrics": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "challenges": {
+        "$ref": "common.schema.json#/definitions/text"
+      },
+      "extensionIdea": {
+        "$ref": "common.schema.json#/definitions/text"
+      }
+    },
+    "required": [
+      "id",
+      "label",
+      "title",
+      "problem",
+      "context",
+      "researchQuestion",
+      "method",
+      "data",
+      "metrics",
+      "challenges",
+      "extensionIdea"
+    ],
+    "additionalProperties": false
+  }
+}

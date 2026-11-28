@@ -1,0 +1,81 @@
+{
+  "id": "q-147",
+  "sectionId": "147-well-known-research-labs",
+  "questions": [
+    {
+      "question": {
+        "en": "What does the order of labs on this page show?",
+        "bn": "এই পাতায় ল্যাবের ক্রম কী বোঝায়?"
+      },
+      "options": [
+        {
+          "en": "Quality ranking",
+          "bn": "মানের র‍্যাঙ্কিং"
+        },
+        {
+          "en": "Nothing about quality",
+          "bn": "মান সম্পর্কে কিছুই নয়"
+        },
+        {
+          "en": "Number of members",
+          "bn": "সদস্য সংখ্যা"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "It is a selected list grouped by country, not a ranking.",
+        "bn": "এটি দেশভিত্তিক বাছাই করা তালিকা, র‍্যাঙ্কিং নয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should you read before writing to a researcher?",
+        "bn": "গবেষককে লেখার আগে কী পড়া উচিত?"
+      },
+      "options": [
+        {
+          "en": "Only the university home page",
+          "bn": "শুধু বিশ্ববিদ্যালয়ের home page"
+        },
+        {
+          "en": "Their recent papers and the official application rules",
+          "bn": "তাঁর সাম্প্রতিক পেপার ও অফিসিয়াল আবেদনের নিয়ম"
+        },
+        {
+          "en": "Nothing",
+          "bn": "কিছুই না"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Recent work shows the fit, and the rules show how to apply.",
+        "bn": "সাম্প্রতিক কাজে মিল বোঝা যায়, আর নিয়মে আবেদনের উপায় জানা যায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which email is better?",
+        "bn": "কোন email ভালো?"
+      },
+      "options": [
+        {
+          "en": "One short email that mentions the person's work",
+          "bn": "ব্যক্তির কাজ উল্লেখ করা একটি সংক্ষিপ্ত email"
+        },
+        {
+          "en": "The same long email to fifty people",
+          "bn": "পঞ্চাশ জনকে একই দীর্ঘ email"
+        },
+        {
+          "en": "An email with no subject",
+          "bn": "subject ছাড়া email"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "A specific message shows real interest.",
+        "bn": "নির্দিষ্ট বার্তা প্রকৃত আগ্রহ দেখায়।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "id": "035-quantitative-methods",
+  "number": 35,
+  "module": "methodology-and-data",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Quantitative Methods",
+    "bn": "পরিমাণগত (Quantitative) পদ্ধতি"
+  },
+  "summary": {
+    "en": "Studies built on measurement: variables, scales, validity, reliability and planned analysis.",
+    "bn": "পরিমাপভিত্তিক গবেষণা: চলক, স্কেল, validity, reliability ও পরিকল্পিত বিশ্লেষণ।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Quantitative research measures variables and analyses numbers to describe, compare or relate them. The conclusions depend on whether the measurements mean what you say they mean.",
+        "bn": "পরিমাণগত গবেষণা চলক মেপে সংখ্যা বিশ্লেষণ করে বর্ণনা, তুলনা বা সম্পর্ক দেখায়। মাপ যা বোঝায় বলে দাবি করছেন তা সত্যিই বোঝায় কি না, তার ওপরই সিদ্ধান্ত নির্ভর করে।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Variables and scales",
+        "bn": "চলক ও স্কেল"
+      },
+      "headers": [
+        {
+          "en": "Term",
+          "bn": "শব্দ"
+        },
+        {
+          "en": "Meaning",
+          "bn": "অর্থ"
+        },
+        {
+          "en": "Example",
+          "bn": "উদাহরণ"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Independent variable",
+            "bn": "স্বাধীন চলক"
+          },
+          {
+            "en": "What you change or group by",
+            "bn": "যা বদলান বা যা দিয়ে দল করেন"
+          },
+          {
+            "en": "Type of hint",
+            "bn": "hint-এর ধরন"
+          }
+        ],
+        [
+          {
+            "en": "Dependent variable",
+            "bn": "নির্ভরশীল চলক"
+          },
+          {
+            "en": "Measured outcome",
+            "bn": "মাপা ফল"
+          },
+          {
+            "en": "Errors fixed",
+            "bn": "ঠিক করা error"
+          }
+        ],
+        [
+          {
+            "en": "Nominal",
+            "bn": "Nominal"
+          },
+          {
+            "en": "Categories without order",
+            "bn": "ক্রমহীন শ্রেণি"
+          },
+          {
+            "en": "Programming language",
+            "bn": "প্রোগ্রামিং ভাষা"
+          }
+        ],
+        [
+          {
+            "en": "Ordinal",
+            "bn": "Ordinal"
+          },
+          {
+            "en": "Ordered categories",
+            "bn": "ক্রমযুক্ত শ্রেণি"
+          },
+          {
+            "en": "Agreement from low to high",
+            "bn": "কম থেকে বেশি সম্মতি"
+          }
+        ],
+        [
+          {
+            "en": "Interval or ratio",
+            "bn": "Interval বা Ratio"
+          },
+          {
+            "en": "Numeric differences are meaningful",
+            "bn": "সংখ্যার ব্যবধান অর্থপূর্ণ"
+          },
+          {
+            "en": "Response time",
+            "bn": "সাড়ার সময়"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Measurement and scale type limit which summaries and tests make sense.",
+        "bn": "পরিমাপ ও স্কেলের ধরন ঠিক করে কোন সারাংশ ও test অর্থপূর্ণ।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Define every variable and its unit.",
+          "bn": "প্রতিটি চলক ও একক সংজ্ঞায়িত করুন।"
+        },
+        {
+          "en": "Choose or build an instrument and check validity and reliability.",
+          "bn": "উপকরণ বাছুন বা বানান এবং validity ও reliability যাচাই করুন।"
+        },
+        {
+          "en": "Decide the sample and the number of observations.",
+          "bn": "নমুনা ও পর্যবেক্ষণ-সংখ্যা ঠিক করুন।"
+        },
+        {
+          "en": "Collect data in the same way for everyone.",
+          "bn": "সবার জন্য একই নিয়মে ডেটা নিন।"
+        },
+        {
+          "en": "Describe the data before testing anything.",
+          "bn": "কোনো test-এর আগে ডেটা বর্ণনা করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Reliable but not valid (teaching scenario)",
+        "bn": "নির্ভরযোগ্য কিন্তু বৈধ নয় (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Counting lines of code gives the same number each time, so it is consistent. It is still a poor measure of code quality, because a longer program is not necessarily better.",
+        "bn": "কোডের লাইন গুনলে প্রতিবার একই সংখ্যা, অর্থাৎ সুসংগত। তবু এটি code quality-র দুর্বল মাপ, কারণ বড় প্রোগ্রাম মানেই ভালো নয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Treating an easy measure as the real goal.",
+          "bn": "সহজে মাপা যায় এমন কিছুকে আসল লক্ষ্য ভাবা।"
+        },
+        {
+          "en": "Averaging category codes such as 1 for C and 2 for Java.",
+          "bn": "C=1, Java=2-এর মতো শ্রেণি-কোডের গড় করা।"
+        },
+        {
+          "en": "Assuming that a relationship shows cause.",
+          "bn": "সম্পর্ক থাকলেই কারণ ধরে নেওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Variables and units are defined.",
+          "bn": "চলক ও একক সংজ্ঞায়িত।"
+        },
+        {
+          "en": "The measure fits the concept.",
+          "bn": "মাপটি ধারণার সাথে মানানসই।"
+        },
+        {
+          "en": "Procedure is the same across groups.",
+          "bn": "সব দলে প্রক্রিয়া এক।"
+        },
+        {
+          "en": "Analysis fits the scale.",
+          "bn": "বিশ্লেষণ স্কেলের সাথে মানানসই।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Descriptive Statistics",
+            "bn": "বর্ণনামূলক পরিসংখ্যান"
+          },
+          "url": "/sections/048-descriptive-statistics"
+        },
+        {
+          "label": {
+            "en": "Experimental Design",
+            "bn": "পরীক্ষণ নকশা (Experimental Design)"
+          },
+          "url": "/sections/037-experimental-design"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-035",
+  "related": [
+    "036-mixed-methods",
+    "048-descriptive-statistics",
+    "049-hypothesis-testing"
+  ],
+  "updated": "2026-11-28"
+}

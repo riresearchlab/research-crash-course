@@ -1,0 +1,81 @@
+{
+  "id": "q-060",
+  "sectionId": "060-title",
+  "questions": [
+    {
+      "question": {
+        "en": "Which title is most informative?",
+        "bn": "কোন শিরোনাম সবচেয়ে তথ্যবহুল?"
+      },
+      "options": [
+        {
+          "en": "Bangla Spam Detection in SMS Using Linear Classifiers",
+          "bn": "Bangla Spam Detection in SMS Using Linear Classifiers"
+        },
+        {
+          "en": "An Amazing Study",
+          "bn": "An Amazing Study"
+        },
+        {
+          "en": "Some Things About Data",
+          "bn": "Some Things About Data"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "It names the task, data and method.",
+        "bn": "এতে কাজ, ডেটা ও পদ্ধতি আছে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should a title avoid?",
+        "bn": "শিরোনাম কী এড়াবে?"
+      },
+      "options": [
+        {
+          "en": "The topic",
+          "bn": "বিষয়"
+        },
+        {
+          "en": "Meaningful terms",
+          "bn": "অর্থপূর্ণ শব্দ"
+        },
+        {
+          "en": "Claims the paper does not support",
+          "bn": "পেপার সমর্থন করে না এমন দাবি"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Overclaiming misleads and irritates reviewers.",
+        "bn": "অতিরঞ্জন বিভ্রান্ত ও বিরক্ত করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why do title words matter for search?",
+        "bn": "সার্চের জন্য শিরোনামের শব্দ কেন গুরুত্বপূর্ণ?"
+      },
+      "options": [
+        {
+          "en": "They change the page count",
+          "bn": "পৃষ্ঠাসংখ্যা বদলায়"
+        },
+        {
+          "en": "Databases match them to queries",
+          "bn": "ডেটাবেজ query-র সাথে মেলায়"
+        },
+        {
+          "en": "They set the fee",
+          "bn": "ফি ঠিক করে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Relevant words help readers find the paper.",
+        "bn": "প্রাসঙ্গিক শব্দে পাঠক পেপার খুঁজে পান।"
+      }
+    }
+  ]
+}

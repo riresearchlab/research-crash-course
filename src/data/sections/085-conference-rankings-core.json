@@ -1,0 +1,249 @@
+{
+  "id": "085-conference-rankings-core",
+  "number": 85,
+  "module": "conferences",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Conference Rankings (CORE)",
+    "bn": "কনফারেন্স র‍্যাঙ্কিং (CORE)"
+  },
+  "summary": {
+    "en": "How to read CORE (ICORE) conference ranks and where their limits are.",
+    "bn": "CORE (ICORE) কনফারেন্স র‍্যাঙ্ক কীভাবে পড়বেন এবং এর সীমা কোথায়।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "CORE began as an Australian and New Zealand ranking of computer science conferences and is now run as an international collaboration called ICORE. Its public portal lists ranks by edition. The main ranks are A*, A, B and C; the portal also uses other labels for venues outside these groups.",
+        "bn": "CORE শুরু হয়েছিল অস্ট্রেলিয়া ও নিউজিল্যান্ডের কম্পিউটার সায়েন্স কনফারেন্স র‍্যাঙ্কিং হিসেবে, এখন ICORE নামে আন্তর্জাতিক সহযোগিতায় চলে। এর পাবলিক portal-এ সংস্করণ অনুযায়ী র‍্যাঙ্ক থাকে। প্রধান র‍্যাঙ্ক A*, A, B ও C; এর বাইরের venue-র জন্য অন্য লেবেলও ব্যবহৃত হয়।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Broad meaning of the ranks",
+        "bn": "র‍্যাঙ্কগুলোর মোটা অর্থ"
+      },
+      "headers": [
+        {
+          "en": "Rank",
+          "bn": "র‍্যাঙ্ক"
+        },
+        {
+          "en": "Broad meaning",
+          "bn": "মোটা অর্থ"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "A*",
+            "bn": "A*"
+          },
+          {
+            "en": "Leading venue of its area",
+            "bn": "ক্ষেত্রের অগ্রগণ্য venue"
+          }
+        ],
+        [
+          {
+            "en": "A",
+            "bn": "A"
+          },
+          {
+            "en": "Excellent and highly respected",
+            "bn": "চমৎকার ও সমাদৃত"
+          }
+        ],
+        [
+          {
+            "en": "B",
+            "bn": "B"
+          },
+          {
+            "en": "Good to very good",
+            "bn": "ভালো থেকে খুব ভালো"
+          }
+        ],
+        [
+          {
+            "en": "C",
+            "bn": "C"
+          },
+          {
+            "en": "Meets a basic accepted standard",
+            "bn": "ন্যূনতম স্বীকৃত মান পূরণ করে"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Supervisors, departments and funders often ask about rank. Knowing how to check it protects you from false claims on conference websites.",
+        "bn": "সুপারভাইজার, বিভাগ ও অর্থদাতা প্রায়ই র‍্যাঙ্ক জানতে চান। নিজে যাচাই করতে জানলে কনফারেন্স ওয়েবসাইটের ভুয়া দাবি থেকে বাঁচা যায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Open the ICORE portal.",
+          "bn": "ICORE portal খুলুন।"
+        },
+        {
+          "en": "Search by the full title as well as the acronym, because acronyms repeat.",
+          "bn": "acronym ও পূর্ণ নাম দুটোতেই খুঁজুন, কারণ acronym একাধিক হতে পারে।"
+        },
+        {
+          "en": "Select the ranking edition and note it.",
+          "bn": "র‍্যাঙ্কিংয়ের সংস্করণ বেছে নিয়ে টুকে রাখুন।"
+        },
+        {
+          "en": "Check the research field code and the history of the rank.",
+          "bn": "গবেষণা ক্ষেত্রের code ও র‍্যাঙ্কের ইতিহাস দেখুন।"
+        },
+        {
+          "en": "Ask whether your department uses this ranking.",
+          "bn": "বিভাগ এই র‍্যাঙ্কিং মানে কি না জিজ্ঞেস করুন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": {
+        "en": "A rank is not a verdict on a paper",
+        "bn": "র‍্যাঙ্ক কোনো পেপারের রায় নয়"
+      },
+      "text": {
+        "en": "Ranks describe venues and can change. An unlisted conference is not automatically bad, and a ranked one does not make every paper strong.",
+        "bn": "র‍্যাঙ্ক venue-র বর্ণনা, এবং তা বদলাতে পারে। তালিকায় না থাকলেই কনফারেন্স খারাপ নয়, আর র‍্যাঙ্ক থাকলেই সব পেপার শক্তিশালী নয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Recording a rank (teaching scenario)",
+        "bn": "র‍্যাঙ্ক লিখে রাখা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "In a venue list a student writes the conference's full name, \"rank, edition, portal link, date checked\". A year later the group can see whether the entry needs rechecking.",
+        "bn": "venue তালিকায় শিক্ষার্থী কনফারেন্সের পূর্ণ নামের সাথে লেখেন \"র‍্যাঙ্ক, সংস্করণ, portal লিংক, যাচাইয়ের তারিখ\"। এক বছর পরে দল বুঝতে পারে আবার যাচাই দরকার কি না।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Trusting a rank printed on the conference's own page.",
+          "bn": "কনফারেন্সের নিজের পাতায় লেখা র‍্যাঙ্কে ভরসা করা।"
+        },
+        {
+          "en": "Confusing two conferences with the same acronym.",
+          "bn": "একই acronym-এর দুই কনফারেন্স গুলিয়ে ফেলা।"
+        },
+        {
+          "en": "Applying a workshop's parent rank to the workshop.",
+          "bn": "মূল কনফারেন্সের র‍্যাঙ্ক তার workshop-এ চাপানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "The rank was checked on the portal.",
+          "bn": "portal-এ র‍্যাঙ্ক যাচাই করেছি।"
+        },
+        {
+          "en": "Edition and date are recorded.",
+          "bn": "সংস্করণ ও তারিখ লিখেছি।"
+        },
+        {
+          "en": "Full title matches.",
+          "bn": "পূর্ণ নাম মিলেছে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "ICORE conference rankings portal",
+            "bn": "ICORE কনফারেন্স র‍্যাঙ্কিং portal"
+          },
+          "url": "https://portal.core.edu.au/conf-ranks/"
+        },
+        {
+          "label": {
+            "en": "Top AI and ML Conferences",
+            "bn": "শীর্ষ AI ও ML কনফারেন্স"
+          },
+          "url": "/sections/086-top-ai-and-ml-conferences"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-085",
+  "related": [
+    "086-top-ai-and-ml-conferences",
+    "091-calls-for-papers-and-deadlines",
+    "100-journal-quartiles-q1-q4"
+  ],
+  "updated": "2026-11-28"
+}

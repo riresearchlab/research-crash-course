@@ -1,0 +1,81 @@
+{
+  "id": "q-054",
+  "sectionId": "054-python-r-and-spss",
+  "questions": [
+    {
+      "question": {
+        "en": "What matters more than the choice of tool?",
+        "bn": "টুল বাছাইয়ের চেয়ে কী বেশি গুরুত্বপূর্ণ?"
+      },
+      "options": [
+        {
+          "en": "A correct, documented method",
+          "bn": "সঠিক ও নথিবদ্ধ পদ্ধতি"
+        },
+        {
+          "en": "The colour of its icon",
+          "bn": "icon-এর রং"
+        },
+        {
+          "en": "Its popularity on one day",
+          "bn": "একদিনের জনপ্রিয়তা"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Any tool can give wrong answers if misused.",
+        "bn": "ভুল ব্যবহারে যেকোনো টুল ভুল ফল দেয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "How can SPSS work be made repeatable?",
+        "bn": "SPSS-এর কাজ পুনরায় করার উপযোগী কীভাবে?"
+      },
+      "options": [
+        {
+          "en": "Remember the clicks",
+          "bn": "ক্লিক মনে রেখে"
+        },
+        {
+          "en": "Delete the data",
+          "bn": "ডেটা মুছে"
+        },
+        {
+          "en": "Save the syntax",
+          "bn": "syntax সংরক্ষণ করে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Syntax records the commands.",
+        "bn": "syntax-এ command লেখা থাকে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why test on a tiny example?",
+        "bn": "ছোট উদাহরণে পরীক্ষা কেন?"
+      },
+      "options": [
+        {
+          "en": "To produce final results",
+          "bn": "চূড়ান্ত ফল বানাতে"
+        },
+        {
+          "en": "To confirm the code computes what you expect",
+          "bn": "কোড প্রত্যাশামতো হিসাব করে কি না নিশ্চিত হতে"
+        },
+        {
+          "en": "To avoid writing code",
+          "bn": "কোড না লিখতে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Hand-checkable cases expose mistakes.",
+        "bn": "হাতে যাচাইযোগ্য উদাহরণে ভুল ধরা পড়ে।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+RESEARCH CV TEMPLATE
+(যা সত্য নয় বা প্রমাণ করা যায় না তা লিখবেন না।)
+
+NAME
+Email | ORCID | Profile links
+
+RESEARCH INTERESTS
+Two or three focused topics
+
+EDUCATION
+Degree, institution, year (result if useful)
+Thesis title and supervisor
+
+PUBLICATIONS
+Published (full citation, DOI)
+Accepted (clearly marked)
+Under review (clearly marked)
+Preprints (clearly marked)
+
+RESEARCH EXPERIENCE
+Project, role, dates; what YOU did; link to code or report
+
+TEACHING AND WORK EXPERIENCE
+
+SKILLS
+Methods, programming, tools, languages
+
+AWARDS AND SERVICE
+
+REFEREES
+Only with their permission

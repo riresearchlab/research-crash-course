@@ -1,0 +1,185 @@
+{
+  "id": "062-keywords",
+  "number": 62,
+  "module": "paper-writing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Keywords",
+    "bn": "কিওয়ার্ড (Keywords)"
+  },
+  "summary": {
+    "en": "Choosing keywords that help the right readers and reviewers find your paper.",
+    "bn": "সঠিক পাঠক ও রিভিউয়ার যেন পেপার খুঁজে পান, এমন keyword বাছাই।"
+  },
+  "level": "beginner",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Keywords are a short list of terms that describe the main topic, method and application. Some venues also require terms from a controlled list such as the ACM Computing Classification System or IEEE index terms.",
+        "bn": "Keyword হলো মূল বিষয়, পদ্ধতি ও প্রয়োগ বোঝানো শব্দের ছোট তালিকা। কিছু venue নির্দিষ্ট তালিকা থেকেও শব্দ চায়, যেমন ACM Computing Classification System বা IEEE index terms।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Good keywords help indexing, searching and sometimes the choice of reviewers.",
+        "bn": "ভালো keyword indexing, অনুসন্ধান এবং কখনো রিভিউয়ার বাছাইয়ে সাহায্য করে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Check the required number and any official term list.",
+          "bn": "প্রয়োজনীয় সংখ্যা ও অনুমোদিত তালিকা দেখুন।"
+        },
+        {
+          "en": "Take terms for the task, method, data and application.",
+          "bn": "কাজ, পদ্ধতি, ডেটা ও প্রয়োগের শব্দ নিন।"
+        },
+        {
+          "en": "Compare with keywords in closely related papers.",
+          "bn": "কাছের পেপারগুলোর keyword-এর সাথে মেলান।"
+        },
+        {
+          "en": "Use common spellings and expand rare short forms.",
+          "bn": "প্রচলিত বানান নিন, বিরল সংক্ষিপ্ত রূপ পূর্ণ করুন।"
+        },
+        {
+          "en": "Order them as the venue asks.",
+          "bn": "venue যেমন চায় তেমন ক্রমে দিন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Choosing five (teaching scenario)",
+        "bn": "পাঁচটি বাছাই (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "For the title \"Rice Leaf Disease Classification from Field Photos\": image classification; plant disease detection; convolutional neural networks; mobile computing; precision agriculture.",
+        "bn": "\"Rice Leaf Disease Classification from Field Photos\" শিরোনামের জন্য: image classification; plant disease detection; convolutional neural networks; mobile computing; precision agriculture।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Using very broad words such as \"computer\" only.",
+          "bn": "\"computer\"-এর মতো অতি সাধারণ শব্দই শুধু।"
+        },
+        {
+          "en": "Inventing terms nobody searches for.",
+          "bn": "কেউ খোঁজে না এমন শব্দ বানানো।"
+        },
+        {
+          "en": "Adding popular terms unrelated to the study.",
+          "bn": "অসম্পর্কিত জনপ্রিয় শব্দ যোগ।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Number and format follow the venue.",
+          "bn": "সংখ্যা ও format venue অনুযায়ী।"
+        },
+        {
+          "en": "Task and method are covered.",
+          "bn": "কাজ ও পদ্ধতি আছে।"
+        },
+        {
+          "en": "Each term is truly relevant.",
+          "bn": "প্রতিটি শব্দ সত্যিই প্রাসঙ্গিক।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "ACM Computing Classification System",
+            "bn": "ACM Computing Classification System"
+          },
+          "url": "https://dl.acm.org/ccs"
+        },
+        {
+          "label": {
+            "en": "Title",
+            "bn": "শিরোনাম (Title)"
+          },
+          "url": "/sections/060-title"
+        },
+        {
+          "label": {
+            "en": "Keywords and Boolean Search",
+            "bn": "কিওয়ার্ড ও Boolean সার্চ"
+          },
+          "url": "/sections/024-keywords-and-boolean-search"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-062",
+  "related": [
+    "060-title",
+    "061-abstract",
+    "024-keywords-and-boolean-search"
+  ],
+  "updated": "2026-11-28"
+}

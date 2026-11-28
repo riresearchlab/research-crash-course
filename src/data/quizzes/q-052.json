@@ -1,0 +1,81 @@
+{
+  "id": "q-052",
+  "sectionId": "052-data-splits-and-cross-validation",
+  "questions": [
+    {
+      "question": {
+        "en": "Which set should not guide model choices?",
+        "bn": "কোন সেট দেখে মডেলের সিদ্ধান্ত নেওয়া উচিত নয়?"
+      },
+      "options": [
+        {
+          "en": "Validation set",
+          "bn": "Validation set"
+        },
+        {
+          "en": "Test set",
+          "bn": "Test set"
+        },
+        {
+          "en": "Training set",
+          "bn": "Training set"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "It is reserved for the final estimate.",
+        "bn": "এটি চূড়ান্ত অনুমানের জন্য রাখা।"
+      }
+    },
+    {
+      "question": {
+        "en": "In 5-fold cross-validation, how many times is each fold used for validation?",
+        "bn": "৫-fold-এ প্রতিটি fold কয়বার validation হয়?"
+      },
+      "options": [
+        {
+          "en": "Once",
+          "bn": "একবার"
+        },
+        {
+          "en": "Five times",
+          "bn": "পাঁচবার"
+        },
+        {
+          "en": "Never",
+          "bn": "কখনো না"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Each takes one turn.",
+        "bn": "প্রতিটি এক পালা পায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Records from one patient should usually be...",
+        "bn": "এক রোগীর রেকর্ডগুলো সাধারণত..."
+      },
+      "options": [
+        {
+          "en": "Spread across all splits",
+          "bn": "সব split-এ ছড়ানো"
+        },
+        {
+          "en": "Deleted",
+          "bn": "মোছা"
+        },
+        {
+          "en": "Kept in the same split when testing on new patients",
+          "bn": "নতুন রোগীতে পরীক্ষা হলে একই split-এ"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "This prevents the model from recognising the individual.",
+        "bn": "এতে মডেল ব্যক্তিকে চিনে ফেলতে পারে না।"
+      }
+    }
+  ]
+}

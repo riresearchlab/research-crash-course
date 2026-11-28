@@ -1,0 +1,67 @@
+[
+  {
+    "id": "cloud-computing",
+    "title": {
+      "en": "Cloud Computing",
+      "bn": "Cloud Computing (ক্লাউড কম্পিউটিং)"
+    },
+    "description": {
+      "en": "Running software and storing data on shared, on-demand computers.",
+      "bn": "চাহিদা অনুযায়ী ভাগ করা কম্পিউটারে সফটওয়্যার চালানো ও ডেটা রাখা।"
+    },
+    "caseStudiesSection": "137-cloud-computing-case-studies",
+    "researchSection": "138-cloud-computing-existing-research"
+  },
+  {
+    "id": "multi-agent",
+    "title": {
+      "en": "Multi-Agent Systems",
+      "bn": "Multi-Agent Systems (বহু-এজেন্ট সিস্টেম)"
+    },
+    "description": {
+      "en": "Several software agents that cooperate or compete to complete a task.",
+      "bn": "একটি কাজ সম্পন্ন করতে সহযোগিতা বা প্রতিযোগিতা করা একাধিক সফটওয়্যার agent।"
+    },
+    "caseStudiesSection": "139-multi-agent-systems-case-studies",
+    "researchSection": "140-multi-agent-systems-existing-research"
+  },
+  {
+    "id": "rag",
+    "title": {
+      "en": "Retrieval-Augmented Generation (RAG)",
+      "bn": "Retrieval-Augmented Generation (RAG)"
+    },
+    "description": {
+      "en": "Language models that look up documents before answering.",
+      "bn": "উত্তর দেওয়ার আগে নথি খুঁজে দেখা ভাষা মডেল।"
+    },
+    "caseStudiesSection": "141-rag-case-studies",
+    "researchSection": "142-rag-existing-research"
+  },
+  {
+    "id": "llm",
+    "title": {
+      "en": "Large Language Models (LLM)",
+      "bn": "Large Language Models (বৃহৎ ভাষা মডেল)"
+    },
+    "description": {
+      "en": "Training, adapting and evaluating large language models.",
+      "bn": "বৃহৎ ভাষা মডেলের প্রশিক্ষণ, অভিযোজন ও মূল্যায়ন।"
+    },
+    "caseStudiesSection": "143-llm-case-studies",
+    "researchSection": "144-llm-existing-research"
+  },
+  {
+    "id": "prompt-engineering",
+    "title": {
+      "en": "Prompt Engineering",
+      "bn": "Prompt Engineering (প্রম্পট ইঞ্জিনিয়ারিং)"
+    },
+    "description": {
+      "en": "Designing and testing instructions given to language models.",
+      "bn": "ভাষা মডেলকে দেওয়া নির্দেশনা তৈরি ও পরীক্ষা।"
+    },
+    "caseStudiesSection": "145-prompt-engineering-case-studies",
+    "researchSection": "146-prompt-engineering-existing-research"
+  }
+]

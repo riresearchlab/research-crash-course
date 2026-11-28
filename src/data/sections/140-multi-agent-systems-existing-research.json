@@ -1,0 +1,37 @@
+{
+  "id": "140-multi-agent-systems-existing-research",
+  "number": 140,
+  "module": "focus-areas",
+  "kind": "focus",
+  "status": "ready",
+  "title": {
+    "en": "Multi-Agent Systems: Existing Research",
+    "bn": "Multi-Agent Systems: বিদ্যমান গবেষণা"
+  },
+  "summary": {
+    "en": "A starting reading list of twelve papers on multi-agent systems. Each entry shows whether it has been checked against its source.",
+    "bn": "Multi-Agent Systems বিষয়ে শুরুর জন্য বারোটি paper-এর পাঠতালিকা। কোন entry উৎসের সাথে মিলিয়ে দেখা হয়েছে তা প্রতিটিতে দেখানো আছে।"
+  },
+  "level": "beginner",
+  "readingMinutes": 15,
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Use this list to choose what to read first. A Verified entry means the title, authors, venue and link were checked on a source page on the date shown. It does not mean the lab has reviewed the paper's results. Findings and limitations stay empty until someone reads the paper.",
+        "bn": "প্রথমে কী পড়বেন তা বাছতে এই তালিকা ব্যবহার করুন। Verified মানে দেখানো তারিখে title, author, venue ও link একটি উৎস-পাতায় মিলিয়ে দেখা হয়েছে। এর মানে এই নয় যে lab paper-টির ফলাফল যাচাই করেছে। কেউ paper পড়া পর্যন্ত findings ও limitations ফাঁকা থাকে।"
+      }
+    }
+  ],
+  "quizId": "",
+  "related": [
+    "139-multi-agent-systems-case-studies",
+    "026-how-to-read-a-paper",
+    "029-literature-matrix"
+  ],
+  "updated": "2026-11-28",
+  "focus": {
+    "topic": "multi-agent",
+    "type": "research"
+  }
+}

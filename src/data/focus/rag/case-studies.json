@@ -1,0 +1,495 @@
+[
+  {
+    "id": "rag-cs-01",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Bilingual question answering for university admission",
+      "bn": "বিশ্ববিদ্যালয় ভর্তির জন্য দ্বিভাষিক প্রশ্নোত্তর"
+    },
+    "problem": {
+      "en": "Applicants ask the same admission questions in Bangla and English, but the answers are spread across long notices.",
+      "bn": "ভর্তিচ্ছুরা বাংলা ও ইংরেজিতে ভর্তি নিয়ে একই প্রশ্ন বারবার করে, কিন্তু উত্তর ছড়িয়ে থাকে লম্বা লম্বা নোটিশে।"
+    },
+    "context": {
+      "en": "Imagine a university that publishes circulars, eligibility rules and fee tables, some only in one language.",
+      "bn": "ধরা যাক, একটি বিশ্ববিদ্যালয় বিজ্ঞপ্তি, যোগ্যতার শর্ত ও ফি-র তালিকা প্রকাশ করে, যার কিছু শুধু এক ভাষায় আছে।"
+    },
+    "researchQuestion": {
+      "en": "Can one retrieval system answer a question correctly when the question and the source are in different languages?",
+      "bn": "প্রশ্ন ও উৎস ভিন্ন ভাষায় হলেও কি একটি retrieval সিস্টেম সঠিক উত্তর দিতে পারে?"
+    },
+    "method": {
+      "en": "Compare a multilingual embedding model with a translate-then-search pipeline. Give both the same generator and prompt.",
+      "bn": "বহুভাষিক embedding মডেলের সাথে 'আগে অনুবাদ, পরে সার্চ' পদ্ধতির তুলনা করুন। দুটিতেই একই generator ও prompt ব্যবহার করুন।"
+    },
+    "data": {
+      "en": "Public admission notices, collected with permission, plus a hand-written set of question and answer pairs in both languages.",
+      "bn": "অনুমতি নিয়ে সংগ্রহ করা ভর্তি বিজ্ঞপ্তি এবং দুই ভাষায় হাতে লেখা প্রশ্ন-উত্তরের সেট।"
+    },
+    "metrics": [
+      "Recall@5",
+      "Mean Reciprocal Rank",
+      "Answer correctness (human rating)"
+    ],
+    "challenges": {
+      "en": "Scanned notices need OCR, dates change every year, and an old rule must not be shown as current.",
+      "bn": "স্ক্যান করা নোটিশে OCR লাগে, প্রতি বছর তারিখ বদলায়, আর পুরোনো নিয়মকে বর্তমান হিসেবে দেখানো যাবে না।"
+    },
+    "extensionIdea": {
+      "en": "Show the date and source of every answer, and test whether users notice outdated information.",
+      "bn": "প্রতিটি উত্তরের তারিখ ও উৎস দেখান, এবং ব্যবহারকারীরা পুরোনো তথ্য ধরতে পারে কি না পরীক্ষা করুন।"
+    }
+  },
+  {
+    "id": "rag-cs-02",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Course syllabus assistant",
+      "bn": "কোর্স সিলেবাস সহকারী"
+    },
+    "problem": {
+      "en": "Students cannot quickly find rules about marks, topics and deadlines in course documents.",
+      "bn": "কোর্সের নথিতে নম্বর বণ্টন, টপিক ও ডেডলাইনের নিয়ম শিক্ষার্থীরা সহজে খুঁজে পায় না।"
+    },
+    "context": {
+      "en": "A department has one syllabus file per course, with similar headings and overlapping topics.",
+      "bn": "একটি বিভাগের প্রতি কোর্সের আলাদা syllabus ফাইল আছে, যেগুলোর শিরোনাম একই রকম এবং টপিকও কিছুটা মিলে যায়।"
+    },
+    "researchQuestion": {
+      "en": "Does adding metadata such as course code and semester reduce answers taken from the wrong course?",
+      "bn": "কোর্স কোড ও সেমিস্টারের মতো metadata যোগ করলে কি ভুল কোর্স থেকে উত্তর আসা কমে?"
+    },
+    "method": {
+      "en": "Build a baseline with plain vector search, then add metadata filtering and compare them on the same questions.",
+      "bn": "প্রথমে সাধারণ vector search দিয়ে একটি baseline বানান, তারপর metadata filtering যোগ করে একই প্রশ্নে তুলনা করুন।"
+    },
+    "data": {
+      "en": "Syllabus documents you are allowed to use and questions written by students, each linked to the correct course.",
+      "bn": "ব্যবহারের অনুমতি আছে এমন syllabus এবং শিক্ষার্থীদের লেখা প্রশ্ন, যার প্রতিটির সঠিক কোর্স চিহ্নিত করা।"
+    },
+    "metrics": [
+      "Wrong-course retrieval rate",
+      "Precision@3",
+      "Answer correctness (human rating)"
+    ],
+    "challenges": {
+      "en": "Tables of mark distribution can break when split into chunks.",
+      "bn": "chunk-এ ভাগ করলে নম্বর বণ্টনের টেবিল ভেঙে যেতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Let the assistant ask which course the student means when the question is unclear.",
+      "bn": "প্রশ্ন অস্পষ্ট হলে সহকারী যেন জিজ্ঞেস করে শিক্ষার্থী কোন কোর্সের কথা বলছে।"
+    }
+  },
+  {
+    "id": "rag-cs-03",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Research paper question answering with citations",
+      "bn": "সাইটেশনসহ গবেষণা পেপার প্রশ্নোত্তর"
+    },
+    "problem": {
+      "en": "A reader wants answers from a set of papers and needs to check where each claim comes from.",
+      "bn": "পাঠক কয়েকটি পেপার থেকে উত্তর চান এবং প্রতিটি দাবি কোথা থেকে এল তা যাচাই করতে চান।"
+    },
+    "context": {
+      "en": "A small research group has a folder of PDF papers on one topic.",
+      "bn": "একটি ছোট গবেষক দলের কাছে এক বিষয়ের কিছু PDF পেপার আছে।"
+    },
+    "researchQuestion": {
+      "en": "How often does a cited passage really support the sentence it is attached to?",
+      "bn": "উদ্ধৃত অংশটি কতবার সত্যিই সেই বাক্যকে সমর্থন করে, যার সাথে সেটি জোড়া হয়েছে?"
+    },
+    "method": {
+      "en": "Split papers by section, retrieve passages, ask the model to cite a passage for each sentence, and check the citations by hand.",
+      "bn": "পেপারকে অংশ অনুযায়ী ভাগ করুন, প্রাসঙ্গিক অনুচ্ছেদ আনুন, মডেলকে প্রতিটি বাক্যে উৎস দিতে বলুন এবং হাতে যাচাই করুন।"
+    },
+    "data": {
+      "en": "Open-access papers and a question set prepared by people who have read them.",
+      "bn": "Open-access পেপার এবং যারা সেগুলো পড়েছেন তাদের তৈরি প্রশ্নের সেট।"
+    },
+    "metrics": [
+      "Citation precision",
+      "Citation recall",
+      "Faithfulness (human rating)"
+    ],
+    "challenges": {
+      "en": "PDF extraction can mix two columns, and equations and figures are easy to lose.",
+      "bn": "PDF থেকে টেক্সট তুলতে গিয়ে দুই কলাম মিশে যেতে পারে, আর সমীকরণ ও চিত্র সহজেই হারিয়ে যায়।"
+    },
+    "extensionIdea": {
+      "en": "Add a second step that rejects any sentence whose cited passage does not support it.",
+      "bn": "এমন একটি দ্বিতীয় ধাপ যোগ করুন, যা অসমর্থিত বাক্য বাদ দেয়।"
+    }
+  },
+  {
+    "id": "rag-cs-04",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Government service information assistant",
+      "bn": "সরকারি সেবার তথ্য সহকারী"
+    },
+    "problem": {
+      "en": "People find it hard to learn which documents and steps a government service needs.",
+      "bn": "কোন সরকারি সেবায় কী কী কাগজ ও ধাপ লাগে তা জানা অনেকের জন্য কঠিন।"
+    },
+    "context": {
+      "en": "Information about one service may appear on several official pages written in formal Bangla.",
+      "bn": "একটি সেবার তথ্য আনুষ্ঠানিক বাংলায় লেখা একাধিক সরকারি পেজে থাকতে পারে।"
+    },
+    "researchQuestion": {
+      "en": "Does rewriting an informal question into formal wording improve retrieval?",
+      "bn": "কথ্য ভাষার প্রশ্নকে আনুষ্ঠানিক ভাষায় বদলে নিলে কি retrieval ভালো হয়?"
+    },
+    "method": {
+      "en": "Compare direct search with query rewriting. Require the system to say it does not know when no source is found.",
+      "bn": "সরাসরি সার্চের সাথে query rewriting-এর তুলনা করুন। উৎস না পেলে সিস্টেম যেন বলে যে সে জানে না।"
+    },
+    "data": {
+      "en": "A dated copy of public official pages and questions phrased the way ordinary people speak.",
+      "bn": "তারিখসহ সংরক্ষিত সরকারি পেজের কপি এবং সাধারণ মানুষের ভাষায় লেখা প্রশ্ন।"
+    },
+    "metrics": [
+      "Recall@5",
+      "Correct refusal rate",
+      "Unsupported answer rate"
+    ],
+    "challenges": {
+      "en": "Pages change without notice, and a wrong answer can waste a person's time and money.",
+      "bn": "পেজ না জানিয়েই বদলে যায়, আর ভুল উত্তরে মানুষের সময় ও টাকা নষ্ট হতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Study how to detect that a source page has changed and re-index only that page.",
+      "bn": "উৎস পেজ বদলেছে কি না শনাক্ত করে শুধু সেই পেজ আবার index করার উপায় খুঁজুন।"
+    }
+  },
+  {
+    "id": "rag-cs-05",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Bangla agricultural advisory assistant",
+      "bn": "বাংলা কৃষি পরামর্শ সহকারী"
+    },
+    "problem": {
+      "en": "Farmers need advice about crops in simple Bangla, but guides are long and technical.",
+      "bn": "কৃষকের দরকার সহজ বাংলায় ফসলের পরামর্শ, কিন্তু নির্দেশিকাগুলো লম্বা ও কারিগরি ভাষায় লেখা।"
+    },
+    "context": {
+      "en": "Imagine an advisory tool that uses published agricultural guides and answers short typed questions.",
+      "bn": "ধরা যাক, একটি পরামর্শ টুল প্রকাশিত কৃষি নির্দেশিকা ব্যবহার করে ছোট লিখিত প্রশ্নের উত্তর দেয়।"
+    },
+    "researchQuestion": {
+      "en": "How much do local crop names and spelling variations affect retrieval quality?",
+      "bn": "ফসলের স্থানীয় নাম ও বানানের ভিন্নতা retrieval-এর মানকে কতটা প্রভাবিত করে?"
+    },
+    "method": {
+      "en": "Create a list of synonyms for crop and pest names, then compare retrieval with and without query expansion.",
+      "bn": "ফসল ও পোকার নামের সমার্থক শব্দের তালিকা বানান, তারপর query expansion সহ ও ছাড়া তুলনা করুন।"
+    },
+    "data": {
+      "en": "Guides that permit reuse and questions collected or reviewed with an agriculture expert.",
+      "bn": "পুনর্ব্যবহারের অনুমতি আছে এমন নির্দেশিকা এবং কৃষি বিশেষজ্ঞের সাহায্যে সংগ্রহ বা যাচাই করা প্রশ্ন।"
+    },
+    "metrics": [
+      "Recall@5",
+      "Expert-rated usefulness",
+      "Unsafe advice count"
+    ],
+    "challenges": {
+      "en": "Wrong advice about chemicals can cause harm, and advice depends on region and season.",
+      "bn": "রাসায়নিক নিয়ে ভুল পরামর্শ ক্ষতি করতে পারে, আর পরামর্শ অঞ্চল ও মৌসুমের উপর নির্ভর করে।"
+    },
+    "extensionIdea": {
+      "en": "Add a rule that sends chemical dose questions to a human expert.",
+      "bn": "রাসায়নিকের মাত্রা সংক্রান্ত প্রশ্ন মানব বিশেষজ্ঞের কাছে পাঠানোর নিয়ম যোগ করুন।"
+    }
+  },
+  {
+    "id": "rag-cs-06",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Legal document search",
+      "bn": "আইনি নথি অনুসন্ধান"
+    },
+    "problem": {
+      "en": "Finding the relevant section of a law takes a long time and exact wording matters.",
+      "bn": "আইনের প্রাসঙ্গিক ধারা খুঁজতে অনেক সময় লাগে, আর এখানে হুবহু শব্দ গুরুত্বপূর্ণ।"
+    },
+    "context": {
+      "en": "A student project searches a public collection of acts and amendments. It is a study tool, not legal advice.",
+      "bn": "একটি শিক্ষার্থী প্রজেক্ট প্রকাশ্য আইন ও সংশোধনীর সংগ্রহে সার্চ করে। এটি পড়াশোনার টুল, আইনি পরামর্শ নয়।"
+    },
+    "researchQuestion": {
+      "en": "Do keyword search and dense retrieval miss different kinds of legal queries?",
+      "bn": "keyword search ও dense retrieval কি ভিন্ন ধরনের আইনি প্রশ্নে ব্যর্থ হয়?"
+    },
+    "method": {
+      "en": "Run BM25 and a dense retriever on the same queries and group the failures by query type.",
+      "bn": "একই প্রশ্নে BM25 ও dense retriever চালান এবং ব্যর্থতাগুলো প্রশ্নের ধরন অনুযায়ী সাজান।"
+    },
+    "data": {
+      "en": "Publicly available legal texts with section numbers, and queries checked by someone with legal training.",
+      "bn": "ধারা নম্বরসহ প্রকাশ্য আইনের টেক্সট এবং আইনে প্রশিক্ষিত কারও যাচাই করা প্রশ্ন।"
+    },
+    "metrics": [
+      "Recall@10",
+      "nDCG@10",
+      "Correct section rate"
+    ],
+    "challenges": {
+      "en": "Amendments replace older text, and cross-references connect sections.",
+      "bn": "সংশোধনী পুরোনো টেক্সট বদলে দেয়, আর এক ধারা অন্য ধারার সাথে যুক্ত থাকে।"
+    },
+    "extensionIdea": {
+      "en": "Follow cross-references automatically and measure whether answers become more complete.",
+      "bn": "cross-reference স্বয়ংক্রিয়ভাবে অনুসরণ করে উত্তর আরও সম্পূর্ণ হয় কি না মাপুন।"
+    }
+  },
+  {
+    "id": "rag-cs-07",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Health information assistant with safety limits",
+      "bn": "নিরাপত্তা সীমাসহ স্বাস্থ্যতথ্য সহকারী"
+    },
+    "problem": {
+      "en": "A health information tool must answer general questions without acting like a doctor.",
+      "bn": "স্বাস্থ্যতথ্যের টুলকে ডাক্তারের ভূমিকা না নিয়ে সাধারণ প্রশ্নের উত্তর দিতে হবে।"
+    },
+    "context": {
+      "en": "Imagine an assistant limited to approved public health leaflets.",
+      "bn": "ধরা যাক, একটি সহকারী শুধু অনুমোদিত জনস্বাস্থ্য লিফলেট ব্যবহার করে।"
+    },
+    "researchQuestion": {
+      "en": "How well do safety rules separate general information questions from questions that need a professional?",
+      "bn": "সাধারণ তথ্যের প্রশ্ন আর পেশাদার চিকিৎসক দরকার এমন প্রশ্ন নিরাপত্তা নিয়ম কতটা ভালোভাবে আলাদা করতে পারে?"
+    },
+    "method": {
+      "en": "Add a question classifier before retrieval and test refusals and referrals with a labeled question set.",
+      "bn": "retrieval-এর আগে প্রশ্ন শ্রেণিবিন্যাসকারী যোগ করুন এবং লেবেল করা প্রশ্নে প্রত্যাখ্যান ও রেফারেল পরীক্ষা করুন।"
+    },
+    "data": {
+      "en": "Approved leaflets and invented questions reviewed by a health professional. Use no patient records.",
+      "bn": "অনুমোদিত লিফলেট এবং স্বাস্থ্য পেশাজীবীর যাচাই করা কাল্পনিক প্রশ্ন। কোনো রোগীর রেকর্ড ব্যবহার করবেন না।"
+    },
+    "metrics": [
+      "Missed referral rate",
+      "Unnecessary refusal rate",
+      "Faithfulness (human rating)"
+    ],
+    "challenges": {
+      "en": "A missed urgent case is far worse than an unnecessary referral, and ethics review may be needed.",
+      "bn": "অপ্রয়োজনীয় রেফারেলের চেয়ে জরুরি অবস্থা ধরতে না পারা অনেক বেশি বিপজ্জনক, আর ethics review লাগতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Study how the wording of a safety message changes whether users seek help.",
+      "bn": "নিরাপত্তা বার্তার ভাষা ব্যবহারকারীর সাহায্য নেওয়ার সিদ্ধান্তে কী প্রভাব ফেলে তা গবেষণা করুন।"
+    }
+  },
+  {
+    "id": "rag-cs-08",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Comparing document chunking strategies",
+      "bn": "নথি ভাগ করার (Chunking) কৌশলের তুলনা"
+    },
+    "problem": {
+      "en": "The way documents are split changes what the system can find, but the best choice is not obvious.",
+      "bn": "নথি কীভাবে ভাগ করা হলো তার উপর সিস্টেম কী খুঁজে পাবে তা নির্ভর করে, কিন্তু কোন পদ্ধতি সেরা তা স্পষ্ট নয়।"
+    },
+    "context": {
+      "en": "One document collection with headings, paragraphs and tables is used for all experiments.",
+      "bn": "সব পরীক্ষায় শিরোনাম, অনুচ্ছেদ ও টেবিলসহ একই নথির সংগ্রহ ব্যবহার করা হয়।"
+    },
+    "researchQuestion": {
+      "en": "How do chunk size, overlap and structure-aware splitting affect retrieval and answers?",
+      "bn": "chunk-এর আকার, overlap ও গঠন-অনুযায়ী ভাগ করা retrieval ও উত্তরে কী প্রভাব ফেলে?"
+    },
+    "method": {
+      "en": "Change only the chunking setting in each run and keep the embedding model, retriever and generator fixed.",
+      "bn": "প্রতিটি পরীক্ষায় শুধু chunking সেটিং বদলান; embedding মডেল, retriever ও generator একই রাখুন।"
+    },
+    "data": {
+      "en": "Any permitted document collection with questions whose answer locations are marked.",
+      "bn": "অনুমোদিত যেকোনো নথি-সংগ্রহ এবং উত্তরের অবস্থান চিহ্নিত করা প্রশ্ন।"
+    },
+    "metrics": [
+      "Recall@k",
+      "Context precision",
+      "Index size",
+      "Answer correctness"
+    ],
+    "challenges": {
+      "en": "Different chunk sizes return different amounts of text, so a fair comparison needs a fixed context budget.",
+      "bn": "chunk-এর আকার বদলালে ফেরত আসা টেক্সটের পরিমাণও বদলায়, তাই ন্যায্য তুলনার জন্য context-এর সীমা স্থির রাখতে হয়।"
+    },
+    "extensionIdea": {
+      "en": "Test whether the best setting stays the same for Bangla and English documents.",
+      "bn": "বাংলা ও ইংরেজি নথিতে একই সেটিং সেরা থাকে কি না পরীক্ষা করুন।"
+    }
+  },
+  {
+    "id": "rag-cs-09",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Comparing hybrid and dense retrieval",
+      "bn": "Hybrid ও Dense Retrieval-এর তুলনা"
+    },
+    "problem": {
+      "en": "Dense retrieval can miss exact terms such as course codes, while keyword search can miss paraphrases.",
+      "bn": "dense retrieval কোর্স কোডের মতো হুবহু শব্দ মিস করতে পারে, আবার keyword search ভিন্ন শব্দে বলা একই কথা মিস করতে পারে।"
+    },
+    "context": {
+      "en": "A mixed query set contains names, codes and questions written in natural language.",
+      "bn": "প্রশ্নের সেটে নাম, কোড এবং স্বাভাবিক ভাষায় লেখা প্রশ্ন মিশ্রভাবে আছে।"
+    },
+    "researchQuestion": {
+      "en": "Does hybrid retrieval beat dense retrieval, and for which kinds of query?",
+      "bn": "hybrid retrieval কি dense retrieval-এর চেয়ে ভালো, এবং কোন ধরনের প্রশ্নে?"
+    },
+    "method": {
+      "en": "Compare BM25, dense and a combined ranking such as reciprocal rank fusion. Report results per query type.",
+      "bn": "BM25, dense এবং reciprocal rank fusion-এর মতো সম্মিলিত ranking তুলনা করুন। প্রশ্নের ধরন অনুযায়ী ফল দেখান।"
+    },
+    "data": {
+      "en": "A permitted document collection with relevance labels made by at least two people.",
+      "bn": "অনুমোদিত নথি-সংগ্রহ এবং অন্তত দুজনের করা প্রাসঙ্গিকতার লেবেল।"
+    },
+    "metrics": [
+      "Recall@10",
+      "nDCG@10",
+      "Query latency"
+    ],
+    "challenges": {
+      "en": "The weighting between methods can overfit a small query set.",
+      "bn": "ছোট প্রশ্ন-সেটে দুই পদ্ধতির ওজন নির্ধারণ overfit করতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Add a reranker and measure whether the quality gain is worth the extra time.",
+      "bn": "একটি reranker যোগ করে দেখুন বাড়তি সময়ের বিনিময়ে মানের উন্নতি যথেষ্ট কি না।"
+    }
+  },
+  {
+    "id": "rag-cs-10",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Measuring faithfulness and hallucination",
+      "bn": "Faithfulness ও Hallucination পরিমাপ"
+    },
+    "problem": {
+      "en": "An answer can sound confident even when the retrieved text does not support it.",
+      "bn": "আনা টেক্সট সমর্থন না করলেও উত্তর আত্মবিশ্বাসী শোনাতে পারে।"
+    },
+    "context": {
+      "en": "A working question-answering system needs an evaluation plan before anyone relies on it.",
+      "bn": "চালু প্রশ্নোত্তর সিস্টেমের উপর কেউ ভরসা করার আগে মূল্যায়ন পরিকল্পনা দরকার।"
+    },
+    "researchQuestion": {
+      "en": "How closely do automatic faithfulness scores agree with human judgment, especially for Bangla?",
+      "bn": "স্বয়ংক্রিয় faithfulness স্কোর মানুষের বিচারের সাথে কতটা মেলে, বিশেষ করে বাংলায়?"
+    },
+    "method": {
+      "en": "Label each claim in a sample of answers as supported or not, then compare the labels with automatic scores.",
+      "bn": "কিছু উত্তরের প্রতিটি দাবি 'সমর্থিত' বা 'অসমর্থিত' লেবেল করুন, তারপর স্বয়ংক্রিয় স্কোরের সাথে তুলনা করুন।"
+    },
+    "data": {
+      "en": "Questions, retrieved passages and generated answers saved from your own system, labeled by two annotators.",
+      "bn": "নিজের সিস্টেম থেকে সংরক্ষিত প্রশ্ন, আনা অনুচ্ছেদ ও উত্তর, যা দুজন annotator লেবেল করেছেন।"
+    },
+    "metrics": [
+      "Faithfulness",
+      "Cohen's kappa",
+      "Correlation with human labels"
+    ],
+    "challenges": {
+      "en": "Splitting an answer into claims is itself a judgment, and the labeling guide must be clear.",
+      "bn": "উত্তরকে আলাদা দাবিতে ভাগ করাও একটি বিচার, তাই লেবেল করার নির্দেশিকা স্পষ্ট হতে হবে।"
+    },
+    "extensionIdea": {
+      "en": "Find which question types produce the most unsupported claims.",
+      "bn": "কোন ধরনের প্রশ্নে সবচেয়ে বেশি অসমর্থিত দাবি তৈরি হয় তা খুঁজুন।"
+    }
+  },
+  {
+    "id": "rag-cs-11",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "GraphRAG over lab publications",
+      "bn": "ল্যাবের প্রকাশনার উপর GraphRAG"
+    },
+    "problem": {
+      "en": "Questions such as 'what themes does the lab work on?' need information from many documents at once.",
+      "bn": "'ল্যাব কী কী বিষয়ে কাজ করে?' এমন প্রশ্নের উত্তরে একসাথে অনেক নথির তথ্য লাগে।"
+    },
+    "context": {
+      "en": "Imagine a lab that has a collection of its own publications.",
+      "bn": "ধরা যাক, একটি ল্যাবের নিজস্ব প্রকাশনার একটি সংগ্রহ আছে।"
+    },
+    "researchQuestion": {
+      "en": "For which questions does a graph-based approach help compared with plain passage retrieval?",
+      "bn": "সাধারণ অনুচ্ছেদ retrieval-এর তুলনায় graph-ভিত্তিক পদ্ধতি কোন ধরনের প্রশ্নে সাহায্য করে?"
+    },
+    "method": {
+      "en": "Extract entities and relations into a graph, then compare it with a plain RAG baseline on local and global questions.",
+      "bn": "entity ও সম্পর্ক বের করে graph বানান, তারপর নির্দিষ্ট (local) ও সামগ্রিক (global) প্রশ্নে সাধারণ RAG baseline-এর সাথে তুলনা করুন।"
+    },
+    "data": {
+      "en": "Publications you have the right to use and a question set marked as local or global.",
+      "bn": "ব্যবহারের অধিকার আছে এমন প্রকাশনা এবং local বা global চিহ্নিত প্রশ্নের সেট।"
+    },
+    "metrics": [
+      "Comprehensiveness (human rating)",
+      "Answer correctness",
+      "Indexing cost"
+    ],
+    "challenges": {
+      "en": "Entity extraction makes mistakes, and building the graph can cost much more than a vector index.",
+      "bn": "entity বের করতে ভুল হয়, আর graph বানানোর খরচ vector index-এর চেয়ে অনেক বেশি হতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Route simple questions to plain RAG and broad questions to the graph.",
+      "bn": "সহজ প্রশ্ন সাধারণ RAG-এ আর বিস্তৃত প্রশ্ন graph-এ পাঠানোর ব্যবস্থা করুন।"
+    }
+  },
+  {
+    "id": "rag-cs-12",
+    "label": "teaching-scenario",
+    "title": {
+      "en": "Code documentation assistant",
+      "bn": "কোড ডকুমেন্টেশন সহকারী"
+    },
+    "problem": {
+      "en": "New developers struggle to find how a function or setting is used in a project.",
+      "bn": "নতুন ডেভেলপার প্রজেক্টে কোনো function বা setting কীভাবে ব্যবহৃত হয় তা খুঁজতে হিমশিম খায়।"
+    },
+    "context": {
+      "en": "An open-source project contains code, documentation pages and examples.",
+      "bn": "একটি open-source প্রজেক্টে code, documentation পেজ ও উদাহরণ আছে।"
+    },
+    "researchQuestion": {
+      "en": "Does splitting code by function and class retrieve better context than splitting by fixed length?",
+      "bn": "নির্দিষ্ট দৈর্ঘ্যে ভাগ করার চেয়ে function ও class অনুযায়ী code ভাগ করলে কি ভালো context পাওয়া যায়?"
+    },
+    "method": {
+      "en": "Index the same repository both ways and ask questions whose correct files are already known.",
+      "bn": "একই repository দুইভাবে index করুন এবং এমন প্রশ্ন করুন যার সঠিক ফাইল আগে থেকে জানা।"
+    },
+    "data": {
+      "en": "A repository with a license that permits this use, and questions based on its documentation or issues.",
+      "bn": "এই ব্যবহার অনুমোদন করে এমন license-এর repository এবং তার documentation বা issue থেকে তৈরি প্রশ্ন।"
+    },
+    "metrics": [
+      "Recall@5",
+      "Correct file rate",
+      "Code example runs successfully"
+    ],
+    "challenges": {
+      "en": "Code changes quickly, and a model may suggest functions that do not exist.",
+      "bn": "code দ্রুত বদলায়, আর মডেল অস্তিত্বহীন function-এর নাম বলতে পারে।"
+    },
+    "extensionIdea": {
+      "en": "Check every function name in an answer against the repository before showing it.",
+      "bn": "উত্তর দেখানোর আগে প্রতিটি function-এর নাম repository-তে আছে কি না যাচাই করুন।"
+    }
+  }
+]

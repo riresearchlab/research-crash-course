@@ -1,0 +1,186 @@
+{
+  "id": "065-writing-the-methodology",
+  "number": 65,
+  "module": "paper-writing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Writing the Methodology",
+    "bn": "Methodology অংশ লেখা"
+  },
+  "summary": {
+    "en": "Describing your method in enough detail for others to understand, judge and repeat it.",
+    "bn": "অন্যরা বুঝতে, বিচার ও পুনরায় করতে পারেন এমন বিস্তারিত পদ্ধতি-বর্ণনা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The Methodology section says what was done and why those choices were made. It should be precise without becoming a software manual.",
+        "bn": "Methodology অংশ বলে কী করা হয়েছে এবং কেন সেই সিদ্ধান্ত। সফটওয়্যার manual না বানিয়ে সুনির্দিষ্ট হতে হবে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Readers cannot trust results when they cannot tell how they were produced.",
+        "bn": "ফল কীভাবে এল না জানলে পাঠক ভরসা করতে পারেন না।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Give an overview of the whole process, often with a figure.",
+          "bn": "পুরো প্রক্রিয়ার সার্বিক চিত্র দিন, প্রায়ই diagram-সহ।"
+        },
+        {
+          "en": "Define the problem, inputs, outputs and notation.",
+          "bn": "সমস্যা, ইনপুট, আউটপুট ও প্রতীক সংজ্ঞায়িত করুন।"
+        },
+        {
+          "en": "Explain each component in the order of the flow.",
+          "bn": "প্রবাহের ক্রমে প্রতিটি অংশ বোঝান।"
+        },
+        {
+          "en": "Justify important choices.",
+          "bn": "গুরুত্বপূর্ণ সিদ্ধান্তের যুক্তি দিন।"
+        },
+        {
+          "en": "Give settings, algorithms or pseudocode needed to repeat it.",
+          "bn": "পুনরায় করতে দরকারি setting, algorithm বা pseudocode দিন।"
+        },
+        {
+          "en": "Mark clearly what is yours and what comes from earlier work.",
+          "bn": "কোনটি আপনার, কোনটি আগের কাজের তা স্পষ্ট করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Too little and enough (teaching scenario)",
+        "bn": "কম বনাম যথেষ্ট (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Too little: \"We cleaned the text and trained a model.\" Enough: \"We removed URLs, kept emoji, split messages by sender into training and test sets, and trained a linear classifier on character n-grams of length 2 to 5; settings were chosen on the validation set.\"",
+        "bn": "কম: \"লেখা পরিষ্কার করে মডেল train করেছি।\" যথেষ্ট: \"URL সরিয়েছি, emoji রেখেছি, প্রেরক অনুযায়ী train ও test ভাগ করেছি এবং ২ থেকে ৫ দৈর্ঘ্যের character n-gram-এ linear classifier train করেছি; setting বাছা হয়েছে validation set-এ।\""
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Presenting another method as your own.",
+          "bn": "অন্যের পদ্ধতি নিজের বলে দেখানো।"
+        },
+        {
+          "en": "Using symbols without definitions.",
+          "bn": "সংজ্ঞা ছাড়া প্রতীক।"
+        },
+        {
+          "en": "Placing results inside the method description.",
+          "bn": "পদ্ধতির ভেতরে ফল ঢোকানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "A reader can follow the flow.",
+          "bn": "পাঠক প্রবাহ অনুসরণ করতে পারেন।"
+        },
+        {
+          "en": "Choices are justified.",
+          "bn": "সিদ্ধান্তের যুক্তি আছে।"
+        },
+        {
+          "en": "Repeating is possible from the details given.",
+          "bn": "দেওয়া বিবরণে পুনরায় করা সম্ভব।"
+        },
+        {
+          "en": "Reused work is cited.",
+          "bn": "ব্যবহৃত কাজ সাইট করা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Proposed Method and Workflow Diagrams",
+            "bn": "প্রস্তাবিত পদ্ধতি ও Workflow ডায়াগ্রাম"
+          },
+          "url": "/sections/044-proposed-method-and-workflow-diagrams"
+        },
+        {
+          "label": {
+            "en": "Experimental Setup",
+            "bn": "পরীক্ষণ ব্যবস্থা (Experimental Setup)"
+          },
+          "url": "/sections/066-experimental-setup"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-065",
+  "related": [
+    "044-proposed-method-and-workflow-diagrams",
+    "066-experimental-setup",
+    "046-reproducibility"
+  ],
+  "updated": "2026-11-28"
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "resources.schema.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "title": {
+        "$ref": "common.schema.json#/definitions/text"
+      },
+      "description": {
+        "$ref": "common.schema.json#/definitions/text"
+      },
+      "file": {
+        "type": "string",
+        "pattern": "^/downloads/\\S+$"
+      },
+      "section": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    },
+    "required": [
+      "id",
+      "title",
+      "description",
+      "file",
+      "section"
+    ],
+    "additionalProperties": false
+  }
+}

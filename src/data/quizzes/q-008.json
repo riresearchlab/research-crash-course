@@ -1,0 +1,81 @@
+{
+  "id": "q-008",
+  "sectionId": "008-skills-self-assessment",
+  "questions": [
+    {
+      "question": {
+        "en": "What is the main purpose of a self-assessment?",
+        "bn": "নিজের দক্ষতা যাচাইয়ের মূল উদ্দেশ্য কী?"
+      },
+      "options": [
+        {
+          "en": "To get a certificate",
+          "bn": "সার্টিফিকেট পাওয়া"
+        },
+        {
+          "en": "To decide what to learn next",
+          "bn": "পরে কী শিখবেন তা ঠিক করা"
+        },
+        {
+          "en": "To rank yourself against classmates",
+          "bn": "সহপাঠীদের মধ্যে নিজের অবস্থান বের করা"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "It shows your gaps so that you can plan practice.",
+        "bn": "এতে ঘাটতি ধরা পড়ে, ফলে অনুশীলনের পরিকল্পনা করা যায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "What is the best basis for a score?",
+        "bn": "নম্বর দেওয়ার সবচেয়ে ভালো ভিত্তি কোনটি?"
+      },
+      "options": [
+        {
+          "en": "Actually doing a small task",
+          "bn": "ছোট একটি কাজ সত্যিই করে দেখা"
+        },
+        {
+          "en": "How confident you feel",
+          "bn": "কতটা আত্মবিশ্বাস লাগছে"
+        },
+        {
+          "en": "How many videos you watched",
+          "bn": "কতগুলো ভিডিও দেখেছেন"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "A task gives evidence of what you can do.",
+        "bn": "কাজই প্রমাণ করে আপনি কী পারেন।"
+      }
+    },
+    {
+      "question": {
+        "en": "You have five weak skills. What should you do first?",
+        "bn": "পাঁচটি দক্ষতায় দুর্বলতা আছে। প্রথমে কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Practise all five every day",
+          "bn": "প্রতিদিন পাঁচটিই অনুশীলন করা"
+        },
+        {
+          "en": "Stop the project",
+          "bn": "প্রজেক্ট বন্ধ করা"
+        },
+        {
+          "en": "Choose the one or two your next task needs most",
+          "bn": "পরের কাজে সবচেয়ে বেশি লাগবে এমন এক-দুটি বেছে নেওয়া"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "A small, relevant focus is easier to finish and use.",
+        "bn": "ছোট ও প্রাসঙ্গিক লক্ষ্য শেষ করা ও কাজে লাগানো সহজ।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "q-022",
+  "sectionId": "022-narrative-scoping-and-systematic-reviews",
+  "questions": [
+    {
+      "question": {
+        "en": "Which review mainly maps the kinds of evidence on a broad topic?",
+        "bn": "কোন রিভিউ বড় বিষয়ে প্রমাণের ধরনগুলোর মানচিত্র করে?"
+      },
+      "options": [
+        {
+          "en": "Product review",
+          "bn": "পণ্যের রিভিউ"
+        },
+        {
+          "en": "Scoping review",
+          "bn": "Scoping Review"
+        },
+        {
+          "en": "Peer review of one paper",
+          "bn": "একটি পেপারের peer review"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Mapping a field is the usual aim of a scoping review.",
+        "bn": "ক্ষেত্রের মানচিত্র করাই scoping review-এর সাধারণ লক্ষ্য।"
+      }
+    },
+    {
+      "question": {
+        "en": "What is a meta-analysis?",
+        "bn": "Meta-analysis কী?"
+      },
+      "options": [
+        {
+          "en": "Statistical combination of comparable study results",
+          "bn": "তুলনাযোগ্য গবেষণার ফল পরিসংখ্যানিকভাবে একত্রকরণ"
+        },
+        {
+          "en": "A review of formatting",
+          "bn": "ফরম্যাটিং যাচাই"
+        },
+        {
+          "en": "A search with one keyword",
+          "bn": "এক keyword-এর সার্চ"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "It pools results when that is statistically sensible.",
+        "bn": "পরিসংখ্যানিকভাবে যুক্তিযুক্ত হলে এটি ফল একত্র করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should be written before screening in a systematic review?",
+        "bn": "Systematic Review-এ বাছাইয়ের আগে কী লিখতে হয়?"
+      },
+      "options": [
+        {
+          "en": "The conclusion",
+          "bn": "উপসংহার"
+        },
+        {
+          "en": "The acceptance letter",
+          "bn": "গ্রহণপত্র"
+        },
+        {
+          "en": "A protocol with the search and criteria",
+          "bn": "অনুসন্ধান ও মানদণ্ডসহ protocol"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Planning first reduces biased choices.",
+        "bn": "আগে পরিকল্পনা করলে পক্ষপাত কমে।"
+      }
+    }
+  ]
+}

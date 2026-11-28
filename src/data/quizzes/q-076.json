@@ -1,0 +1,81 @@
+{
+  "id": "q-076",
+  "sectionId": "076-plagiarism",
+  "questions": [
+    {
+      "question": {
+        "en": "You rewrite an idea in your own words. Is a citation needed?",
+        "bn": "অন্যের ভাবনা নিজের ভাষায় লিখলে সাইটেশন লাগবে?"
+      },
+      "options": [
+        {
+          "en": "No",
+          "bn": "না"
+        },
+        {
+          "en": "Yes",
+          "bn": "হ্যাঁ"
+        },
+        {
+          "en": "Only for long papers",
+          "bn": "শুধু বড় পেপারে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The idea still belongs to its source.",
+        "bn": "ভাবনাটি মূল উৎসের।"
+      }
+    },
+    {
+      "question": {
+        "en": "What is patchwriting?",
+        "bn": "Patchwriting কী?"
+      },
+      "options": [
+        {
+          "en": "Swapping a few words while keeping the original structure",
+          "bn": "মূল গঠন রেখে কিছু শব্দ বদল"
+        },
+        {
+          "en": "Fixing software",
+          "bn": "সফটওয়্যার মেরামত"
+        },
+        {
+          "en": "Writing in two languages with citation",
+          "bn": "সাইটেশনসহ দুই ভাষায় লেখা"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "It is too close to the source.",
+        "bn": "এটি মূলের খুব কাছাকাছি।"
+      }
+    },
+    {
+      "question": {
+        "en": "Can reusing your own published text be a problem?",
+        "bn": "নিজের প্রকাশিত লেখা পুনর্ব্যবহার কি সমস্যা হতে পারে?"
+      },
+      "options": [
+        {
+          "en": "No, never",
+          "bn": "না, কখনোই না"
+        },
+        {
+          "en": "Only after ten years",
+          "bn": "শুধু দশ বছর পরে"
+        },
+        {
+          "en": "Yes, if undisclosed or against rules",
+          "bn": "হ্যাঁ, না জানালে বা নিয়মবিরুদ্ধ হলে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Readers expect new work and publishers may hold rights.",
+        "bn": "পাঠক নতুন কাজ আশা করেন, প্রকাশকের স্বত্বও থাকতে পারে।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "id": "100-journal-quartiles-q1-q4",
+  "number": 100,
+  "module": "journals-and-publishing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Journal Quartiles (Q1–Q4)",
+    "bn": "জার্নাল কোয়ার্টাইল (Q1–Q4)"
+  },
+  "summary": {
+    "en": "What Q1 to Q4 mean, why they differ between sources and how to check them.",
+    "bn": "Q1–Q4 মানে কী, উৎসভেদে কেন ভিন্ন এবং কীভাবে যাচাই করবেন।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Within one subject category, journals are ordered by a chosen metric and divided into four groups. Q1 is the top quarter and Q4 the bottom quarter. The best-known versions are Clarivate's Journal Citation Reports, based on the Journal Impact Factor, and SCImago Journal Rank, based on SJR using Scopus data.",
+        "bn": "একটি subject category-র জার্নালগুলো নির্বাচিত metric অনুযায়ী সাজিয়ে চার ভাগে ভাগ করা হয়। Q1 শীর্ষ চতুর্থাংশ, Q4 সর্বনিম্ন। বহুল পরিচিত দুটি হলো Journal Impact Factor-ভিত্তিক Clarivate Journal Citation Reports এবং Scopus ডেটা থেকে SJR-ভিত্তিক SCImago Journal Rank।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "\"Q1 journal\" is incomplete without saying which source, category and year.",
+        "bn": "উৎস, category ও বছর ছাড়া \"Q1 জার্নাল\" কথাটি অসম্পূর্ণ।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Ask which source your institution accepts.",
+          "bn": "প্রতিষ্ঠান কোন উৎস মানে জিজ্ঞেস করুন।"
+        },
+        {
+          "en": "Search the journal by ISSN.",
+          "bn": "ISSN দিয়ে জার্নাল খুঁজুন।"
+        },
+        {
+          "en": "Open the quartile history for every category listed.",
+          "bn": "তালিকাভুক্ত প্রতিটি category-র quartile ইতিহাস দেখুন।"
+        },
+        {
+          "en": "Pick the category that matches your paper.",
+          "bn": "পেপারের সাথে মেলে এমন category বাছুন।"
+        },
+        {
+          "en": "Write source, category, year and check date.",
+          "bn": "উৎস, category, বছর ও যাচাই-তারিখ লিখুন।"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "How to report a quartile",
+        "bn": "quartile লেখার ধরন"
+      },
+      "headers": [
+        {
+          "en": "Weak",
+          "bn": "দুর্বল"
+        },
+        {
+          "en": "Better",
+          "bn": "ভালো"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "\"A Q1 journal\"",
+            "bn": "\"Q1 জার্নাল\""
+          },
+          {
+            "en": "\"Q? in [category], [source], [year], checked [date]\"",
+            "bn": "\"[category]-তে Q?, [উৎস], [বছর], যাচাই [তারিখ]\""
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Different answers (teaching scenario)",
+        "bn": "ভিন্ন উত্তর (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A journal appears in two categories and falls in different quartiles in each. The student reports both with the source and year instead of choosing the better one silently.",
+        "bn": "একটি জার্নাল দুই category-তে আলাদা quartile-এ। শিক্ষার্থী চুপচাপ ভালোটি না বেছে উৎস ও বছরসহ দুটিই জানান।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Quoting the best quartile from an unrelated category.",
+          "bn": "অপ্রাসঙ্গিক category-র সেরা quartile বলা।"
+        },
+        {
+          "en": "Mixing sources without saying so.",
+          "bn": "না জানিয়ে উৎস মেশানো।"
+        },
+        {
+          "en": "Judging one article only by the journal quartile.",
+          "bn": "শুধু quartile দেখে একটি article বিচার।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Source, category and year recorded.",
+          "bn": "উৎস, category ও বছর লেখা।"
+        },
+        {
+          "en": "Institutional rule confirmed.",
+          "bn": "প্রতিষ্ঠানের নিয়ম নিশ্চিত।"
+        },
+        {
+          "en": "Check date noted.",
+          "bn": "যাচাই-তারিখ লেখা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "SCImago Journal & Country Rank",
+            "bn": "SCImago Journal & Country Rank"
+          },
+          "url": "https://www.scimagojr.com",
+          "note": {
+            "en": "Free to search",
+            "bn": "বিনামূল্যে খোঁজা যায়"
+          }
+        },
+        {
+          "label": {
+            "en": "Journal Citation Reports",
+            "bn": "Journal Citation Reports"
+          },
+          "url": "https://jcr.clarivate.com",
+          "note": {
+            "en": "Subscription needed",
+            "bn": "subscription লাগে"
+          }
+        },
+        {
+          "label": {
+            "en": "Impact Factor, CiteScore and SJR",
+            "bn": "Impact Factor, CiteScore ও SJR"
+          },
+          "url": "/sections/101-impact-factor-citescore-and-sjr"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-100",
+  "related": [
+    "099-scopus-and-web-of-science",
+    "101-impact-factor-citescore-and-sjr",
+    "105-choosing-the-right-journal"
+  ],
+  "updated": "2026-11-28"
+}

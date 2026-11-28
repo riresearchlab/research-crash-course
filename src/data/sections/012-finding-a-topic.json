@@ -1,0 +1,189 @@
+{
+  "id": "012-finding-a-topic",
+  "number": 12,
+  "module": "topic-and-problem",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Finding a Topic",
+    "bn": "গবেষণার বিষয় খুঁজে বের করা"
+  },
+  "summary": {
+    "en": "Ways to move from a broad area to a focused topic that is interesting, useful and possible to finish.",
+    "bn": "বড় ক্ষেত্র থেকে এমন নির্দিষ্ট টপিকে পৌঁছানোর উপায়, যা আকর্ষণীয়, কাজের এবং শেষ করা সম্ভব।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A topic narrows an area to a particular problem, method, user group or setting. \"Machine learning in agriculture\" is too broad. \"Detecting rice leaf disease from phone photos taken in the field\" is a topic you can investigate.",
+        "bn": "টপিক একটি ক্ষেত্রকে নির্দিষ্ট সমস্যা, পদ্ধতি, ব্যবহারকারী বা পরিবেশে সীমিত করে। \"কৃষিতে Machine Learning\" অনেক বড়। \"মাঠে মোবাইলে তোলা ছবি থেকে ধানের পাতার রোগ শনাক্ত\" এমন টপিক যা নিয়ে অনুসন্ধান করা যায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A focused topic tells you what to search, what data to collect and when the work is finished.",
+        "bn": "নির্দিষ্ট টপিক থাকলে বোঝা যায় কী খুঁজবেন, কোন ডেটা নেবেন এবং কাজ কখন শেষ হবে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Read the limitations and future work sections of recent papers.",
+          "bn": "সাম্প্রতিক পেপারের Limitations ও Future Work অংশ পড়ুন।"
+        },
+        {
+          "en": "Note real problems you see in your university, workplace or community.",
+          "bn": "বিশ্ববিদ্যালয়, কর্মক্ষেত্র বা আশপাশে দেখা বাস্তব সমস্যা লিখে রাখুন।"
+        },
+        {
+          "en": "Narrow the idea by adding a task, data type, setting and limit.",
+          "bn": "কাজ, ডেটার ধরন, পরিবেশ ও সীমাবদ্ধতা যোগ করে ভাবনাটি ছোট করুন।"
+        },
+        {
+          "en": "Search databases to see what has already been done.",
+          "bn": "আগে কী কাজ হয়েছে তা ডেটাবেজে খুঁজে দেখুন।"
+        },
+        {
+          "en": "Write three candidate topics and compare their value, novelty and feasibility.",
+          "bn": "তিনটি সম্ভাব্য টপিক লিখে গুরুত্ব, নতুনত্ব ও বাস্তবায়নযোগ্যতা তুলনা করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Narrowing step by step (teaching scenario)",
+        "bn": "ধাপে ধাপে ছোট করা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Education technology → feedback on programming assignments → automatic hints for compile errors → Bangla explanations of C compile errors for first-year students. Each step adds a limit, and the last one shows who is helped, with what, and how it could be tested.",
+        "bn": "শিক্ষা প্রযুক্তি → প্রোগ্রামিং অ্যাসাইনমেন্টে ফিডব্যাক → compile error-এর স্বয়ংক্রিয় ইঙ্গিত → প্রথম বর্ষের শিক্ষার্থীদের জন্য C compile error-এর বাংলা ব্যাখ্যা। প্রতিটি ধাপে একটি সীমা যোগ হয়, আর শেষ রূপটি দেখায় কে, কী সাহায্য পাবে এবং কীভাবে যাচাই করা যাবে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Picking a topic so wide that one thesis cannot cover it.",
+          "bn": "এত বড় টপিক নেওয়া যা একটি থিসিসে সম্ভব নয়।"
+        },
+        {
+          "en": "Skipping the search and repeating published work without knowing it.",
+          "bn": "না খুঁজেই আগে প্রকাশিত কাজ অজান্তে আবার করা।"
+        },
+        {
+          "en": "Choosing a topic that depends on data you cannot get.",
+          "bn": "এমন ডেটার ওপর নির্ভর করা যা পাওয়া যাবে না।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "My topic names a task and a setting.",
+          "bn": "টপিকে কাজ ও পরিবেশ দুটোই স্পষ্ট।"
+        },
+        {
+          "en": "I searched for similar work.",
+          "bn": "একই রকম কাজ খুঁজে দেখেছি।"
+        },
+        {
+          "en": "I know who would benefit.",
+          "bn": "কে উপকৃত হবে তা জানি।"
+        },
+        {
+          "en": "I have a backup topic.",
+          "bn": "একটি বিকল্প টপিক রেখেছি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Richard Hamming, \"You and Your Research\" (1986 talk)",
+            "bn": "Richard Hamming, \"You and Your Research\" (১৯৮৬ সালের বক্তৃতা)"
+          },
+          "url": "https://www.cs.virginia.edu/~robins/YouAndYourResearch.html"
+        },
+        {
+          "label": {
+            "en": "Identifying Research Gaps",
+            "bn": "গবেষণার ফাঁক (Research Gap) চিহ্নিত করা"
+          },
+          "url": "/sections/013-identifying-research-gaps"
+        },
+        {
+          "label": {
+            "en": "Keywords and Boolean Search",
+            "bn": "কিওয়ার্ড ও Boolean সার্চ"
+          },
+          "url": "/sections/024-keywords-and-boolean-search"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-012",
+  "related": [
+    "011-choosing-a-research-area",
+    "013-identifying-research-gaps",
+    "019-scope-and-feasibility"
+  ],
+  "updated": "2026-11-28"
+}

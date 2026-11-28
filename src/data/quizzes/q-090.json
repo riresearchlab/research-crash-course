@@ -1,0 +1,81 @@
+{
+  "id": "q-090",
+  "sectionId": "090-conferences-in-bangladesh",
+  "questions": [
+    {
+      "question": {
+        "en": "Where was the national conference behind ICCIT first held?",
+        "bn": "ICCIT-এর পূর্বসূরি জাতীয় কনফারেন্স প্রথম কোথায় হয়?"
+      },
+      "options": [
+        {
+          "en": "University of Dhaka, in 1997",
+          "bn": "ঢাকা বিশ্ববিদ্যালয়, ১৯৯৭ সালে"
+        },
+        {
+          "en": "Outside Bangladesh, in 2015",
+          "bn": "দেশের বাইরে, ২০১৫ সালে"
+        },
+        {
+          "en": "It was never held",
+          "bn": "কখনো হয়নি"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "The official history traces it to 1997 at Dhaka University.",
+        "bn": "অফিসিয়াল ইতিহাস অনুযায়ী ১৯৯৭ সালে ঢাকা বিশ্ববিদ্যালয়ে।"
+      }
+    },
+    {
+      "question": {
+        "en": "How do you verify a sponsorship claim?",
+        "bn": "sponsorship-এর দাবি কীভাবে যাচাই করবেন?"
+      },
+      "options": [
+        {
+          "en": "Trust the logo",
+          "bn": "লোগোতে ভরসা"
+        },
+        {
+          "en": "Count the email invitations",
+          "bn": "আমন্ত্রণ ইমেইল গুনে"
+        },
+        {
+          "en": "Check the sponsor's own listing",
+          "bn": "স্পন্সরের নিজের তালিকা দেখে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Logos can be misused.",
+        "bn": "লোগো অপব্যবহার হতে পারে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What supports a claim of past publication?",
+        "bn": "আগের প্রকাশনার দাবির প্রমাণ কী?"
+      },
+      "options": [
+        {
+          "en": "A countdown timer",
+          "bn": "countdown timer"
+        },
+        {
+          "en": "Earlier proceedings visible in the named library",
+          "bn": "নামকৃত লাইব্রেরিতে আগের proceedings"
+        },
+        {
+          "en": "A low fee",
+          "bn": "কম ফি"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Existing records can be checked.",
+        "bn": "বিদ্যমান রেকর্ড যাচাই করা যায়।"
+      }
+    }
+  ]
+}

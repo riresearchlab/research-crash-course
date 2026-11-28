@@ -1,0 +1,274 @@
+{
+  "id": "125-downloadable-templates",
+  "number": 125,
+  "module": "career-and-resources",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Downloadable Templates",
+    "bn": "ডাউনলোডযোগ্য টেমপ্লেট"
+  },
+  "summary": {
+    "en": "Free fill-in templates for common research tasks.",
+    "bn": "প্রচলিত গবেষণাকাজের বিনামূল্যে পূরণযোগ্য টেমপ্লেট।"
+  },
+  "level": "beginner",
+  "readingMinutes": 3,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "These templates are plain text or CSV files that open on any computer. They are starting points written for this course. A format required by your university, venue or funder always comes first.",
+        "bn": "এই টেমপ্লেটগুলো plain text বা CSV ফাইল, যেকোনো কম্পিউটারে খোলে। এগুলো এই কোর্সের জন্য লেখা প্রাথমিক কাঠামো। বিশ্ববিদ্যালয়, venue বা অর্থদাতার নির্ধারিত format সব সময় আগে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A template reminds you of parts that are easy to forget, so you can spend your effort on the content.",
+        "bn": "টেমপ্লেট সহজে ভুলে যাওয়া অংশ মনে করায়, ফলে আপনি বিষয়বস্তুতে মন দিতে পারেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Download the file you need.",
+          "bn": "দরকারি ফাইলটি ডাউনলোড করুন।"
+        },
+        {
+          "en": "Save a copy with your project name and date.",
+          "bn": "প্রকল্পের নাম ও তারিখসহ কপি রাখুন।"
+        },
+        {
+          "en": "Replace every bracketed part with true information.",
+          "bn": "প্রতিটি বন্ধনীর অংশ সত্য তথ্যে বদলান।"
+        },
+        {
+          "en": "Delete parts that do not apply, after checking the rules.",
+          "bn": "নিয়ম দেখে অপ্রযোজ্য অংশ বাদ দিন।"
+        },
+        {
+          "en": "Ask your supervisor to review important documents.",
+          "bn": "গুরুত্বপূর্ণ নথি সুপারভাইজারকে দেখান।"
+        }
+      ]
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Problem statement template",
+        "bn": "Problem statement টেমপ্লেট"
+      },
+      "file": "/downloads/problem-statement-template.txt"
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Paper reading notes",
+        "bn": "পেপার পড়ার নোট"
+      },
+      "file": "/downloads/paper-reading-notes.txt"
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Literature review matrix (CSV)",
+        "bn": "Literature review ম্যাট্রিক্স (CSV)"
+      },
+      "file": "/downloads/literature-review-matrix.csv"
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Research proposal template",
+        "bn": "Research proposal টেমপ্লেট"
+      },
+      "file": "/downloads/research-proposal-template.txt"
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Experiment log (CSV)",
+        "bn": "Experiment log (CSV)"
+      },
+      "file": "/downloads/experiment-log.csv"
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Supervisor meeting notes",
+        "bn": "সুপারভাইজার মিটিং নোট"
+      },
+      "file": "/downloads/supervisor-meeting-notes.txt"
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Abstract template",
+        "bn": "Abstract টেমপ্লেট"
+      },
+      "file": "/downloads/abstract-template.txt"
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Cover letter template",
+        "bn": "Cover letter টেমপ্লেট"
+      },
+      "file": "/downloads/cover-letter-template.txt"
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Response to reviewers template",
+        "bn": "রিভিউয়ার জবাব টেমপ্লেট"
+      },
+      "file": "/downloads/response-to-reviewers-template.txt"
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Research CV template",
+        "bn": "Research CV টেমপ্লেট"
+      },
+      "file": "/downloads/research-cv-template.txt"
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Statement of Purpose outline",
+        "bn": "SoP আউটলাইন"
+      },
+      "file": "/downloads/sop-outline.txt"
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Email to a professor",
+        "bn": "অধ্যাপককে ইমেইল"
+      },
+      "file": "/downloads/professor-email-template.txt"
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Filling a template (teaching scenario)",
+        "bn": "টেমপ্লেট পূরণ (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A student fills the problem statement file and finds nothing to put under \"Evidence\". Rather than inventing it, the student returns to the literature.",
+        "bn": "শিক্ষার্থী problem statement ফাইল পূরণ করতে গিয়ে \"Evidence\"-এ লেখার কিছু পান না। বানিয়ে না লিখে তিনি আবার literature-এ যান।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Submitting a file with brackets left in.",
+          "bn": "বন্ধনী রেখেই ফাইল জমা।"
+        },
+        {
+          "en": "Using a general template over an official one.",
+          "bn": "অফিসিয়াল format ছেড়ে সাধারণ টেমপ্লেট।"
+        },
+        {
+          "en": "Filling gaps with guesses.",
+          "bn": "আন্দাজে ফাঁক পূরণ।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Official format checked.",
+          "bn": "অফিসিয়াল format দেখেছি।"
+        },
+        {
+          "en": "All brackets replaced.",
+          "bn": "সব বন্ধনী পূরণ।"
+        },
+        {
+          "en": "Content verified.",
+          "bn": "বিষয়বস্তু যাচাই।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Checklists",
+            "bn": "চেকলিস্ট"
+          },
+          "url": "/sections/126-checklists"
+        },
+        {
+          "label": {
+            "en": "Abstract",
+            "bn": "সারসংক্ষেপ (Abstract)"
+          },
+          "url": "/sections/061-abstract"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-125",
+  "related": [
+    "126-checklists",
+    "010-research-glossary",
+    "060-title"
+  ],
+  "updated": "2026-11-28"
+}

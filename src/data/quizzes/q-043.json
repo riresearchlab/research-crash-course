@@ -1,0 +1,81 @@
+{
+  "id": "q-043",
+  "sectionId": "043-data-preprocessing",
+  "questions": [
+    {
+      "question": {
+        "en": "From which data should scaling parameters be learned?",
+        "bn": "scaling parameter কোন ডেটা থেকে শিখবেন?"
+      },
+      "options": [
+        {
+          "en": "Training and test together",
+          "bn": "training ও test একসাথে"
+        },
+        {
+          "en": "Training data only",
+          "bn": "শুধু training data"
+        },
+        {
+          "en": "Test data only",
+          "bn": "শুধু test data"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Using test data leaks information.",
+        "bn": "test data ব্যবহার করলে তথ্য ফাঁস হয়।"
+      }
+    },
+    {
+      "question": {
+        "en": "How should unusual values be treated?",
+        "bn": "অস্বাভাবিক মান নিয়ে কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Investigate before deciding",
+          "bn": "সিদ্ধান্তের আগে খতিয়ে দেখবেন"
+        },
+        {
+          "en": "Always delete them",
+          "bn": "সব সময় মুছবেন"
+        },
+        {
+          "en": "Replace all with 100",
+          "bn": "সব ১০০ বানাবেন"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "They may be errors or important real cases.",
+        "bn": "এগুলো ভুল, আবার গুরুত্বপূর্ণ বাস্তব ঘটনাও হতে পারে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why script preprocessing?",
+        "bn": "preprocessing script-এ রাখবেন কেন?"
+      },
+      "options": [
+        {
+          "en": "To hide the steps",
+          "bn": "ধাপ লুকাতে"
+        },
+        {
+          "en": "To avoid saving data",
+          "bn": "ডেটা না রাখতে"
+        },
+        {
+          "en": "So it can be repeated and checked",
+          "bn": "যাতে পুনরায় করা ও যাচাই করা যায়"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Code records exactly what was done.",
+        "bn": "কোড হুবহু কী করা হয়েছে তা রাখে।"
+      }
+    }
+  ]
+}

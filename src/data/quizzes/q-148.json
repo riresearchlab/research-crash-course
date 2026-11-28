@@ -1,0 +1,106 @@
+{
+  "id": "q-148",
+  "sectionId": "148-research-grants-and-how-to-apply",
+  "questions": [
+    {
+      "question": {
+        "en": "What should you do first?",
+        "bn": "প্রথমে কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Write the whole proposal",
+          "bn": "পুরো proposal লেখা"
+        },
+        {
+          "en": "Read the current official call and check eligibility",
+          "bn": "বর্তমান অফিসিয়াল বিজ্ঞপ্তি পড়ে যোগ্যতা যাচাই"
+        },
+        {
+          "en": "Buy equipment",
+          "bn": "সরঞ্জাম কেনা"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Eligibility decides whether the application can be considered.",
+        "bn": "যোগ্যতাই ঠিক করে আবেদন বিবেচনায় আসবে কি না।"
+      }
+    },
+    {
+      "question": {
+        "en": "An agent asks for money and promises a grant. What do you do?",
+        "bn": "একজন দালাল টাকা চেয়ে গ্রান্টের নিশ্চয়তা দিলেন। কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Pay quickly",
+          "bn": "দ্রুত টাকা দেওয়া"
+        },
+        {
+          "en": "Share your passwords",
+          "bn": "password দেওয়া"
+        },
+        {
+          "en": "Refuse and use the official route",
+          "bn": "প্রত্যাখ্যান করে অফিসিয়াল পথে আবেদন করা"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Use only official sites and offices.",
+        "bn": "শুধু অফিসিয়াল সাইট ও দপ্তর ব্যবহার করুন।"
+      }
+    },
+    {
+      "question": {
+        "en": "When should you ask for reference letters?",
+        "bn": "reference letter কখন চাইবেন?"
+      },
+      "options": [
+        {
+          "en": "Several weeks ahead",
+          "bn": "কয়েক সপ্তাহ আগে"
+        },
+        {
+          "en": "On the deadline day",
+          "bn": "deadline-এর দিন"
+        },
+        {
+          "en": "After submission",
+          "bn": "জমার পরে"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Referees need time.",
+        "bn": "referee-দের সময় দরকার।"
+      }
+    },
+    {
+      "question": {
+        "en": "Where is the final rule about deadlines and amounts?",
+        "bn": "deadline ও অর্থের চূড়ান্ত নিয়ম কোথায়?"
+      },
+      "options": [
+        {
+          "en": "In an old social media post",
+          "bn": "পুরোনো social media post-এ"
+        },
+        {
+          "en": "In the current official call",
+          "bn": "বর্তমান অফিসিয়াল বিজ্ঞপ্তিতে"
+        },
+        {
+          "en": "In a friend's memory",
+          "bn": "বন্ধুর স্মৃতিতে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Details change between calls.",
+        "bn": "এক আহ্বান থেকে আরেক আহ্বানে তথ্য বদলায়।"
+      }
+    }
+  ]
+}

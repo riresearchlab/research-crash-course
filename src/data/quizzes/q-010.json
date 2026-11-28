@@ -1,0 +1,106 @@
+{
+  "id": "q-010",
+  "sectionId": "010-research-glossary",
+  "questions": [
+    {
+      "question": {
+        "en": "Which data are used to choose a model's settings?",
+        "bn": "মডেলের সেটিং ঠিক করতে কোন ডেটা ব্যবহার হয়?"
+      },
+      "options": [
+        {
+          "en": "The test set",
+          "bn": "Test set"
+        },
+        {
+          "en": "The validation set",
+          "bn": "Validation set"
+        },
+        {
+          "en": "The reference list",
+          "bn": "রেফারেন্স তালিকা"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The test set is kept aside for the final evaluation.",
+        "bn": "Test set চূড়ান্ত মূল্যায়নের জন্য আলাদা থাকে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What is a preprint?",
+        "bn": "Preprint কী?"
+      },
+      "options": [
+        {
+          "en": "A paper shared before formal peer review is complete",
+          "bn": "আনুষ্ঠানিক পিয়ার রিভিউ শেষের আগে প্রকাশ্যে দেওয়া পেপার"
+        },
+        {
+          "en": "A retracted paper",
+          "bn": "প্রত্যাহার করা পেপার"
+        },
+        {
+          "en": "A conference poster",
+          "bn": "কনফারেন্স পোস্টার"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Check whether a later, reviewed version exists.",
+        "bn": "পরে রিভিউ করা সংস্করণ এসেছে কি না দেখুন।"
+      }
+    },
+    {
+      "question": {
+        "en": "What does an ablation study examine?",
+        "bn": "Ablation study কী যাচাই করে?"
+      },
+      "options": [
+        {
+          "en": "The publication fee",
+          "bn": "প্রকাশনা ফি"
+        },
+        {
+          "en": "The number of authors",
+          "bn": "লেখকের সংখ্যা"
+        },
+        {
+          "en": "What each part of a method contributes",
+          "bn": "পদ্ধতির প্রতিটি অংশ কী অবদান রাখে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Removing or changing a part shows its effect.",
+        "bn": "কোনো অংশ বাদ দিলে বা বদলালে তার প্রভাব বোঝা যায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "What is a research gap?",
+        "bn": "Research gap কী?"
+      },
+      "options": [
+        {
+          "en": "A break between study sessions",
+          "bn": "পড়ার মাঝের বিরতি"
+        },
+        {
+          "en": "A question that existing work has not adequately addressed",
+          "bn": "বিদ্যমান কাজে যথেষ্ট সমাধান না হওয়া প্রশ্ন"
+        },
+        {
+          "en": "A missing page in a paper",
+          "bn": "পেপারের হারানো পৃষ্ঠা"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "A gap is shown by reading and comparing earlier work.",
+        "bn": "আগের কাজ পড়ে ও তুলনা করে gap দেখাতে হয়।"
+      }
+    }
+  ]
+}

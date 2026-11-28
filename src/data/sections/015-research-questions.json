@@ -1,0 +1,241 @@
+{
+  "id": "015-research-questions",
+  "number": 15,
+  "module": "topic-and-problem",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Research Questions",
+    "bn": "গবেষণা প্রশ্ন (Research Questions)"
+  },
+  "summary": {
+    "en": "How to write research questions that are clear, focused and possible to answer with evidence.",
+    "bn": "স্পষ্ট, নির্দিষ্ট এবং প্রমাণ দিয়ে উত্তরযোগ্য গবেষণা প্রশ্ন কীভাবে লিখবেন।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A research question states exactly what you want to find out. Most student projects need one main question and, if useful, two or three smaller ones.",
+        "bn": "গবেষণা প্রশ্ন (Research Question) ঠিক কী জানতে চান তা বলে। অধিকাংশ ছাত্র-গবেষণায় একটি মূল প্রশ্ন এবং প্রয়োজনে দুই-তিনটি উপপ্রশ্নই যথেষ্ট।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Types of questions",
+        "bn": "প্রশ্নের ধরন"
+      },
+      "headers": [
+        {
+          "en": "Type",
+          "bn": "ধরন"
+        },
+        {
+          "en": "Pattern",
+          "bn": "গঠন"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Descriptive",
+            "bn": "বর্ণনামূলক"
+          },
+          {
+            "en": "What errors occur in this task?",
+            "bn": "এই কাজে কী ধরনের ভুল হয়?"
+          }
+        ],
+        [
+          {
+            "en": "Comparative",
+            "bn": "তুলনামূলক"
+          },
+          {
+            "en": "How does A differ from B on this measure?",
+            "bn": "এই মেট্রিকে A ও B কতটা ভিন্ন?"
+          }
+        ],
+        [
+          {
+            "en": "Relationship",
+            "bn": "সম্পর্কমূলক"
+          },
+          {
+            "en": "How is X related to Y?",
+            "bn": "X ও Y-এর সম্পর্ক কী?"
+          }
+        ],
+        [
+          {
+            "en": "Design",
+            "bn": "নকশামূলক"
+          },
+          {
+            "en": "How well does a proposed design meet a stated need?",
+            "bn": "প্রস্তাবিত নকশা নির্দিষ্ট চাহিদা কতটা পূরণ করে?"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The question decides your data, method, measures and the shape of your results.",
+        "bn": "প্রশ্নই ঠিক করে ডেটা, পদ্ধতি, মেট্রিক এবং ফলাফল কেমন হবে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Start from the problem statement.",
+          "bn": "Problem Statement থেকে শুরু করুন।"
+        },
+        {
+          "en": "Name what is studied, what is compared, where and by which measure.",
+          "bn": "কী, কার সাথে তুলনা, কোথায় এবং কোন মেট্রিকে, তা উল্লেখ করুন।"
+        },
+        {
+          "en": "Replace vague words such as \"better\" with something measurable.",
+          "bn": "\"ভালো\"-র মতো অস্পষ্ট শব্দের বদলে মাপা যায় এমন কিছু লিখুন।"
+        },
+        {
+          "en": "Check that evidence you can collect could answer it.",
+          "bn": "সংগ্রহযোগ্য প্রমাণ দিয়ে উত্তর সম্ভব কি না দেখুন।"
+        },
+        {
+          "en": "Test it on a peer: ask them what data they would expect.",
+          "bn": "সহপাঠীকে পড়তে দিয়ে জিজ্ঞেস করুন কোন ডেটা লাগবে বলে মনে হয়।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Sharpening a question (teaching scenario)",
+        "bn": "প্রশ্ন শাণিত করা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Vague: \"Is deep learning good for crop disease?\" Focused: \"On field photos of rice leaves, how does a lightweight convolutional network compare with a larger one in macro F1-score and response time on a mid-range phone?\" The second version names data, methods, measures and device.",
+        "bn": "অস্পষ্ট: \"ফসলের রোগে Deep Learning কি ভালো?\" নির্দিষ্ট: \"মাঠে তোলা ধানপাতার ছবিতে একটি হালকা ও একটি বড় convolutional network মাঝারি মানের ফোনে macro F1-score ও সাড়া দেওয়ার সময়ে কেমন?\" দ্বিতীয়টিতে ডেটা, পদ্ধতি, মেট্রিক ও ডিভাইস স্পষ্ট।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Asking a yes-or-no question that hides what you will measure.",
+          "bn": "কী মাপবেন তা না বুঝিয়ে হ্যাঁ-না প্রশ্ন করা।"
+        },
+        {
+          "en": "Putting many questions into one sentence.",
+          "bn": "এক বাক্যে অনেক প্রশ্ন ঢোকানো।"
+        },
+        {
+          "en": "Building the expected answer into the question.",
+          "bn": "প্রশ্নের ভেতরেই প্রত্যাশিত উত্তর বসিয়ে দেওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "The question has one clear meaning.",
+          "bn": "প্রশ্নের একটিই স্পষ্ট অর্থ।"
+        },
+        {
+          "en": "Its terms can be defined and measured.",
+          "bn": "শব্দগুলো সংজ্ঞায়িত ও মাপা যায়।"
+        },
+        {
+          "en": "I can answer it in the available time.",
+          "bn": "হাতে থাকা সময়ে উত্তর সম্ভব।"
+        },
+        {
+          "en": "It does not assume the result.",
+          "bn": "ফলাফল আগে থেকে ধরে নেয় না।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Research Objectives",
+            "bn": "গবেষণার উদ্দেশ্য (Research Objectives)"
+          },
+          "url": "/sections/016-research-objectives"
+        },
+        {
+          "label": {
+            "en": "Hypothesis",
+            "bn": "অনুকল্প (Hypothesis)"
+          },
+          "url": "/sections/017-hypothesis"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-015",
+  "related": [
+    "014-problem-statement",
+    "016-research-objectives",
+    "017-hypothesis"
+  ],
+  "updated": "2026-11-28"
+}

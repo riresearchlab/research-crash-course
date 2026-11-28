@@ -1,0 +1,81 @@
+{
+  "id": "q-027",
+  "sectionId": "027-inclusion-and-exclusion-criteria",
+  "questions": [
+    {
+      "question": {
+        "en": "Where should selection criteria come from?",
+        "bn": "বাছাইয়ের মানদণ্ড কোথা থেকে আসবে?"
+      },
+      "options": [
+        {
+          "en": "The review question",
+          "bn": "রিভিউ প্রশ্ন"
+        },
+        {
+          "en": "The results you want",
+          "bn": "যে ফল চান"
+        },
+        {
+          "en": "The length of file names",
+          "bn": "ফাইলের নামের দৈর্ঘ্য"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Criteria define which evidence answers the question.",
+        "bn": "কোন প্রমাণ প্রশ্নের উত্তর দেয় তা মানদণ্ড ঠিক করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which rule is clearest?",
+        "bn": "কোন নিয়মটি সবচেয়ে স্পষ্ট?"
+      },
+      "options": [
+        {
+          "en": "Looks interesting",
+          "bn": "আকর্ষণীয় লাগে"
+        },
+        {
+          "en": "Is a nice paper",
+          "bn": "সুন্দর পেপার"
+        },
+        {
+          "en": "Reports results for university beginners",
+          "bn": "বিশ্ববিদ্যালয়ের নতুন শিক্ষার্থীর ফল জানায়"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "It can be checked consistently.",
+        "bn": "এটি সুসংগতভাবে যাচাই করা যায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "What if a rule must change during screening?",
+        "bn": "বাছাইয়ের মাঝে নিয়ম বদলাতে হলে?"
+      },
+      "options": [
+        {
+          "en": "Apply it to one favourite paper only",
+          "bn": "শুধু পছন্দের পেপারে প্রয়োগ"
+        },
+        {
+          "en": "Record why and apply it to all studies",
+          "bn": "কারণ লিখে সব গবেষণায় প্রয়োগ"
+        },
+        {
+          "en": "Hide the change",
+          "bn": "পরিবর্তন লুকানো"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Transparency and consistency limit bias.",
+        "bn": "স্বচ্ছতা ও সুসংগতি পক্ষপাত কমায়।"
+      }
+    }
+  ]
+}

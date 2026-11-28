@@ -1,0 +1,186 @@
+{
+  "id": "041-dataset-creation-and-annotation",
+  "number": 41,
+  "module": "methodology-and-data",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Dataset Creation and Annotation",
+    "bn": "ডেটাসেট তৈরি ও Annotation"
+  },
+  "summary": {
+    "en": "Building a labelled dataset with a clear guide, trained annotators, quality checks and documentation.",
+    "bn": "স্পষ্ট নির্দেশিকা, প্রশিক্ষিত annotator, মান যাচাই ও নথিপত্রসহ লেবেলযুক্ত ডেটাসেট তৈরি।"
+  },
+  "level": "beginner",
+  "readingMinutes": 7,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Annotation means adding labels or other information to data. The labels are decisions made by people or tools, so the rules behind them must be clear.",
+        "bn": "Annotation মানে ডেটায় লেবেল বা অন্য তথ্য যোগ করা। লেবেল মানুষ বা টুলের সিদ্ধান্ত, তাই পেছনের নিয়ম স্পষ্ট হতে হয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A model learns from the labels, including their mistakes and biases. Reviewers expect to see how they were made.",
+        "bn": "মডেল লেবেল থেকে শেখে, ভুল ও পক্ষপাতসহ। রিভিউয়ার জানতে চান লেবেল কীভাবে তৈরি।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Define the task, unit and label set.",
+          "bn": "কাজ, একক ও লেবেলের তালিকা ঠিক করুন।"
+        },
+        {
+          "en": "Write a guide with definitions, positive and negative examples and edge cases.",
+          "bn": "সংজ্ঞা, ইতিবাচক-নেতিবাচক উদাহরণ ও জটিল ক্ষেত্রসহ নির্দেশিকা লিখুন।"
+        },
+        {
+          "en": "Train annotators on a pilot set and revise the guide.",
+          "bn": "pilot সেটে annotator প্রশিক্ষণ দিয়ে নির্দেশিকা সংশোধন করুন।"
+        },
+        {
+          "en": "Have a shared portion labelled independently and measure agreement.",
+          "bn": "একটি অংশ আলাদাভাবে লেবেল করিয়ে agreement মাপুন।"
+        },
+        {
+          "en": "Resolve disagreements by a stated rule.",
+          "bn": "ঘোষিত নিয়মে মতভেদ মেটান।"
+        },
+        {
+          "en": "Document collection, annotators, splits, limits and licence.",
+          "bn": "সংগ্রহ, annotator, split, সীমা ও licence নথিবদ্ধ করুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A guide entry (teaching scenario)",
+        "bn": "নির্দেশিকার একটি আইটেম (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Label \"complaint\": the message expresses dissatisfaction with a service. Yes: \"The bus was two hours late.\" No: \"When does the bus leave?\" Edge case: a polite message reporting a fault is still a complaint.",
+        "bn": "লেবেল \"অভিযোগ\": বার্তায় সেবা নিয়ে অসন্তোষ। হ্যাঁ: \"বাস দুই ঘণ্টা দেরি করেছে।\" না: \"বাস কখন ছাড়ে?\" জটিল ক্ষেত্র: বিনীত ভাষায় ত্রুটি জানালেও অভিযোগ।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Labelling alone with no written rule and no check.",
+          "bn": "লিখিত নিয়ম ও যাচাই ছাড়া একা লেবেল।"
+        },
+        {
+          "en": "Letting near-identical items appear in both training and test splits.",
+          "bn": "প্রায় একই আইটেম train ও test দুটোতেই থাকা।"
+        },
+        {
+          "en": "Using model-generated labels without saying so or checking them.",
+          "bn": "মডেলের বানানো লেবেল না জানিয়ে বা যাচাই না করে ব্যবহার।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "A written guide exists and is versioned.",
+          "bn": "version-সহ লিখিত নির্দেশিকা আছে।"
+        },
+        {
+          "en": "Agreement is measured.",
+          "bn": "agreement মাপা হয়েছে।"
+        },
+        {
+          "en": "Annotators are treated and credited fairly.",
+          "bn": "annotator-দের ন্যায্য আচরণ ও স্বীকৃতি।"
+        },
+        {
+          "en": "Limits and permitted uses are documented.",
+          "bn": "সীমা ও অনুমোদিত ব্যবহার লেখা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Inter-Annotator Agreement",
+            "bn": "অ্যানোটেটরদের মতৈক্য (Inter-Annotator Agreement)"
+          },
+          "url": "/sections/042-inter-annotator-agreement"
+        },
+        {
+          "label": {
+            "en": "Consent and Data Privacy",
+            "bn": "সম্মতি ও ডেটার গোপনীয়তা"
+          },
+          "url": "/sections/081-consent-and-data-privacy"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-041",
+  "related": [
+    "042-inter-annotator-agreement",
+    "040-data-collection",
+    "043-data-preprocessing"
+  ],
+  "updated": "2026-11-28"
+}

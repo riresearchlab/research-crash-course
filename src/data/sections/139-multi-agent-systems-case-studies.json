@@ -1,0 +1,49 @@
+{
+  "id": "139-multi-agent-systems-case-studies",
+  "number": 139,
+  "module": "focus-areas",
+  "kind": "focus",
+  "status": "ready",
+  "title": {
+    "en": "Multi-Agent Systems: Case Studies",
+    "bn": "Multi-Agent Systems: কেস স্টাডি"
+  },
+  "summary": {
+    "en": "Twelve teaching scenarios for studying multi-agent systems, each with a question, method, data, metrics and an idea to extend it.",
+    "bn": "Multi-Agent Systems শেখার জন্য বারোটি শিক্ষামূলক দৃশ্যকল্প; প্রতিটিতে আছে গবেষণা প্রশ্ন, পদ্ধতি, ডেটা, metric ও বিস্তারের ধারণা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 25,
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A multi-agent system uses several software agents with their own roles. A fair study compares it with a simpler single-agent design under the same budget.",
+        "bn": "multi-agent system-এ নিজস্ব ভূমিকার একাধিক সফটওয়্যার agent থাকে। ন্যায্য গবেষণায় একই budget-এ সরল single-agent design-এর সাথে তুলনা করা হয়।"
+      }
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": {
+        "en": "These are teaching scenarios",
+        "bn": "এগুলো শিক্ষামূলক দৃশ্যকল্প"
+      },
+      "text": {
+        "en": "They are not reports of real deployments and contain no results. Use them to practise planning a study. Check licences, consent and ethics rules before collecting any data.",
+        "bn": "এগুলো বাস্তবে চালু কোনো সিস্টেমের প্রতিবেদন নয় এবং এতে কোনো ফলাফল নেই। গবেষণা পরিকল্পনার অনুশীলনে ব্যবহার করুন। ডেটা সংগ্রহের আগে license, সম্মতি ও নৈতিকতার নিয়ম যাচাই করুন।"
+      }
+    }
+  ],
+  "quizId": "",
+  "related": [
+    "140-multi-agent-systems-existing-research",
+    "045-baselines-and-ablation-studies",
+    "047-threats-to-validity"
+  ],
+  "updated": "2026-11-28",
+  "focus": {
+    "topic": "multi-agent",
+    "type": "case-studies"
+  }
+}

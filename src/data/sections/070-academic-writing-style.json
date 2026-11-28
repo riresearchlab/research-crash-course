@@ -1,0 +1,269 @@
+{
+  "id": "070-academic-writing-style",
+  "number": 70,
+  "module": "paper-writing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Academic Writing Style",
+    "bn": "একাডেমিক লেখার ভঙ্গি"
+  },
+  "summary": {
+    "en": "Writing clear, precise and honest academic English or Bangla.",
+    "bn": "স্পষ্ট, সুনির্দিষ্ট ও সৎ একাডেমিক ইংরেজি বা বাংলা লেখা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Good academic writing helps a reader understand with little effort. Clarity matters more than difficult words.",
+        "bn": "ভালো একাডেমিক লেখা পাঠককে অল্প পরিশ্রমে বুঝতে সাহায্য করে। কঠিন শব্দের চেয়ে স্পষ্টতা বড়।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Simple repairs",
+        "bn": "সহজ সংশোধন"
+      },
+      "headers": [
+        {
+          "en": "Instead of",
+          "bn": "এর বদলে"
+        },
+        {
+          "en": "Write",
+          "bn": "লিখুন"
+        },
+        {
+          "en": "Reason",
+          "bn": "কারণ"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "In order to",
+            "bn": "In order to"
+          },
+          {
+            "en": "To",
+            "bn": "To"
+          },
+          {
+            "en": "Shorter",
+            "bn": "ছোট"
+          }
+        ],
+        [
+          {
+            "en": "It was observed that errors increased",
+            "bn": "It was observed that errors increased"
+          },
+          {
+            "en": "Errors increased",
+            "bn": "Errors increased"
+          },
+          {
+            "en": "Direct",
+            "bn": "সরাসরি"
+          }
+        ],
+        [
+          {
+            "en": "The results are very good",
+            "bn": "The results are very good"
+          },
+          {
+            "en": "Recall rose from 0.60 to 0.70",
+            "bn": "Recall rose from 0.60 to 0.70"
+          },
+          {
+            "en": "Measurable (invented values)",
+            "bn": "পরিমাপযোগ্য (কাল্পনিক মান)"
+          }
+        ],
+        [
+          {
+            "en": "This proves",
+            "bn": "This proves"
+          },
+          {
+            "en": "This suggests",
+            "bn": "This suggests"
+          },
+          {
+            "en": "Matches limited evidence",
+            "bn": "সীমিত প্রমাণের সাথে মানানসই"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Reviewers who struggle to follow the text may miss the value of the work.",
+        "bn": "লেখা অনুসরণে কষ্ট হলে রিভিউয়ার কাজের মূল্য ধরতে নাও পারেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Put one main idea in each paragraph and open with it.",
+          "bn": "প্রতি অনুচ্ছেদে একটি মূল ভাবনা, শুরুতেই।"
+        },
+        {
+          "en": "Keep subjects and verbs close.",
+          "bn": "subject ও verb কাছাকাছি রাখুন।"
+        },
+        {
+          "en": "Use one term for one concept.",
+          "bn": "এক ধারণায় এক শব্দ।"
+        },
+        {
+          "en": "Define short forms at first use.",
+          "bn": "প্রথম ব্যবহারে সংক্ষিপ্ত রূপ পূর্ণ করুন।"
+        },
+        {
+          "en": "Use past tense for what you did and present for established facts and what the paper shows, unless your field differs.",
+          "bn": "ক্ষেত্রভেদে ভিন্ন না হলে করা কাজে past, প্রতিষ্ঠিত সত্য ও পেপার যা দেখায় তাতে present।"
+        },
+        {
+          "en": "Read aloud and cut repetition.",
+          "bn": "জোরে পড়ে পুনরাবৃত্তি কাটুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Splitting a long sentence (teaching scenario)",
+        "bn": "লম্বা বাক্য ভাঙা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Before: \"The system, which was tested, although only in the lab, on data that we collected, which was small, worked.\" After: \"We tested the system in the lab on a small dataset that we collected. It completed the task under these conditions.\"",
+        "bn": "আগে: \"যে সিস্টেমটি, যা পরীক্ষিত, যদিও শুধু ল্যাবে, আমাদের সংগৃহীত ডেটায়, যা ছোট ছিল, কাজ করেছে।\" পরে: \"আমরা নিজেদের সংগৃহীত ছোট ডেটাসেটে ল্যাবে সিস্টেমটি পরীক্ষা করেছি। এই শর্তে এটি কাজটি সম্পন্ন করেছে।\""
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Using impressive words you cannot explain.",
+          "bn": "ব্যাখ্যা করতে না পারা ভারী শব্দ।"
+        },
+        {
+          "en": "Changing terms to sound varied.",
+          "bn": "বৈচিত্র্যের জন্য পরিভাষা বদলানো।"
+        },
+        {
+          "en": "Overusing \"clearly\" and \"obviously\".",
+          "bn": "\"clearly\", \"obviously\"-র অতিব্যবহার।"
+        },
+        {
+          "en": "Machine translating and submitting without careful checking.",
+          "bn": "যন্ত্রে অনুবাদ করে যাচাই ছাড়া জমা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Paragraphs have clear first sentences.",
+          "bn": "অনুচ্ছেদের প্রথম বাক্য স্পষ্ট।"
+        },
+        {
+          "en": "Terms are consistent.",
+          "bn": "পরিভাষা সংগত।"
+        },
+        {
+          "en": "Claims are measured.",
+          "bn": "দাবি পরিমিত।"
+        },
+        {
+          "en": "Someone else has read it.",
+          "bn": "অন্য কেউ পড়েছেন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Proofreading Checklist",
+            "bn": "প্রুফরিডিং চেকলিস্ট"
+          },
+          "url": "/sections/074-proofreading-checklist"
+        },
+        {
+          "label": {
+            "en": "Paraphrasing",
+            "bn": "নিজের ভাষায় পুনর্লিখন (Paraphrasing)"
+          },
+          "url": "/sections/077-paraphrasing"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-070",
+  "related": [
+    "074-proofreading-checklist",
+    "077-paraphrasing",
+    "063-introduction"
+  ],
+  "updated": "2026-11-28"
+}

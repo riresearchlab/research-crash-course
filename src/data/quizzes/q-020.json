@@ -1,0 +1,81 @@
+{
+  "id": "q-020",
+  "sectionId": "020-working-with-a-supervisor",
+  "questions": [
+    {
+      "question": {
+        "en": "What is useful to send before a meeting?",
+        "bn": "মিটিংয়ের আগে কী পাঠানো কাজে দেয়?"
+      },
+      "options": [
+        {
+          "en": "Nothing at all",
+          "bn": "কিছুই না"
+        },
+        {
+          "en": "Only a greeting card",
+          "bn": "শুধু শুভেচ্ছা কার্ড"
+        },
+        {
+          "en": "A short progress note with questions",
+          "bn": "প্রশ্নসহ ছোট অগ্রগতি-নোট"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "It lets the supervisor prepare and makes the time useful.",
+        "bn": "এতে সুপারভাইজার প্রস্তুতি নিতে পারেন এবং সময় কাজে লাগে।"
+      }
+    },
+    {
+      "question": {
+        "en": "An experiment failed. What should you do?",
+        "bn": "একটি পরীক্ষা ব্যর্থ হলো। কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Invent a successful number",
+          "bn": "সফল সংখ্যা বানাবেন"
+        },
+        {
+          "en": "Report it with what you tried",
+          "bn": "কী চেষ্টা করেছেন সহ জানাবেন"
+        },
+        {
+          "en": "Stop replying",
+          "bn": "উত্তর দেওয়া বন্ধ করবেন"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Honest reporting gets help sooner and protects the research.",
+        "bn": "সৎভাবে জানালে দ্রুত সাহায্য মেলে ও গবেষণা সুরক্ষিত থাকে।"
+      }
+    },
+    {
+      "question": {
+        "en": "When is authorship best discussed?",
+        "bn": "authorship নিয়ে কখন আলোচনা সবচেয়ে ভালো?"
+      },
+      "options": [
+        {
+          "en": "Early, and again when roles change",
+          "bn": "শুরুতে, এবং ভূমিকা বদলালে আবার"
+        },
+        {
+          "en": "After the paper is published",
+          "bn": "পেপার প্রকাশের পর"
+        },
+        {
+          "en": "Never",
+          "bn": "কখনো নয়"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Early agreement reduces later disputes.",
+        "bn": "আগে ঠিক করলে পরে বিরোধ কমে।"
+      }
+    }
+  ]
+}

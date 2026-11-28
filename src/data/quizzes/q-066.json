@@ -1,0 +1,81 @@
+{
+  "id": "q-066",
+  "sectionId": "066-experimental-setup",
+  "questions": [
+    {
+      "question": {
+        "en": "Which detail belongs in the setup?",
+        "bn": "কোন বিবরণ setup-এ থাকে?"
+      },
+      "options": [
+        {
+          "en": "The rule used to split the data",
+          "bn": "ডেটা ভাগের নিয়ম"
+        },
+        {
+          "en": "Your holiday plan",
+          "bn": "ছুটির পরিকল্পনা"
+        },
+        {
+          "en": "Reviewer names",
+          "bn": "রিভিউয়ারের নাম"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Splits strongly affect results.",
+        "bn": "split ফলকে অনেক প্রভাবিত করে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why report how settings were chosen?",
+        "bn": "setting বাছাই-পদ্ধতি জানাবেন কেন?"
+      },
+      "options": [
+        {
+          "en": "To fill pages",
+          "bn": "পৃষ্ঠা ভরতে"
+        },
+        {
+          "en": "To avoid baselines",
+          "bn": "baseline এড়াতে"
+        },
+        {
+          "en": "To show the comparison was fair and test data untouched",
+          "bn": "তুলনা ন্যায্য ও test অস্পৃষ্ট তা দেখাতে"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Selection can bias results.",
+        "bn": "বাছাই ফলকে পক্ষপাতী করতে পারে।"
+      }
+    },
+    {
+      "question": {
+        "en": "When should experiment details be recorded?",
+        "bn": "পরীক্ষণের বিবরণ কখন লিখবেন?"
+      },
+      "options": [
+        {
+          "en": "After acceptance",
+          "bn": "গ্রহণের পর"
+        },
+        {
+          "en": "As each run happens",
+          "bn": "প্রতিটি run-এর সময়"
+        },
+        {
+          "en": "Never",
+          "bn": "কখনো না"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Live logs are accurate.",
+        "bn": "তাৎক্ষণিক log নির্ভুল।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,397 @@
+[
+  {
+    "id": "ma-r-01",
+    "title": "CAMEL: Communicative Agents for \"Mind\" Exploration of Large Language Model Society",
+    "authors": [],
+    "year": 2023,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "ma-r-02",
+    "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+    "authors": [],
+    "year": 2023,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "ma-r-03",
+    "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+    "authors": [],
+    "year": 2023,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "ma-r-04",
+    "title": "MetaGPT: Meta Programming for a Multi-Agent Collaborative Framework",
+    "authors": [
+      "Sirui Hong",
+      "Mingchen Zhuge",
+      "Jonathan Chen",
+      "Xiawu Zheng",
+      "Yuheng Cheng",
+      "Jinlin Wang",
+      "Ceyao Zhang",
+      "Zili Wang",
+      "Steven Ka Shing Yau",
+      "Zijuan Lin",
+      "Liyang Zhou",
+      "Chenyu Ran",
+      "Lingfeng Xiao",
+      "Chenglin Wu",
+      "Jürgen Schmidhuber"
+    ],
+    "year": 2024,
+    "venue": "ICLR 2024",
+    "url": "https://openreview.net/pdf/474fc6dad3bd9bf7fdb97c7cd72b2cc0649a9647.pdf",
+    "doi": "",
+    "problem": {
+      "en": "Simply chaining language models on complex tasks can cause logical inconsistencies and errors that build on each other.",
+      "bn": "জটিল task-এ language model-গুলো সরলভাবে পরপর জোড়া দিলে যৌক্তিক অসংগতি ও ভুল একটির ওপর আরেকটি জমতে পারে।"
+    },
+    "method": {
+      "en": "Encodes standard operating procedures into prompts and gives agents different roles in an assembly-line style workflow.",
+      "bn": "standard operating procedure-কে prompt-এ রূপ দিয়ে assembly-line ধাঁচের workflow-এ agent-দের ভিন্ন ভিন্ন ভূমিকা দেওয়া হয়।"
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "Study idea (not a confirmed gap; search for existing work first): remove one agent role at a time and measure what changes under the same token budget.",
+      "bn": "গবেষণার ধারণা (নিশ্চিত gap নয়; আগে বিদ্যমান কাজ খুঁজে দেখুন): একই token budget-এ একবারে একটি agent role বাদ দিয়ে পরিবর্তন মাপুন।"
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "ma-r-05",
+    "title": "ChatDev: Communicative Agents for Software Development",
+    "authors": [],
+    "year": 2023,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "ma-r-06",
+    "title": "AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors",
+    "authors": [],
+    "year": 2023,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "ma-r-07",
+    "title": "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
+    "authors": [],
+    "year": 2023,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "ma-r-08",
+    "title": "Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate",
+    "authors": [],
+    "year": 2023,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "ma-r-09",
+    "title": "A Survey on Large Language Model based Autonomous Agents",
+    "authors": [],
+    "year": 2023,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "ma-r-10",
+    "title": "Large Language Model based Multi-Agents: A Survey of Progress and Challenges",
+    "authors": [],
+    "year": 2024,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "ma-r-11",
+    "title": "Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments",
+    "authors": [],
+    "year": 2017,
+    "venue": "",
+    "url": "",
+    "doi": "",
+    "problem": {
+      "en": "",
+      "bn": ""
+    },
+    "method": {
+      "en": "",
+      "bn": ""
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "",
+      "bn": ""
+    },
+    "verified": false,
+    "lastChecked": ""
+  },
+  {
+    "id": "ma-r-12",
+    "title": "QMIX: Monotonic Value Function Factorisation for Deep Multi-Agent Reinforcement Learning",
+    "authors": [
+      "Tabish Rashid",
+      "Mikayel Samvelyan",
+      "Christian Schroeder de Witt",
+      "Gregory Farquhar",
+      "Jakob Foerster",
+      "Shimon Whiteson"
+    ],
+    "year": 2018,
+    "venue": "ICML 2018 (PMLR 80:4295-4304)",
+    "url": "https://proceedings.mlr.press/v80/rashid18a.html",
+    "doi": "",
+    "problem": {
+      "en": "A team of agents often has to act in a decentralised way, even though it can be trained centrally with extra information.",
+      "bn": "অনেক সময় agent-দলকে decentralised ভাবে কাজ করতে হয়, যদিও বাড়তি তথ্যসহ centrally train করা যায়।"
+    },
+    "method": {
+      "en": "A value-based method that estimates the joint action-value as a monotonic non-linear combination of values that each agent computes from local observations.",
+      "bn": "একটি value-based পদ্ধতি, যা প্রতিটি agent-এর local observation থেকে পাওয়া value-র monotonic non-linear সমন্বয় হিসেবে joint action-value অনুমান করে।"
+    },
+    "findings": {
+      "en": "",
+      "bn": ""
+    },
+    "limitations": {
+      "en": "",
+      "bn": ""
+    },
+    "researchGap": {
+      "en": "Study idea (not a confirmed gap; search for existing work first): compare it with a simple sum of agent values on a small cooperative environment.",
+      "bn": "গবেষণার ধারণা (নিশ্চিত gap নয়; আগে বিদ্যমান কাজ খুঁজে দেখুন): ছোট cooperative environment-এ agent value-র সরল যোগফলের সাথে তুলনা করুন।"
+    },
+    "verified": true,
+    "lastChecked": "2026-11-28"
+  }
+]

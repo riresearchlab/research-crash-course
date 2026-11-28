@@ -1,0 +1,194 @@
+{
+  "id": "120-research-cv",
+  "number": 120,
+  "module": "career-and-resources",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Research CV",
+    "bn": "রিসার্চ CV"
+  },
+  "summary": {
+    "en": "Building a clear, truthful CV focused on research.",
+    "bn": "গবেষণাকেন্দ্রিক স্পষ্ট ও সত্য CV তৈরি।"
+  },
+  "level": "beginner",
+  "readingMinutes": 4,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A research CV records your education, research experience, publications, skills and service. Readers scan it quickly, so order, clear dates and your own contribution matter more than decoration.",
+        "bn": "Research CV-তে থাকে শিক্ষা, গবেষণা অভিজ্ঞতা, প্রকাশনা, দক্ষতা ও সেবামূলক কাজ। পাঠক দ্রুত চোখ বোলান, তাই সাজসজ্জার চেয়ে ক্রম, স্পষ্ট তারিখ ও আপনার নিজের অবদান বেশি জরুরি।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Supervisors and scholarship panels use it to judge fit and to check facts.",
+        "bn": "সুপারভাইজার ও scholarship কমিটি উপযুক্ততা ও তথ্য যাচাইয়ে এটি দেখেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Put contact details, ORCID and research interests at the top.",
+          "bn": "শুরুতে যোগাযোগ, ORCID ও গবেষণা আগ্রহ দিন।"
+        },
+        {
+          "en": "List the most relevant sections first, newest entry first.",
+          "bn": "প্রাসঙ্গিক অংশ আগে, নতুন তথ্য প্রথমে দিন।"
+        },
+        {
+          "en": "Mark each publication as published, accepted, under review or preprint.",
+          "bn": "প্রতিটি প্রকাশনায় published, accepted, under review বা preprint লিখুন।"
+        },
+        {
+          "en": "Describe your own work with verbs: built, annotated, analysed.",
+          "bn": "নিজের কাজ ক্রিয়াপদে লিখুন: বানিয়েছি, annotate করেছি, বিশ্লেষণ করেছি।"
+        },
+        {
+          "en": "Ask referees before naming them.",
+          "bn": "referee-র নাম দেওয়ার আগে অনুমতি নিন।"
+        },
+        {
+          "en": "Save as a PDF with a clear file name and check every link.",
+          "bn": "স্পষ্ট নামে PDF করুন ও সব লিংক দেখুন।"
+        }
+      ]
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Download the research CV template",
+        "bn": "Research CV টেমপ্লেট ডাউনলোড"
+      },
+      "file": "/downloads/research-cv-template.txt"
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Stronger entry (teaching scenario)",
+        "bn": "উন্নত বিবরণ (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Weak: \"Worked on an NLP project.\" Better: \"Annotated Bangla comments using a written guideline and wrote the data-cleaning scripts (course project; link to code).\"",
+        "bn": "দুর্বল: \"NLP প্রকল্পে কাজ করেছি।\" ভালো: \"লিখিত নির্দেশিকায় বাংলা মন্তব্য annotate করেছি ও ডেটা পরিষ্কারের script লিখেছি (কোর্স প্রকল্প; কোডের লিংক)।\""
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Listing a submitted paper as published.",
+          "bn": "জমা দেওয়া পেপারকে প্রকাশিত দেখানো।"
+        },
+        {
+          "en": "Claiming skills you cannot demonstrate.",
+          "bn": "দেখাতে অক্ষম দক্ষতা দাবি।"
+        },
+        {
+          "en": "Using one CV for every application.",
+          "bn": "সব আবেদনে এক CV।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Every statement is true and checkable.",
+          "bn": "সব কথা সত্য ও যাচাইযোগ্য।"
+        },
+        {
+          "en": "Publication status is marked.",
+          "bn": "প্রকাশনার অবস্থা চিহ্নিত।"
+        },
+        {
+          "en": "Referees agreed.",
+          "bn": "referee সম্মত।"
+        },
+        {
+          "en": "Links work.",
+          "bn": "লিংক সচল।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Statement of Purpose",
+            "bn": "Statement of Purpose (SoP)"
+          },
+          "url": "/sections/121-statement-of-purpose"
+        },
+        {
+          "label": {
+            "en": "Emailing Professors",
+            "bn": "অধ্যাপকদের ইমেইল করা"
+          },
+          "url": "/sections/122-emailing-professors"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-120",
+  "related": [
+    "121-statement-of-purpose",
+    "122-emailing-professors",
+    "114-orcid"
+  ],
+  "updated": "2026-11-28"
+}

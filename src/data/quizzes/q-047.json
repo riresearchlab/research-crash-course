@@ -1,0 +1,81 @@
+{
+  "id": "q-047",
+  "sectionId": "047-threats-to-validity",
+  "questions": [
+    {
+      "question": {
+        "en": "Results from one university may not apply elsewhere. Which validity?",
+        "bn": "এক বিশ্ববিদ্যালয়ের ফল অন্যত্র নাও খাটতে পারে। কোন validity?"
+      },
+      "options": [
+        {
+          "en": "Internal",
+          "bn": "Internal"
+        },
+        {
+          "en": "Construct",
+          "bn": "Construct"
+        },
+        {
+          "en": "External",
+          "bn": "External"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "External validity concerns generalisation.",
+        "bn": "External validity সাধারণীকরণ নিয়ে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Using only click counts to represent learning threatens which?",
+        "bn": "শেখা বোঝাতে শুধু click গোনা কোনটির হুমকি?"
+      },
+      "options": [
+        {
+          "en": "External validity",
+          "bn": "External validity"
+        },
+        {
+          "en": "Construct validity",
+          "bn": "Construct validity"
+        },
+        {
+          "en": "Page layout",
+          "bn": "পৃষ্ঠা বিন্যাস"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The measure may not capture the concept.",
+        "bn": "মাপটি ধারণাটি নাও ধরতে পারে।"
+      }
+    },
+    {
+      "question": {
+        "en": "When should threats first be considered?",
+        "bn": "threat প্রথম কখন ভাববেন?"
+      },
+      "options": [
+        {
+          "en": "During study design",
+          "bn": "নকশার সময়"
+        },
+        {
+          "en": "After publication",
+          "bn": "প্রকাশের পর"
+        },
+        {
+          "en": "Only if reviewers ask",
+          "bn": "রিভিউয়ার চাইলে"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Early attention allows prevention.",
+        "bn": "আগে ভাবলে প্রতিরোধ করা যায়।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+PROBLEM STATEMENT TEMPLATE
+(প্রতিটি [বন্ধনী] নিজের তথ্য দিয়ে পূরণ করুন। প্রমাণ ছাড়া কোনো দাবি লিখবেন না।)
+
+1. Context: In [area], [who] need to [task].
+2. Current situation: Existing work does [what]. Source: [citation]
+3. Gap: However, [what is not yet known or not yet working]. Evidence: [citation or observation]
+4. Consequence: This matters because [who is affected and how].
+5. Aim: This study will [action] using [approach] in [setting].
+6. Scope: The study will not cover [limits].

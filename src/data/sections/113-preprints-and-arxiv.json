@@ -1,0 +1,201 @@
+{
+  "id": "113-preprints-and-arxiv",
+  "number": 113,
+  "module": "journals-and-publishing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Preprints and arXiv",
+    "bn": "প্রিপ্রিন্ট ও arXiv"
+  },
+  "summary": {
+    "en": "What preprints are, how arXiv works and what to check before posting.",
+    "bn": "preprint কী, arXiv কীভাবে চলে এবং পোস্টের আগে কী যাচাই করবেন।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A preprint is a manuscript shared publicly before, or alongside, formal peer review. arXiv is a widely used preprint server for computer science, mathematics, physics and related fields. Submissions are moderated, but moderation is not peer review.",
+        "bn": "preprint হলো আনুষ্ঠানিক peer review-এর আগে বা পাশাপাশি প্রকাশ্যে শেয়ার করা পাণ্ডুলিপি। arXiv কম্পিউটার সায়েন্স, গণিত, পদার্থবিদ্যা ও সংশ্লিষ্ট ক্ষেত্রের বহুল ব্যবহৃত preprint server। জমাগুলো moderation হয়, তবে moderation peer review নয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Preprints share results quickly and give them a public date, but errors are public too.",
+        "bn": "preprint দ্রুত ফল ছড়ায় ও প্রকাশ্য তারিখ দেয়, তবে ভুলও প্রকাশ্য হয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Check the target venue's preprint and anonymity rules.",
+          "bn": "লক্ষ্য venue-র preprint ও anonymity নিয়ম দেখুন।"
+        },
+        {
+          "en": "Get agreement from all authors and your supervisor.",
+          "bn": "সব লেখক ও সুপারভাইজারের সম্মতি নিন।"
+        },
+        {
+          "en": "Check that data, figures and code may be shared.",
+          "bn": "ডেটা, figure ও কোড শেয়ারযোগ্য কি না দেখুন।"
+        },
+        {
+          "en": "Learn whether you need an endorsement as a new arXiv author.",
+          "bn": "নতুন arXiv লেখক হিসেবে endorsement লাগবে কি না জানুন।"
+        },
+        {
+          "en": "Choose the licence carefully.",
+          "bn": "সতর্কভাবে licence বাছুন।"
+        },
+        {
+          "en": "After publication, add the DOI and journal reference.",
+          "bn": "প্রকাশের পরে DOI ও journal reference যোগ করুন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": {
+        "en": "Public means lasting",
+        "bn": "প্রকাশ্য মানে স্থায়ী"
+      },
+      "text": {
+        "en": "Once announced on arXiv, earlier versions stay available even if you replace or withdraw the paper.",
+        "bn": "arXiv-এ একবার ঘোষিত হলে পেপার বদলালে বা withdraw করলেও আগের সংস্করণ থেকে যায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Reading a preprint (teaching scenario)",
+        "bn": "preprint পড়া (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A student cites a recent preprint, labels it as a preprint, then checks later whether a reviewed version appeared and updates the reference.",
+        "bn": "শিক্ষার্থী সাম্প্রতিক preprint cite করে সেটিকে preprint হিসেবে চিহ্নিত করেন, পরে রিভিউ হওয়া সংস্করণ এসেছে কি না দেখে reference হালনাগাদ করেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Treating a preprint as peer-reviewed.",
+          "bn": "preprint-কে peer-reviewed ধরা।"
+        },
+        {
+          "en": "Posting without co-authors' consent.",
+          "bn": "সহলেখকের সম্মতি ছাড়া পোস্ট।"
+        },
+        {
+          "en": "Breaking an anonymity rule by posting at the wrong time.",
+          "bn": "ভুল সময়ে পোস্ট করে anonymity নিয়ম ভাঙা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Venue policy permits it.",
+          "bn": "venue-র নীতিতে অনুমোদিত।"
+        },
+        {
+          "en": "All authors agree.",
+          "bn": "সব লেখক সম্মত।"
+        },
+        {
+          "en": "Rights and licence checked.",
+          "bn": "অধিকার ও licence যাচাই।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "arXiv",
+            "bn": "arXiv"
+          },
+          "url": "https://arxiv.org"
+        },
+        {
+          "label": {
+            "en": "arXiv endorsement help",
+            "bn": "arXiv endorsement সহায়তা"
+          },
+          "url": "https://info.arxiv.org/help/endorsement.html"
+        },
+        {
+          "label": {
+            "en": "Open policy finder (journal sharing policies)",
+            "bn": "Open policy finder (জার্নালের sharing নীতি)"
+          },
+          "url": "https://openpolicyfinder.jisc.ac.uk"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-113",
+  "related": [
+    "104-open-access-and-publication-fees",
+    "109-peer-review",
+    "118-promoting-your-research"
+  ],
+  "updated": "2026-11-28"
+}

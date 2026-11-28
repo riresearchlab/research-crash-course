@@ -1,0 +1,195 @@
+{
+  "id": "086-top-ai-and-ml-conferences",
+  "number": 86,
+  "module": "conferences",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Top AI and ML Conferences",
+    "bn": "শীর্ষ AI ও ML কনফারেন্স"
+  },
+  "summary": {
+    "en": "Selected highly ranked AI and machine learning conferences, with rank source and date.",
+    "bn": "উৎস ও তারিখসহ বাছাই করা উচ্চ-র‍্যাঙ্কের AI ও মেশিন লার্নিং কনফারেন্স।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The list below is a selection of well-known AI and machine learning conferences, not a complete ranking. Each entry shows the rank seen on the ICORE portal and the date it was checked. The links open the venue's record on DBLP, where you can browse past papers.",
+        "bn": "নিচের তালিকা পরিচিত AI ও মেশিন লার্নিং কনফারেন্সের একটি বাছাই, পূর্ণ র‍্যাঙ্কিং নয়। প্রতিটিতে ICORE portal-এ দেখা র‍্যাঙ্ক ও যাচাইয়ের তারিখ আছে। লিংকে DBLP-র venue পাতা খোলে, যেখানে আগের পেপার দেখা যায়।"
+      }
+    },
+    {
+      "type": "venues",
+      "list": "conferences",
+      "field": "AI and Machine Learning"
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Reading recent papers from leading venues shows what questions, baselines and evaluation habits the field expects, even if your own submission goes elsewhere.",
+        "bn": "অগ্রগণ্য venue-র সাম্প্রতিক পেপার পড়লে বোঝা যায় ক্ষেত্রটি কেমন প্রশ্ন, baseline ও মূল্যায়ন প্রত্যাশা করে, আপনি অন্য কোথাও জমা দিলেও।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Pick two venues closest to your topic.",
+          "bn": "বিষয়ের সবচেয়ে কাছের দুটি venue বাছুন।"
+        },
+        {
+          "en": "Read titles from the latest proceedings.",
+          "bn": "সর্বশেষ proceedings-এর শিরোনাম পড়ুন।"
+        },
+        {
+          "en": "Study three related papers in detail.",
+          "bn": "সম্পর্কিত তিনটি পেপার বিস্তারিত পড়ুন।"
+        },
+        {
+          "en": "Check the current call for scope, format and dates.",
+          "bn": "চলতি call-এ scope, format ও তারিখ দেখুন।"
+        },
+        {
+          "en": "Be honest about the gap between your work and the venue's bar.",
+          "bn": "আপনার কাজ ও venue-র মানের দূরত্ব সৎভাবে বিচার করুন।"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": {
+        "en": "A realistic ladder",
+        "bn": "বাস্তবসম্মত ধাপ"
+      },
+      "text": {
+        "en": "A first paper may fit better at a workshop or a well-run regional conference. Choose the audience that can give useful feedback.",
+        "bn": "প্রথম পেপার workshop বা সুপরিচালিত আঞ্চলিক কনফারেন্সে বেশি মানাতে পারে। যে পাঠকেরা কাজের মতামত দিতে পারবেন তাদের বাছুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Choosing from the list (teaching scenario)",
+        "bn": "তালিকা থেকে বাছাই (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A student with a small study on Bangla text classification reads AI papers for method ideas, then picks a language-focused workshop because its reviewers know low-resource languages.",
+        "bn": "বাংলা টেক্সট শ্রেণিকরণের ছোট গবেষণা করা শিক্ষার্থী পদ্ধতির ধারণা নিতে AI পেপার পড়েন, তারপর ভাষাভিত্তিক workshop বাছেন কারণ সেখানকার রিভিউয়াররা low-resource ভাষা চেনেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Treating the list as the only acceptable venues.",
+          "bn": "তালিকার বাইরে সব অগ্রহণযোগ্য ভাবা।"
+        },
+        {
+          "en": "Copying last year's deadline.",
+          "bn": "গত বছরের ডেডলাইন ধরে নেওয়া।"
+        },
+        {
+          "en": "Sending work far outside a venue's scope.",
+          "bn": "scope-এর অনেক বাইরের কাজ পাঠানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Scope matches my work.",
+          "bn": "scope আমার কাজের সাথে মেলে।"
+        },
+        {
+          "en": "Current dates are from the official site.",
+          "bn": "চলতি তারিখ অফিসিয়াল সাইট থেকে নেওয়া।"
+        },
+        {
+          "en": "Rank was rechecked if it matters.",
+          "bn": "দরকারে র‍্যাঙ্ক আবার যাচাই করেছি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "ICORE conference rankings portal",
+            "bn": "ICORE কনফারেন্স র‍্যাঙ্কিং portal"
+          },
+          "url": "https://portal.core.edu.au/conf-ranks/"
+        },
+        {
+          "label": {
+            "en": "OpenReview, used by several machine learning venues",
+            "bn": "OpenReview, কয়েকটি মেশিন লার্নিং venue ব্যবহার করে"
+          },
+          "url": "https://openreview.net"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-086",
+  "related": [
+    "085-conference-rankings-core",
+    "087-top-nlp-and-computer-vision-conferences",
+    "103-top-ai-and-data-science-journals"
+  ],
+  "updated": "2026-11-28"
+}

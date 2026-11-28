@@ -1,0 +1,81 @@
+{
+  "id": "q-091",
+  "sectionId": "091-calls-for-papers-and-deadlines",
+  "questions": [
+    {
+      "question": {
+        "en": "Which CFP version is authoritative?",
+        "bn": "কোন CFP চূড়ান্ত?"
+      },
+      "options": [
+        {
+          "en": "A forwarded screenshot",
+          "bn": "ফরোয়ার্ড করা screenshot"
+        },
+        {
+          "en": "The one on the official conference site",
+          "bn": "অফিসিয়াল কনফারেন্স সাইটেরটি"
+        },
+        {
+          "en": "Last year's page",
+          "bn": "গত বছরের পাতা"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Copies may be outdated.",
+        "bn": "কপি পুরোনো হতে পারে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What is 23:59 AoE on 10 March in Dhaka?",
+        "bn": "১০ মার্চ 23:59 AoE ঢাকায় কখন?"
+      },
+      "options": [
+        {
+          "en": "17:59 on 11 March",
+          "bn": "১১ মার্চ 17:59"
+        },
+        {
+          "en": "23:59 on 10 March",
+          "bn": "১০ মার্চ 23:59"
+        },
+        {
+          "en": "05:59 on 10 March",
+          "bn": "১০ মার্চ 05:59"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Dhaka is 18 hours ahead of UTC−12.",
+        "bn": "ঢাকা UTC−12 থেকে ১৮ ঘণ্টা এগিয়ে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Why register an abstract on time?",
+        "bn": "সময়মতো abstract নিবন্ধন কেন?"
+      },
+      "options": [
+        {
+          "en": "It doubles the page limit",
+          "bn": "পৃষ্ঠাসীমা দ্বিগুণ হয়"
+        },
+        {
+          "en": "It guarantees acceptance",
+          "bn": "গ্রহণ নিশ্চিত হয়"
+        },
+        {
+          "en": "Some venues refuse the paper otherwise",
+          "bn": "নইলে কিছু venue পেপার নেয় না"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "It can be a required first step.",
+        "bn": "এটি বাধ্যতামূলক প্রথম ধাপ হতে পারে।"
+      }
+    }
+  ]
+}

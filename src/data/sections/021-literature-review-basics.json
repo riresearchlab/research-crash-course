@@ -1,0 +1,197 @@
+{
+  "id": "021-literature-review-basics",
+  "number": 21,
+  "module": "literature-review",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Literature Review Basics",
+    "bn": "লিটারেচার রিভিউ (Literature Review)-এর প্রাথমিক ধারণা"
+  },
+  "summary": {
+    "en": "What a literature review is, what it should achieve and the basic process from search to synthesis.",
+    "bn": "Literature Review কী, এর লক্ষ্য কী এবং অনুসন্ধান থেকে সংশ্লেষণ পর্যন্ত মূল প্রক্রিয়া।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A literature review studies published work on a question and explains what is known, where studies disagree and what is still missing. It is an organised argument, not a pile of summaries.",
+        "bn": "Literature Review কোনো প্রশ্নে প্রকাশিত কাজ পর্যালোচনা করে জানায় কী জানা আছে, কোথায় মতভেদ এবং কী এখনো অজানা। এটি সারাংশের স্তূপ নয়, সাজানো যুক্তি।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "It helps you avoid repeating work, choose suitable methods and baselines, and show why your study is needed.",
+        "bn": "এতে একই কাজ আবার করা এড়ানো যায়, উপযুক্ত পদ্ধতি ও baseline বাছা যায় এবং গবেষণার প্রয়োজন দেখানো যায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Write the question the review should answer.",
+          "bn": "রিভিউ কোন প্রশ্নের উত্তর দেবে লিখুন।"
+        },
+        {
+          "en": "Choose search terms and databases.",
+          "bn": "সার্চ-শব্দ ও ডেটাবেজ ঠিক করুন।"
+        },
+        {
+          "en": "Screen results by title and abstract, then by full text.",
+          "bn": "আগে শিরোনাম ও abstract, পরে পুরো লেখা দেখে বাছাই করুন।"
+        },
+        {
+          "en": "Record each included paper in a table.",
+          "bn": "নেওয়া প্রতিটি পেপার একটি টেবিলে লিখুন।"
+        },
+        {
+          "en": "Group papers by idea, method or problem and compare them.",
+          "bn": "ভাবনা, পদ্ধতি বা সমস্যা অনুযায়ী দলে ভাগ করে তুলনা করুন।"
+        },
+        {
+          "en": "Write the patterns, disagreements and gap.",
+          "bn": "ধারা, মতভেদ ও ফাঁক লিখুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Summary and synthesis (teaching scenario)",
+        "bn": "সারাংশ বনাম সংশ্লেষণ (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Summary style: \"Paper A used method X. Paper B used method Y.\" Synthesis style: \"The reviewed methods fall into two groups. Methods like X need less computing, while methods like Y handle noisy input in the cases reported. Neither group was tested on mixed-language text.\" Citations would support each statement.",
+        "bn": "সারাংশ-ধাঁচ: \"Paper A পদ্ধতি X, Paper B পদ্ধতি Y ব্যবহার করেছে।\" সংশ্লেষণ-ধাঁচ: \"পর্যালোচিত পদ্ধতিগুলো দুই দলে পড়ে। X-ধরনের পদ্ধতিতে কম computing লাগে, আর Y-ধরনেরগুলো উল্লেখিত ক্ষেত্রে অগোছালো ইনপুট সামলায়। কোনো দলই মেশানো ভাষার লেখায় পরীক্ষিত হয়নি।\" প্রতিটি কথার পক্ষে সাইটেশন থাকবে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Citing papers you have not read enough to describe.",
+          "bn": "বর্ণনা করার মতো না পড়েই সাইট করা।"
+        },
+        {
+          "en": "Listing papers one by one without comparison.",
+          "bn": "তুলনা ছাড়া একটির পর একটি পেপার লেখা।"
+        },
+        {
+          "en": "Leaving out studies that disagree with you.",
+          "bn": "নিজের মতের বিপরীত গবেষণা বাদ দেওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "The review has a clear question.",
+          "bn": "রিভিউয়ের স্পষ্ট প্রশ্ন আছে।"
+        },
+        {
+          "en": "My search is written down.",
+          "bn": "অনুসন্ধান-পদ্ধতি লেখা আছে।"
+        },
+        {
+          "en": "Papers are compared, not only summarised.",
+          "bn": "শুধু সারাংশ নয়, তুলনা করেছি।"
+        },
+        {
+          "en": "The gap follows from the comparison.",
+          "bn": "তুলনা থেকেই ফাঁক বেরিয়েছে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "S. Keshav, \"How to Read a Paper\"",
+            "bn": "S. Keshav, \"How to Read a Paper\""
+          },
+          "url": "https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf",
+          "note": {
+            "en": "A three-pass reading method",
+            "bn": "তিন ধাপে পেপার পড়ার পদ্ধতি"
+          }
+        },
+        {
+          "label": {
+            "en": "Keywords and Boolean Search",
+            "bn": "কিওয়ার্ড ও Boolean সার্চ"
+          },
+          "url": "/sections/024-keywords-and-boolean-search"
+        },
+        {
+          "label": {
+            "en": "Critical Analysis and Synthesis",
+            "bn": "সমালোচনামূলক বিশ্লেষণ ও সংশ্লেষণ"
+          },
+          "url": "/sections/030-critical-analysis-and-synthesis"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-021",
+  "related": [
+    "022-narrative-scoping-and-systematic-reviews",
+    "029-literature-matrix",
+    "031-writing-related-work"
+  ],
+  "updated": "2026-11-28"
+}

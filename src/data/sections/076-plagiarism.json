@@ -1,0 +1,272 @@
+{
+  "id": "076-plagiarism",
+  "number": 76,
+  "module": "research-ethics",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Plagiarism",
+    "bn": "চৌর্যবৃত্তি (Plagiarism)"
+  },
+  "summary": {
+    "en": "The forms of plagiarism, including self-plagiarism, and practical habits that prevent it.",
+    "bn": "self-plagiarism-সহ plagiarism-এর ধরন এবং তা ঠেকানোর অভ্যাস।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Plagiarism is using another person's words, ideas, figures, data or code as your own, without proper credit. Intent is not always required for harm to occur.",
+        "bn": "অন্যের কথা, ভাবনা, চিত্র, ডেটা বা কোড যথাযথ স্বীকৃতি ছাড়া নিজের বলে ব্যবহারই plagiarism। অনিচ্ছাকৃত হলেও ক্ষতি হতে পারে।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Common forms",
+        "bn": "প্রচলিত ধরন"
+      },
+      "headers": [
+        {
+          "en": "Form",
+          "bn": "ধরন"
+        },
+        {
+          "en": "Example",
+          "bn": "উদাহরণ"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Copy and paste",
+            "bn": "কপি-পেস্ট"
+          },
+          {
+            "en": "Copied sentences without quotation marks and citation",
+            "bn": "উদ্ধৃতিচিহ্ন ও সাইটেশন ছাড়া বাক্য কপি"
+          }
+        ],
+        [
+          {
+            "en": "Patchwriting",
+            "bn": "Patchwriting"
+          },
+          {
+            "en": "A few words swapped in the same sentence structure",
+            "bn": "একই বাক্যগঠনে কয়েকটি শব্দ বদল"
+          }
+        ],
+        [
+          {
+            "en": "Idea plagiarism",
+            "bn": "ভাবনা চুরি"
+          },
+          {
+            "en": "Presenting another's idea or method as new",
+            "bn": "অন্যের ভাবনা বা পদ্ধতি নতুন বলে দেখানো"
+          }
+        ],
+        [
+          {
+            "en": "Translation",
+            "bn": "অনুবাদ"
+          },
+          {
+            "en": "Translating text and omitting the source",
+            "bn": "উৎস ছাড়া লেখা অনুবাদ"
+          }
+        ],
+        [
+          {
+            "en": "Self-plagiarism",
+            "bn": "Self-plagiarism"
+          },
+          {
+            "en": "Reusing your own published text or results without disclosure",
+            "bn": "নিজের প্রকাশিত লেখা বা ফল না জানিয়ে পুনর্ব্যবহার"
+          }
+        ],
+        [
+          {
+            "en": "Code and figures",
+            "bn": "কোড ও চিত্র"
+          },
+          {
+            "en": "Reuse without credit or licence",
+            "bn": "কৃতিত্ব বা licence ছাড়া পুনর্ব্যবহার"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "It misleads readers about whose work they see and may lead to rejection, retraction, lost marks or discipline.",
+        "bn": "পাঠক কার কাজ দেখছেন তা নিয়ে বিভ্রান্ত হন, ফল হতে পারে বাতিল, retraction, নম্বর কর্তন বা শাস্তি।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Record the source the moment you take a note.",
+          "bn": "নোট নেওয়ার সাথে সাথেই উৎস লিখুন।"
+        },
+        {
+          "en": "Put copied words in quotation marks at once.",
+          "bn": "কপি করা কথা তখনই উদ্ধৃতিচিহ্নে রাখুন।"
+        },
+        {
+          "en": "Write from understanding with the source closed.",
+          "bn": "উৎস বন্ধ রেখে বুঝে লিখুন।"
+        },
+        {
+          "en": "Cite ideas even when the words are yours.",
+          "bn": "নিজের ভাষায় লিখলেও ভাবনার সাইটেশন দিন।"
+        },
+        {
+          "en": "Ask permission and give credit for figures; follow code licences.",
+          "bn": "চিত্রের অনুমতি ও কৃতিত্ব দিন; কোডের licence মানুন।"
+        },
+        {
+          "en": "Tell editors about earlier versions of your work.",
+          "bn": "আগের সংস্করণের কথা editor-কে জানান।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Safe note-taking (teaching scenario)",
+        "bn": "নিরাপদ নোট (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A note file uses Q: for exact quotations with page numbers, P: for paraphrases with source and M: for the student's own ideas. Months later, ownership is still clear.",
+        "bn": "নোটে Q: হুবহু উদ্ধৃতি পৃষ্ঠাসহ, P: উৎসসহ paraphrase, M: নিজের ভাবনা। মাস পরেও কোনটা কার তা স্পষ্ট থাকে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Believing a citation allows unmarked copying.",
+          "bn": "সাইটেশন দিলেই চিহ্ন ছাড়া কপি করা যায় ভাবা।"
+        },
+        {
+          "en": "Using a tool to disguise copied text.",
+          "bn": "টুল দিয়ে কপি করা লেখা আড়াল।"
+        },
+        {
+          "en": "Submitting the same work to two courses or venues without permission.",
+          "bn": "অনুমতি ছাড়া একই কাজ দুই কোর্স বা venue-তে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Every borrowed item is credited.",
+          "bn": "ধার করা সবকিছুর স্বীকৃতি আছে।"
+        },
+        {
+          "en": "Quotations are marked.",
+          "bn": "উদ্ধৃতি চিহ্নিত।"
+        },
+        {
+          "en": "Reuse of my own work is disclosed.",
+          "bn": "নিজের কাজের পুনর্ব্যবহার জানানো।"
+        },
+        {
+          "en": "Licences were checked.",
+          "bn": "licence যাচাই করা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Definition of research misconduct (US Office of Research Integrity)",
+            "bn": "গবেষণায় অসদাচরণের সংজ্ঞা (US Office of Research Integrity)"
+          },
+          "url": "https://ori.hhs.gov/definition-research-misconduct"
+        },
+        {
+          "label": {
+            "en": "Paraphrasing",
+            "bn": "নিজের ভাষায় পুনর্লিখন (Paraphrasing)"
+          },
+          "url": "/sections/077-paraphrasing"
+        },
+        {
+          "label": {
+            "en": "Similarity Checking",
+            "bn": "সাদৃশ্য যাচাই (Similarity Checking)"
+          },
+          "url": "/sections/078-similarity-checking"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-076",
+  "related": [
+    "077-paraphrasing",
+    "078-similarity-checking",
+    "071-ieee-and-apa-citation"
+  ],
+  "updated": "2026-11-28"
+}

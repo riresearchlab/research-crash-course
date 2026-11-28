@@ -1,0 +1,197 @@
+{
+  "id": "020-working-with-a-supervisor",
+  "number": 20,
+  "module": "topic-and-problem",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Working with a Supervisor",
+    "bn": "সুপারভাইজারের সাথে কাজ করা"
+  },
+  "summary": {
+    "en": "How to work well with a supervisor: expectations, meetings, updates, feedback and disagreements.",
+    "bn": "সুপারভাইজারের সাথে ভালোভাবে কাজ করা: প্রত্যাশা, মিটিং, অগ্রগতি জানানো, ফিডব্যাক ও মতভেদ।"
+  },
+  "level": "beginner",
+  "readingMinutes": 7,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A supervisor guides your research, but the work and its daily progress remain your responsibility. Habits differ between people, so agree on how you will work.",
+        "bn": "সুপারভাইজার গবেষণায় পথ দেখান, তবে কাজ ও প্রতিদিনের অগ্রগতির দায়িত্ব আপনারই। মানুষভেদে অভ্যাস ভিন্ন, তাই কীভাবে কাজ করবেন তা আগে ঠিক করুন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Clear expectations prevent long silent periods, late surprises and disputes about authorship or data.",
+        "bn": "প্রত্যাশা স্পষ্ট থাকলে দীর্ঘ নীরবতা, শেষ মুহূর্তের চমক এবং authorship বা ডেটা নিয়ে বিরোধ এড়ানো যায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "At the start, agree on meeting frequency, response time, tools and authorship practice.",
+          "bn": "শুরুতেই মিটিংয়ের ঘনত্ব, উত্তর পাওয়ার সময়, টুল ও authorship-রীতি ঠিক করুন।"
+        },
+        {
+          "en": "Send a short agenda or progress note before each meeting.",
+          "bn": "প্রতিটি মিটিংয়ের আগে ছোট agenda বা অগ্রগতি-নোট পাঠান।"
+        },
+        {
+          "en": "Show evidence: a table, a figure, an error or a draft paragraph.",
+          "bn": "প্রমাণ দেখান: টেবিল, চিত্র, error বা খসড়া অনুচ্ছেদ।"
+        },
+        {
+          "en": "Afterwards, send the decisions and next tasks in writing.",
+          "bn": "মিটিংয়ের পর সিদ্ধান্ত ও পরের কাজ লিখে পাঠান।"
+        },
+        {
+          "en": "Report problems early, with what you already tried.",
+          "bn": "সমস্যা তাড়াতাড়ি জানান, কী কী চেষ্টা করেছেন সহ।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A progress note (teaching scenario)",
+        "bn": "অগ্রগতি-নোট (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Done: cleaned 600 messages and labelled 200. Found: the two annotators often disagree on sarcasm. Blocked: the labelling guide has no rule for it. Question: should sarcasm be a separate label? Next: revise the guide and relabel 50 messages.",
+        "bn": "করেছি: ৬০০ বার্তা পরিষ্কার ও ২০০টি লেবেল। পেয়েছি: ব্যঙ্গ নিয়ে দুই annotator প্রায়ই ভিন্নমত। আটকে আছি: লেবেল-নির্দেশিকায় এর নিয়ম নেই। প্রশ্ন: ব্যঙ্গ কি আলাদা লেবেল হবে? পরের কাজ: নির্দেশিকা সংশোধন ও ৫০টি বার্তা পুনরায় লেবেল।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Disappearing until there is a perfect result.",
+          "bn": "নিখুঁত ফল না পাওয়া পর্যন্ত যোগাযোগ বন্ধ রাখা।"
+        },
+        {
+          "en": "Arriving without questions or evidence.",
+          "bn": "প্রশ্ন বা প্রমাণ ছাড়া মিটিংয়ে যাওয়া।"
+        },
+        {
+          "en": "Hiding a failed experiment or a data problem.",
+          "bn": "ব্যর্থ পরীক্ষা বা ডেটার সমস্যা লুকানো।"
+        },
+        {
+          "en": "Submitting a paper without every author's approval.",
+          "bn": "সব লেখকের সম্মতি ছাড়া পেপার জমা দেওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "We have agreed how often to meet.",
+          "bn": "মিটিংয়ের নিয়ম ঠিক হয়েছে।"
+        },
+        {
+          "en": "I keep written notes of decisions.",
+          "bn": "সিদ্ধান্তের লিখিত নোট রাখি।"
+        },
+        {
+          "en": "I raise problems early.",
+          "bn": "সমস্যা আগেভাগে জানাই।"
+        },
+        {
+          "en": "Authorship has been discussed.",
+          "bn": "authorship নিয়ে কথা হয়েছে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Vitae Researcher Development Framework",
+            "bn": "Vitae Researcher Development Framework"
+          },
+          "url": "https://vitae.ac.uk/vitae-researcher-development-framework/",
+          "note": {
+            "en": "A detailed framework of researcher skills",
+            "bn": "গবেষকের দক্ষতার বিস্তারিত কাঠামো"
+          }
+        },
+        {
+          "label": {
+            "en": "Authorship and Author Order",
+            "bn": "লেখকস্বত্ব (Authorship) ও লেখকের ক্রম"
+          },
+          "url": "/sections/080-authorship-and-author-order"
+        },
+        {
+          "label": {
+            "en": "Emailing Professors",
+            "bn": "অধ্যাপকদের ইমেইল করা"
+          },
+          "url": "/sections/122-emailing-professors"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-020",
+  "related": [
+    "019-scope-and-feasibility",
+    "080-authorship-and-author-order",
+    "122-emailing-professors"
+  ],
+  "updated": "2026-11-28"
+}

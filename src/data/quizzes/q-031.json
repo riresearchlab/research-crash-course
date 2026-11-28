@@ -1,0 +1,81 @@
+{
+  "id": "q-031",
+  "sectionId": "031-writing-related-work",
+  "questions": [
+    {
+      "question": {
+        "en": "What is a good way to organise Related Work?",
+        "bn": "Related Work সাজানোর ভালো উপায় কী?"
+      },
+      "options": [
+        {
+          "en": "By file size",
+          "bn": "ফাইলের আকার অনুযায়ী"
+        },
+        {
+          "en": "By themes with comparison",
+          "bn": "থিম অনুযায়ী, তুলনাসহ"
+        },
+        {
+          "en": "Randomly",
+          "bn": "এলোমেলোভাবে"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Themes show relationships between studies.",
+        "bn": "থিম গবেষণাগুলোর সম্পর্ক দেখায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "Before citing a claim, what should you do?",
+        "bn": "কোনো দাবি সাইট করার আগে কী করবেন?"
+      },
+      "options": [
+        {
+          "en": "Check it in the original source",
+          "bn": "মূল উৎসে যাচাই"
+        },
+        {
+          "en": "Trust any summary",
+          "bn": "যেকোনো সারাংশ বিশ্বাস"
+        },
+        {
+          "en": "Invent the page number",
+          "bn": "পৃষ্ঠা নম্বর বানানো"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Second-hand descriptions can be wrong.",
+        "bn": "পরোক্ষ বর্ণনায় ভুল থাকতে পারে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should the section make clear?",
+        "bn": "অংশটি কী স্পষ্ট করবে?"
+      },
+      "options": [
+        {
+          "en": "That others are foolish",
+          "bn": "অন্যরা বোকা"
+        },
+        {
+          "en": "Your favourite software",
+          "bn": "প্রিয় সফটওয়্যার"
+        },
+        {
+          "en": "How your work relates to and differs from prior work",
+          "bn": "আগের কাজের সাথে সম্পর্ক ও পার্থক্য"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "This positions your contribution fairly.",
+        "bn": "এতে অবদান ন্যায্যভাবে স্থান পায়।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "id": "008-skills-self-assessment",
+  "number": 8,
+  "module": "start-here",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Skills Self-Assessment",
+    "bn": "নিজের দক্ষতা যাচাই"
+  },
+  "summary": {
+    "en": "Check the skills you already have, find the gaps and make a small plan to improve.",
+    "bn": "আপনার কোন দক্ষতা আছে যাচাই করুন, ঘাটতি খুঁজুন এবং উন্নতির একটি ছোট পরিকল্পনা করুন।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A self-assessment is an honest look at what you can do today. It is not an exam and nobody else sees it. Its purpose is to help you decide what to learn next.",
+        "bn": "নিজের দক্ষতা যাচাই (Self-Assessment) মানে আজ আপনি কী কী পারেন তা সৎভাবে দেখা। এটি কোনো পরীক্ষা নয়, অন্য কেউ দেখেও না। উদ্দেশ্য হলো পরে কী শিখবেন তা ঠিক করা।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Beginners often spend time on tools they already know and avoid the skill that is blocking them. A short, evidence-based check shows where a few weeks of practice will help most.",
+        "bn": "নতুনরা অনেক সময় জানা টুল নিয়েই সময় কাটান, আর যে দক্ষতার অভাবে কাজ আটকে আছে সেটি এড়িয়ে যান। প্রমাণভিত্তিক ছোট একটি যাচাইয়ে বোঝা যায় কয়েক সপ্তাহের অনুশীলন কোথায় সবচেয়ে কাজে দেবে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Try the small task for each skill in the table. Do the task; do not only imagine doing it.",
+          "bn": "টেবিলের প্রতিটি দক্ষতার ছোট কাজটি করে দেখুন। শুধু কল্পনা নয়, সত্যিই করুন।"
+        },
+        {
+          "en": "Give each skill a score: 0 (cannot yet), 1 (can with help) or 2 (can on my own).",
+          "bn": "প্রতিটি দক্ষতায় নম্বর দিন: ০ (এখনো পারি না), ১ (সাহায্য পেলে পারি), ২ (নিজেই পারি)।"
+        },
+        {
+          "en": "Choose the two low-scoring skills that your next research task needs most.",
+          "bn": "কম নম্বরের মধ্যে যে দুটি দক্ষতা পরের কাজে সবচেয়ে বেশি লাগবে সেগুলো বাছুন।"
+        },
+        {
+          "en": "For each, set one practice activity and a date to check again.",
+          "bn": "প্রতিটির জন্য একটি অনুশীলন ও আবার যাচাইয়ের তারিখ ঠিক করুন।"
+        },
+        {
+          "en": "Repeat the assessment after four to six weeks.",
+          "bn": "চার থেকে ছয় সপ্তাহ পর আবার যাচাই করুন।"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Skills check",
+        "bn": "দক্ষতা যাচাই"
+      },
+      "headers": [
+        {
+          "en": "Skill",
+          "bn": "দক্ষতা"
+        },
+        {
+          "en": "Try this task",
+          "bn": "এই কাজটি করে দেখুন"
+        },
+        {
+          "en": "Where to learn (section)",
+          "bn": "কোথায় শিখবেন (অংশ)"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Searching literature",
+            "bn": "পেপার খোঁজা"
+          },
+          {
+            "en": "Find five relevant papers and record your search words",
+            "bn": "প্রাসঙ্গিক পাঁচটি পেপার খুঁজে সার্চ-শব্দ লিখে রাখুন"
+          },
+          {
+            "en": "23–25",
+            "bn": "২৩–২৫"
+          }
+        ],
+        [
+          {
+            "en": "Reading papers",
+            "bn": "পেপার পড়া"
+          },
+          {
+            "en": "Explain one paper's problem, method and main result in five sentences",
+            "bn": "একটি পেপারের সমস্যা, পদ্ধতি ও মূল ফলাফল পাঁচ বাক্যে বুঝিয়ে লিখুন"
+          },
+          {
+            "en": "26",
+            "bn": "২৬"
+          }
+        ],
+        [
+          {
+            "en": "Defining a problem",
+            "bn": "সমস্যা নির্ধারণ"
+          },
+          {
+            "en": "Write one research question that evidence can answer",
+            "bn": "প্রমাণ দিয়ে উত্তর দেওয়া যায় এমন একটি গবেষণা প্রশ্ন লিখুন"
+          },
+          {
+            "en": "14–16",
+            "bn": "১৪–১৬"
+          }
+        ],
+        [
+          {
+            "en": "Programming",
+            "bn": "প্রোগ্রামিং"
+          },
+          {
+            "en": "Load a small dataset, clean it and save the result",
+            "bn": "ছোট একটি ডেটাসেট খুলে পরিষ্কার করে সংরক্ষণ করুন"
+          },
+          {
+            "en": "43, 54",
+            "bn": "৪৩, ৫৪"
+          }
+        ],
+        [
+          {
+            "en": "Statistics",
+            "bn": "পরিসংখ্যান"
+          },
+          {
+            "en": "Describe a column of numbers and say what the average hides",
+            "bn": "একটি সংখ্যার কলাম বর্ণনা করুন এবং গড় কী আড়াল করে তা বলুন"
+          },
+          {
+            "en": "48–50",
+            "bn": "৪৮–৫০"
+          }
+        ],
+        [
+          {
+            "en": "Academic writing",
+            "bn": "একাডেমিক লেখা"
+          },
+          {
+            "en": "Rewrite an idea from a paper in your own words and cite it",
+            "bn": "পেপারের একটি ধারণা নিজের ভাষায় লিখে সাইটেশন দিন"
+          },
+          {
+            "en": "70, 71, 77",
+            "bn": "৭০, ৭১, ৭৭"
+          }
+        ],
+        [
+          {
+            "en": "Research ethics",
+            "bn": "গবেষণা নৈতিকতা"
+          },
+          {
+            "en": "List the consent and privacy issues in a study you imagine",
+            "bn": "কল্পিত একটি গবেষণার সম্মতি ও গোপনীয়তার বিষয়গুলো লিখুন"
+          },
+          {
+            "en": "75, 81",
+            "bn": "৭৫, ৮১"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A four-week plan (illustrative)",
+        "bn": "চার সপ্তাহের পরিকল্পনা (উদাহরণমূলক)"
+      },
+      "text": {
+        "en": "A student scores 2 in programming, 1 in reading papers and 0 in searching literature. The next task is a literature review, so the student chooses searching and reading. Weeks 1 and 2: practise database search and keep a search log. Weeks 3 and 4: read one paper every few days and write a five-sentence note. After week 4 the student repeats both tasks and shows the notes to a supervisor.",
+        "bn": "একজন শিক্ষার্থী প্রোগ্রামিংয়ে ২, পেপার পড়ায় ১ এবং পেপার খোঁজায় ০ পেলেন। পরের কাজ লিটারেচার রিভিউ, তাই বেছে নিলেন খোঁজা ও পড়া। সপ্তাহ ১–২: ডেটাবেসে সার্চ অনুশীলন ও সার্চের নথি রাখা। সপ্তাহ ৩–৪: কয়েক দিন পরপর একটি পেপার পড়ে পাঁচ বাক্যের নোট লেখা। চতুর্থ সপ্তাহের পর দুটি কাজ আবার করে নোটগুলো সুপারভাইজারকে দেখালেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Scoring yourself from confidence alone, without doing the task.",
+          "bn": "কাজটি না করে শুধু আত্মবিশ্বাস থেকে নম্বর দেওয়া।"
+        },
+        {
+          "en": "Trying to improve every skill at the same time.",
+          "bn": "সব দক্ষতা একসাথে বাড়ানোর চেষ্টা।"
+        },
+        {
+          "en": "Comparing your first attempt with the finished work of experienced researchers.",
+          "bn": "নিজের প্রথম চেষ্টাকে অভিজ্ঞ গবেষকের পরিণত কাজের সাথে তুলনা করা।"
+        },
+        {
+          "en": "Never checking again, so you cannot see your progress.",
+          "bn": "আবার যাচাই না করা, ফলে অগ্রগতি বোঝা না যাওয়া।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "I can find relevant papers and record how I searched.",
+          "bn": "প্রাসঙ্গিক পেপার খুঁজতে ও কীভাবে খুঁজলাম লিখে রাখতে পারি।"
+        },
+        {
+          "en": "I can summarise a paper in my own words.",
+          "bn": "একটি পেপার নিজের ভাষায় সংক্ষেপে বলতে পারি।"
+        },
+        {
+          "en": "I can write a question that evidence can answer.",
+          "bn": "প্রমাণ দিয়ে উত্তর দেওয়া যায় এমন প্রশ্ন লিখতে পারি।"
+        },
+        {
+          "en": "I can process a small dataset with code.",
+          "bn": "কোড দিয়ে ছোট ডেটাসেট প্রক্রিয়া করতে পারি।"
+        },
+        {
+          "en": "I can explain basic descriptive statistics.",
+          "bn": "বর্ণনামূলক পরিসংখ্যানের মূল বিষয় বুঝিয়ে বলতে পারি।"
+        },
+        {
+          "en": "I know how to credit other people's work.",
+          "bn": "অন্যের কাজের কৃতিত্ব কীভাবে দিতে হয় জানি।"
+        },
+        {
+          "en": "I have chosen two skills to improve next.",
+          "bn": "উন্নতির জন্য পরের দুটি দক্ষতা বেছে নিয়েছি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Vitae Researcher Development Framework",
+            "bn": "Vitae Researcher Development Framework"
+          },
+          "url": "https://vitae.ac.uk/vitae-researcher-development-framework/",
+          "note": {
+            "en": "A detailed framework of researcher skills",
+            "bn": "গবেষকের দক্ষতার বিস্তারিত কাঠামো"
+          }
+        },
+        {
+          "label": {
+            "en": "S. Keshav, \"How to Read a Paper\"",
+            "bn": "S. Keshav, \"How to Read a Paper\""
+          },
+          "url": "https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf",
+          "note": {
+            "en": "A three-pass reading method",
+            "bn": "তিন ধাপে পেপার পড়ার পদ্ধতি"
+          }
+        },
+        {
+          "label": {
+            "en": "How to Read a Paper",
+            "bn": "পেপার পড়ার কৌশল"
+          },
+          "url": "/sections/026-how-to-read-a-paper"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-008",
+  "related": [
+    "004-learning-roadmap",
+    "026-how-to-read-a-paper",
+    "020-working-with-a-supervisor"
+  ],
+  "updated": "2026-11-28"
+}

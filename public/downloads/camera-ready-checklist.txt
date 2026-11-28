@@ -1,0 +1,10 @@
+CAMERA-READY CHECKLIST / ক্যামেরা-রেডি চেকলিস্ট
+
+[ ] Acceptance instructions read fully
+[ ] Promised revisions made
+[ ] Author names, affiliations and acknowledgments added
+[ ] Template unchanged; page limit met
+[ ] Publisher PDF check passed (if required)
+[ ] Copyright or licence form completed
+[ ] Registration and presentation requirements met
+[ ] All authors approved the final file

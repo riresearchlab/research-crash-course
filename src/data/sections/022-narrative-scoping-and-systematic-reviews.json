@@ -1,0 +1,265 @@
+{
+  "id": "022-narrative-scoping-and-systematic-reviews",
+  "number": 22,
+  "module": "literature-review",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Narrative, Scoping and Systematic Reviews",
+    "bn": "Narrative, Scoping ও Systematic রিভিউ"
+  },
+  "summary": {
+    "en": "How narrative, scoping and systematic reviews differ in purpose and method.",
+    "bn": "Narrative, Scoping ও Systematic Review-এর উদ্দেশ্য ও পদ্ধতিতে পার্থক্য।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Reviews differ in how openly they search and how strictly they select and judge studies. Choose the type that matches your question and time.",
+        "bn": "রিভিউভেদে অনুসন্ধান কতটা খোলা এবং বাছাই ও বিচার কতটা কঠোর তা আলাদা। প্রশ্ন ও সময়ের সাথে মিলিয়ে ধরন বাছুন।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Three common review types",
+        "bn": "রিভিউয়ের তিনটি প্রচলিত ধরন"
+      },
+      "headers": [
+        {
+          "en": "Type",
+          "bn": "ধরন"
+        },
+        {
+          "en": "Typical purpose",
+          "bn": "সাধারণ উদ্দেশ্য"
+        },
+        {
+          "en": "Method",
+          "bn": "পদ্ধতি"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Narrative review",
+            "bn": "Narrative Review"
+          },
+          {
+            "en": "Explain a topic and its main ideas",
+            "bn": "বিষয় ও মূল ধারণা বোঝানো"
+          },
+          {
+            "en": "Flexible; selection may not be fully reported",
+            "bn": "নমনীয়; বাছাই-পদ্ধতি পুরো নাও লেখা থাকতে পারে"
+          }
+        ],
+        [
+          {
+            "en": "Scoping review",
+            "bn": "Scoping Review"
+          },
+          {
+            "en": "Map what kinds of evidence exist",
+            "bn": "কী ধরনের প্রমাণ আছে তার মানচিত্র"
+          },
+          {
+            "en": "Planned and reported search; broad question",
+            "bn": "পরিকল্পিত ও লিখিত অনুসন্ধান; বড় পরিসরের প্রশ্ন"
+          }
+        ],
+        [
+          {
+            "en": "Systematic review",
+            "bn": "Systematic Review"
+          },
+          {
+            "en": "Answer a focused question from all eligible studies",
+            "bn": "যোগ্য সব গবেষণা থেকে নির্দিষ্ট প্রশ্নের উত্তর"
+          },
+          {
+            "en": "Protocol, stated criteria, quality appraisal and synthesis",
+            "bn": "protocol, ঘোষিত মানদণ্ড, মান-যাচাই ও সংশ্লেষণ"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A meta-analysis is a statistical method that combines results from comparable studies. It may be part of a systematic review, but only when the studies are similar enough.",
+        "bn": "Meta-analysis হলো তুলনাযোগ্য গবেষণার ফল পরিসংখ্যানিকভাবে একত্র করার পদ্ধতি। এটি Systematic Review-এর অংশ হতে পারে, তবে গবেষণাগুলো যথেষ্ট সদৃশ হলেই।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Calling a casual search \"systematic\" misleads readers and reviewers. Each type makes a different promise.",
+        "bn": "সাধারণ খোঁজাখুঁজিকে \"systematic\" বললে পাঠক ও রিভিউয়ার বিভ্রান্ত হন। প্রতিটি ধরনের প্রতিশ্রুতি ভিন্ন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "State the question and why a review is needed.",
+          "bn": "প্রশ্ন ও রিভিউয়ের প্রয়োজন বলুন।"
+        },
+        {
+          "en": "Decide whether you need explanation, a map or a focused answer.",
+          "bn": "ব্যাখ্যা, মানচিত্র নাকি নির্দিষ্ট উত্তর দরকার, ঠিক করুন।"
+        },
+        {
+          "en": "For scoping or systematic reviews, write the protocol before screening.",
+          "bn": "Scoping বা Systematic হলে বাছাইয়ের আগে protocol লিখুন।"
+        },
+        {
+          "en": "Check whether a similar review already exists.",
+          "bn": "একই রকম রিভিউ আগে আছে কি না দেখুন।"
+        },
+        {
+          "en": "Follow a suitable reporting guideline and report deviations.",
+          "bn": "উপযুক্ত রিপোর্টিং নির্দেশিকা মানুন এবং ব্যতিক্রম জানান।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Matching question to type (teaching scenario)",
+        "bn": "প্রশ্ন অনুযায়ী ধরন (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "\"What is federated learning?\" suits a narrative overview. \"Which datasets and methods have been used for Bangla fake news detection?\" suits a scoping review. \"In controlled studies, does automated feedback change novice programming scores?\" suits a systematic review.",
+        "bn": "\"Federated Learning কী?\" এর জন্য narrative overview মানানসই। \"বাংলা ভুয়া খবর শনাক্তে কোন ডেটাসেট ও পদ্ধতি ব্যবহৃত হয়েছে?\" এর জন্য scoping review। \"নিয়ন্ত্রিত গবেষণায় স্বয়ংক্রিয় ফিডব্যাক কি নতুনদের প্রোগ্রামিং স্কোর বদলায়?\" এর জন্য systematic review।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Naming a review systematic without a reproducible search.",
+          "bn": "পুনরায় করা যায় এমন অনুসন্ধান ছাড়া systematic বলা।"
+        },
+        {
+          "en": "Changing selection rules to keep favourite papers.",
+          "bn": "পছন্দের পেপার রাখতে নিয়ম বদলানো।"
+        },
+        {
+          "en": "Combining unlike results into one number.",
+          "bn": "অসদৃশ ফল জোড়া দিয়ে এক সংখ্যা বানানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "The type matches the question.",
+          "bn": "ধরন প্রশ্নের সাথে মানানসই।"
+        },
+        {
+          "en": "I know the reporting expectations.",
+          "bn": "কী কী রিপোর্ট করতে হবে জানি।"
+        },
+        {
+          "en": "The needed time and a second screener are available where required.",
+          "bn": "প্রয়োজনীয় সময় ও দ্বিতীয় বাছাইকারী আছে।"
+        },
+        {
+          "en": "Limits of the method are stated.",
+          "bn": "পদ্ধতির সীমা লেখা হবে।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "PRISMA statement",
+            "bn": "PRISMA statement"
+          },
+          "url": "https://www.prisma-statement.org",
+          "note": {
+            "en": "Reporting guidelines for reviews",
+            "bn": "রিভিউ রিপোর্ট করার নির্দেশিকা"
+          }
+        },
+        {
+          "label": {
+            "en": "PRISMA Method",
+            "bn": "PRISMA পদ্ধতি"
+          },
+          "url": "/sections/028-prisma-method"
+        },
+        {
+          "label": {
+            "en": "Inclusion and Exclusion Criteria",
+            "bn": "অন্তর্ভুক্তি ও বর্জনের মানদণ্ড"
+          },
+          "url": "/sections/027-inclusion-and-exclusion-criteria"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-022",
+  "related": [
+    "021-literature-review-basics",
+    "027-inclusion-and-exclusion-criteria",
+    "028-prisma-method"
+  ],
+  "updated": "2026-11-28"
+}

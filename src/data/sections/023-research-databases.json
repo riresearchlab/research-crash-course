@@ -1,0 +1,310 @@
+{
+  "id": "023-research-databases",
+  "number": 23,
+  "module": "literature-review",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Research Databases",
+    "bn": "গবেষণা ডেটাবেস"
+  },
+  "summary": {
+    "en": "Where to search for computer science research and what each kind of source is good for.",
+    "bn": "কম্পিউটার সায়েন্সের গবেষণা কোথায় খুঁজবেন এবং কোন ধরনের উৎস কোন কাজে ভালো।"
+  },
+  "level": "beginner",
+  "readingMinutes": 6,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "No single database contains everything. Combine a broad search engine, publisher libraries and a bibliography index. Coverage and access terms change, so check them yourself.",
+        "bn": "কোনো একটি ডেটাবেজে সব থাকে না। বড় সার্চ ইঞ্জিন, প্রকাশকের লাইব্রেরি ও bibliography index মিলিয়ে ব্যবহার করুন। কভারেজ ও ব্যবহারের শর্ত বদলায়, তাই নিজে যাচাই করুন।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Common sources",
+        "bn": "প্রচলিত উৎস"
+      },
+      "headers": [
+        {
+          "en": "Source",
+          "bn": "উৎস"
+        },
+        {
+          "en": "Useful for",
+          "bn": "কাজে লাগে"
+        },
+        {
+          "en": "Keep in mind",
+          "bn": "মনে রাখুন"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Google Scholar",
+            "bn": "Google Scholar"
+          },
+          {
+            "en": "Broad search and \"cited by\" links",
+            "bn": "বিস্তৃত অনুসন্ধান ও \"cited by\" লিংক"
+          },
+          {
+            "en": "Mixes sources of different quality",
+            "bn": "নানা মানের উৎস মিশে থাকে"
+          }
+        ],
+        [
+          {
+            "en": "IEEE Xplore",
+            "bn": "IEEE Xplore"
+          },
+          {
+            "en": "IEEE journals, conferences and standards",
+            "bn": "IEEE-এর জার্নাল, কনফারেন্স ও standard"
+          },
+          {
+            "en": "Full text depends on access",
+            "bn": "পূর্ণ লেখা প্রবেশাধিকারের ওপর নির্ভরশীল"
+          }
+        ],
+        [
+          {
+            "en": "ACM Digital Library",
+            "bn": "ACM Digital Library"
+          },
+          {
+            "en": "ACM computing publications",
+            "bn": "ACM-এর computing প্রকাশনা"
+          },
+          {
+            "en": "Centred on ACM and partner content",
+            "bn": "মূলত ACM ও সহযোগীদের প্রকাশনা"
+          }
+        ],
+        [
+          {
+            "en": "DBLP",
+            "bn": "DBLP"
+          },
+          {
+            "en": "Computer science bibliographic records",
+            "bn": "কম্পিউটার সায়েন্সের bibliography তথ্য"
+          },
+          {
+            "en": "An index, not a full-text library",
+            "bn": "index, পূর্ণ লেখার লাইব্রেরি নয়"
+          }
+        ],
+        [
+          {
+            "en": "Scopus and Web of Science",
+            "bn": "Scopus ও Web of Science"
+          },
+          {
+            "en": "Curated indexes with citation data",
+            "bn": "বাছাইকৃত index ও citation তথ্য"
+          },
+          {
+            "en": "Usually need a subscription",
+            "bn": "সাধারণত subscription লাগে"
+          }
+        ],
+        [
+          {
+            "en": "arXiv",
+            "bn": "arXiv"
+          },
+          {
+            "en": "Recent preprints",
+            "bn": "সাম্প্রতিক preprint"
+          },
+          {
+            "en": "Posting is not peer review",
+            "bn": "পোস্ট করা মানে peer review নয়"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Searching only one place can miss important studies and bias the review.",
+        "bn": "শুধু এক জায়গায় খুঁজলে গুরুত্বপূর্ণ গবেষণা বাদ পড়ে রিভিউ একপেশে হতে পারে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Ask your library which databases you can use.",
+          "bn": "লাইব্রেরিতে জিজ্ঞেস করুন কোন ডেটাবেজ ব্যবহার করতে পারবেন।"
+        },
+        {
+          "en": "Choose at least two or three complementary sources.",
+          "bn": "অন্তত দুই-তিনটি পরিপূরক উৎস বাছুন।"
+        },
+        {
+          "en": "Adjust the same search idea to each database's syntax.",
+          "bn": "একই অনুসন্ধান-ভাবনা প্রতিটি ডেটাবেজের নিয়মে সাজান।"
+        },
+        {
+          "en": "Record the date, query, filters and number of results.",
+          "bn": "তারিখ, query, filter ও ফলের সংখ্যা লিখুন।"
+        },
+        {
+          "en": "Remove duplicates before screening.",
+          "bn": "বাছাইয়ের আগে একই পেপারের পুনরাবৃত্তি সরান।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A search record (teaching scenario)",
+        "bn": "অনুসন্ধান-নথি (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "A student keeps columns for database, search date, exact query, year filter and result count, then exports results to a reference manager. Counts are written from the screen, never estimated.",
+        "bn": "একজন শিক্ষার্থী ডেটাবেজ, তারিখ, হুবহু query, সাল-filter ও ফলের সংখ্যার কলাম রাখে এবং ফল reference manager-এ export করে। সংখ্যা স্ক্রিন দেখে লেখা হয়, অনুমানে নয়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Trusting a paper only because a search engine shows it.",
+          "bn": "সার্চ ইঞ্জিনে দেখালেই বিশ্বাস করা।"
+        },
+        {
+          "en": "Forgetting to record the query.",
+          "bn": "query লিখে না রাখা।"
+        },
+        {
+          "en": "Citing a preprint when a reviewed version exists, without checking.",
+          "bn": "reviewed সংস্করণ আছে কি না না দেখে preprint সাইট করা।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "I use complementary sources.",
+          "bn": "পরিপূরক উৎস ব্যবহার করছি।"
+        },
+        {
+          "en": "Queries and dates are recorded.",
+          "bn": "query ও তারিখ লেখা আছে।"
+        },
+        {
+          "en": "I check whether each item was peer reviewed.",
+          "bn": "peer review হয়েছে কি না যাচাই করি।"
+        },
+        {
+          "en": "Duplicates are removed.",
+          "bn": "পুনরাবৃত্তি সরিয়েছি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Google Scholar",
+            "bn": "Google Scholar"
+          },
+          "url": "https://scholar.google.com"
+        },
+        {
+          "label": {
+            "en": "IEEE Xplore",
+            "bn": "IEEE Xplore"
+          },
+          "url": "https://ieeexplore.ieee.org"
+        },
+        {
+          "label": {
+            "en": "ACM Digital Library",
+            "bn": "ACM Digital Library"
+          },
+          "url": "https://dl.acm.org"
+        },
+        {
+          "label": {
+            "en": "DBLP computer science bibliography",
+            "bn": "DBLP computer science bibliography"
+          },
+          "url": "https://dblp.org"
+        },
+        {
+          "label": {
+            "en": "arXiv preprint server",
+            "bn": "arXiv preprint server"
+          },
+          "url": "https://arxiv.org"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-023",
+  "related": [
+    "024-keywords-and-boolean-search",
+    "025-accessing-papers-legally",
+    "099-scopus-and-web-of-science"
+  ],
+  "updated": "2026-11-28"
+}

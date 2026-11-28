@@ -1,0 +1,81 @@
+{
+  "id": "q-051",
+  "sectionId": "051-evaluation-metrics",
+  "questions": [
+    {
+      "question": {
+        "en": "TP = 8 and FP = 2. What is precision?",
+        "bn": "TP = ৮ ও FP = ২ হলে precision কত?"
+      },
+      "options": [
+        {
+          "en": "0.80",
+          "bn": "০.৮০"
+        },
+        {
+          "en": "0.20",
+          "bn": "০.২০"
+        },
+        {
+          "en": "0.60",
+          "bn": "০.৬০"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "8 / (8 + 2) = 0.80.",
+        "bn": "৮ / (৮ + ২) = ০.৮০।"
+      }
+    },
+    {
+      "question": {
+        "en": "Missing a disease case is very costly. Which metric deserves close attention?",
+        "bn": "রোগী বাদ পড়া খুব ক্ষতিকর। কোন মেট্রিকে বিশেষ নজর?"
+      },
+      "options": [
+        {
+          "en": "File size",
+          "bn": "ফাইলের আকার"
+        },
+        {
+          "en": "Word count",
+          "bn": "শব্দ সংখ্যা"
+        },
+        {
+          "en": "Recall",
+          "bn": "Recall"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Recall shows the share of real positives that were found.",
+        "bn": "আসল positive-এর কত অংশ ধরা পড়ল তা recall দেখায়।"
+      }
+    },
+    {
+      "question": {
+        "en": "What does macro averaging do?",
+        "bn": "macro গড় কী করে?"
+      },
+      "options": [
+        {
+          "en": "Ignores small classes",
+          "bn": "ছোট class বাদ দেয়"
+        },
+        {
+          "en": "Gives each class equal weight",
+          "bn": "প্রতিটি class-কে সমান গুরুত্ব দেয়"
+        },
+        {
+          "en": "Weights by file size",
+          "bn": "ফাইলের আকারে ওজন দেয়"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "The metric is computed per class and then averaged.",
+        "bn": "প্রতি class-এ হিসাব করে গড় নেওয়া হয়।"
+      }
+    }
+  ]
+}

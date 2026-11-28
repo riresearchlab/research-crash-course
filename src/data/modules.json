@@ -1,0 +1,332 @@
+[
+  {
+    "id": "start-here",
+    "order": 1,
+    "title": {
+      "en": "Start Here",
+      "bn": "শুরু করুন"
+    },
+    "description": {
+      "en": "Meet the course and learn what research is.",
+      "bn": "কোর্সের সাথে পরিচিত হন এবং গবেষণা কী তা জানুন।"
+    },
+    "sections": [
+      "001-home",
+      "002-about-ri-research-lab",
+      "003-course-overview",
+      "004-learning-roadmap",
+      "005-what-is-research",
+      "006-types-of-research",
+      "007-research-life-cycle",
+      "008-skills-self-assessment",
+      "009-common-myths-and-mistakes",
+      "010-research-glossary"
+    ]
+  },
+  {
+    "id": "topic-and-problem",
+    "order": 2,
+    "title": {
+      "en": "Topic and Problem",
+      "bn": "বিষয় ও সমস্যা"
+    },
+    "description": {
+      "en": "Choose an area, find a gap and define a problem.",
+      "bn": "ক্ষেত্র বাছুন, গবেষণার ফাঁক খুঁজুন এবং সমস্যা নির্ধারণ করুন।"
+    },
+    "sections": [
+      "011-choosing-a-research-area",
+      "012-finding-a-topic",
+      "013-identifying-research-gaps",
+      "014-problem-statement",
+      "015-research-questions",
+      "016-research-objectives",
+      "017-hypothesis",
+      "018-novelty-and-contribution",
+      "019-scope-and-feasibility",
+      "020-working-with-a-supervisor"
+    ]
+  },
+  {
+    "id": "literature-review",
+    "order": 3,
+    "title": {
+      "en": "Literature Review",
+      "bn": "লিটারেচার রিভিউ"
+    },
+    "description": {
+      "en": "Find, read and compare earlier work.",
+      "bn": "আগের কাজ খুঁজুন, পড়ুন ও তুলনা করুন।"
+    },
+    "sections": [
+      "021-literature-review-basics",
+      "022-narrative-scoping-and-systematic-reviews",
+      "023-research-databases",
+      "024-keywords-and-boolean-search",
+      "025-accessing-papers-legally",
+      "026-how-to-read-a-paper",
+      "027-inclusion-and-exclusion-criteria",
+      "028-prisma-method",
+      "029-literature-matrix",
+      "030-critical-analysis-and-synthesis",
+      "031-writing-related-work",
+      "032-reference-managers"
+    ]
+  },
+  {
+    "id": "methodology-and-data",
+    "order": 4,
+    "title": {
+      "en": "Methodology and Data",
+      "bn": "গবেষণা পদ্ধতি ও ডেটা"
+    },
+    "description": {
+      "en": "Design the study and prepare the data.",
+      "bn": "গবেষণা নকশা করুন এবং ডেটা প্রস্তুত করুন।"
+    },
+    "sections": [
+      "033-research-design",
+      "034-qualitative-methods",
+      "035-quantitative-methods",
+      "036-mixed-methods",
+      "037-experimental-design",
+      "038-survey-and-questionnaire-design",
+      "039-sampling-techniques",
+      "040-data-collection",
+      "041-dataset-creation-and-annotation",
+      "042-inter-annotator-agreement",
+      "043-data-preprocessing",
+      "044-proposed-method-and-workflow-diagrams",
+      "045-baselines-and-ablation-studies",
+      "046-reproducibility",
+      "047-threats-to-validity"
+    ]
+  },
+  {
+    "id": "analysis-and-results",
+    "order": 5,
+    "title": {
+      "en": "Analysis and Results",
+      "bn": "বিশ্লেষণ ও ফলাফল"
+    },
+    "description": {
+      "en": "Analyse results and present them clearly.",
+      "bn": "ফলাফল বিশ্লেষণ করুন এবং স্পষ্টভাবে উপস্থাপন করুন।"
+    },
+    "sections": [
+      "048-descriptive-statistics",
+      "049-hypothesis-testing",
+      "050-correlation-and-regression",
+      "051-evaluation-metrics",
+      "052-data-splits-and-cross-validation",
+      "053-error-analysis",
+      "054-python-r-and-spss",
+      "055-designing-tables",
+      "056-figures-and-visualization",
+      "057-writing-results",
+      "058-writing-the-discussion"
+    ]
+  },
+  {
+    "id": "paper-writing",
+    "order": 6,
+    "title": {
+      "en": "Paper Writing",
+      "bn": "পেপার লেখা"
+    },
+    "description": {
+      "en": "Write each part of a research paper.",
+      "bn": "গবেষণা পেপারের প্রতিটি অংশ লিখুন।"
+    },
+    "sections": [
+      "059-paper-structure-imrad",
+      "060-title",
+      "061-abstract",
+      "062-keywords",
+      "063-introduction",
+      "064-contribution-statements",
+      "065-writing-the-methodology",
+      "066-experimental-setup",
+      "067-limitations",
+      "068-conclusion-and-future-work",
+      "069-acknowledgements-and-funding",
+      "070-academic-writing-style",
+      "071-ieee-and-apa-citation",
+      "072-latex-and-overleaf",
+      "073-word-templates",
+      "074-proofreading-checklist"
+    ]
+  },
+  {
+    "id": "research-ethics",
+    "order": 7,
+    "title": {
+      "en": "Research Ethics",
+      "bn": "গবেষণা নৈতিকতা"
+    },
+    "description": {
+      "en": "Work honestly and protect people and data.",
+      "bn": "সততার সাথে কাজ করুন এবং মানুষ ও ডেটা সুরক্ষিত রাখুন।"
+    },
+    "sections": [
+      "075-ethics-basics",
+      "076-plagiarism",
+      "077-paraphrasing",
+      "078-similarity-checking",
+      "079-fabrication-and-falsification",
+      "080-authorship-and-author-order",
+      "081-consent-and-data-privacy",
+      "082-responsible-ai-use",
+      "083-conflicts-of-interest-and-retractions"
+    ]
+  },
+  {
+    "id": "conferences",
+    "order": 8,
+    "title": {
+      "en": "Conferences",
+      "bn": "কনফারেন্স"
+    },
+    "description": {
+      "en": "Understand, submit to and attend conferences.",
+      "bn": "কনফারেন্স বুঝুন, পেপার জমা দিন ও অংশ নিন।"
+    },
+    "sections": [
+      "084-what-is-a-conference",
+      "085-conference-rankings-core",
+      "086-top-ai-and-ml-conferences",
+      "087-top-nlp-and-computer-vision-conferences",
+      "088-top-networking-security-and-systems-conferences",
+      "089-top-software-hci-and-database-conferences",
+      "090-conferences-in-bangladesh",
+      "091-calls-for-papers-and-deadlines",
+      "092-cmt-easychair-and-openreview",
+      "093-camera-ready-submission",
+      "094-presentation-slides",
+      "095-poster-design",
+      "096-q-and-a-and-networking",
+      "097-travel-grants"
+    ]
+  },
+  {
+    "id": "journals-and-publishing",
+    "order": 9,
+    "title": {
+      "en": "Journals and Publishing",
+      "bn": "জার্নাল ও প্রকাশনা"
+    },
+    "description": {
+      "en": "Choose a journal and handle peer review.",
+      "bn": "জার্নাল বাছুন এবং পিয়ার রিভিউ সামলান।"
+    },
+    "sections": [
+      "098-journal-vs-conference",
+      "099-scopus-and-web-of-science",
+      "100-journal-quartiles-q1-q4",
+      "101-impact-factor-citescore-and-sjr",
+      "102-top-computer-science-journals",
+      "103-top-ai-and-data-science-journals",
+      "104-open-access-and-publication-fees",
+      "105-choosing-the-right-journal",
+      "106-predatory-journals-and-conferences",
+      "107-cover-letter",
+      "108-submission-process",
+      "109-peer-review",
+      "110-responding-to-reviewers",
+      "111-handling-rejection",
+      "112-proofs-copyright-and-doi",
+      "113-preprints-and-arxiv"
+    ]
+  },
+  {
+    "id": "career-and-resources",
+    "order": 10,
+    "title": {
+      "en": "Career and Resources",
+      "bn": "ক্যারিয়ার ও রিসোর্স"
+    },
+    "description": {
+      "en": "Build a research profile and plan next steps.",
+      "bn": "গবেষক প্রোফাইল গড়ুন এবং পরের ধাপ পরিকল্পনা করুন।"
+    },
+    "sections": [
+      "114-orcid",
+      "115-google-scholar-profile",
+      "116-researchgate-and-github",
+      "117-citations-and-h-index",
+      "118-promoting-your-research",
+      "119-thesis-writing",
+      "120-research-cv",
+      "121-statement-of-purpose",
+      "122-emailing-professors",
+      "123-scholarships-and-higher-study",
+      "124-grant-proposals",
+      "125-downloadable-templates",
+      "126-checklists",
+      "127-ai-tools-for-research",
+      "128-video-lessons",
+      "129-quizzes",
+      "130-practice-assignments",
+      "131-progress-tracker"
+    ]
+  },
+  {
+    "id": "lab",
+    "order": 11,
+    "title": {
+      "en": "Lab",
+      "bn": "ল্যাব"
+    },
+    "description": {
+      "en": "Pages about RI Research Lab.",
+      "bn": "RI Research Lab সম্পর্কিত পেজ।"
+    },
+    "sections": [
+      "132-lab-team",
+      "133-projects-and-publications",
+      "134-blog-and-news",
+      "135-join-the-lab",
+      "136-faq-and-contact"
+    ]
+  },
+  {
+    "id": "focus-areas",
+    "order": 12,
+    "title": {
+      "en": "Focus Areas",
+      "bn": "ফোকাস এরিয়া"
+    },
+    "description": {
+      "en": "Case studies and existing research in five topics.",
+      "bn": "পাঁচটি বিষয়ে কেস স্টাডি ও বিদ্যমান গবেষণা।"
+    },
+    "sections": [
+      "137-cloud-computing-case-studies",
+      "138-cloud-computing-existing-research",
+      "139-multi-agent-systems-case-studies",
+      "140-multi-agent-systems-existing-research",
+      "141-rag-case-studies",
+      "142-rag-existing-research",
+      "143-llm-case-studies",
+      "144-llm-existing-research",
+      "145-prompt-engineering-case-studies",
+      "146-prompt-engineering-existing-research"
+    ]
+  },
+  {
+    "id": "labs-and-grants",
+    "order": 13,
+    "title": {
+      "en": "Labs and Grants",
+      "bn": "ল্যাব ও গ্রান্ট"
+    },
+    "description": {
+      "en": "Find research labs around the world and funding you can apply for.",
+      "bn": "বিশ্বের গবেষণা ল্যাব ও আবেদনযোগ্য অর্থায়ন খুঁজুন।"
+    },
+    "sections": [
+      "147-well-known-research-labs",
+      "148-research-grants-and-how-to-apply"
+    ]
+  }
+]

@@ -1,0 +1,182 @@
+{
+  "id": "064-contribution-statements",
+  "number": 64,
+  "module": "paper-writing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Contribution Statements",
+    "bn": "অবদানের বিবৃতি (Contribution Statements)"
+  },
+  "summary": {
+    "en": "Stating your contributions as short, specific and checkable points.",
+    "bn": "অবদানগুলো ছোট, নির্দিষ্ট ও যাচাইযোগ্য পয়েন্টে লেখা।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A contribution statement tells readers exactly what the paper adds, usually in two to four points near the end of the Introduction.",
+        "bn": "অবদান-বিবৃতি পাঠককে ঠিক বলে পেপার কী যোগ করছে, সাধারণত Introduction-এর শেষ দিকে দুই থেকে চারটি পয়েন্টে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "It guides reviewers to what they should evaluate.",
+        "bn": "রিভিউয়ার কী মূল্যায়ন করবেন, এটি তা দেখায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "List what exists at the end that did not exist before.",
+          "bn": "আগে ছিল না, এখন আছে, এমন কী কী তার তালিকা করুন।"
+        },
+        {
+          "en": "Write each as an action with an object: we provide, we compare, we show.",
+          "bn": "কাজ ও বিষয়সহ লিখুন: আমরা দিই, তুলনা করি, দেখাই।"
+        },
+        {
+          "en": "Add the scope: data, setting and condition.",
+          "bn": "পরিধি যোগ করুন: ডেটা, পরিবেশ, শর্ত।"
+        },
+        {
+          "en": "Point to the section that supports it.",
+          "bn": "সমর্থনকারী অংশের উল্লেখ দিন।"
+        },
+        {
+          "en": "Delete anything the results do not support.",
+          "bn": "ফল সমর্থন না করলে বাদ দিন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Vague and specific (teaching scenario)",
+        "bn": "অস্পষ্ট ও নির্দিষ্ট (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Vague: \"We study chatbots deeply.\" Specific: \"We compare three retrieval settings on 200 hand-written university questions in Bangla and English (Section 4).\" The numbers are invented for the illustration.",
+        "bn": "অস্পষ্ট: \"আমরা chatbot গভীরভাবে অধ্যয়ন করি।\" নির্দিষ্ট: \"বাংলা ও ইংরেজিতে হাতে লেখা ২০০টি বিশ্ববিদ্যালয়-প্রশ্নে আমরা তিনটি retrieval setting তুলনা করি (Section 4)।\" সংখ্যাগুলো উদাহরণের জন্য কাল্পনিক।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Listing activities such as \"we read many papers\".",
+          "bn": "\"অনেক পেপার পড়েছি\"-র মতো কাজের তালিকা।"
+        },
+        {
+          "en": "Counting the same contribution twice.",
+          "bn": "একই অবদান দুবার গোনা।"
+        },
+        {
+          "en": "Promising release of code or data that you cannot release.",
+          "bn": "দিতে পারবেন না এমন কোড বা ডেটা প্রকাশের প্রতিশ্রুতি।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Each point is checkable.",
+          "bn": "প্রতিটি পয়েন্ট যাচাইযোগ্য।"
+        },
+        {
+          "en": "Scope is stated.",
+          "bn": "পরিধি বলা।"
+        },
+        {
+          "en": "Sections support each claim.",
+          "bn": "প্রতিটি দাবির সমর্থনকারী অংশ আছে।"
+        },
+        {
+          "en": "Promised releases are real.",
+          "bn": "প্রতিশ্রুত প্রকাশ বাস্তব।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Novelty and Contribution",
+            "bn": "নতুনত্ব (Novelty) ও অবদান (Contribution)"
+          },
+          "url": "/sections/018-novelty-and-contribution"
+        },
+        {
+          "label": {
+            "en": "Introduction",
+            "bn": "ভূমিকা (Introduction)"
+          },
+          "url": "/sections/063-introduction"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-064",
+  "related": [
+    "018-novelty-and-contribution",
+    "063-introduction",
+    "068-conclusion-and-future-work"
+  ],
+  "updated": "2026-11-28"
+}

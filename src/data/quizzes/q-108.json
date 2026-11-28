@@ -1,0 +1,81 @@
+{
+  "id": "q-108",
+  "sectionId": "108-submission-process",
+  "questions": [
+    {
+      "question": {
+        "en": "What happens before external review?",
+        "bn": "বাইরের রিভিউয়ের আগে কী হয়?"
+      },
+      "options": [
+        {
+          "en": "Editorial checks of files and fit",
+          "bn": "ফাইল ও উপযুক্ততা সম্পাদকীয় যাচাই"
+        },
+        {
+          "en": "Automatic publication",
+          "bn": "স্বয়ংক্রিয় প্রকাশ"
+        },
+        {
+          "en": "Copy-editing of proofs",
+          "bn": "proof সম্পাদনা"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "A paper may be rejected at this stage.",
+        "bn": "এ ধাপেই বাতিল হতে পারে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What should you check before pressing submit?",
+        "bn": "submit চাপার আগে কী দেখবেন?"
+      },
+      "options": [
+        {
+          "en": "The editor's hobbies",
+          "bn": "সম্পাদকের শখ"
+        },
+        {
+          "en": "The site's colour",
+          "bn": "সাইটের রং"
+        },
+        {
+          "en": "The PDF built by the system",
+          "bn": "সিস্টেমের তৈরি PDF"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Conversion can break figures or symbols.",
+        "bn": "রূপান্তরে figure বা চিহ্ন নষ্ট হতে পারে।"
+      }
+    },
+    {
+      "question": {
+        "en": "When is a follow-up reasonable?",
+        "bn": "খোঁজ নেওয়া কখন যুক্তিসঙ্গত?"
+      },
+      "options": [
+        {
+          "en": "The next morning",
+          "bn": "পরদিন সকালে"
+        },
+        {
+          "en": "Well after the stated handling time",
+          "bn": "উল্লেখিত সময় অনেক পেরোলে"
+        },
+        {
+          "en": "Every hour",
+          "bn": "প্রতি ঘণ্টায়"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "Patience and courtesy are expected.",
+        "bn": "ধৈর্য ও সৌজন্য প্রত্যাশিত।"
+      }
+    }
+  ]
+}

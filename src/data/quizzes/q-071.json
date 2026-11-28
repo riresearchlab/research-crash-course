@@ -1,0 +1,81 @@
+{
+  "id": "q-071",
+  "sectionId": "071-ieee-and-apa-citation",
+  "questions": [
+    {
+      "question": {
+        "en": "How is the IEEE reference list ordered?",
+        "bn": "IEEE রেফারেন্স তালিকার ক্রম?"
+      },
+      "options": [
+        {
+          "en": "Alphabetically always",
+          "bn": "সব সময় বর্ণক্রমে"
+        },
+        {
+          "en": "By page count",
+          "bn": "পৃষ্ঠাসংখ্যায়"
+        },
+        {
+          "en": "By first citation in the text",
+          "bn": "লেখায় প্রথম উল্লেখ অনুযায়ী"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "en": "Numbers follow the order of appearance.",
+        "bn": "সংখ্যা উপস্থিতির ক্রম মানে।"
+      }
+    },
+    {
+      "question": {
+        "en": "What does an APA in-text citation show?",
+        "bn": "APA in-text সাইটেশন কী দেখায়?"
+      },
+      "options": [
+        {
+          "en": "Only a number",
+          "bn": "শুধু সংখ্যা"
+        },
+        {
+          "en": "Author and year",
+          "bn": "লেখক ও সাল"
+        },
+        {
+          "en": "The publisher's phone",
+          "bn": "প্রকাশকের ফোন"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "en": "APA uses the author-date system.",
+        "bn": "APA author-date পদ্ধতি।"
+      }
+    },
+    {
+      "question": {
+        "en": "Which style should you use?",
+        "bn": "কোন style নেবেন?"
+      },
+      "options": [
+        {
+          "en": "The one required by the venue or department",
+          "bn": "venue বা বিভাগ যেটি চায়"
+        },
+        {
+          "en": "The one you like that day",
+          "bn": "সেদিন যেটি ভালো লাগে"
+        },
+        {
+          "en": "Both mixed",
+          "bn": "দুটো মিশিয়ে"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "en": "Requirements decide.",
+        "bn": "নির্দেশনাই ঠিক করে।"
+      }
+    }
+  ]
+}

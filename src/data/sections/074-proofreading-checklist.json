@@ -1,0 +1,259 @@
+{
+  "id": "074-proofreading-checklist",
+  "number": 74,
+  "module": "paper-writing",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Proofreading Checklist",
+    "bn": "প্রুফরিডিং চেকলিস্ট"
+  },
+  "summary": {
+    "en": "A staged final check of argument, numbers, references, language and submission rules.",
+    "bn": "যুক্তি, সংখ্যা, রেফারেন্স, ভাষা ও জমার নিয়মের ধাপভিত্তিক চূড়ান্ত যাচাই।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Proofreading is most effective in separate passes, each looking for one kind of problem. Revise the argument first and correct spelling last.",
+        "bn": "আলাদা আলাদা পাঠে এক এক ধরনের সমস্যা খুঁজলে proofreading কার্যকর হয়। আগে যুক্তি, শেষে বানান।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Passes",
+        "bn": "পাঠের ধাপ"
+      },
+      "headers": [
+        {
+          "en": "Pass",
+          "bn": "ধাপ"
+        },
+        {
+          "en": "Look for",
+          "bn": "যা খুঁজবেন"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "1. Argument",
+            "bn": "১. যুক্তি"
+          },
+          {
+            "en": "Questions, claims and evidence agree",
+            "bn": "প্রশ্ন, দাবি ও প্রমাণের মিল"
+          }
+        ],
+        [
+          {
+            "en": "2. Numbers",
+            "bn": "২. সংখ্যা"
+          },
+          {
+            "en": "Text, tables and abstract match",
+            "bn": "লেখা, টেবিল ও abstract-এর মিল"
+          }
+        ],
+        [
+          {
+            "en": "3. References",
+            "bn": "৩. রেফারেন্স"
+          },
+          {
+            "en": "Complete, correct and cited",
+            "bn": "পূর্ণ, সঠিক ও উল্লেখিত"
+          }
+        ],
+        [
+          {
+            "en": "4. Language",
+            "bn": "৪. ভাষা"
+          },
+          {
+            "en": "Grammar, terms and short forms",
+            "bn": "ব্যাকরণ, পরিভাষা ও সংক্ষিপ্ত রূপ"
+          }
+        ],
+        [
+          {
+            "en": "5. Rules",
+            "bn": "৫. নিয়ম"
+          },
+          {
+            "en": "Template, pages, anonymity and file type",
+            "bn": "template, পৃষ্ঠা, anonymity ও ফাইলের ধরন"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Small errors distract reviewers, and some rule violations can stop a paper before review.",
+        "bn": "ছোট ভুল রিভিউয়ারের মনোযোগ সরায়, আর কিছু নিয়মভঙ্গে রিভিউয়ের আগেই পেপার আটকায়।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "Rest from the text before reading it again.",
+          "bn": "কিছুক্ষণ বিরতি দিয়ে আবার পড়ুন।"
+        },
+        {
+          "en": "Do one pass at a time.",
+          "bn": "একবারে একটি ধাপ।"
+        },
+        {
+          "en": "Print it or change the font to see it afresh.",
+          "bn": "ছেপে বা ফন্ট বদলে নতুন চোখে দেখুন।"
+        },
+        {
+          "en": "Ask a co-author or peer to review.",
+          "bn": "সহলেখক বা সহপাঠীকে পড়তে দিন।"
+        },
+        {
+          "en": "Open the final uploaded file and check it.",
+          "bn": "upload করা চূড়ান্ত ফাইল খুলে দেখুন।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A consistency catch (teaching scenario)",
+        "bn": "অসংগতি ধরা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "The abstract says 0.78 but the final table says 0.76. The author traces both to output files, finds an old run and corrects the abstract.",
+        "bn": "abstract-এ ০.৭৮, চূড়ান্ত টেবিলে ০.৭৬। লেখক output ফাইলে খুঁজে পুরোনো run ধরেন এবং abstract ঠিক করেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Relying only on a spelling checker.",
+          "bn": "শুধু spelling checker-এ ভরসা।"
+        },
+        {
+          "en": "Making last-minute edits without compiling again.",
+          "bn": "শেষ মুহূর্তে বদলে আবার compile না করা।"
+        },
+        {
+          "en": "Uploading the wrong version.",
+          "bn": "ভুল সংস্করণ upload।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "Claims match results.",
+          "bn": "দাবি ফলের সাথে মেলে।"
+        },
+        {
+          "en": "Figures and tables are all cited.",
+          "bn": "সব চিত্র-টেবিল উল্লেখিত।"
+        },
+        {
+          "en": "All authors approved the final version.",
+          "bn": "সব লেখক চূড়ান্ত সংস্করণ অনুমোদন করেছেন।"
+        },
+        {
+          "en": "The uploaded file was opened and checked.",
+          "bn": "upload করা ফাইল খুলে দেখেছি।"
+        }
+      ]
+    },
+    {
+      "type": "download",
+      "label": {
+        "en": "Abstract checklist",
+        "bn": "Abstract চেকলিস্ট"
+      },
+      "file": "/downloads/abstract-checklist.txt"
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Academic Writing Style",
+            "bn": "একাডেমিক লেখার ভঙ্গি"
+          },
+          "url": "/sections/070-academic-writing-style"
+        },
+        {
+          "label": {
+            "en": "Submission Process",
+            "bn": "পেপার জমা দেওয়ার প্রক্রিয়া"
+          },
+          "url": "/sections/108-submission-process"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-074",
+  "related": [
+    "070-academic-writing-style",
+    "093-camera-ready-submission",
+    "108-submission-process"
+  ],
+  "updated": "2026-11-28"
+}

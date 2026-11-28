@@ -1,0 +1,247 @@
+{
+  "id": "036-mixed-methods",
+  "number": 36,
+  "module": "methodology-and-data",
+  "kind": "lesson",
+  "status": "ready",
+  "title": {
+    "en": "Mixed Methods",
+    "bn": "মিশ্র (Mixed) পদ্ধতি"
+  },
+  "summary": {
+    "en": "When and how to combine numbers and words in one study.",
+    "bn": "একই গবেষণায় সংখ্যা ও বর্ণনা কখন এবং কীভাবে একত্র করবেন।"
+  },
+  "level": "beginner",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": {
+        "en": "Overview",
+        "bn": "সংক্ষিপ্ত পরিচিতি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Mixed methods research collects and connects quantitative and qualitative evidence to answer a question that one kind alone answers poorly. Connecting them is the important part.",
+        "bn": "মিশ্র পদ্ধতি (Mixed Methods) পরিমাণগত ও গুণগত প্রমাণ সংগ্রহ করে যুক্ত করে, যখন একটি ধরন একা ভালো উত্তর দেয় না। সংযোগ ঘটানোই আসল কাজ।"
+      }
+    },
+    {
+      "type": "table",
+      "caption": {
+        "en": "Three common designs",
+        "bn": "তিনটি প্রচলিত নকশা"
+      },
+      "headers": [
+        {
+          "en": "Design",
+          "bn": "নকশা"
+        },
+        {
+          "en": "Order",
+          "bn": "ক্রম"
+        },
+        {
+          "en": "Use",
+          "bn": "ব্যবহার"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Explanatory sequential",
+            "bn": "Explanatory sequential"
+          },
+          {
+            "en": "Numbers, then interviews",
+            "bn": "আগে সংখ্যা, পরে সাক্ষাৎকার"
+          },
+          {
+            "en": "Explain a result",
+            "bn": "ফল ব্যাখ্যা"
+          }
+        ],
+        [
+          {
+            "en": "Exploratory sequential",
+            "bn": "Exploratory sequential"
+          },
+          {
+            "en": "Interviews, then measurement",
+            "bn": "আগে সাক্ষাৎকার, পরে পরিমাপ"
+          },
+          {
+            "en": "Build a survey or test an idea",
+            "bn": "survey বানানো বা ধারণা যাচাই"
+          }
+        ],
+        [
+          {
+            "en": "Convergent",
+            "bn": "Convergent"
+          },
+          {
+            "en": "Both in the same period",
+            "bn": "একই সময়ে দুটো"
+          },
+          {
+            "en": "Compare two views",
+            "bn": "দুই দৃষ্টিকোণ তুলনা"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Why it matters",
+        "bn": "কেন এটি জরুরি"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Using both can show how large a pattern is and what may lie behind it, but it needs more time and skill.",
+        "bn": "দুটো মিলে দেখায় ধারাটি কত বড় এবং পেছনে কী থাকতে পারে, তবে সময় ও দক্ষতা বেশি লাগে।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Step-by-step guide",
+        "bn": "ধাপে ধাপে নির্দেশিকা"
+      }
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "en": "State why one method is not enough.",
+          "bn": "একটি পদ্ধতি কেন যথেষ্ট নয় বলুন।"
+        },
+        {
+          "en": "Choose the order and which strand leads.",
+          "bn": "ক্রম ও প্রধান অংশ ঠিক করুন।"
+        },
+        {
+          "en": "Plan where the results will be connected.",
+          "bn": "ফল কোথায় যুক্ত হবে পরিকল্পনা করুন।"
+        },
+        {
+          "en": "Analyse each strand properly.",
+          "bn": "প্রতিটি অংশ যথাযথভাবে বিশ্লেষণ করুন।"
+        },
+        {
+          "en": "Compare: where do they agree, disagree or add detail?",
+          "bn": "তুলনা করুন: কোথায় মিল, অমিল বা বাড়তি তথ্য?"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Worked example",
+        "bn": "একটি উদাহরণ"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Explaining a number (teaching scenario)",
+        "bn": "সংখ্যার ব্যাখ্যা (শিক্ষামূলক উদাহরণ)"
+      },
+      "text": {
+        "en": "Usage logs in an imagined course show many students stop after the second week. The researcher then interviews both students who stopped and students who continued, and compares their accounts with the log pattern.",
+        "bn": "কাল্পনিক কোর্সের usage log-এ দেখা গেল অনেকে দ্বিতীয় সপ্তাহের পর থেমে যায়। গবেষক থেমে যাওয়া ও চালিয়ে যাওয়া দুই দলের সাক্ষাৎকার নিয়ে log-এর ধারার সাথে তুলনা করেন।"
+      }
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Common mistakes",
+        "bn": "সাধারণ ভুল"
+      }
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "en": "Adding a few quotations as decoration.",
+          "bn": "সাজানোর জন্য কয়েকটি উদ্ধৃতি জোড়া।"
+        },
+        {
+          "en": "Reporting two separate studies with no connection.",
+          "bn": "সংযোগ ছাড়া দুটি আলাদা গবেষণা।"
+        },
+        {
+          "en": "Hiding disagreement between the two results.",
+          "bn": "দুই ফলের অমিল লুকানো।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Checklist",
+        "bn": "চেকলিস্ট"
+      }
+    },
+    {
+      "type": "checklist",
+      "items": [
+        {
+          "en": "The reason for mixing is stated.",
+          "bn": "মেশানোর কারণ লেখা।"
+        },
+        {
+          "en": "Order and priority are clear.",
+          "bn": "ক্রম ও অগ্রাধিকার স্পষ্ট।"
+        },
+        {
+          "en": "Results are integrated.",
+          "bn": "ফল সমন্বিত।"
+        },
+        {
+          "en": "The workload is realistic.",
+          "bn": "কাজের চাপ বাস্তবসম্মত।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": {
+        "en": "Further reading",
+        "bn": "আরও পড়ুন"
+      }
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": {
+            "en": "Qualitative Methods",
+            "bn": "গুণগত (Qualitative) পদ্ধতি"
+          },
+          "url": "/sections/034-qualitative-methods"
+        },
+        {
+          "label": {
+            "en": "Quantitative Methods",
+            "bn": "পরিমাণগত (Quantitative) পদ্ধতি"
+          },
+          "url": "/sections/035-quantitative-methods"
+        }
+      ]
+    }
+  ],
+  "quizId": "q-036",
+  "related": [
+    "034-qualitative-methods",
+    "035-quantitative-methods",
+    "038-survey-and-questionnaire-design"
+  ],
+  "updated": "2026-11-28"
+}
